@@ -79,12 +79,19 @@ button,input{font:inherit;color:inherit}
 .rayon h2 small{font:500 14px Inter,sans-serif;color:var(--mute)}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:16px}
 .card{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;padding:16px 18px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
-.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px -12px rgba(0,0,0,.35)}
+.card:hover,.card:focus-within{transform:translateY(-2px);box-shadow:0 8px 20px -12px rgba(0,0,0,.35)}
 .card h3{margin:0;font-size:19px;line-height:1.25}
 .card p{margin:0;color:var(--mute);font-size:15px}
 .meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px;font-size:13px;color:var(--mute)}
 .tag{background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--ink);border-radius:999px;padding:1px 9px}
 .none{color:var(--mute);padding:40px 0;text-align:center}
+.card{position:relative}
+.card h3 a{color:inherit;text-decoration:none}
+.card h3 a:hover{text-decoration:underline}
+.rel{font-size:14px!important;color:var(--ink)!important}
+.rel a{color:var(--c);font-weight:600;position:relative;z-index:1}
+button.tag{border:0;font:inherit;font-size:13px;cursor:pointer;min-height:26px}
+button.tag:hover{outline:1px solid var(--c)}
 footer{color:var(--mute);font-size:13px;text-align:center}
 </style>
 <main class="band" style="padding-top:0" id="list"></main>
@@ -122,11 +129,12 @@ function render(){
   const groupes = present.filter(t => vis.some(f=>f.theme===t));
   $("list").innerHTML = !FICHES.length ? "" : !vis.length ? `<p class="none">Aucune fiche ne correspond à cette recherche.</p>` :
     groupes.map(t => { const l = vis.filter(f=>f.theme===t); return `<section class="rayon" style="--c:${col(t)}"><h2>${esc(t)} <small>${l.length} fiche${l.length>1?"s":""}</small></h2><div class="grid">` +
-      l.map(f => `<a class="card" href="${esc(f.url)}"><h3>${esc(f.titre)}</h3><p>${esc(f.accroche)}</p><div class="meta">${(f.tags||[]).map(g=>`<span class="tag">${esc(g)}</span>`).join("")}<span>${esc(fmt(f.date))}</span></div></a>`).join("") +
+      l.map(f => { const rel=(f.liens||[]).map(u=>FICHES.find(x=>x.url===u)).filter(Boolean); return `<div class="card"><h3><a class="stretch" href="${esc(f.url)}">${esc(f.titre)}</a></h3><p>${esc(f.accroche)}</p>${rel.length?`<p class="rel">Voir aussi : ${rel.map(r=>`<a href="${esc(r.url)}">${esc(r.titre)}</a>`).join(" · ")}</p>`:""}<div class="meta">${(f.tags||[]).map(g=>`<button type="button" class="tag" data-tag="${esc(g)}">${esc(g)}</button>`).join("")}<span>${esc(fmt(f.date))}</span></div></div>`; }).join("") +
       `</div></section>`; }).join("");
 }
 $("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if(!b) return; filtre = b.dataset.t || null; try { filtre ? localStorage.setItem("fiches-filtre",filtre) : localStorage.removeItem("fiches-filtre"); } catch(e) {} render(); });
 $("q").addEventListener("input", render);
+$("list").addEventListener("click", e => { const t = e.target.closest(".tag"); if(!t) return; $("q").value = t.dataset.tag; filtre = null; render(); window.scrollTo({top: $("q").getBoundingClientRect().top + window.scrollY - 20, behavior: "smooth"}); });
 $("sort").addEventListener("click", () => { recent = !recent; $("sort").textContent = recent ? "Plus récentes d'abord" : "Ordre alphabétique"; render(); });
 render();
 fetch("fiches.json?v=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(d => { FICHES = Array.isArray(d) ? d : []; render(); }).catch(() => {});
