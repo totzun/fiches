@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Tour de France</title>
+<meta name="description" content="Fiche de culture générale sur le Tour de France cycliste, la Grande Boucle : parcours type, maillots, frise de 1903 à 2027, records, vocabulaire et mini-quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#151313);--card:light-dark(#fff,#201c1b);--ink:light-dark(#1c1a19,#f2eeeb);--mute:light-dark(#5d5753,#b7aea9);--acc:#e0503d;--acc2:light-dark(#b8341f,#ff8a78);--soft:light-dark(#fde6e2,#3a1d18);--line:light-dark(#e7dfda,#38302d);--land:light-dark(#f3ece6,#2a2422);--yel:#f5c400;--ok:light-dark(#2e7d4f,#62c08a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .5em}h2{font-size:26px;color:var(--acc2);font-weight:800}
+a{color:var(--acc2)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}.cap{font-size:14px;color:var(--mute);margin:.6em 0 0}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:var(--acc);color:#fff;padding:18px 0 34px;border-bottom:8px solid var(--yel)}
+.top a.lib{color:#fff;text-decoration:none;font-size:14px;opacity:.92}
+.top h1{font-size:clamp(40px,7vw,60px);font-weight:800;margin:18px 0 10px}
+.top .one{font-size:19px;max-width:62ch;margin:0}
+.chip{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:2px 12px;font-size:14px;font-weight:600}
+</style>
+<header class="top"><div class="wrap">
+<a class="lib" href="../index.html">← Bibliothèque</a>
+<h1>Le Tour de France</h1>
+<p class="one"><b>En une phrase :</b> créée en 1903 pour vendre un journal, la Grande Boucle est devenue la course cycliste la plus célèbre du monde : trois semaines de juillet, 21 étapes, un maillot jaune.</p>
+<p style="margin:14px 0 0"><span class="chip">Sport &amp; Loisirs</span> <span class="chip">Cyclisme sur route</span> <span class="chip">À jour : décembre 2026</span></p>
+</div></header>
+
+<style>.ess{background:var(--soft);border:0}.ess ol{margin:0;padding-left:1.3em}.ess li{margin:.35em 0}</style>
+<main class="wrap">
+<div class="grid">
+<section class="card ess full">
+<h2>L'essentiel en 3 points</h2>
+<ol>
+<li><b>Une course par étapes.</b> Environ 3 300 km en 21 étapes ; le vainqueur est celui qui a le plus petit temps cumulé, pas celui qui gagne le plus d'étapes.</li>
+<li><b>Né d'une guerre de journaux.</b> Henri Desgrange et Géo Lefèvre, du quotidien <i>L'Auto</i>, le lancent en 1903 pour battre leur concurrent <i>Le Vélo</i>. Le jaune du maillot rappelle le papier de <i>L'Auto</i>.</li>
+<li><b>L'ère Pogačar.</b> En 2026, le Slovène remporte son 5e Tour et rejoint Anquetil, Merckx, Hinault et Indurain au record de victoires.</li>
+</ol>
+</section>
+
+<style>
+.map svg{width:100%;height:auto;display:block}
+.map .t{fill:var(--ink);font:600 15px Barlow,sans-serif}.map .s{fill:var(--mute);font:13px Barlow,sans-serif}
+.map .land{fill:var(--land);stroke:var(--line);stroke-width:2}
+.map .route{fill:none;stroke:var(--acc);stroke-width:5;stroke-linecap:round;stroke-dasharray:2 11}
+.map .mt{fill:var(--mute);opacity:.55}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:15px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+</style>
+<section class="card full map">
+<h2>Anatomie d'un Tour : trois semaines autour de la France</h2>
+<svg viewBox="0 0 960 520" role="img" aria-label="Carte stylisée de la France : départ souvent à l'étranger, étapes de plaine au nord et à l'ouest, puis Pyrénées, Massif central et Alpes, arrivée à Paris.">
+<defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e0503d"/></marker></defs>
+<path class="land" d="M300 70 L430 40 L520 70 L640 100 L700 170 L690 250 L720 330 L700 410 L640 470 L520 480 L440 470 L360 490 L280 460 L250 380 L230 300 L150 260 L120 200 L210 170 L260 120 Z"/>
+<path class="land" d="M770 420 L790 410 L800 450 L785 490 L770 470 Z"/>
+<g class="mt"><path d="M300 470 l22 -34 l22 34 z"/><path d="M335 476 l26 -42 l26 42 z"/><path d="M380 476 l20 -30 l20 30 z"/><path d="M430 475 l18 -26 l18 26 z"/></g>
+<g class="mt"><path d="M630 300 l24 -40 l24 40 z"/><path d="M650 350 l26 -46 l26 46 z"/><path d="M640 400 l22 -36 l22 36 z"/><path d="M610 250 l18 -28 l18 28 z"/></g>
+<g class="mt"><path d="M450 340 l18 -28 l18 28 z"/><path d="M478 352 l16 -24 l16 24 z"/></g>
+<text class="t" x="320" y="508">Pyrénées</text>
+<text class="t" x="716" y="330">Alpes</text>
+<text class="s" x="440" y="376">Massif central</text>
+<path class="route" d="M175 120 C230 150 270 180 300 200 C320 240 300 300 330 360 C350 420 380 440 430 430 C470 420 470 370 500 360 C560 340 600 330 640 280 C660 240 650 190 600 160 C560 130 500 120 450 140" marker-end="url(#ar)"/>
+<circle cx="160" cy="110" r="11" fill="var(--yel)" stroke="var(--ink)" stroke-width="2"/>
+<text class="t" x="30" y="86">Grand Départ</text><text class="s" x="30" y="104">souvent à l'étranger</text>
+<circle cx="440" cy="140" r="12" fill="var(--acc)" stroke="var(--ink)" stroke-width="2"/>
+<text class="t" x="456" y="134">Paris</text><text class="s" x="456" y="152">arrivée, dernier dimanche</text>
+<rect x="740" y="60" width="200" height="150" rx="10" fill="var(--card)" stroke="var(--line)"/>
+<text class="t" x="756" y="88">Semaine 1</text><text class="s" x="756" y="106">plaine, sprints, bordures</text>
+<text class="t" x="756" y="136">Semaines 2–3</text><text class="s" x="756" y="154">montagne, chronos</text>
+<text class="t" x="756" y="184">Dernier jour</text><text class="s" x="756" y="200">défilé et sprint à Paris</text>
+</svg>
+<div class="legend"><span style="--c:var(--yel)">Départ (2026 : Barcelone · 2027 : Édimbourg)</span><span style="--c:var(--acc)">Arrivée à Paris</span><span style="--c:var(--mute)">Grands massifs</span></div>
+<p class="cap">Carte stylisée et approximative : le tracé change chaque année et le sens (horaire ou anti-horaire) varie.</p>
+</section>
+
+<style>
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--acc)}
+.tl li{position:relative;padding:0 0 13px 18px}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--acc)}
+.tl b{color:var(--acc2);white-space:nowrap}
+.id dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0}.id dt{font-weight:600}.id dd{margin:0;color:var(--mute)}
+</style>
+<section class="card">
+<h2>Repères dans le temps</h2>
+<ul class="tl">
+<li><b>1903</b> — Premier Tour : 6 étapes, 2 428 km, 60 partants ; Maurice Garin gagne.</li>
+<li><b>1919</b> — Eugène Christophe porte le tout premier maillot jaune, à Grenoble.</li>
+<li><b>1930</b> — Le Tour se court par équipes nationales ; la radio le suit.</li>
+<li><b>1975</b> — Première arrivée sur les Champs-Élysées.</li>
+<li><b>1985</b> — Bernard Hinault : dernière victoire française à ce jour.</li>
+<li><b>1989</b> — LeMond bat Fignon de 8 secondes, plus petit écart de l'histoire.</li>
+<li><b>2026</b> — 113e édition : 5e sacre de Tadej Pogačar.</li>
+<li><b>2027</b> — Départ d'Édimbourg le 2 juillet, le plus au nord jamais vu.</li>
+</ul>
+</section>
+
+<section class="card id">
+<h2>Carte d'identité</h2>
+<dl>
+<dt>Surnom</dt><dd>la Grande Boucle</dd>
+<dt>Date</dt><dd>3 semaines en juillet</dd>
+<dt>Format</dt><dd>21 étapes, 2 jours de repos</dd>
+<dt>Peloton</dt><dd>184 coureurs, 23 équipes en 2026</dd>
+<dt>Organisateur</dt><dd>A.S.O. (groupe Amaury, éditeur de <i>L'Équipe</i>)</dd>
+<dt>Record de victoires</dt><dd>5 : Anquetil, Merckx, Hinault, Indurain, Pogačar</dd>
+<dt>Record d'étapes</dt><dd>35, Mark Cavendish</dd>
+<dt>Pays le plus titré</dt><dd>France, 36 victoires</dd>
+<dt>Version féminine</dt><dd>Tour de France Femmes, depuis 2022</dd>
+</dl>
+</section>
+
+<style>
+.jerseys{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}
+.j{text-align:center;border:1px solid var(--line);border-radius:12px;padding:12px 8px}
+.j svg{width:72px;height:72px;display:block;margin:0 auto 6px}
+.j b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:20px}
+.j span{font-size:15px;color:var(--mute)}
+@media(max-width:600px){.jerseys{grid-template-columns:repeat(2,minmax(0,1fr))}}
+</style>
+<section class="card full">
+<h2>Les quatre maillots, quatre courses dans la course</h2>
+<div class="jerseys">
+<div class="j"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M26 10 L40 16 L54 10 L74 22 L66 36 L58 32 L58 72 L22 72 L22 32 L14 36 L6 22 Z" fill="#f5c400" stroke="#1c1a19" stroke-width="2"/></svg><b>Jaune</b><span>Leader au temps cumulé : le vainqueur du Tour.</span></div>
+<div class="j"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M26 10 L40 16 L54 10 L74 22 L66 36 L58 32 L58 72 L22 72 L22 32 L14 36 L6 22 Z" fill="#2e9a4a" stroke="#1c1a19" stroke-width="2"/></svg><b>Vert</b><span>Classement par points : le roi des sprinteurs.</span></div>
+<div class="j"><svg viewBox="0 0 80 80" aria-hidden="true"><defs><pattern id="pois" width="12" height="12" patternUnits="userSpaceOnUse"><rect width="12" height="12" fill="#fff"/><circle cx="6" cy="6" r="3.3" fill="#d6262b"/></pattern></defs><path d="M26 10 L40 16 L54 10 L74 22 L66 36 L58 32 L58 72 L22 72 L22 32 L14 36 L6 22 Z" fill="url(#pois)" stroke="#1c1a19" stroke-width="2"/></svg><b>À pois</b><span>Meilleur grimpeur, aux points des cols.</span></div>
+<div class="j"><svg viewBox="0 0 80 80" aria-hidden="true"><path d="M26 10 L40 16 L54 10 L74 22 L66 36 L58 32 L58 72 L22 72 L22 32 L14 36 L6 22 Z" fill="#ffffff" stroke="#1c1a19" stroke-width="2"/></svg><b>Blanc</b><span>Meilleur jeune (25 ans ou moins).</span></div>
+</div>
+<p class="cap">En 2026 : jaune Pogačar, vert Mads Pedersen, blanc Isaac Del Toro ; le pois est revenu à l'Équatorien Richard Carapaz.</p>
+</section>
+
+<section class="card full">
+<h2>Comprendre</h2>
+<p><b>Un coup marketing devenu monument.</b> En 1903, <i>L'Auto</i> tire à environ 20 000 exemplaires et doit garder ses lecteurs face au <i>Vélo</i>. Le Tour fait bondir ses ventes (jusqu'à 65 000 exemplaires) et précipite la fin du concurrent. Le lien presse–course perdure : <i>L'Équipe</i>, héritière de <i>L'Auto</i>, appartient au même groupe que l'organisateur.</p>
+<p><b>Un sport individuel couru en équipe.</b> Chaque leader est entouré de 7 équipiers qui le protègent du vent, ramènent ravitaillements et bidons, et imposent le rythme en montagne. Le général se gagne surtout dans les cols et les contre-la-montre ; les sprinteurs visent les étapes de plaine et le maillot vert.</p>
+<p><b>Une épopée populaire… et des zones d'ombre.</b> Le Tour est gratuit pour des millions de spectateurs au bord des routes. Son histoire est aussi marquée par le dopage, de l'affaire Festina (1998) aux sept titres retirés à Lance Armstrong en 2012.</p>
+</section>
+
+<section class="card">
+<h2>Pourquoi c'est important aujourd'hui</h2>
+<p>Le Tour est l'un des événements sportifs annuels les plus suivis au monde, et une vitrine touristique pour les villes étapes. Il reflète aussi les mutations du cyclisme : vitesses records (50,91 km/h de moyenne sur une étape en 2026), mondialisation du peloton avec le premier Mexicain sur le podium, et retour d'espoirs français comme Paul Seixas, 4e à 19 ans.</p>
+</section>
+
+<section class="card">
+<h2>Le saviez-vous ?</h2>
+<ul>
+<li>Le premier porteur du maillot jaune, Eugène Christophe, n'a jamais gagné le Tour.</li>
+<li>Raymond Poulidor est monté 8 fois sur le podium final sans jamais porter le maillot jaune.</li>
+<li>Le plus vieux vainqueur, Firmin Lambot, avait 36 ans en 1922.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Pièges et idées reçues</h2>
+<p><b>« Le vainqueur est celui qui gagne le plus d'étapes. »</b> Non : seul compte le temps total. Plusieurs vainqueurs n'ont gagné aucune étape l'année de leur sacre.</p>
+<p><b>« Le Tour reste en France. »</b> Il part souvent de l'étranger et fait des incursions chez les voisins (Espagne, Suisse, Italie…).</p>
+<p><b>« Armstrong est le recordman. »</b> Ses 7 victoires (1999–2005) ont été effacées du palmarès ; le record est de 5.</p>
+</section>
+
+<style>.voc dl{margin:0}.voc dt{font-weight:600;color:var(--acc2)}.voc dd{margin:0 0 10px;font-size:16px}</style>
+<section class="card voc">
+<h2>Vocabulaire du peloton</h2>
+<dl>
+<dt>Peloton</dt><dd>Le groupe principal des coureurs.</dd>
+<dt>Échappée</dt><dd>Coureurs partis devant le peloton pour tenter leur chance.</dd>
+<dt>Gregario / équipier</dt><dd>Coureur qui se sacrifie pour son leader.</dd>
+<dt>Contre-la-montre</dt><dd>Étape courue seul contre le chrono, départs échelonnés.</dd>
+<dt>Lanterne rouge</dt><dd>Le dernier du classement général.</dd>
+<dt>Hors catégorie</dt><dd>Col le plus difficile, au-dessus de la 1re catégorie.</dd>
+</dl>
+</section>
+
+<section class="card ess full">
+<h2>Pour briller en société</h2>
+<p style="margin:0">Si le maillot du leader est jaune, c'est à cause du papier : <i>L'Auto</i>, le journal qui a inventé le Tour, était imprimé sur papier jaune pour se distinguer de son rival, <i>Le Vélo</i>, imprimé sur papier vert.</p>
+</section>
+
+<style>
+.q{border-top:1px solid var(--line);padding:12px 0}.q:first-of-type{border:0}
+.q button{font:600 15px Barlow,sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--acc);background:transparent;color:var(--acc2);cursor:pointer}
+.q button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.q .a{display:none;margin:8px 0 0;color:var(--ok);font-weight:600}.q.open .a{display:block}
+</style>
+<section class="card full" id="quiz">
+<h2>Mini-quiz</h2>
+<div class="q"><p>1. Quel maillot récompense le meilleur grimpeur ?</p><button type="button">Voir la réponse</button><p class="a">Le maillot blanc à pois rouges.</p></div>
+<div class="q"><p>2. Qui est le dernier Français vainqueur du Tour ?</p><button type="button">Voir la réponse</button><p class="a">Bernard Hinault, en 1985.</p></div>
+<div class="q"><p>3. D'où partira le Tour 2027 ?</p><button type="button">Voir la réponse</button><p class="a">D'Édimbourg, en Écosse, le 2 juillet 2027.</p></div>
+</section>
+
+<section class="card">
+<h2>Pour aller plus loin</h2>
+<ul>
+<li><b>Série :</b> <i>Tour de France : au cœur du peloton</i> (Netflix), les coulisses des équipes.</li>
+<li><b>À vivre :</b> se poster dans un grand col (Tourmalet, Alpe d'Huez) un jour d'étape de montagne.</li>
+<li><b>Fiches liées :</b> Eddy Merckx · le dopage dans le sport · les Jeux olympiques modernes.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Sources</h2>
+<ul style="font-size:15px">
+<li><a href="https://www.larousse.fr/encyclopedie/divers/Tour_de_France/147181">Larousse – Tour de France</a></li>
+<li><a href="https://www.herodote.net/Tour_de_France-synthese-2579.php">Hérodote – Histoire du Tour</a></li>
+<li><a href="https://www.universalis.fr/encyclopedie/sport-disciplines-le-cyclisme/2-le-cyclisme-sur-route/">Universalis – Cyclisme sur route</a></li>
+<li><a href="https://www.tour-magazin.de/fr/le-tour-de-france-2026-en-chiffres-pogacar-rejoint-le-club-des-cinq/">Tour Magazin – le Tour 2026 en chiffres</a></li>
+<li><a href="https://www.bluewin.ch/fr/sport/la-derniere-etape-pour-mathieu-van-der-poel-un-5e-sacre-pour-tadej-pogacar-li.3542640">blue News – classement final 2026</a></li>
+<li><a href="https://www.touteleurope.eu/?p=306758">Toute l'Europe – palmarès par pays</a></li>
+<li><a href="https://www.tour-magazin.de/fr/professionnel-cyclisme/tour-de-france/records-du-tour-de-france-l-histoire-du-tour-en-chiffres/">Tour Magazin – records du Tour</a></li>
+<li><a href="https://www.tour-magazin.de/fr/professionnel-cyclisme/actualites/le-parcours-du-tour-de-france-voici-le-tour-de-france-masculin-2027/">Tour Magazin – parcours 2027</a></li>
+</ul>
+</section>
+</div>
+</main>
+
+<style>@media print{body{background:#fff;color:#000}.card{break-inside:avoid}.q .a{display:block}.q button{display:none}.top{-webkit-print-color-adjust:exact;print-color-adjust:exact}}</style>
+<script>
+{
+  for (const q of document.querySelectorAll('.q')) {
+    const b = q.querySelector('button');
+    b.addEventListener('click', () => {
+      const o = q.classList.toggle('open');
+      b.textContent = o ? 'Masquer la réponse' : 'Voir la réponse';
+    });
+  }
+}
+</script>
+</body>
+</html>
