@@ -61,6 +61,20 @@ a{color:var(--c)}
 </section>
 
 <style>
+.ph{margin:0}.ph img{width:100%;height:auto;display:block;border-radius:10px;background:var(--line)}
+.ph figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin-top:12px}
+.trio .ph figcaption{font-size:13px}
+@media(max-width:600px){.trio{grid-template-columns:minmax(0,1fr)}}
+</style>
+<section class="card full">
+  <figure class="ph">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/John_Martin_-_Belshazzar%27s_Feast_-_Google_Art_Project.jpg/1280px-John_Martin_-_Belshazzar%27s_Feast_-_Google_Art_Project.jpg" alt="Le Festin de Balthazar de John Martin : un immense palais babylonien à colonnades, une foule minuscule et une lumière surnaturelle qui éclate sur le mur." loading="lazy" onerror="this.closest('section').remove()">
+    <figcaption><b>Le Festin de Balthazar</b>, John Martin, vers 1820-1821, huile sur toile (version réduite), Yale Center for British Art. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:John_Martin_-_Belshazzar%27s_Feast_-_Google_Art_Project.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<style>
 .fig svg{width:100%;height:auto;display:block}
 .fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
 .fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
@@ -158,7 +172,13 @@ a{color:var(--c)}
       <text class="s" x="750" y="224" text-anchor="middle">les damnés →</text>
     </svg>
   </div>
-  <p class="cap">Schéma de la disposition prévue par le peintre, sans reproduction des tableaux. Les trois toiles sont réunies à la Tate Britain.</p>
+  <p class="cap">Disposition prévue par le peintre, puis les trois toiles telles qu'elles sont exposées à la Tate Britain.</p>
+  <div class="trio">
+    <figure class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/79/John_Martin_-_The_Plains_of_Heaven_-_Google_Art_Project.jpg/960px-John_Martin_-_The_Plains_of_Heaven_-_Google_Art_Project.jpg" alt="Les Plaines du Ciel de John Martin, un paysage paradisiaque lumineux." loading="lazy" onerror="this.closest('figure').remove()"><figcaption><b>Les Plaines du Ciel</b> · 1851-1853, Tate Britain. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Plains_of_Heaven_-_Google_Art_Project.jpg">Wikimedia Commons</a>.</figcaption></figure>
+    <figure class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/80/John_Martin_-_The_Last_Judgement_-_Google_Art_Project.jpg/960px-John_Martin_-_The_Last_Judgement_-_Google_Art_Project.jpg" alt="Le Jugement dernier de John Martin, une vaste scène où le monde se partage entre élus et damnés." loading="lazy" onerror="this.closest('figure').remove()"><figcaption><b>Le Jugement dernier</b> · 1851-1853, Tate Britain. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Last_Judgement_-_Google_Art_Project.jpg">Wikimedia Commons</a>.</figcaption></figure>
+    <figure class="ph"><img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/50/John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg/960px-John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg" alt="Le Grand Jour de sa colère de John Martin, des montagnes qui s'effondrent dans le feu et les ténèbres." loading="lazy" onerror="this.closest('figure').remove()"><figcaption><b>Le Grand Jour de sa colère</b> · 1851-1853, Tate Britain. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:John_Martin_-_The_Great_Day_of_His_Wrath_-_Google_Art_Project.jpg">Wikimedia Commons</a>.</figcaption></figure>
+  </div>
+
 </section>
 
 <style>.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}</style>
