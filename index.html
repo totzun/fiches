@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bibliothèque de fiches</title>
+<meta name="claude:search" content="Bibliothèque personnelle qui répertorie des fiches visuelles de culture générale. On y cherche une fiche par mot-clé, on filtre par thème (Histoire, Sciences, Arts, etc.) et on ouvre chaque fiche par son lien. Elle prend la forme d'une étagère de dos de livres colorés, avec un dos par fiche et une couleur par thème, comme un catalogue de bibliothèque.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+/* VOICE: calme, studieux, plaisir de collectionner.
+   IDEA: une étagère de bibliothèque ; chaque fiche est un dos de livre coloré par thème.
+   PICTURE: l'étagère en haut, qui se remplit au fil des fiches.
+   COLOUR and TYPE: fond papier blanc, encre bleu nuit, dos aux couleurs des thèmes ; DM Serif Display + Inter.
+   LAYOUT: titre + compteur, étagère, recherche et filtres, puis rayons par thème. */
+:root{color-scheme:light dark;--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#ffffff,#1a1e28);--wood:light-dark(#b98a5a,#6e5136);--wood2:light-dark(#9c7046,#523b26)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.05;text-wrap:balance;margin:0}
+.band{padding:clamp(28px,4vw,64px) max(5vw,16px);max-width:1240px;margin:0 auto}
+button,input{font:inherit;color:inherit}
+:focus-visible{outline:3px solid #3b6fd8;outline-offset:2px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.head{display:flex;flex-wrap:wrap;align-items:flex-end;justify-content:space-between;gap:16px;padding-bottom:12px}
+.head h1{font-size:clamp(34px,5vw,52px)}
+.head p{margin:6px 0 0;color:var(--mute);max-width:60ch}
+.count{font-family:"DM Serif Display",serif;font-size:clamp(40px,6vw,64px);line-height:1}
+.count small{display:block;font:500 14px Inter,sans-serif;color:var(--mute);text-align:right}
+.shelf{position:relative;margin-top:20px;padding:18px 14px 0;min-height:230px;display:flex;align-items:flex-end;gap:5px;overflow-x:auto;scroll-snap-type:x mandatory;border-radius:6px 6px 0 0;background:linear-gradient(light-dark(#f1ede4,#1d212c),light-dark(#ebe5d8,#191c25))}
+.board{height:18px;background:linear-gradient(var(--wood),var(--wood2));border-radius:0 0 6px 6px;box-shadow:0 10px 18px -10px rgba(0,0,0,.4)}
+.spine{flex:none;scroll-snap-align:start;width:44px;border-radius:3px 3px 0 0;color:#fff;text-decoration:none;display:flex;align-items:center;justify-content:center;padding:10px 0;box-shadow:inset -6px 0 0 rgba(0,0,0,.14),inset 2px 0 0 rgba(255,255,255,.18);transition:transform .2s}
+.spine:hover,.spine:focus-visible{transform:translateY(-8px)}
+.spine span{writing-mode:vertical-rl;transform:rotate(180deg);font:600 13px/1.2 Inter,sans-serif;max-height:100%;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.empty-shelf{align-self:center;margin:auto;color:var(--mute);text-align:center;max-width:42ch;padding:20px}
+.empty-shelf b{display:block;font-family:"DM Serif Display",serif;font-weight:400;font-size:24px;color:var(--ink);margin-bottom:4px}
+</style>
+<header class="band" style="padding-bottom:0">
+  <div class="head">
+    <div>
+      <h1>Ma bibliothèque de fiches</h1>
+      <p>Toutes mes fiches de culture générale, rangées par thème. Chaque nouvelle fiche vient s'ajouter sur l'étagère.</p>
+    </div>
+    <div class="count"><span id="total">0</span><small id="totalLbl">fiche</small></div>
+  </div>
+  <div class="shelf" id="shelf" aria-label="Étagère des fiches"></div>
+  <div class="board"></div>
+</header>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:12px;align-items:center;padding-top:24px;padding-bottom:8px}
+.search{flex:1 1 260px;display:flex;align-items:center;gap:8px;background:var(--card);border:1px solid var(--line);border-radius:10px;padding:0 12px;min-height:44px}
+.search input{border:0;background:none;outline:none;width:100%;font-size:16px;min-height:42px}
+.search:focus-within{outline:3px solid #3b6fd8;outline-offset:1px}
+.sort{min-height:44px;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:0 14px;cursor:pointer}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:4px}
+.chip{min-height:38px;border:1px solid var(--line);background:var(--card);border-radius:999px;padding:4px 14px;cursor:pointer;display:inline-flex;align-items:center;gap:8px;font-size:14px}
+.chip i{width:10px;height:10px;border-radius:50%;display:inline-block}
+.chip em{font-style:normal;color:var(--mute)}
+.chip[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.chip[aria-pressed=true] em{color:inherit;opacity:.7}
+</style>
+<section class="band" style="padding-top:0;padding-bottom:0">
+  <div class="tools">
+    <label class="search"><span aria-hidden="true">⌕</span><input id="q" type="search" placeholder="Rechercher une fiche, un mot-clé…" aria-label="Rechercher"></label>
+    <button class="sort" id="sort" type="button">Plus récentes d'abord</button>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Filtrer par thème"></div>
+</section>
+
+<style>
+.rayon{margin-top:34px}
+.rayon h2{font-size:clamp(26px,3vw,34px);display:flex;align-items:baseline;gap:12px;padding-bottom:10px;border-bottom:3px solid var(--c)}
+.rayon h2 small{font:500 14px Inter,sans-serif;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,280px),1fr));gap:14px;margin-top:16px}
+.card{display:flex;flex-direction:column;gap:6px;background:var(--card);border:1px solid var(--line);border-left:6px solid var(--c);border-radius:10px;padding:16px 18px;text-decoration:none;color:inherit;transition:transform .15s,box-shadow .15s}
+.card:hover,.card:focus-visible{transform:translateY(-2px);box-shadow:0 8px 20px -12px rgba(0,0,0,.35)}
+.card h3{margin:0;font-size:19px;line-height:1.25}
+.card p{margin:0;color:var(--mute);font-size:15px}
+.meta{display:flex;flex-wrap:wrap;gap:6px;margin-top:auto;padding-top:6px;font-size:13px;color:var(--mute)}
+.tag{background:color-mix(in srgb,var(--c) 14%,transparent);color:var(--ink);border-radius:999px;padding:1px 9px}
+.none{color:var(--mute);padding:40px 0;text-align:center}
+footer{color:var(--mute);font-size:13px;text-align:center}
+</style>
+<main class="band" style="padding-top:0" id="list"></main>
+<footer class="band">Bibliothèque mise à jour automatiquement à chaque nouvelle fiche.</footer>
+
+<script>
+{
+const THEMES = {
+  "Histoire":"#8c2335","Sciences":"#1f5fbf","Arts & Lettres":"#6b3fa0","Géopolitique":"#2e7d4f",
+  "Économie":"#d0661b","Philosophie & Religions":"#4a5568","Société":"#137a7f","Technologie":"#4338ca",
+  "Nature & Planète":"#6b7a1f","Sport & Loisirs":"#e0503d"
+};
+let FICHES = [];
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const col = t => THEMES[t] || "#64748b";
+const fmt = d => { const [y,m,j] = String(d).split("-").map(Number); return y ? new Date(y,(m||1)-1,j||1).toLocaleDateString("fr-FR",{day:"numeric",month:"short",year:"numeric"}) : ""; };
+const norm = s => String(s ?? "").toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g,"");
+let filtre = null, recent = true;
+try { filtre = localStorage.getItem("fiches-filtre") || null; } catch(e) {}
+const $ = id => document.getElementById(id);
+
+function render(){
+  const q = norm($("q").value.trim());
+  const tri = [...FICHES].sort((a,b) => recent ? String(b.date).localeCompare(String(a.date)) : String(a.titre).localeCompare(String(b.titre),"fr"));
+  $("total").textContent = FICHES.length;
+  $("totalLbl").textContent = FICHES.length > 1 ? "fiches" : "fiche";
+  $("shelf").innerHTML = tri.length ? tri.map(f =>
+    `<a class="spine" href="${esc(f.url)}" title="${esc(f.titre)}" style="background:${col(f.theme)};height:${150 + (String(f.titre).length * 7) % 60}px"><span>${esc(f.titre)}</span></a>`).join("")
+    : `<div class="empty-shelf"><b>L'étagère attend sa première fiche</b>Demandez « fiche sur … » à Claude : chaque fiche créée apparaîtra ici comme un livre.</div>`;
+  const present = Object.keys(THEMES).concat([...new Set(FICHES.map(f=>f.theme))].filter(t=>!THEMES[t]));
+  const nb = t => FICHES.filter(f=>f.theme===t).length;
+  $("chips").innerHTML = `<button class="chip" type="button" data-t="" aria-pressed="${!filtre}">Tous <em>${FICHES.length}</em></button>` +
+    present.map(t => `<button class="chip" type="button" data-t="${esc(t)}" aria-pressed="${filtre===t}"><i style="background:${col(t)}"></i>${esc(t)} <em>${nb(t)}</em></button>`).join("");
+  const vis = tri.filter(f => (!filtre || f.theme === filtre) && (!q || norm([f.titre,f.accroche,f.theme,(f.tags||[]).join(" ")].join(" ")).includes(q)));
+  const groupes = present.filter(t => vis.some(f=>f.theme===t));
+  $("list").innerHTML = !FICHES.length ? "" : !vis.length ? `<p class="none">Aucune fiche ne correspond à cette recherche.</p>` :
+    groupes.map(t => { const l = vis.filter(f=>f.theme===t); return `<section class="rayon" style="--c:${col(t)}"><h2>${esc(t)} <small>${l.length} fiche${l.length>1?"s":""}</small></h2><div class="grid">` +
+      l.map(f => `<a class="card" href="${esc(f.url)}"><h3>${esc(f.titre)}</h3><p>${esc(f.accroche)}</p><div class="meta">${(f.tags||[]).map(g=>`<span class="tag">${esc(g)}</span>`).join("")}<span>${esc(fmt(f.date))}</span></div></a>`).join("") +
+      `</div></section>`; }).join("");
+}
+$("chips").addEventListener("click", e => { const b = e.target.closest(".chip"); if(!b) return; filtre = b.dataset.t || null; try { filtre ? localStorage.setItem("fiches-filtre",filtre) : localStorage.removeItem("fiches-filtre"); } catch(e) {} render(); });
+$("q").addEventListener("input", render);
+$("sort").addEventListener("click", () => { recent = !recent; $("sort").textContent = recent ? "Plus récentes d'abord" : "Ordre alphabétique"; render(); });
+render();
+fetch("fiches.json?v=" + Date.now(), {cache:"no-store"}).then(r => r.json()).then(d => { FICHES = Array.isArray(d) ? d : []; render(); }).catch(() => {});
+}
+</script>
+</body>
+</html>
