@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le choix cornélien</title>
+<meta name="description" content="Fiche de culture générale : le choix cornélien, un choix déchirant entre deux exigences légitimes, venu du Cid de Corneille (1637).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1eaf8,#251d31);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--red:light-dark(#8c2335,#e07a8a);--blue:light-dark(#1f5fbf,#7fa8ec)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:64ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .ws{fill:#fff;font:13.5px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .ln{stroke:var(--c);stroke-width:2.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+blockquote{margin:12px 0;padding:8px 14px;border-left:4px solid var(--c);font-family:"DM Serif Display",Georgia,serif;font-size:19px;line-height:1.4;background:var(--c2);border-radius:0 8px 8px 0}
+blockquote small{display:block;font:13px Inter,sans-serif;color:var(--mute);margin-top:4px}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}
+.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}
+.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}
+.tl b{text-align:right;color:var(--c);white-space:nowrap}
+.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}
+.mini p{margin:0;font-size:15px;color:var(--mute)}
+
+.tab{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1.3fr) minmax(0,1.3fr) minmax(0,1.4fr);border:1px solid var(--line);border-radius:10px;overflow:hidden;font-size:15px}
+.tab>div{padding:9px 12px;border-bottom:1px solid var(--line)}
+.tab .h{background:var(--c);color:#fff;font-weight:600}
+.tab .n{font-weight:600}
+.tab .a{color:var(--red)}.tab .b{color:var(--blue)}
+@media(max-width:640px){.tab{grid-template-columns:minmax(0,1fr)}.tab .h{display:none}.tab .n{background:var(--c2);border-bottom:0}.tab .a::before{content:"Exigence 1 : ";color:var(--mute)}.tab .b::before{content:"Exigence 2 : ";color:var(--mute)}.tab .o::before{content:"Issue : ";color:var(--mute)}}
+
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Expression et théâtre classique</span>
+  <h1>Le choix cornélien</h1>
+  <p><b>En une phrase :</b> un choix déchirant entre deux exigences aussi légitimes l'une que l'autre, où l'on perd forcément quelque chose, nommé d'après Corneille et son <i>Cid</i> (1637).</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Ce n'est pas un choix entre le bien et le mal</b>, mais entre deux valeurs respectables et incompatibles, typiquement le <b>devoir</b> (honneur, famille, patrie, foi) et la <b>passion</b> (l'amour).</li>
+    <li><b>L'exemple fondateur : Rodrigue, dans <i>Le Cid</i>.</b> Pour laver l'honneur de son père, giflé, il doit tuer en duel le père de Chimène, la femme qu'il aime.</li>
+    <li><b>Chez Corneille, le héros tranche.</b> Il souffre, délibère, puis assume sa décision : sa grandeur (sa « gloire ») naît du choix lui-même, pas de la plainte.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⚖️</span>Le piège de Rodrigue</h2>
+  <svg viewBox="0 0 900 420" role="img" aria-label="Schéma : Rodrigue doit choisir entre venger son père, ce qui le fait perdre Chimène, et épargner le Comte, ce qui le déshonore et le rend de toute façon indigne de Chimène. Il choisit l'honneur.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker>
+    </defs>
+    <!-- Situation -->
+    <rect x="230" y="14" width="440" height="88" rx="14" fill="#6b3fa0"/>
+    <text class="w" x="450" y="42" text-anchor="middle">La situation (acte I)</text>
+    <text class="ws" x="450" y="66" text-anchor="middle">Le Comte, père de Chimène, gifle don Diègue, père de Rodrigue.</text>
+    <text class="ws" x="450" y="88" text-anchor="middle">Don Diègue, trop vieux pour se battre, charge son fils de le venger.</text>
+    <!-- branches -->
+    <path class="ln" d="M380 104 L210 160" marker-end="url(#ar)"/>
+    <path class="ln" d="M520 104 L690 160" marker-end="url(#ar)"/>
+    <!-- Option 1 -->
+    <rect x="20" y="164" width="390" height="150" rx="14" class="box" style="stroke:#8c2335;stroke-width:2.5"/>
+    <text x="215" y="194" text-anchor="middle" fill="#8c2335" style="font:600 17px Inter,sans-serif">① Le devoir : venger son père</text>
+    <text class="t" x="215" y="226" text-anchor="middle">Il tue le Comte en duel</text>
+    <text class="s" x="215" y="252" text-anchor="middle">✔ l'honneur de la famille est sauf</text>
+    <text class="s" x="215" y="276" text-anchor="middle">✘ Chimène doit réclamer sa mort :</text>
+    <text class="s" x="215" y="298" text-anchor="middle">il perd la femme qu'il aime</text>
+    <!-- Option 2 -->
+    <rect x="490" y="164" width="390" height="150" rx="14" class="box" style="stroke:#1f5fbf;stroke-width:2.5"/>
+    <text x="685" y="194" text-anchor="middle" fill="#1f5fbf" style="font:600 17px Inter,sans-serif">② La passion : épargner le Comte</text>
+    <text class="t" x="685" y="226" text-anchor="middle">Il renonce à la vengeance</text>
+    <text class="s" x="685" y="252" text-anchor="middle">✔ il garde une chance d'épouser Chimène</text>
+    <text class="s" x="685" y="276" text-anchor="middle">✘ il vit en « infâme »… et devient indigne</text>
+    <text class="s" x="685" y="298" text-anchor="middle">de son amour : il la perd quand même</text>
+    <!-- Issue -->
+    <path class="ln" d="M215 318 L330 350" marker-end="url(#ar)"/>
+    <path d="M685 318 L570 350" stroke="#8a90a2" stroke-width="2" stroke-dasharray="6 5" fill="none"/>
+    <rect x="200" y="352" width="500" height="60" rx="12" fill="var(--c2)" stroke="#6b3fa0" stroke-width="1.5"/>
+    <text class="t" x="450" y="378" text-anchor="middle">Dans les deux cas, il perd : c'est le choix cornélien.</text>
+    <text class="s" x="450" y="400" text-anchor="middle">Rodrigue choisit l'honneur, seule voie qui le garde digne d'être aimé.</text>
+  </svg>
+  <blockquote>« Il faut venger un père, et perdre une maîtresse. »<small>Rodrigue, stances du <i>Cid</i>, acte I, scène 6 (1637). « Maîtresse » signifie ici la femme aimée.</small></blockquote>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1606</b><span>Naissance de Pierre Corneille à Rouen.</span></li>
+    <li><b>1635</b><span>Richelieu fonde l'Académie française.</span></li>
+    <li><b>Hiver 1636-37</b><span>Création du <i>Cid</i> au théâtre du Marais, à Paris, adapté d'une pièce espagnole de Guillén de Castro : triomphe immédiat.</span></li>
+    <li><b>1637-1638</b><span>« Querelle du Cid » : Scudéry attaque la pièce ; à la demande de Richelieu, l'Académie juge qu'elle enfreint les règles tout en reconnaissant son succès.</span></li>
+    <li><b>1640-1642</b><span><i>Horace</i>, <i>Cinna</i>, <i>Polyeucte</i> : avec <i>Le Cid</i>, les quatre pièces qui fixent l'image du héros cornélien.</span></li>
+    <li><b>1647</b><span>Dans la préface d'<i>Héraclius</i>, Corneille vante les « oppositions du devoir et de la passion ».</span></li>
+    <li><b>1684</b><span>Mort de Corneille à Paris ; son nom est devenu un adjectif.</span></li>
+    <li><b>1940-1950</b><span>La critique parle désormais de « dilemme cornélien », formule qui gagne ensuite l'école et le langage courant.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🎭</span>Les personnages du dilemme</h2>
+  <div class="mini">
+    <div><h3>Rodrigue</h3><p>Le jeune héros : venger son père ou garder Chimène. Il deviendra « le Cid », vainqueur des Maures.</p></div>
+    <div><h3>Chimène</h3><p>Elle vit le dilemme symétrique : elle aime Rodrigue mais doit demander sa mort au roi.</p></div>
+    <div><h3>Don Diègue</h3><p>Le père offensé, vieux héros, qui confie sa vengeance à son fils (« Rodrigue, as-tu du cœur ? »).</p></div>
+    <div><h3>Le Comte (don Gomès)</h3><p>Le père de Chimène, guerrier orgueilleux, auteur de la gifle et victime du duel.</p></div>
+    <div><h3>Le roi don Fernand</h3><p>L'arbitre : il impose un délai et laisse entrevoir le mariage final.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Ce qui fait un « vrai » choix cornélien.</b> Il faut deux exigences légitimes, impossibles à satisfaire ensemble, et un sacrifice inévitable. Hésiter entre deux desserts n'en est pas un ; hésiter entre le chevet d'un parent malade et un engagement professionnel vital, si. L'expression sert aujourd'hui à désigner tout dilemme où chaque issue coûte cher.</p>
+  <p><b>Le héros cornélien.</b> Chez Corneille, le personnage n'est pas écrasé par le destin : il délibère, souvent dans un monologue (les célèbres <i>stances</i> de Rodrigue), puis choisit par la volonté. Cette « générosité », au sens du XVII<sup>e</sup> siècle (la grandeur d'âme d'un être bien né), lui vaut l'admiration du public. On l'oppose souvent au héros de Racine, plutôt emporté par une passion qu'il ne maîtrise pas.</p>
+  <p><b>Le même schéma, d'une pièce à l'autre.</b> Corneille décline ce conflit dans ses grandes pièces :</p>
+  <div class="tab" role="table" aria-label="Quatre pièces, quatre choix">
+    <div class="h">Pièce</div><div class="h">Exigence 1</div><div class="h">Exigence 2</div><div class="h">Issue</div>
+    <div class="n"><i>Le Cid</i> (1637)</div><div class="a">Venger son père (honneur)</div><div class="b">Aimer Chimène</div><div class="o">Rodrigue tue le Comte ; mariage seulement envisagé à la fin</div>
+    <div class="n"><i>Horace</i> (1640)</div><div class="a">Combattre pour Rome (patrie)</div><div class="b">Épargner les Curiaces, sa belle-famille</div><div class="o">Horace tue les Curiaces, puis sa propre sœur</div>
+    <div class="n"><i>Cinna</i> (1641)</div><div class="a">Punir les conjurés (raison d'État)</div><div class="b">Pardonner à ceux qu'il aime</div><div class="o">L'empereur Auguste choisit la clémence</div>
+    <div class="n"><i>Polyeucte</i> (1642)</div><div class="a">Sa foi chrétienne</div><div class="b">Son épouse Pauline et sa vie</div><div class="o">Polyeucte choisit le martyre</div>
+  </div>
+  <p class="cap">Tableau simplifié ; les dates sont celles des premières représentations généralement retenues.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'expression est entrée dans la langue courante : la presse l'emploie pour un dirigeant coincé entre deux mauvaises options (« le choix cornélien d'Alexis Tsipras », titrait <i>Le Monde</i> en 2015) ou pour les ménages pauvres obligés de choisir entre se nourrir et se chauffer.</p>
+  <p>Elle rappelle une idée moderne en éthique : certains conflits de valeurs n'ont pas de solution sans perte, et décider, c'est aussi assumer ce qu'on sacrifie.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>« Cid » vient de l'arabe <i>sayyid</i>, « seigneur » : c'est le surnom donné à Rodrigue par les Maures qu'il a vaincus.</li>
+    <li>Corneille n'a jamais employé le mot « dilemme » pour son théâtre : il parlait de « délibération » ou de « combat » entre devoir et passion.</li>
+    <li>Le succès fut tel qu'au XVII<sup>e</sup> siècle on disait d'une chose admirable : « C'est beau comme <i>Le Cid</i>. »</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Un choix cornélien = un choix difficile. »</b> Pas tout à fait : il faut deux valeurs légitimes en conflit et une perte certaine, quelle que soit l'option.</li>
+    <li><b>« L'expression date de Corneille. »</b> Non : le « dilemme cornélien » s'est imposé chez les critiques vers 1940-1950.</li>
+    <li><b>« <i>Le Cid</i> est une tragédie. »</b> À l'origine, c'est une tragi-comédie : personne ne meurt à la fin, et le mariage reste possible.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Dilemme</b></dt><dd style="margin:0 0 8px">Alternative entre deux options qui mènent l'une et l'autre à une difficulté.</dd>
+    <dt><b>Stances</b></dt><dd style="margin:0 0 8px">Monologue lyrique en strophes régulières, où le personnage exprime son trouble.</dd>
+    <dt><b>Tragi-comédie</b></dt><dd style="margin:0 0 8px">Pièce à sujet noble et périls graves, mais à dénouement heureux.</dd>
+    <dt><b>Gloire</b></dt><dd style="margin:0 0 8px">Au XVII<sup>e</sup> siècle, l'estime de soi et la réputation que le héros doit préserver.</dd>
+    <dt><b>Générosité</b></dt><dd style="margin:0">Grandeur d'âme, noblesse de caractère (sens ancien, pas « qui donne »).</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Corneille n'a jamais parlé de “dilemme cornélien” : il disait “combat du devoir et de la passion”. L'expression a été forgée par les critiques du XX<sup>e</sup> siècle… trois siècles après <i>Le Cid</i>. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pourquoi Rodrigue doit-il affronter le père de Chimène ?</summary><p>Parce que le Comte a giflé son propre père, don Diègue, et que l'honneur de la famille exige vengeance.</p></details>
+  <details><summary>2. Quelle est la différence entre un choix difficile et un choix cornélien ?</summary><p>Le choix cornélien oppose deux exigences toutes deux légitimes, impossibles à concilier : quelle que soit la décision, on sacrifie quelque chose d'important.</p></details>
+  <details><summary>3. Dans quelle pièce de Corneille le héros choisit-il le martyre plutôt que son épouse ?</summary><p><i>Polyeucte</i> (1642), où le héros préfère sa foi chrétienne à sa vie et à Pauline.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Le Cid</i>, acte I, scènes 5 et 6 (« Rodrigue, as-tu du cœur ? » puis les stances), en quelques pages.</li>
+    <li><b>Lire :</b> Paul Bénichou, <i>Morales du grand siècle</i> (1948), un classique sur l'héroïsme cornélien.</li>
+    <li><b>Voir :</b> <i>Le Serment des Horaces</i> de Jacques-Louis David (1784, musée du Louvre), inspiré de l'histoire mise en scène dans <i>Horace</i>.</li>
+    <li><b>Fiches liées à faire :</b> Pierre Corneille · la querelle du Cid · Racine et la tragédie classique · le dilemme du tramway</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://publis-shs.univ-rouen.fr/ceredi/840-1.pdf">Bénédicte Louvat, « L'invention du dilemme cornélien », CÉRÉdI, 2020</a></li>
+    <li><a href="https://www.larousse.fr/encyclopedie/oeuvre/le_Cid/113636">Larousse – <i>Le Cid</i></a></li>
+    <li><a href="https://www.universalis.fr/encyclopedie/le-cid-pierre-corneille/">Universalis – <i>Le Cid</i>, fiche de lecture</a></li>
+    <li><a href="https://www.academie-francaise.fr/sites/academie-francaise.fr/files/07_07_2022_dossier_querelle_du_cid_bis.pdf">Académie française – Dossier pédagogique sur la Querelle du Cid</a></li>
+    <li><a href="https://www.ccfs-sorbonne.fr/en/?p=108882">CCFS Sorbonne – <i>Le Cid</i>, the play that shook seventeenth-century France</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Le_Cid">Wikipedia – Le Cid</a></li>
+    <li><a href="https://earlymodernfrance.org/filemanager/active?fid=74">Eva Jellinek, « Ambiguïtés de l'héroïsme cornélien »</a></li>
+    <li><a href="https://www.schoolmouv.fr/cours/la-tragi-comedie-au-xviie-siecle-le-cid-corneille/fiche-de-cours">Schoolmouv – La tragi-comédie : <i>Le Cid</i></a></li>
+  </ul>
+  <p class="cap">Mise à jour : 7 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
