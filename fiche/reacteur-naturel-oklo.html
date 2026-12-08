@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le réacteur nucléaire naturel d'Oklo</title>
+<meta name="description" content="Fiche de culture générale : à Oklo, au Gabon, des gisements d'uranium ont fonctionné comme des réacteurs nucléaires naturels il y a environ deux milliards d'années.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#23271a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--water:light-dark(#1f5fbf,#6fa3f0);--hot:light-dark(#c2410c,#f08a4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .wl{fill:#fff;font:14px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .ax{stroke:var(--mute);stroke-width:1.5;fill:none}
+.fig .gr{stroke:var(--line);stroke-width:1;fill:none}
+.fig .curve{stroke:var(--c);stroke-width:3.5;fill:none;stroke-linejoin:round}
+.fig .dot{fill:var(--hot);stroke:var(--card);stroke-width:2}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Géologie &amp; physique nucléaire</span>
+  <h1>Le réacteur nucléaire naturel d'Oklo</h1>
+  <p><b>En une phrase :</b> il y a environ deux milliards d'années, au Gabon, des gisements d'uranium se sont mis à fonctionner tout seuls comme des centrales nucléaires, avec de l'eau souterraine pour les réguler, pendant quelques centaines de milliers d'années.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une vraie réaction en chaîne, sans humains.</b> Des atomes d'uranium 235 se sont scindés en série, exactement comme dans un réacteur de centrale, dans une quinzaine de zones du sous-sol gabonais.</li>
+    <li><b>Possible seulement à cette époque.</b> Il y a deux milliards d'années, l'uranium naturel contenait environ 3 % d'uranium 235, autant que le combustible « enrichi » de nos centrales. Aujourd'hui, avec 0,72 %, c'est impossible.</li>
+    <li><b>Démasqué par une anomalie infime.</b> En 1972, un laboratoire français mesure 0,717 % d'uranium 235 au lieu de 0,720 % dans du minerai d'Oklo. Trois millièmes de point d'écart, et une découverte unique au monde.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">♨️</span>Un « geyser nucléaire » qui se régulait tout seul</h2>
+  <svg viewBox="0 0 900 380" role="img" aria-label="Cycle du réacteur d'Oklo : l'eau infiltrée ralentit les neutrons, la réaction en chaîne démarre pendant environ 30 minutes, la chaleur fait bouillir l'eau et la réaction s'arrête, puis après environ 2 heures 30 de refroidissement l'eau revient et le cycle recommence.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7a1f"/></marker>
+    </defs>
+    <!-- centre -->
+    <circle cx="450" cy="190" r="92" fill="var(--c2)" stroke="var(--c)" stroke-width="2"/>
+    <text class="t" x="450" y="170" text-anchor="middle">Un cycle</text>
+    <text class="t" x="450" y="192" text-anchor="middle">d'environ 3 heures,</text>
+    <text class="s" x="450" y="214" text-anchor="middle">répété pendant</text>
+    <text class="s" x="450" y="232" text-anchor="middle">des millénaires</text>
+
+    <!-- 1 haut gauche : eau -->
+    <rect x="30" y="20" width="300" height="120" rx="14" fill="var(--water)"/>
+    <text class="w" x="180" y="50" text-anchor="middle">① L'eau s'infiltre</text>
+    <text class="wl" x="180" y="76" text-anchor="middle">dans la roche riche en uranium ;</text>
+    <text class="wl" x="180" y="96" text-anchor="middle">elle ralentit les neutrons</text>
+    <text class="wl" x="180" y="116" text-anchor="middle">(rôle de « modérateur »)</text>
+
+    <!-- 2 haut droite : réaction -->
+    <rect x="570" y="20" width="300" height="120" rx="14" fill="var(--hot)"/>
+    <text class="w" x="720" y="50" text-anchor="middle">② Réaction en chaîne</text>
+    <text class="wl" x="720" y="76" text-anchor="middle">les neutrons ralentis cassent</text>
+    <text class="wl" x="720" y="96" text-anchor="middle">d'autres noyaux d'uranium 235</text>
+    <text class="w" x="720" y="122" text-anchor="middle">≈ 30 minutes d'activité</text>
+
+    <!-- 3 bas droite : ébullition -->
+    <rect class="box" x="570" y="240" width="300" height="120" rx="14"/>
+    <text class="t" x="720" y="270" text-anchor="middle">③ L'eau bout et s'échappe</text>
+    <text class="b" x="720" y="296" text-anchor="middle">la chaleur transforme l'eau en</text>
+    <text class="b" x="720" y="316" text-anchor="middle">vapeur : plus de modérateur,</text>
+    <text class="b" x="720" y="336" text-anchor="middle">la réaction s'arrête d'elle-même</text>
+
+    <!-- 4 bas gauche : refroidissement -->
+    <rect class="box" x="30" y="240" width="300" height="120" rx="14"/>
+    <text class="t" x="180" y="270" text-anchor="middle">④ Refroidissement</text>
+    <text class="b" x="180" y="296" text-anchor="middle">la roche se refroidit pendant</text>
+    <text class="b" x="180" y="316" text-anchor="middle">au moins 2 h 30, puis l'eau</text>
+    <text class="b" x="180" y="336" text-anchor="middle">peut revenir… et tout recommence</text>
+
+    <path d="M335 80 H562" stroke="var(--c)" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+    <path d="M720 144 V232" stroke="var(--c)" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+    <path d="M565 300 H338" stroke="var(--c)" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+    <path d="M180 236 V148" stroke="var(--c)" stroke-width="2.5" fill="none" marker-end="url(#ar)"/>
+  </svg>
+  <p class="cap">Fonctionnement reconstitué en 2004 à partir des gaz (xénon) piégés dans un minuscule fragment de roche. La puissance moyenne est estimée à environ 100 kW, soit à peu près 10 000 fois moins qu'un réacteur actuel.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Lieu</dt><dd>Mines d'uranium d'Oklo, Okélobondo et Bangombé, près de Franceville (sud-est du Gabon)</dd>
+    <dt>Âge</dt><dd>Environ 2 milliards d'années (les estimations vont de 1,7 à 2)</dd>
+    <dt>Nombre</dt><dd>Environ 16 zones de réaction identifiées</dd>
+    <dt>Durée</dt><dd>Quelques centaines de milliers d'années d'activité intermittente</dd>
+    <dt>Puissance</dt><dd>≈ 100 kW en moyenne</dd>
+    <dt>Modérateur</dt><dd>L'eau souterraine, comme dans les réacteurs « à eau » actuels</dd>
+    <dt>Unicité</dt><dd>Seul exemple connu sur Terre</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Paul Kuroda</h3><p>Chimiste américano-japonais qui, en 1956, décrit les conditions d'un réacteur naturel, 16 ans avant la découverte.</p></div>
+    <div><h3>Le labo de Pierrelatte</h3><p>L'usine d'enrichissement du CEA, dans la Drôme, où l'anomalie est repérée lors d'un contrôle de routine.</p></div>
+    <div><h3>Francis Perrin</h3><p>Physicien, ancien haut-commissaire à l'énergie atomique, qui présente la découverte à l'Académie des sciences.</p></div>
+    <div><h3>Alex Meshik</h3><p>Physicien de l'université Washington à Saint-Louis qui décrypte en 2004 le rythme du réacteur.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>≈ −2 Ga</b><span>Des gisements d'uranium du bassin de Franceville deviennent « critiques » : les réactions en chaîne démarrent.</span></li>
+    <li><b>1956</b><span>Paul Kuroda publie les conditions théoriques d'un réacteur nucléaire naturel.</span></li>
+    <li><b>Mai–juin 1972</b><span>À Pierrelatte, une analyse de routine trouve 0,717 % d'uranium 235 dans du minerai gabonais au lieu des 0,720 % attendus.</span></li>
+    <li><b>Sept. 1972</b><span>Le CEA annonce la découverte d'un réacteur nucléaire fossile ; Francis Perrin la présente à l'Académie des sciences.</span></li>
+    <li><b>1975</b><span>Les physiciens du monde entier se réunissent à Libreville pour une conférence consacrée au « phénomène d'Oklo ».</span></li>
+    <li><b>2004</b><span>Une équipe américaine reconstitue le cycle de 30 minutes d'activité et 2 h 30 de pause.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi l'uranium était « naturellement enrichi ».</b> L'uranium naturel mélange deux isotopes : le 238, très majoritaire, et le 235, le seul qui entretient facilement une réaction en chaîne. Or le 235 disparaît environ six fois plus vite que le 238. Plus on remonte dans le passé, plus il était abondant : vers −2 milliards d'années, il en restait assez pour faire « démarrer » un gisement sans aucune intervention humaine.</p>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Part d'uranium 235 dans l'uranium naturel : environ 8 % il y a 3 milliards d'années, 3,7 % il y a 2 milliards d'années à l'époque d'Oklo, 0,72 % aujourd'hui. La bande de 3 à 5 % correspond au combustible des centrales actuelles.">
+    <text class="t" x="20" y="22">Part d'uranium 235 dans l'uranium naturel au fil du temps</text>
+    <rect x="80" y="125" width="780" height="50" fill="var(--hot)" opacity=".13"/>
+    <text class="s" x="855" y="142" text-anchor="end">combustible des centrales actuelles (3 à 5 %)</text>
+    <line class="gr" x1="80" y1="50" x2="860" y2="50"/><line class="gr" x1="80" y1="150" x2="860" y2="150"/>
+    <path class="ax" d="M80 46 V250 H866"/>
+    <text class="s" x="70" y="55" text-anchor="end">8 %</text>
+    <text class="s" x="70" y="155" text-anchor="end">4 %</text>
+    <text class="s" x="70" y="254" text-anchor="end">0</text>
+    <text class="s" x="80" y="272" text-anchor="middle">−3 Ga</text>
+    <text class="s" x="340" y="272" text-anchor="middle">−2 Ga</text>
+    <text class="s" x="600" y="272" text-anchor="middle">−1 Ga</text>
+    <text class="s" x="860" y="272" text-anchor="middle">aujourd'hui</text>
+    <text class="s" x="470" y="294" text-anchor="middle">milliards d'années (Ga) avant aujourd'hui</text>
+    <path class="curve" d="M80 50 L210 112.5 L340 157.5 L470 188.8 L600 208.5 L730 222.8 L860 232"/>
+    <circle class="dot" cx="340" cy="157.5" r="7"/>
+    <text class="b" x="350" y="104">Oklo : ≈ 3,7 %</text>
+    <path d="M370 110 L345 148" stroke="var(--hot)" stroke-width="2" fill="none"/>
+    <circle class="dot" cx="860" cy="232" r="6" style="fill:var(--c)"/>
+    <text class="b" x="855" y="205" text-anchor="end">0,72 % : trop peu aujourd'hui</text>
+  </svg>
+  <p class="cap">Valeurs calculées à partir des demi-vies de l'uranium 235 (≈ 704 millions d'années) et de l'uranium 238 (≈ 4,5 milliards d'années).</p>
+  <p style="margin-top:14px"><b>Les autres conditions.</b> Il fallait aussi un gisement assez épais et concentré pour que les neutrons ne s'échappent pas, peu d'éléments « absorbeurs » de neutrons, et de l'eau pour les ralentir. Un détail géologique a joué : l'apparition de l'oxygène dans l'atmosphère, à cette époque, a permis à l'uranium de se dissoudre dans l'eau puis de se concentrer en gisements riches.</p>
+  <p><b>Comment on l'a prouvé.</b> Une fission laisse des « déchets » reconnaissables : des isotopes de néodyme, de samarium ou de xénon dans des proportions qui n'existent nulle part ailleurs dans la nature. Les géochimistes les ont retrouvés à Oklo, précisément là où l'uranium 235 manquait.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>Les déchets nucléaires.</b> Les produits de fission d'Oklo sont restés en grande partie piégés dans la roche pendant deux milliards d'années. Le site sert de « laboratoire naturel » pour étudier le stockage géologique profond des déchets radioactifs, comme le projet Cigéo en France.</p>
+  <p><b>La physique fondamentale.</b> Les traces laissées par les réactions permettent de vérifier que certaines constantes de la nature, comme la constante de structure fine, n'ont presque pas changé depuis deux milliards d'années.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les réacteurs d'Oklo ont fabriqué du plutonium naturel, qui s'est depuis entièrement désintégré.</li>
+    <li>Dans les centaines de tonnes d'uranium extraites d'Oklo avant la découverte, il manquait au total plus de 200 kg d'uranium 235, déjà « brûlés » il y a deux milliards d'années.</li>
+    <li>C'est en analysant le xénon d'un éclat de roche plus petit qu'un ongle que les chercheurs ont reconstitué le rythme de fonctionnement du réacteur.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Une explosion nucléaire naturelle. »</b> Non : la réaction était lente et s'éteignait d'elle-même quand l'eau bouillait. C'est justement ce qui l'a empêchée de s'emballer.</li>
+    <li><b>« La trace d'une civilisation disparue. »</b> Non : tout s'explique par la géologie et la physique, et la théorie l'avait prédit avant la découverte.</li>
+    <li><b>« Ça pourrait se reproduire. »</b> Non : l'uranium naturel actuel ne contient plus assez d'uranium 235 pour démarrer seul.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Fission</b></dt><dd style="margin:0 0 8px">Cassure d'un noyau lourd en deux noyaux plus légers, qui libère de l'énergie et des neutrons.</dd>
+    <dt><b>Réaction en chaîne</b></dt><dd style="margin:0 0 8px">Les neutrons libérés par une fission provoquent d'autres fissions, et ainsi de suite.</dd>
+    <dt><b>Modérateur</b></dt><dd style="margin:0 0 8px">Matière (eau, graphite) qui ralentit les neutrons pour qu'ils cassent plus facilement les noyaux d'uranium 235.</dd>
+    <dt><b>Criticité</b></dt><dd style="margin:0 0 8px">État où la réaction en chaîne s'entretient d'elle-même.</dd>
+    <dt><b>Enrichissement</b></dt><dd style="margin:0 0 8px">Opération industrielle qui augmente la part d'uranium 235 dans le combustible (de 0,7 % à 3–5 %).</dd>
+    <dt><b>Analogue naturel</b></dt><dd style="margin:0">Site naturel qui reproduit un processus industriel et permet d'en étudier les effets sur le très long terme.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La première centrale nucléaire n'a pas été construite par Fermi en 1942, mais par la nature, au Gabon, il y a deux milliards d'années. Et elle se régulait toute seule avec de l'eau. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel indice a révélé l'existence des réacteurs d'Oklo ?</summary><p>Un déficit d'uranium 235 dans le minerai : 0,717 % au lieu de 0,720 %, mesuré en 1972 à l'usine de Pierrelatte.</p></details>
+  <details><summary>2. Pourquoi un tel réacteur naturel est-il impossible aujourd'hui ?</summary><p>Parce que l'uranium 235 s'est désintégré plus vite que l'uranium 238 : il ne représente plus que 0,72 % de l'uranium naturel, contre environ 3 % il y a deux milliards d'années.</p></details>
+  <details><summary>3. Qu'est-ce qui empêchait le réacteur de s'emballer ?</summary><p>L'eau : elle ralentissait les neutrons ; quand la chaleur la faisait bouillir, la réaction s'arrêtait jusqu'à ce que l'eau revienne.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> « The Workings of an Ancient Nuclear Reactor », Alex Meshik, <i>Scientific American</i> (2005), le récit de référence (en anglais).</li>
+    <li><b>Voir :</b> des échantillons de roche d'Oklo sont conservés au Musée d'histoire naturelle de Vienne (Autriche).</li>
+    <li><b>Fiche liée :</b> <a href="carbone-14.html">Le carbone 14</a>, une autre histoire d'isotopes et de demi-vie.</li>
+    <li><b>Fiches à faire :</b> la fission nucléaire · le stockage des déchets radioactifs (Cigéo) · la Grande Oxydation</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.scientificamerican.com/article/ancient-nuclear-reactor/">Scientific American – The Workings of an Ancient Nuclear Reactor</a></li>
+    <li><a href="https://www.iaea.org/node/51357">AIEA – Meet Oklo, the Earth's two-billion-year-old only known natural nuclear reactor</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Natural_nuclear_fission_reactor">Wikipedia – Natural nuclear fission reactor</a></li>
+    <li><a href="https://physicstoday.aip.org/news/the-cycle-of-the-natural-nuclear-reactor">Physics Today – The cycle of the natural nuclear reactor</a></li>
+    <li><a href="https://source.washu.edu/2004/12/mother-nature-nuclear-reactor-described-by-wustl-researchers/">Washington University – Mother Nature's nuclear reactor</a></li>
+    <li><a href="https://comptes-rendus.academie-sciences.fr/physique/articles/10.1016/S1631-0705(02)01351-8/">Comptes Rendus Physique – F. Gauthier-Lafaye, analogues naturels de stockage</a></li>
+    <li><a href="https://pngmdr.debatpublic.fr/images/contributions/contribution-9-reacteurs-naturels-oklo-gabon-bertrand-barre-jean-fluchere.pdf">Bertrand Barré – Les réacteurs naturels d'Oklo au Gabon</a></li>
+    <li><a href="https://arxiv.org/pdf/hep-ph/0311026">Y. Fujii – Oklo et la constante de structure fine</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 8 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
