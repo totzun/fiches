@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'opéra</title>
+<meta name="description" content="Fiche de culture générale : l'opéra, un drame chanté né à Florence vers 1600, de Monteverdi à Puccini.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f0e9f8,#251c33);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--gold:light-dark(#b07a12,#e0b04a);--wood:light-dark(#8a5a3b,#b98463)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .soft{fill:var(--c2)}
+.fig .ln{stroke:var(--c);stroke-width:2;fill:none}
+.fig .wall{fill:var(--wood);opacity:.85}
+.fig .gold{fill:var(--gold)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.voices .row{display:grid;grid-template-columns:minmax(0,7.5em) minmax(0,1fr);gap:10px;align-items:center;margin:8px 0;font-size:14.5px}
+.voices .tr{position:relative;height:24px;background:var(--line);border-radius:6px}
+.voices .rg{position:absolute;top:0;bottom:0;background:var(--c);border-radius:6px;color:#fff;font-size:12.5px;font-weight:600;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+.voices .rg.m{opacity:.75}
+.voices .scale{display:flex;justify-content:space-between;font-size:12.5px;color:var(--mute);margin-left:calc(7.5em + 10px)}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media(max-width:520px){.voices .row{grid-template-columns:minmax(0,1fr)}.voices .scale{margin-left:0}}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Musique</span>
+  <h1>L'opéra</h1>
+  <p><b>En une phrase :</b> un drame mis en scène où l'histoire est racontée (presque) entièrement en chantant, avec un orchestre, né à Florence vers 1600 et devenu l'un des spectacles les plus complets de la culture occidentale.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un « art total ».</b> L'opéra réunit un texte (le livret), une musique, des chanteurs solistes, un chœur, un orchestre, des décors, des costumes et parfois de la danse.</li>
+    <li><b>Une invention italienne.</b> Né dans les cours de Florence et de Mantoue autour de 1600, il devient un spectacle public payant à Venise en 1637, puis gagne toute l'Europe.</li>
+    <li><b>Un répertoire surtout des XVIIIe et XIXe siècles.</b> Mozart, Verdi, Bizet et Puccini dominent toujours les programmes : <i>La Flûte enchantée</i>, <i>La traviata</i>, <i>Carmen</i> et <i>La Bohème</i> sont les titres les plus joués au monde.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🎭</span>Qui fait quoi dans une maison d'opéra</h2>
+  <svg viewBox="0 0 900 400" role="img" aria-label="Coupe simplifiée d'un théâtre d'opéra à l'italienne : la salle avec ses balcons, la fosse d'orchestre avec le chef, la scène avec les solistes, le chœur et les décors, les surtitres au-dessus du cadre de scène et les cintres.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker>
+    </defs>
+    <!-- salle -->
+    <rect class="wall" x="20" y="60" width="18" height="290"/>
+    <rect class="soft" x="38" y="60" width="292" height="290"/>
+    <g class="gold">
+      <rect x="38" y="105" width="120" height="8"/><rect x="38" y="160" width="120" height="8"/><rect x="38" y="215" width="120" height="8"/>
+    </g>
+    <path d="M60 335 L330 300" stroke="var(--wood)" stroke-width="6" fill="none"/>
+    <g fill="var(--mute)"><circle cx="90" cy="318" r="7"/><circle cx="130" cy="313" r="7"/><circle cx="170" cy="308" r="7"/><circle cx="210" cy="302" r="7"/><circle cx="250" cy="297" r="7"/><circle cx="290" cy="292" r="7"/>
+      <circle cx="70" cy="96" r="6"/><circle cx="105" cy="96" r="6"/><circle cx="70" cy="151" r="6"/><circle cx="105" cy="151" r="6"/><circle cx="70" cy="206" r="6"/><circle cx="105" cy="206" r="6"/></g>
+    <text class="t" x="185" y="40" text-anchor="middle">La salle</text>
+    <text class="s" x="185" y="268" text-anchor="middle">parterre et balcons</text>
+    <text class="s" x="185" y="285" text-anchor="middle">en fer à cheval</text>
+
+    <!-- fosse -->
+    <rect x="330" y="320" width="150" height="40" rx="4" fill="var(--wood)" opacity=".35"/>
+    <g fill="var(--c)"><circle cx="350" cy="335" r="6"/><circle cx="370" cy="340" r="6"/><circle cx="390" cy="335" r="6"/><circle cx="410" cy="340" r="6"/><circle cx="430" cy="335" r="6"/><circle cx="450" cy="340" r="6"/><circle cx="465" cy="330" r="6"/></g>
+    <circle cx="340" cy="306" r="7" fill="var(--gold)"/>
+    <text class="t" x="405" y="385" text-anchor="middle">La fosse d'orchestre</text>
+
+    <!-- cadre de scène + surtitres -->
+    <rect class="wall" x="478" y="60" width="14" height="250"/>
+    <rect class="acc" x="500" y="66" width="330" height="22" rx="4"/>
+    <text class="w" x="665" y="82" text-anchor="middle">Surtitres (traduction)</text>
+
+    <!-- scène -->
+    <rect x="492" y="300" width="388" height="14" fill="var(--wood)"/>
+    <rect x="740" y="120" width="130" height="180" rx="4" fill="var(--c)" opacity=".18"/>
+    <path d="M760 300 V200 L805 160 L850 200 V300" fill="var(--c)" opacity=".25"/>
+    <g fill="var(--ink)"><circle cx="560" cy="262" r="10"/><rect x="552" y="273" width="16" height="27" rx="5"/>
+      <circle cx="605" cy="262" r="10"/><rect x="597" y="273" width="16" height="27" rx="5"/></g>
+    <g fill="var(--mute)"><circle cx="660" cy="270" r="8"/><circle cx="682" cy="268" r="8"/><circle cx="704" cy="270" r="8"/><circle cx="726" cy="268" r="8"/>
+      <rect x="653" y="279" width="14" height="21" rx="4"/><rect x="675" y="277" width="14" height="23" rx="4"/><rect x="697" y="279" width="14" height="21" rx="4"/><rect x="719" y="277" width="14" height="23" rx="4"/></g>
+    <text class="t" x="686" y="40" text-anchor="middle">La scène</text>
+    <!-- cintres -->
+    <path d="M520 100 V118 M600 100 V118 M680 100 V118 M760 100 V112 M840 100 V112" stroke="var(--mute)" stroke-width="2"/>
+    <rect x="740" y="108" width="130" height="10" fill="var(--mute)" opacity=".5"/>
+
+    <!-- étiquettes -->
+    <text class="b" x="520" y="150">Cintres : décors suspendus</text>
+    <text class="b" x="520" y="196">Solistes</text>
+    <path class="ln" d="M545 202 L568 240" marker-end="url(#ar)"/>
+    <text class="b" x="640" y="226">Chœur</text>
+    <path class="ln" d="M670 232 L686 252" marker-end="url(#ar)"/>
+    <text class="b" x="760" y="150">Décors</text>
+    <text class="b" x="230" y="150">Chef d'orchestre</text>
+    <path class="ln" d="M300 158 L335 296" marker-end="url(#ar)"/>
+    <text class="s" x="230" y="170">dirige fosse et plateau</text>
+  </svg>
+  <p class="cap">Coupe stylisée d'un théâtre « à l'italienne ». En coulisses s'activent aussi le metteur en scène, le chef de chœur, les techniciens, les costumiers et les maquilleurs.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>1598</b><span><i>Dafne</i>, de Jacopo Peri sur un texte de Rinuccini, est jouée à Florence chez le noble Jacopo Corsi : c'est le premier opéra (sa musique est perdue).</span></li>
+    <li><b>1607</b><span><i>L'Orfeo</i> de Monteverdi est créé à Mantoue : le premier chef-d'œuvre du genre, et le plus ancien opéra encore régulièrement joué.</span></li>
+    <li><b>1637</b><span>À Venise, le Teatro San Cassiano devient le premier opéra ouvert au public payant.</span></li>
+    <li><b>1669</b><span>Louis XIV accorde au poète Pierre Perrin le privilège de fonder une académie d'opéra en français : l'ancêtre de l'Opéra de Paris, dirigé par Lully à partir de 1672.</span></li>
+    <li><b>1791</b><span>Mozart crée <i>La Flûte enchantée</i> à Vienne, aujourd'hui l'opéra le plus joué au monde selon Operabase.</span></li>
+    <li><b>1853</b><span><i>La traviata</i> de Verdi, sur une héroïne inspirée de <i>La Dame aux camélias</i>.</span></li>
+    <li><b>1875</b><span><i>Carmen</i> de Bizet fait scandale à l'Opéra-Comique ; le compositeur meurt trois mois plus tard, persuadé d'avoir signé un échec.</span></li>
+    <li><b>1876</b><span>Wagner inaugure son propre théâtre à Bayreuth avec la tétralogie de <i>L'Anneau du Nibelung</i> (<i>Le Ring</i>), jouée sur quatre soirées.</span></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Cinq compositeurs clés</h2>
+  <div class="mini">
+    <div><h3>Monteverdi</h3><p>Le père fondateur (<i>L'Orfeo</i>, 1607), à la charnière de la Renaissance et du baroque.</p></div>
+    <div><h3>Mozart</h3><p>Le génie classique : <i>Les Noces de Figaro</i>, <i>Don Giovanni</i>, <i>La Flûte enchantée</i>.</p></div>
+    <div><h3>Verdi</h3><p>Le compositeur d'opéra le plus joué : <i>Nabucco</i>, <i>Rigoletto</i>, <i>La traviata</i>, <i>Aida</i>.</p></div>
+    <div><h3>Wagner</h3><p>Le révolutionnaire allemand du « drame musical » et du leitmotiv.</p></div>
+    <div><h3>Puccini</h3><p>Le dernier grand mélodiste italien : <i>La Bohème</i>, <i>Tosca</i>, <i>Madame Butterfly</i>.</p></div>
+  </div>
+</section>
+
+<section class="card voices">
+  <h2><span class="ico">🎤</span>Les voix, de la plus aiguë à la plus grave</h2>
+  <div class="row"><span>Soprano</span><div class="tr"><div class="rg" style="left:45.5%;width:54.5%">Violetta (Traviata)</div></div></div>
+  <div class="row"><span>Mezzo-soprano</span><div class="tr"><div class="rg m" style="left:38.6%;width:54.5%">Carmen</div></div></div>
+  <div class="row"><span>Contralto</span><div class="tr"><div class="rg m" style="left:29.5%;width:54.5%">rare et grave</div></div></div>
+  <div class="row"><span>Ténor</span><div class="tr"><div class="rg" style="left:18.2%;width:54.5%">le héros amoureux</div></div></div>
+  <div class="row"><span>Baryton</span><div class="tr"><div class="rg m" style="left:11.4%;width:54.5%">Figaro, Rigoletto</div></div></div>
+  <div class="row"><span>Basse</span><div class="tr"><div class="rg m" style="left:0;width:54.5%">rois, prêtres, pères</div></div></div>
+  <div class="scale"><span>grave</span><span>aigu →</span></div>
+  <p class="cap">Tessitures indicatives, d'environ deux octaves chacune. Les rôles cités sont des exemples typiques.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une idée de savants humanistes.</b> À Florence, à la fin du XVIe siècle, des lettrés et des musiciens veulent retrouver la force de la tragédie grecque, qu'ils imaginent chantée. Ils inventent une déclamation chantée, le récitatif, qui laisse comprendre chaque mot. Les premiers opéras puisent logiquement dans la mythologie : Daphné, Orphée et Eurydice.</p>
+  <p><b>Deux façons de chanter.</b> Le récitatif fait avancer l'action, proche de la parole. L'air (ou aria) arrête le temps pour exprimer un sentiment, et c'est là que brillent les voix. S'y ajoutent les duos, les ensembles et les chœurs. Au XIXe siècle, Wagner fond le tout dans un flot musical continu, où des motifs récurrents (leitmotive) annoncent personnages et idées.</p>
+  <p><b>Des genres et des écoles.</b> On distingue l'<i>opera seria</i> (sérieux) et l'<i>opera buffa</i> (comique) en Italie, la tragédie lyrique de Lully puis le grand opéra en France, l'opéra-comique (avec dialogues parlés), le drame wagnérien, et le vérisme italien de la fin du XIXe siècle, qui met en scène la vie des gens ordinaires.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'opéra est l'un des piliers de la vie culturelle des grandes villes : chaque saison, des milliers de représentations sont données dans le monde. Le répertoire reste concentré sur quelques dizaines d'œuvres des XVIIIe et XIXe siècles, même si des opéras nouveaux sont toujours créés.</p>
+  <p>Les surtitres traduits, les retransmissions au cinéma et en ligne ont élargi le public. Le genre nourrit aussi la culture populaire : airs de publicité, musiques de films, reprises pop.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>« Opera » signifie simplement « œuvre » en italien : c'est le pluriel du latin <i>opus</i>.</li>
+    <li>La célèbre Habanera de <i>Carmen</i> reprend l'air d'une chanson du compositeur espagnol Sebastián Yradier, que Bizet croyait populaire.</li>
+    <li>Le roi Louis II de Bavière a financé le théâtre de Bayreuth, construit par Wagner pour ses seules œuvres ; le festival s'y tient toujours chaque été.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« L'opéra-comique, c'est drôle. »</b> Pas forcément : c'est un opéra avec des dialogues parlés. <i>Carmen</i>, qui finit par un meurtre, en est l'exemple le plus célèbre.</li>
+    <li><b>« L'opéra, c'est toujours en italien. »</b> Non : il en existe en français, allemand, russe, tchèque, anglais…</li>
+    <li><b>Opéra ≠ opérette.</b> L'opérette (Offenbach) est un genre léger, alternant chant et dialogues, plus proche de la comédie musicale.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Livret</b></dt><dd style="margin:0 0 8px">Le texte de l'opéra, écrit par un librettiste (littéralement « petit livre »).</dd>
+    <dt><b>Récitatif</b></dt><dd style="margin:0 0 8px">Passage chanté proche de la parole, qui fait avancer l'action.</dd>
+    <dt><b>Air (aria)</b></dt><dd style="margin:0 0 8px">Morceau chanté où un personnage exprime ses sentiments.</dd>
+    <dt><b>Leitmotiv</b></dt><dd style="margin:0 0 8px">Thème musical associé à un personnage ou une idée, qui revient au fil de l'œuvre.</dd>
+    <dt><b>Bel canto</b></dt><dd style="margin:0 0 8px">« Beau chant » : style italien de virtuosité vocale (Rossini, Bellini, Donizetti).</dd>
+    <dt><b>Tessiture</b></dt><dd style="margin:0">Étendue des notes où une voix chante le plus à l'aise.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« <i>Carmen</i>, l'un des opéras les plus joués au monde, a été reçu si froidement en 1875 que Bizet est mort trois mois après la première en se croyant un raté. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Dans quelle ville est né l'opéra, à la fin du XVIe siècle ?</summary><p>À Florence, avec <i>Dafne</i> de Jacopo Peri (1598).</p></details>
+  <details><summary>2. Quelle est la différence entre un récitatif et un air ?</summary><p>Le récitatif, proche de la parole, fait avancer l'action ; l'air suspend l'action pour exprimer un sentiment et mettre la voix en valeur.</p></details>
+  <details><summary>3. Pourquoi <i>Carmen</i> est-il un « opéra-comique » alors qu'il se termine par un meurtre ?</summary><p>Parce que l'opéra-comique désigne un opéra avec des dialogues parlés, et non un opéra drôle.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Écouter :</b> <i>L'Orfeo</i> de Monteverdi puis <i>La traviata</i> de Verdi, pour mesurer deux siècles et demi d'évolution.</li>
+    <li><b>Visiter :</b> le Palais Garnier à Paris, ou La Fenice à Venise, la ville qui a ouvert l'opéra au grand public.</li>
+    <li><b>Explorer :</b> les pages « Histoire » du site de l'Opéra de Paris (operadeparis.fr).</li>
+    <li><b>Fiches liées à faire :</b> Verdi · Wagner et Bayreuth · <i>Carmen</i> · le bel canto · le Palais Garnier</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.britannica.com/art/opera-music">Britannica – Opera (music)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/L%27Orfeo">Wikipedia – L'Orfeo</a></li>
+    <li><a href="https://www.classical-music.com/features/articles/what-was-the-first-opera-ever-written">BBC Music Magazine – What was the first opera ever written?</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Teatro_San_Cassiano">Wikipedia – Teatro San Cassiano</a></li>
+    <li><a href="https://www.operadeparis.fr/apropos/histoire/lopera-au-xviie-siecle">Opéra national de Paris – L'Opéra au XVIIe siècle</a></li>
+    <li><a href="https://www.operabase.com/statistics/fr">Operabase – Statistiques</a></li>
+    <li><a href="https://www.britannica.com/topic/Carmen-opera-by-Bizet">Britannica – Carmen</a></li>
+    <li><a href="https://www.bayreuther-festspiele.de/en/about/history/">Bayreuther Festspiele – History</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 8 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
