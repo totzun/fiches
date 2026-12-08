@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le carbone 14</title>
+<meta name="description" content="Fiche de culture générale : le carbone 14, l'horloge atomique qui permet de dater les restes d'êtres vivants jusqu'à environ 50 000 ans.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e6eefb,#18243a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .wl{fill:#fff;font:14px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .soft{fill:var(--c2);stroke:var(--c);stroke-width:1.5}
+.fig .ln{stroke:var(--c);stroke-width:2.5;fill:none}
+.fig .ax{stroke:var(--mute);stroke-width:1.5;fill:none}
+.fig .gr{stroke:var(--line);stroke-width:1;fill:none}
+.fig .dash{stroke:var(--mute);stroke-width:1.5;stroke-dasharray:5 4;fill:none}
+.fig .curve{stroke:var(--c);stroke-width:3.5;fill:none;stroke-linejoin:round}
+.fig .dot{fill:var(--c);stroke:var(--card);stroke-width:2}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Physique nucléaire &amp; archéologie</span>
+  <h1>Le carbone 14</h1>
+  <p><b>En une phrase :</b> un carbone radioactif fabriqué en permanence dans le ciel, que tout être vivant absorbe, et dont la lente disparition après la mort sert d'horloge pour dater des restes vieux de quelques siècles à environ 50 000 ans.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une horloge qui démarre à la mort.</b> Tant qu'il vit, un organisme contient la même petite proportion de carbone 14 que l'air. À sa mort, il n'en reçoit plus et son stock diminue de moitié tous les 5 700 ans environ.</li>
+    <li><b>On ne date que ce qui a vécu.</b> Bois, charbon de bois, os, coquillages, tissus, papyrus, graines : oui. Roches, métaux, pierres taillées : non (sauf à travers des restes organiques associés).</li>
+    <li><b>Un âge « brut » à corriger.</b> La quantité de carbone 14 dans l'air a varié au fil du temps : on convertit l'âge mesuré en années réelles grâce à une courbe de calibration bâtie surtout sur les cernes des arbres.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔁</span>Le cycle du carbone 14, de la haute atmosphère au laboratoire</h2>
+  <svg viewBox="0 0 900 330" role="img" aria-label="Schéma : les rayons cosmiques transforment de l'azote en carbone 14, qui forme du CO2, est absorbé par les plantes puis les animaux ; à la mort, le carbone 14 n'est plus renouvelé et se désintègre ; au laboratoire on mesure ce qui reste pour calculer le temps écoulé.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+    </defs>
+    <text class="s" x="20" y="18">Dans l'air (en continu)</text>
+    <rect class="acc" x="20" y="28" width="270" height="110" rx="14"/>
+    <text class="w" x="155" y="56" text-anchor="middle">① Rayons cosmiques</text>
+    <text class="wl" x="155" y="80" text-anchor="middle">un neutron percute un atome</text>
+    <text class="wl" x="155" y="99" text-anchor="middle">d'azote, vers 10 à 15 km d'altitude</text>
+    <text class="w" x="155" y="125" text-anchor="middle">¹⁴N + n → ¹⁴C + p</text>
+
+    <rect class="soft" x="315" y="28" width="270" height="110" rx="14"/>
+    <text class="t" x="450" y="56" text-anchor="middle">② Il devient du CO₂</text>
+    <text class="b" x="450" y="80" text-anchor="middle">¹⁴C + oxygène → ¹⁴CO₂,</text>
+    <text class="b" x="450" y="99" text-anchor="middle">mélangé à tout le CO₂ de l'air :</text>
+    <text class="t" x="450" y="125" text-anchor="middle">≈ 1 atome sur 1 000 milliards</text>
+
+    <rect class="box" x="610" y="28" width="270" height="110" rx="14"/>
+    <text class="t" x="745" y="56" text-anchor="middle">③ Il entre dans le vivant</text>
+    <text class="b" x="745" y="80" text-anchor="middle">les plantes l'absorbent par</text>
+    <text class="b" x="745" y="99" text-anchor="middle">photosynthèse, les animaux</text>
+    <text class="b" x="745" y="118" text-anchor="middle">en mangeant les plantes</text>
+
+    <path class="ln" d="M292 83 H309" marker-end="url(#ar)"/>
+    <path class="ln" d="M587 83 H604" marker-end="url(#ar)"/>
+    <path class="ln" d="M745 140 V182" marker-end="url(#ar)"/>
+
+    <text class="s" x="20" y="180">Dans l'organisme</text>
+    <rect class="box" x="610" y="190" width="270" height="110" rx="14"/>
+    <text class="t" x="745" y="218" text-anchor="middle">④ Vivant = équilibre</text>
+    <text class="b" x="745" y="242" text-anchor="middle">les échanges permanents gardent</text>
+    <text class="b" x="745" y="261" text-anchor="middle">la même proportion que l'air :</text>
+    <text class="b" x="745" y="280" text-anchor="middle">le chronomètre est à zéro</text>
+
+    <rect class="soft" x="315" y="190" width="270" height="110" rx="14"/>
+    <text class="t" x="450" y="218" text-anchor="middle">⑤ Mort : plus d'apport</text>
+    <text class="b" x="450" y="242" text-anchor="middle">le ¹⁴C se désintègre peu à peu</text>
+    <text class="b" x="450" y="261" text-anchor="middle">en azote (¹⁴C → ¹⁴N + électron)</text>
+    <text class="t" x="450" y="285" text-anchor="middle">−50 % tous les ~5 700 ans</text>
+
+    <rect class="acc" x="20" y="190" width="270" height="110" rx="14"/>
+    <text class="w" x="155" y="218" text-anchor="middle">⑥ Au laboratoire</text>
+    <text class="wl" x="155" y="242" text-anchor="middle">on mesure le ¹⁴C restant,</text>
+    <text class="wl" x="155" y="261" text-anchor="middle">on calcule l'âge, puis on le</text>
+    <text class="wl" x="155" y="280" text-anchor="middle">calibre en années réelles</text>
+
+    <path class="ln" d="M608 245 H591" marker-end="url(#ar)"/>
+    <path class="ln" d="M313 245 H296" marker-end="url(#ar)"/>
+  </svg>
+  <p class="cap">Schéma simplifié. Le carbone 14 représente environ un atome de carbone sur mille milliards ; le reste est du carbone 12 (≈ 99 %) et du carbone 13 (≈ 1 %), tous deux stables.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Symbole</dt><dd>¹⁴C, aussi appelé « radiocarbone »</dd>
+    <dt>Noyau</dt><dd>6 protons + 8 neutrons (le carbone ordinaire, ¹²C, n'en a que 6)</dd>
+    <dt>Demi-vie</dt><dd>≈ 5 700 ans (valeur longtemps citée : 5 730 ans)</dd>
+    <dt>Abondance</dt><dd>≈ 1 à 1,5 atome pour 1 000 milliards d'atomes de carbone dans l'air</dd>
+    <dt>Désintégration</dt><dd>Radioactivité bêta : il redevient de l'azote 14</dd>
+    <dt>Portée de datation</dt><dd>De quelques siècles à environ 50 000 ans (≈ 55 000 ans au mieux)</dd>
+    <dt>Découverte</dt><dd>1940, Martin Kamen et Sam Ruben (Berkeley)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Willard Libby</h3><p>Chimiste américain qui invente la datation au carbone 14 à Chicago après 1945 ; prix Nobel de chimie en 1960.</p></div>
+    <div><h3>Kamen &amp; Ruben</h3><p>Les deux chercheurs qui identifient le carbone 14 en 1940, en le produisant en laboratoire.</p></div>
+    <div><h3>Les très vieux arbres</h3><p>Pins Bristlecone, chênes, kauris : leurs cernes datés année par année servent d'étalon pour corriger les âges.</p></div>
+    <div><h3>La SMA (AMS)</h3><p>Spectrométrie de masse par accélérateur : compte directement les atomes de ¹⁴C, sur quelques milligrammes seulement.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>1940</b><span>Martin Kamen et Sam Ruben identifient le carbone 14 à Berkeley.</span></li>
+    <li><b>1946</b><span>Willard Libby, à Chicago, avance que tout être vivant doit contenir des traces de ce carbone fabriqué par les rayons cosmiques.</span></li>
+    <li><b>1949</b><span>Libby publie dans <i>Science</i> les premiers âges, validés sur des objets déjà datés (bois de tombes égyptiennes, cernes d'arbres).</span></li>
+    <li><b>1955–1963</b><span>Les essais nucléaires atmosphériques font presque doubler le carbone 14 de l'air ; le pic est atteint en 1963, année du traité d'interdiction partielle des essais.</span></li>
+    <li><b>1960</b><span>Prix Nobel de chimie pour Libby ; plus d'une vingtaine de laboratoires de datation existent déjà dans le monde.</span></li>
+    <li><b>Fin des années 1970</b><span>Arrivée de la spectrométrie de masse par accélérateur : on peut dater un échantillon minuscule.</span></li>
+    <li><b>1988</b><span>Trois laboratoires (Oxford, Zurich, Tucson) datent le lin du Suaire de Turin entre 1260 et 1390.</span></li>
+    <li><b>2020</b><span>Publication d'IntCal20, la courbe internationale de calibration, qui couvre les 55 000 dernières années.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le principe.</b> Le carbone 14 naît sans cesse dans la haute atmosphère et disparaît sans cesse par radioactivité : sa proportion dans l'air reste donc à peu près stable. Les plantes, puis les animaux qui les mangent, en contiennent la même proportion tant qu'ils vivent. À la mort, les échanges s'arrêtent : on compare ce qui reste à la proportion initiale, et la demi-vie donne le temps écoulé.</p>
+  <svg viewBox="0 0 900 310" role="img" aria-label="Courbe de décroissance du carbone 14 : il reste 50 % après environ 5 700 ans, 25 % après 11 400 ans, 12,5 % après 17 100 ans, et moins de 1 % au-delà de 40 000 ans.">
+    <text class="t" x="20" y="22">Ce qu'il reste de carbone 14 après la mort</text>
+    <line class="gr" x1="80" y1="40" x2="860" y2="40"/><line class="gr" x1="80" y1="150" x2="860" y2="150"/><line class="gr" x1="80" y1="205" x2="860" y2="205"/>
+    <path class="ax" d="M80 36 V260 H866"/>
+    <text class="s" x="70" y="45" text-anchor="end">100 %</text>
+    <text class="s" x="70" y="155" text-anchor="end">50 %</text>
+    <text class="s" x="70" y="210" text-anchor="end">25 %</text>
+    <text class="s" x="70" y="264" text-anchor="end">0</text>
+    <text class="s" x="80" y="282" text-anchor="middle">0</text>
+    <text class="s" x="236" y="282" text-anchor="middle">10 000</text>
+    <text class="s" x="392" y="282" text-anchor="middle">20 000</text>
+    <text class="s" x="548" y="282" text-anchor="middle">30 000</text>
+    <text class="s" x="704" y="282" text-anchor="middle">40 000</text>
+    <text class="s" x="860" y="282" text-anchor="middle">50 000</text>
+    <text class="s" x="470" y="303" text-anchor="middle">années écoulées depuis la mort</text>
+    <path class="dash" d="M169 260 V150 H80"/>
+    <path class="dash" d="M259 260 V205"/>
+    <path class="curve" d="M80 40 L119 97.4 L158 139.9 L197 171.1 L236 194.4 L275 211.6 L314 224.1 L353 233.6 L392 240.4 L470 249.4 L548 254.1 L626 256.8 L704 258.2 L782 259 L860 259.5"/>
+    <circle class="dot" cx="169" cy="150" r="6"/><circle class="dot" cx="259" cy="205" r="6"/><circle class="dot" cx="348" cy="232.5" r="6"/><circle class="dot" cx="438" cy="246.3" r="6"/>
+    <text class="b" x="180" y="138">½ après ~5 700 ans</text>
+    <text class="b" x="270" y="196">¼ après ~11 400 ans</text>
+    <text class="b" x="358" y="222">⅛ après ~17 100 ans</text>
+    <text class="b" x="600" y="232">au-delà de ~50 000 ans, il reste</text>
+    <text class="b" x="600" y="250">trop peu de ¹⁴C pour mesurer</text>
+  </svg>
+  <p class="cap">Courbe théorique de décroissance radioactive, calculée avec une demi-vie de 5 730 ans.</p>
+  <p style="margin-top:14px"><b>Pourquoi calibrer ?</b> Libby supposait que la proportion de carbone 14 dans l'air avait toujours été la même. En réalité, elle varie avec l'activité du Soleil, le champ magnétique terrestre et le cycle du carbone. On mesure donc le carbone 14 de cernes d'arbres dont on connaît l'année exacte (puis, plus loin dans le temps, de sédiments lacustres, de coraux ou de stalagmites) pour bâtir une table de correspondance. Résultat : un âge s'exprime en fourchette (« entre 1260 et 1390, avec 95 % de confiance »), pas en année précise.</p>
+  <p><b>Comment on mesure.</b> Libby comptait les désintégrations avec un détecteur, ce qui demandait plusieurs grammes de matière et beaucoup de temps. Depuis la fin des années 1970, la spectrométrie de masse par accélérateur trie et compte directement les atomes : quelques milligrammes suffisent, ce qui permet de dater une graine, un fil ou un pigment sans abîmer l'objet.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le carbone 14 reste la méthode la plus utilisée pour dater les 50 000 dernières années : il structure la chronologie de la préhistoire récente, de l'archéologie et des climats passés. Il sert aussi à vérifier l'authenticité d'œuvres, de manuscrits, de vins ou de whiskies anciens.</p>
+  <p>Les essais nucléaires des années 1950–1960 ont laissé une « empreinte » datée dans tout le vivant : la « courbe des bombes ». Elle permet de dater, souvent à un ou deux ans près, des tissus formés depuis : dents (pour identifier un corps), ivoire (pour démasquer un braconnage récent), ou cellules humaines (pour savoir à quel rythme elles se renouvellent).</p>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Courbe des bombes : le carbone 14 de l'air de l'hémisphère nord presque doublé en 1963, puis redescendu progressivement vers son niveau d'avant les essais vers 2020.">
+    <text class="t" x="20" y="22">La « courbe des bombes » (excès de ¹⁴C dans l'air, hémisphère nord)</text>
+    <line class="gr" x1="80" y1="50" x2="860" y2="50"/><line class="gr" x1="80" y1="150" x2="860" y2="150"/>
+    <path class="ax" d="M80 40 V250 H866"/>
+    <text class="s" x="70" y="55" text-anchor="end">+100 %</text>
+    <text class="s" x="70" y="155" text-anchor="end">+50 %</text>
+    <text class="s" x="70" y="254" text-anchor="end">0</text>
+    <text class="s" x="80" y="272" text-anchor="middle">1950</text>
+    <text class="s" x="302.9" y="272" text-anchor="middle">1970</text>
+    <text class="s" x="525.7" y="272" text-anchor="middle">1990</text>
+    <text class="s" x="748.6" y="272" text-anchor="middle">2010</text>
+    <text class="s" x="860" y="272" text-anchor="middle">2020</text>
+    <path class="curve" d="M80 250 L135.7 248 L180.3 210 L213.7 160 L224.9 60 L236 72 L258.3 110 L302.9 140 L358.6 174 L414.3 196 L525.7 220 L637.1 234 L748.6 242 L860 250"/>
+    <circle class="dot" cx="224.9" cy="60" r="6"/>
+    <text class="b" x="250" y="56">1963 : pic, presque le double</text>
+    <text class="b" x="250" y="74">du niveau naturel</text>
+    <text class="b" x="560" y="200">redescente progressive, absorbée</text>
+    <text class="b" x="560" y="218">par les océans et la végétation</text>
+  </svg>
+  <p class="cap">Allure simplifiée, valeurs approximatives. Le traité d'interdiction partielle des essais nucléaires (1963) a stoppé la hausse.</p>
+  <p style="margin-top:12px">Enfin, le carbone 14 est un outil du climat : le charbon, le pétrole et le gaz sont si anciens qu'ils n'en contiennent plus. En brûlant, ils diluent le carbone 14 de l'air (effet Suess), ce qui permet de mesurer la part du CO₂ d'origine fossile, mais risque à terme de brouiller les datations.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Pour prouver que le carbone 14 existait dans la nature, l'équipe de Libby l'a cherché dans le méthane produit par des égouts, issu de matière vivante récente.</li>
+    <li>Selon une étude de l'Imperial College (2015), si les émissions fossiles continuent de croître, un tee-shirt neuf de 2050 pourrait afficher le même « âge carbone 14 » qu'un vêtement vieux d'environ mille ans.</li>
+    <li>Grâce à la courbe des bombes, des chercheurs suédois ont montré que le cerveau humain adulte continue de produire certains neurones.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« On date les dinosaures au carbone 14. »</b> Non : ils ont disparu il y a 66 millions d'années, il ne reste plus aucun carbone 14. On date les roches qui les entourent avec d'autres horloges (potassium-argon, uranium-plomb).</li>
+    <li><b>« Le carbone 14 donne une date exacte. »</b> Non : il donne une fourchette, après calibration, avec un niveau de confiance.</li>
+    <li><b>« Au bout de deux demi-vies, tout a disparu. »</b> Non : après deux demi-vies il en reste un quart, après trois un huitième, etc. La quantité baisse de moitié à chaque fois, sans jamais tomber d'un coup à zéro.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Isotope</b></dt><dd style="margin:0 0 8px">Variante d'un même élément chimique, avec un nombre différent de neutrons (¹²C, ¹³C, ¹⁴C).</dd>
+    <dt><b>Demi-vie (ou période)</b></dt><dd style="margin:0 0 8px">Temps au bout duquel la moitié des atomes radioactifs d'un échantillon s'est désintégrée.</dd>
+    <dt><b>Désintégration bêta</b></dt><dd style="margin:0 0 8px">Un neutron du noyau se change en proton en expulsant un électron : le carbone 14 devient de l'azote 14.</dd>
+    <dt><b>Calibration</b></dt><dd style="margin:0 0 8px">Conversion de l'« âge radiocarbone » mesuré en années calendaires réelles.</dd>
+    <dt><b>BP (« Before Present »)</b></dt><dd style="margin:0 0 8px">Unité des âges radiocarbone : années avant 1950, choisie comme année de référence.</dd>
+    <dt><b>Dendrochronologie</b></dt><dd style="margin:0">Datation par le comptage et la comparaison des cernes annuels des arbres.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Pour les archéologues, le "présent" est figé en 1950 : c'est l'année de référence des datations au carbone 14, choisie juste avant que les essais nucléaires ne viennent bouleverser le carbone 14 de l'atmosphère. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Où se forme l'essentiel du carbone 14 terrestre ?</summary><p>Dans la haute atmosphère, quand des neutrons issus des rayons cosmiques transforment des atomes d'azote 14 en carbone 14.</p></details>
+  <details><summary>2. Un os contient un quart du carbone 14 d'un organisme vivant. Quel âge a-t-il, à peu près ?</summary><p>Deux demi-vies, soit environ 11 400 ans (avant calibration).</p></details>
+  <details><summary>3. Pourquoi peut-on dater précisément une dent formée en 1975 ?</summary><p>Grâce à la « courbe des bombes » : le carbone 14 de l'air a fortement varié d'une année à l'autre après les essais nucléaires, ce qui donne une signature propre à chaque année.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> « Carbon 14 », récit illustré de la découverte de Libby sur le site du prix Nobel (nobelprize.org, en anglais).</li>
+    <li><b>Explorer :</b> 14C WebInfo, le site pédagogique du laboratoire de datation de l'université d'Oxford (c14.arch.ox.ac.uk, en anglais).</li>
+    <li><b>Fiches liées à faire :</b> la radioactivité · la dendrochronologie · le Suaire de Turin · Ötzi, l'homme des glaces · le cycle du carbone</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.nobelprize.org/prizes/chemistry/1960/summary/">NobelPrize.org – Nobel Prize in Chemistry 1960</a></li>
+    <li><a href="https://www.nobelprize.org/stories/carbon-14/">NobelPrize.org – Carbon 14</a></li>
+    <li><a href="https://news.uchicago.edu/explainer/what-is-carbon-14-dating">University of Chicago – Carbon-14 dating, explained</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Carbon-14">Wikipedia – Carbon-14</a></li>
+    <li><a href="https://c14.arch.ox.ac.uk/sources.html">Oxford 14C WebInfo – Sources of radiocarbon</a></li>
+    <li><a href="https://gml.noaa.gov/ccgg/isotopes/decay.html">NOAA – Radioactive decay of carbon-14</a></li>
+    <li><a href="https://www.cambridge.org/core/journals/radiocarbon/article/recent-developments-in-calibration-for-archaeological-and-environmental-samples/671DCC8A4A38ACF57786EFC659E5D8F6">Radiocarbon – IntCal20, calibration for archaeological samples</a></li>
+    <li><a href="https://en.wikipedia.com/wiki/Bomb_pulse">Wikipedia – Bomb pulse</a></li>
+    <li><a href="https://physicstoday.aip.org/news/radiocarbon-identification-of-illegal-ivory">Physics Today – Radiocarbon identification of illegal ivory</a></li>
+    <li><a href="https://www.nature.com/articles/337611a0">Nature (1989) – Radiocarbon dating of the Shroud of Turin</a></li>
+    <li><a href="https://www.sciencedaily.com/releases/2015/07/150720154505.htm">ScienceDaily / Imperial College – Fossil fuel emissions will complicate radiocarbon dating</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 8 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
