@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le GPS</title>
+<meta name="description" content="Fiche de culture générale : le GPS, comment des horloges atomiques en orbite permettent de savoir où l'on est, à quelques mètres près.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#ecebfb,#211f3a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<style>
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+</style>
+<header class="hero">
+  <span class="cat">Technologie · Espace &amp; navigation</span>
+  <h1>Le GPS</h1>
+  <p><b>En une phrase :</b> un réseau d'une trentaine de satellites américains qui émettent en continu l'heure exacte de leurs horloges atomiques ; en mesurant le temps que mettent ces signaux à lui parvenir, n'importe quel récepteur calcule où il se trouve, à quelques mètres près, partout sur Terre.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le GPS est d'abord une horloge.</b> Chaque satellite diffuse « je suis ici, et il est telle heure ». Le récepteur compare avec l'heure d'arrivée : le décalage, multiplié par la vitesse de la lumière, donne la distance.</li>
+    <li><b>Il faut au moins 4 satellites.</b> Trois distances suffiraient pour situer un point dans l'espace, mais le téléphone n'a pas d'horloge atomique : le quatrième satellite sert à corriger l'erreur de sa propre montre.</li>
+    <li><b>C'est un système militaire américain, gratuit pour tous.</b> Conçu par le Pentagone dans les années 1970, il est ouvert aux civils depuis les années 1980 et précis pour tous depuis 2000. L'Europe (Galileo), la Russie (GLONASS) et la Chine (BeiDou) ont leurs équivalents.</li>
+  </ol>
+</section>
+
+<style>
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:500 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--c);stroke-width:2.5;fill:none}
+.fig .ln2{stroke:var(--mute);stroke-width:2;fill:none;stroke-dasharray:6 5}
+.fig .earth{fill:light-dark(#dfe7f5,#1d2638);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+</style>
+<section class="card full fig">
+  <h2><span class="ico">🛰️</span>Comment un récepteur trouve sa position</h2>
+  <svg viewBox="0 0 900 420" role="img" aria-label="Schéma : quatre satellites envoient chacun leur position et l'heure d'émission ; le récepteur au sol mesure le temps de trajet de chaque signal, en déduit quatre distances et calcule sa position et l'erreur de sa propre horloge.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4338ca"/></marker>
+    </defs>
+    <path class="earth" d="M0 420 Q300 300 600 420 Z"/>
+    <text class="s" x="80" y="410">Terre</text>
+    <!-- satellites -->
+    <g>
+      <rect class="acc" x="40" y="40" width="34" height="22" rx="4"/><rect x="10" y="45" width="26" height="12" fill="#8a90a2"/><rect x="78" y="45" width="26" height="12" fill="#8a90a2"/>
+      <text class="t" x="57" y="85" text-anchor="middle">Sat. 1</text>
+      <rect class="acc" x="190" y="20" width="34" height="22" rx="4"/><rect x="160" y="25" width="26" height="12" fill="#8a90a2"/><rect x="228" y="25" width="26" height="12" fill="#8a90a2"/>
+      <text class="t" x="207" y="65" text-anchor="middle">Sat. 2</text>
+      <rect class="acc" x="360" y="30" width="34" height="22" rx="4"/><rect x="330" y="35" width="26" height="12" fill="#8a90a2"/><rect x="398" y="35" width="26" height="12" fill="#8a90a2"/>
+      <text class="t" x="377" y="75" text-anchor="middle">Sat. 3</text>
+      <rect class="acc" x="520" y="70" width="34" height="22" rx="4"/><rect x="490" y="75" width="26" height="12" fill="#8a90a2"/><rect x="558" y="75" width="26" height="12" fill="#8a90a2"/>
+      <text class="t" x="537" y="115" text-anchor="middle">Sat. 4</text>
+    </g>
+    <!-- signals -->
+    <path class="ln" d="M65 95 L290 330" marker-end="url(#ar)"/>
+    <path class="ln" d="M210 75 L295 328" marker-end="url(#ar)"/>
+    <path class="ln" d="M375 85 L305 328" marker-end="url(#ar)"/>
+    <path class="ln" d="M530 125 L312 332" marker-end="url(#ar)"/>
+    <circle cx="300" cy="342" r="11" fill="var(--ink)"/><circle cx="300" cy="342" r="4" fill="var(--card)"/>
+    <text class="t" x="300" y="380" text-anchor="middle">Votre téléphone</text>
+    <text class="s" x="300" y="397" text-anchor="middle">(il ne fait qu'écouter)</text>
+    <text class="s" x="440" y="210">~20 200 km d'altitude</text>
+    <text class="s" x="440" y="228">signal ≈ 0,07 s de trajet</text>
+    <!-- steps -->
+    <rect class="box" x="620" y="20" width="268" height="380" rx="14"/>
+    <text class="t" x="640" y="50" font-weight="600">Le calcul, en 4 étapes</text>
+    <circle class="acc" cx="652" cy="82" r="13"/><text class="w" x="652" y="87" text-anchor="middle">1</text>
+    <text class="t" x="674" y="80">Chaque satellite émet :</text>
+    <text class="s" x="674" y="98">sa position + l'heure exacte</text>
+    <circle class="acc" cx="652" cy="152" r="13"/><text class="w" x="652" y="157" text-anchor="middle">2</text>
+    <text class="t" x="674" y="150">Le récepteur note</text>
+    <text class="s" x="674" y="168">l'heure d'arrivée du signal</text>
+    <circle class="acc" cx="652" cy="222" r="13"/><text class="w" x="652" y="227" text-anchor="middle">3</text>
+    <text class="t" x="674" y="220">Distance =</text>
+    <text class="s" x="674" y="238">vitesse de la lumière × durée</text>
+    <circle class="acc" cx="652" cy="292" r="13"/><text class="w" x="652" y="297" text-anchor="middle">4</text>
+    <text class="t" x="674" y="290">4 distances → 4 inconnues :</text>
+    <text class="s" x="674" y="308">longitude, latitude, altitude</text>
+    <text class="s" x="674" y="326">+ décalage de son horloge</text>
+    <text class="s" x="640" y="370">1 µs d'erreur d'horloge</text>
+    <text class="s" x="640" y="388">≈ 300 m d'erreur de position</text>
+  </svg>
+  <p class="cap">Schéma simplifié, distances non à l'échelle. Le récepteur résout un petit système d'équations : c'est la « trilatération » par le temps.</p>
+</section>
+
+<style>
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+</style>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom complet</dt><dd>Global Positioning System (à l'origine NAVSTAR GPS)</dd>
+    <dt>Propriétaire</dt><dd>Gouvernement des États-Unis, exploité par la Space Force</dd>
+    <dt>Satellites</dt><dd>24 emplacements de base sur 6 plans orbitaux ; 32 satellites opérationnels fin 2026</dd>
+    <dt>Altitude</dt><dd>Environ 20 200 km ; chaque satellite fait le tour de la Terre deux fois par jour</dd>
+    <dt>Signal</dt><dd>Ondes radio (bande L, vers 1,2–1,6 GHz), très faibles à l'arrivée</dd>
+    <dt>Précision civile</dt><dd>Quelques mètres pour un smartphone ; centimétrique avec des corrections au sol</dd>
+    <dt>Coût pour l'usager</dt><dd>Gratuit, sans abonnement : le récepteur ne fait que recevoir</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">⏱️</span>Einstein dans votre poche</h2>
+  <svg viewBox="0 0 440 250" role="img" aria-label="Effets de la relativité sur les horloges GPS : moins 7 microsecondes par jour à cause de la vitesse, plus 45 à cause de la gravité plus faible, soit plus 38 microsecondes par jour.">
+    <line x1="160" y1="20" x2="160" y2="200" stroke="var(--mute)" stroke-width="1.5"/>
+    <text class="t" x="10" y="52">Vitesse</text><text class="s" x="10" y="70">(rel. restreinte)</text>
+    <rect x="135" y="40" width="25" height="28" rx="4" fill="#b42318"/><text class="t" x="128" y="94" text-anchor="end">−7 µs/j</text>
+    <text class="t" x="10" y="122">Gravité faible</text><text class="s" x="10" y="140">(rel. générale)</text>
+    <rect x="160" y="110" width="160" height="28" rx="4" fill="#2e7d4f"/><text class="w" x="240" y="129" text-anchor="middle">+45 µs/jour</text>
+    <text class="t" x="10" y="182" font-weight="600">Bilan</text>
+    <rect class="acc" x="160" y="168" width="135" height="28" rx="4"/><text class="w" x="228" y="187" text-anchor="middle">+38 µs/jour</text>
+    <text class="s" x="10" y="232">Non corrigé : ~10 km d'erreur de plus chaque jour.</text>
+  </svg>
+  <p class="cap">Les horloges en orbite avancent légèrement ; leur fréquence est réglée avant le lancement pour compenser.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <style>.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}</style>
+  <ul class="tl">
+    <li><b>1957</b><span>Spoutnik : des chercheurs américains découvrent qu'en écoutant l'effet Doppler de son signal, on peut retrouver son orbite… et, à l'inverse, se situer grâce à un satellite connu. Naissance de la navigation par satellite (système Transit).</span></li>
+    <li><b>1973</b><span>Le Pentagone lance le programme NAVSTAR GPS, qui fusionne plusieurs projets de l'armée de l'air et de la marine.</span></li>
+    <li><b>1978</b><span>Lancement du premier satellite NAVSTAR de démonstration.</span></li>
+    <li><b>1983</b><span>Après la destruction du vol Korean Air 007, égaré dans l'espace aérien soviétique, le président Reagan annonce que le GPS sera ouvert à l'aviation civile.</span></li>
+    <li><b>1993–1995</b><span>24 satellites en orbite : capacité opérationnelle initiale (1993), puis pleine capacité déclarée en 1995.</span></li>
+    <li><b>2000</b><span>Fin de la « disponibilité sélective », qui dégradait volontairement le signal civil : la précision passe d'environ 100 m à une dizaine de mètres. Le GPS grand public explose.</span></li>
+    <li><b>2016–2020</b><span>Les systèmes concurrents deviennent mondiaux : services initiaux de Galileo (Europe, 2016), BeiDou-3 complet (Chine, 2020).</span></li>
+    <li><b>2026</b><span>Avec le dernier satellite GPS III lancé au printemps, la constellation compte 32 satellites opérationnels.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <style>.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}</style>
+  <div class="mini">
+    <div><h3>Le segment spatial</h3><p>Les satellites, chacun avec plusieurs horloges atomiques ultra-stables.</p></div>
+    <div><h3>Le segment de contrôle</h3><p>Des stations au sol, pilotées depuis le Colorado, qui suivent les satellites et corrigent orbites et horloges.</p></div>
+    <div><h3>Le segment utilisateur</h3><p>Les milliards de récepteurs : téléphones, voitures, avions, bateaux, tracteurs…</p></div>
+    <div><h3>Les GNSS</h3><p>La famille des systèmes de navigation par satellite : GPS, Galileo, GLONASS, BeiDou, que les téléphones combinent.</p></div>
+    <div><h3>L'horloge atomique</h3><p>Le cœur du système : une erreur d'un milliardième de seconde décale la position d'environ 30 cm.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une question de temps, pas d'image.</b> Le satellite ne « voit » pas votre téléphone et ne sait pas où vous êtes : il diffuse un signal, comme un phare. C'est le récepteur qui fait tout le calcul. Comme les ondes radio vont à la vitesse de la lumière (environ 300 000 km par seconde), il faut mesurer des durées au milliardième de seconde près. D'où les horloges atomiques à bord et le quatrième satellite pour remettre à l'heure la montre bon marché du récepteur.</p>
+  <p><b>Pourquoi un téléphone est si précis… et parfois perdu.</b> Les erreurs viennent de la traversée de l'atmosphère (ionosphère), des signaux qui rebondissent sur les immeubles et du nombre de satellites visibles. Un smartphone combine plusieurs constellations, le Wi-Fi et ses capteurs pour compenser. En tunnel ou en intérieur, le signal, déjà très faible, ne passe plus.</p>
+  <p><b>Une infrastructure invisible.</b> Au-delà de la navigation, le GPS fournit l'heure de référence à de nombreux réseaux : téléphonie mobile, réseaux électriques, transactions financières horodatées. C'est pourquoi le brouillage (« jamming ») et la falsification des signaux (« spoofing ») sont devenus des sujets de sécurité majeurs.</p>
+</section>
+
+<style>
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+</style>
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La géolocalisation est partout : applis de cartes et de livraison, VTC, agriculture de précision, secours, suivi des colis et des avions. Une panne prolongée du GPS coûterait des milliards par jour à l'économie mondiale.</p>
+  <p>Cette dépendance pose une question de souveraineté : c'est l'une des raisons pour lesquelles l'Europe a financé Galileo. Le brouillage massif observé autour de zones de conflit, qui perturbe notamment le trafic aérien, rappelle la fragilité de ce signal.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Sans les corrections de la relativité d'Einstein, le GPS dériverait d'environ 10 km par jour : c'est l'une des preuves les plus quotidiennes de sa théorie.</li>
+    <li>À son arrivée sur Terre, le signal GPS est plus faible que le bruit radio ambiant : le récepteur le retrouve grâce à un code connu à l'avance.</li>
+    <li>Les satellites GPS ne sont pas géostationnaires : chacun fait deux fois le tour de la Terre par jour, ce qui permet d'en voir plusieurs à la fois depuis n'importe où.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le GPS peut me suivre à la trace. »</b> Non : il n'émet rien vers vous et ne reçoit rien de vous. Ce sont les applis et le réseau mobile qui transmettent votre position.</li>
+    <li><b>« GPS » = toute géolocalisation.</b> Le GPS n'est qu'un des systèmes ; votre téléphone utilise souvent aussi Galileo, GLONASS et BeiDou.</li>
+    <li><b>« Les satellites calculent ma position. »</b> Non : c'est le récepteur qui fait le calcul à partir des signaux.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Trilatération</b></dt><dd style="margin:0 0 8px">Calcul d'une position à partir de distances à des points connus (et non d'angles, comme la triangulation).</dd>
+    <dt><b>GNSS</b></dt><dd style="margin:0 0 8px">Global Navigation Satellite System : nom générique de tous les systèmes de navigation par satellite.</dd>
+    <dt><b>Éphémérides</b></dt><dd style="margin:0 0 8px">Données précises de l'orbite d'un satellite, transmises dans son signal.</dd>
+    <dt><b>Disponibilité sélective</b></dt><dd style="margin:0 0 8px">Dégradation volontaire du signal civil par l'armée américaine, supprimée en 2000.</dd>
+    <dt><b>Spoofing</b></dt><dd style="margin:0">Envoi de faux signaux pour tromper un récepteur sur sa position ou l'heure.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Chaque fois que vous ouvrez une appli de cartes, vous vérifiez la relativité d'Einstein : sans elle, les horloges des satellites avanceraient de 38 microsecondes par jour, et votre point bleu dériverait d'une dizaine de kilomètres quotidiennement. »</p>
+</section>
+
+<style>
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pourquoi faut-il au moins 4 satellites, et pas 3 ?</summary><p>Parce qu'en plus des trois coordonnées de position, le récepteur doit calculer l'erreur de sa propre horloge, qui n'est pas atomique.</p></details>
+  <details><summary>2. Quel événement de 1983 a conduit à l'ouverture du GPS à l'aviation civile ?</summary><p>La destruction par l'URSS du vol Korean Air 007, un avion de ligne égaré dans l'espace aérien soviétique.</p></details>
+  <details><summary>3. Que s'est-il passé en mai 2000 ?</summary><p>Les États-Unis ont arrêté la « disponibilité sélective » : le signal civil est devenu environ dix fois plus précis.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Explorer :</b> gps.gov, le site officiel du gouvernement américain, très pédagogique (en anglais).</li>
+    <li><b>Explorer :</b> le site de l'Agence de l'Union européenne pour le programme spatial (EUSPA) consacré à Galileo.</li>
+    <li><b>Visiter :</b> la Cité de l'espace, à Toulouse, ville où sont conçus de nombreux satellites européens.</li>
+    <li><b>Fiches liées à faire :</b> Galileo · les horloges atomiques · la relativité d'Einstein · Spoutnik et la course à l'espace</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.gps.gov/systems/gps/space">GPS.gov – Space Segment</a></li>
+    <li><a href="https://www.nasa.gov/history/global-positioning-system-history/">NASA – Global Positioning System History</a></li>
+    <li><a href="https://www.faa.gov/sites/faa.gov/files/2022-06/GPS_Timeline_10142021.pdf">FAA – GPS Timeline</a></li>
+    <li><a href="https://www.airandspaceforces.com/article/the-rise-of-gps">Air &amp; Space Forces Magazine – The Rise of GPS</a></li>
+    <li><a href="https://www.astronomy.ohio-state.edu/pogge.1/Ast162/Unit5/gps">Ohio State University – Real-World Relativity: The GPS Navigation System</a></li>
+    <li><a href="https://keeptrack.space/live-count/how-many-gps-satellites-are-there">KeepTrack – How many GPS satellites are there (oct. 2026)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 9 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
