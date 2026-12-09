@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le bateau de Thésée</title>
+<meta name="description" content="Fiche de culture générale : le paradoxe du bateau de Thésée, ou comment un objet dont on remplace toutes les pièces peut rester (ou non) le même.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eceef2,#22262f);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--old:light-dark(#8a5a3b,#b98463);--new:light-dark(#e2b45c,#e8c271);--sea:light-dark(#dbe7f5,#1b2a3d);--hl:light-dark(#8c2335,#e07a8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media (prefers-color-scheme:dark){h2{color:#a9b4c6}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14px Inter,sans-serif}
+.fig .o{fill:var(--old);stroke:var(--card);stroke-width:1.5}
+.fig .n{fill:var(--new);stroke:var(--card);stroke-width:1.5}
+.fig .mast{stroke:var(--mute);stroke-width:3}
+.fig .sail{fill:var(--c2);stroke:var(--mute);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+.legend{display:flex;gap:18px;flex-wrap:wrap;font-size:14px;color:var(--mute);margin-top:6px}
+.legend span::before{content:"";display:inline-block;width:14px;height:14px;border-radius:3px;margin-right:6px;vertical-align:-2px;background:var(--sw)}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+@media (prefers-color-scheme:dark){.tl b{color:#a9b4c6}}
+
+.pos{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,210px),1fr));gap:12px}
+.pos div{border:1px solid var(--line);border-top:5px solid var(--c);border-radius:10px;padding:12px 14px}
+.pos .v{display:inline-block;font-size:13px;font-weight:600;background:var(--c2);border-radius:999px;padding:1px 10px;margin-bottom:6px}
+.pos p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie &amp; Religions · Métaphysique</span>
+  <h1>Le bateau de Thésée</h1>
+  <p><b>En une phrase :</b> si l'on remplace une à une toutes les planches d'un bateau, est-ce encore le même bateau ? Et si l'on reconstruit un second navire avec les vieilles planches, lequel des deux est l'original ? Une énigme vieille de deux mille ans sur ce qui fait qu'une chose, ou une personne, reste elle-même.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une histoire antique.</b> Plutarque raconte que les Athéniens conservaient le navire du héros Thésée en remplaçant ses planches pourries, et que les philosophes se disputaient pour savoir s'il était toujours le même.</li>
+    <li><b>Un piège moderne.</b> Au XVIIe siècle, Thomas Hobbes ajoute un rebondissement : quelqu'un récupère les vieilles planches et remonte un deuxième bateau. Il y a alors deux candidats au titre d'« original ».</li>
+    <li><b>Aucune réponse unique.</b> Selon que l'on privilégie la matière, la forme, la continuité ou simplement le nom, on tranche différemment. Le paradoxe sert surtout à préciser ce que veut dire « être le même ».</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⛵</span>Le paradoxe en une image</h2>
+  <svg viewBox="0 0 900 455" role="img" aria-label="En haut, le bateau des Athéniens dont les six planches sont remplacées peu à peu jusqu'à ne plus contenir aucune planche d'origine. En bas, un gardien récupère chaque vieille planche retirée et reconstruit avec elles un second bateau entièrement fait des planches d'origine. Question : lequel est le bateau de Thésée ?">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4a5568"/></marker>
+      <g id="hull">
+        <line x1="70" y1="-62" x2="70" y2="0" stroke="#5b6276" stroke-width="3"/>
+        <path d="M72 -60 L118 -10 L72 -10 Z" fill="#eceef2" stroke="#5b6276" stroke-width="1.5"/>
+      </g>
+    </defs>
+    <text class="t" x="20" y="24">Version de Plutarque : on répare le bateau planche par planche</text>
+    <rect x="0" y="150" width="900" height="16" fill="var(--sea)"/>
+    <!-- 4 étapes, 6 planches chacune (3 colonnes x 2 rangées) -->
+    <g transform="translate(30,90)">
+      <use href="#hull"/>
+      <path d="M0 0 H140 L120 56 H20 Z" fill="var(--old)" opacity=".25"/>
+      <rect class="o" x="8" y="2" width="42" height="24"/><rect class="o" x="50" y="2" width="42" height="24"/><rect class="o" x="92" y="2" width="42" height="24"/>
+      <rect class="o" x="20" y="26" width="34" height="26"/><rect class="o" x="54" y="26" width="34" height="26"/><rect class="o" x="88" y="26" width="34" height="26"/>
+      <text class="b" x="70" y="84" text-anchor="middle">Au départ</text>
+      <text class="s" x="70" y="102" text-anchor="middle">6 planches d'origine</text>
+    </g>
+    <g transform="translate(260,90)">
+      <use href="#hull"/>
+      <rect class="n" x="8" y="2" width="42" height="24"/><rect class="o" x="50" y="2" width="42" height="24"/><rect class="o" x="92" y="2" width="42" height="24"/>
+      <rect class="o" x="20" y="26" width="34" height="26"/><rect class="n" x="54" y="26" width="34" height="26"/><rect class="o" x="88" y="26" width="34" height="26"/>
+      <text class="b" x="70" y="84" text-anchor="middle">Quelques années</text>
+      <text class="s" x="70" y="102" text-anchor="middle">2 planches neuves</text>
+    </g>
+    <g transform="translate(490,90)">
+      <use href="#hull"/>
+      <rect class="n" x="8" y="2" width="42" height="24"/><rect class="n" x="50" y="2" width="42" height="24"/><rect class="o" x="92" y="2" width="42" height="24"/>
+      <rect class="o" x="20" y="26" width="34" height="26"/><rect class="n" x="54" y="26" width="34" height="26"/><rect class="n" x="88" y="26" width="34" height="26"/>
+      <text class="b" x="70" y="84" text-anchor="middle">Plus de la moitié</text>
+      <text class="s" x="70" y="102" text-anchor="middle">4 planches neuves</text>
+    </g>
+    <g transform="translate(720,90)">
+      <use href="#hull"/>
+      <rect class="n" x="8" y="2" width="42" height="24"/><rect class="n" x="50" y="2" width="42" height="24"/><rect class="n" x="92" y="2" width="42" height="24"/>
+      <rect class="n" x="20" y="26" width="34" height="26"/><rect class="n" x="54" y="26" width="34" height="26"/><rect class="n" x="88" y="26" width="34" height="26"/>
+      <text class="t" x="70" y="84" text-anchor="middle">Bateau A</text>
+      <text class="s" x="70" y="102" text-anchor="middle">plus aucune planche d'origine</text>
+    </g>
+    <path d="M178 115 H252" stroke="var(--c)" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M408 115 H482" stroke="var(--c)" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M638 115 H712" stroke="var(--c)" stroke-width="2.5" marker-end="url(#ar)"/>
+
+    <!-- Hobbes -->
+    <line x1="20" y1="224" x2="880" y2="224" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="t" x="20" y="252">Ajout de Hobbes : un gardien garde chaque vieille planche retirée…</text>
+    <path d="M330 210 C330 270 330 290 360 320" stroke="var(--old)" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#ar)"/>
+    <path d="M560 210 C560 270 470 290 440 320" stroke="var(--old)" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#ar)"/>
+    <path d="M790 210 C790 250 760 290 470 330" stroke="var(--old)" stroke-width="2" stroke-dasharray="5 4" fill="none" marker-end="url(#ar)"/>
+    <g transform="translate(330,330)">
+      <rect class="o" x="0" y="20" width="44" height="12" rx="2" transform="rotate(-6 22 26)"/><rect class="o" x="40" y="22" width="44" height="12" rx="2" transform="rotate(5 62 28)"/><rect class="o" x="12" y="34" width="44" height="12" rx="2"/><rect class="o" x="56" y="36" width="44" height="12" rx="2" transform="rotate(-4 78 42)"/><rect class="o" x="26" y="48" width="44" height="12" rx="2" transform="rotate(3 48 54)"/><rect class="o" x="66" y="50" width="44" height="12" rx="2"/>
+      <text class="s" x="55" y="84" text-anchor="middle">le tas de vieilles planches</text>
+    </g>
+    <path d="M460 375 H650" stroke="var(--c)" stroke-width="2.5" marker-end="url(#ar)"/>
+    <text class="s" x="555" y="366" text-anchor="middle">… puis les remonte</text>
+    <g transform="translate(660,340)">
+      <rect x="-20" y="50" width="220" height="12" fill="var(--sea)"/>
+      <use href="#hull"/>
+      <rect class="o" x="8" y="2" width="42" height="24"/><rect class="o" x="50" y="2" width="42" height="24"/><rect class="o" x="92" y="2" width="42" height="24"/>
+      <rect class="o" x="20" y="26" width="34" height="26"/><rect class="o" x="54" y="26" width="34" height="26"/><rect class="o" x="88" y="26" width="34" height="26"/>
+    </g>
+    <text class="t" x="820" y="330" text-anchor="start" style="font-size:14px">Bateau B</text><text class="s" x="820" y="348">100 % de</text><text class="s" x="820" y="365">planches</text><text class="s" x="820" y="382">d'origine</text>
+    <text class="t" x="450" y="448" text-anchor="middle" style="fill:var(--hl)">Lequel est le bateau de Thésée : A, B, les deux… ou aucun ?</text>
+  </svg>
+  <div class="legend"><span style="--sw:var(--old)">planche d'origine</span><span style="--sw:var(--new)">planche neuve</span></div>
+  <p class="cap">Schéma simplifié : six planches symbolisent toute la coque.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">⚖️</span>Quatre grandes réponses</h2>
+  <div class="pos">
+    <div><span class="v">A est l'original</span><h3>La continuité</h3><p>Le bateau a gardé sa forme, sa fonction et une histoire ininterrompue : changer peu à peu ses pièces ne le détruit pas, comme on reste soi-même en vieillissant.</p></div>
+    <div><span class="v">B est l'original</span><h3>La matière</h3><p>Un objet, c'est la matière dont il est fait : le bateau qui contient toutes les planches d'origine, dans le même ordre, a le meilleur titre.</p></div>
+    <div><span class="v">Ça dépend</span><h3>La convention</h3><p>« Le même » n'est pas un fait de la nature mais un choix de langage : tout dépend de ce qu'on appelle « bateau » et à quoi sert la question (musée, propriété, navigation…).</p></div>
+    <div><span class="v">Ni l'un ni l'autre seul</span><h3>Les objets « 4D »</h3><p>Pour des philosophes comme David Lewis, un objet est étalé dans le temps comme dans l'espace : A et B partagent simplement une partie de leur histoire.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>Ve s. av. J.-C.</b><span>Héraclite : « on ne se baigne jamais deux fois dans le même fleuve », l'eau change, le fleuve demeure. Le problème du changement est posé.</span></li>
+    <li><b>Vers 75</b><span>Plutarque, dans sa <i>Vie de Thésée</i>, rapporte l'histoire du navire réparé par les Athéniens et le débat des philosophes.</span></li>
+    <li><b>Fin VIIe s.</b><span>Au Japon, début de la tradition de reconstruire à l'identique, tous les 20 ans, le grand sanctuaire shintoïste d'Ise.</span></li>
+    <li><b>1655</b><span>Thomas Hobbes, dans <i>De Corpore</i>, imagine le second bateau construit avec les vieilles planches.</span></li>
+    <li><b>1694</b><span>John Locke ajoute à son <i>Essai sur l'entendement humain</i> un chapitre sur l'identité, qui applique la question aux personnes.</span></li>
+    <li><b>2005</b><span>Une équipe suédoise mesure l'âge des cellules humaines grâce au carbone 14 : la question devient biologique.</span></li>
+    <li><b>2033</b><span>Prochaine reconstruction complète du sanctuaire d'Ise, la 63e.</span></li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Deux sens de « même ».</b> Deux voitures neuves du même modèle sont « les mêmes » au sens qualitatif : elles se ressemblent parfaitement. Mais elles ne sont pas une seule et même voiture. Le paradoxe porte sur ce second sens, l'identité <i>numérique</i> : être un seul et même individu à travers le temps.</p>
+  <p><b>Pourquoi ça coince.</b> Deux intuitions raisonnables se contredisent. D'un côté, remplacer une seule planche ne change pas un bateau ; répétée, cette règle mène au bateau A. De l'autre, un objet fait exactement des mêmes pièces, dans le même ordre, semble être le même ; cette règle mène au bateau B. Or un seul bateau ne peut pas être deux.</p>
+  <p><b>Et nous ?</b> La version la plus troublante concerne les personnes. Notre matière se renouvelle en partie, nos souvenirs et nos goûts changent : qu'est-ce qui fait que l'enfant d'hier et l'adulte d'aujourd'hui sont la même personne ? Locke répondait : la continuité de la conscience et de la mémoire.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La question revient partout : un monument restauré est-il encore authentique ? Un groupe de musique sans aucun membre fondateur est-il toujours le même groupe ? Une entreprise ou un club sportif qui a tout changé reste-t-il « le même » ?</p>
+  <p>Elle nourrit aussi les débats sur les technologies futures : prothèses, organes artificiels, téléportation imaginaire ou copie d'un esprit dans une machine. Que resterait-il de « moi » ? La science-fiction s'en sert volontiers.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le sanctuaire d'Ise, au Japon, est démonté et reconstruit à l'identique sur un terrain voisin tous les 20 ans depuis environ 1 300 ans : la version actuelle, de 2013, est la 62e.</li>
+    <li>Grâce au carbone 14 des essais nucléaires, des chercheurs ont montré que les neurones du cortex cérébral ont le même âge que nous, alors que d'autres cellules se renouvellent en quelques jours.</li>
+    <li>En français, on parle du « couteau de Jeannot » : un couteau dont on a changé la lame, puis le manche, et qui reste « le couteau de Jeannot ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Notre corps se renouvelle entièrement tous les 7 ans. »</b> Faux : l'âge <i>moyen</i> de nos cellules est d'environ 7 à 10 ans, mais certaines (neurones du cortex, cœur du cristallin) ne sont jamais remplacées.</li>
+    <li><b>« C'est Hobbes qui a inventé le paradoxe. »</b> Non : il l'a repris de Plutarque et lui a ajouté le second bateau.</li>
+    <li><b>« Un paradoxe, c'est une erreur de raisonnement. »</b> Pas ici : chaque étape semble juste, c'est leur combinaison qui pose problème. C'est ce qui le rend utile.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Identité numérique</b></dt><dd style="margin:0 0 8px">Le fait d'être un seul et même individu (« c'est la même voiture que j'avais hier »).</dd>
+    <dt><b>Identité qualitative</b></dt><dd style="margin:0 0 8px">Le fait d'avoir les mêmes caractéristiques (« j'ai la même voiture que toi »).</dd>
+    <dt><b>Métaphysique</b></dt><dd style="margin:0 0 8px">Branche de la philosophie qui étudie ce qui existe et ce que sont les choses.</dd>
+    <dt><b>Méréologie</b></dt><dd style="margin:0 0 8px">Étude des rapports entre les parties et le tout.</dd>
+    <dt><b>Expérience de pensée</b></dt><dd style="margin:0">Scénario imaginaire construit pour tester un concept ou une théorie.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Au Japon, le sanctuaire le plus sacré du pays est entièrement reconstruit tous les vingt ans depuis l'an 700 environ. Il est donc à la fois l'un des plus anciens… et l'un des plus neufs. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel auteur antique est la source principale de l'histoire du bateau de Thésée ?</summary><p>Plutarque, dans sa <i>Vie de Thésée</i> (vers l'an 75).</p></details>
+  <details><summary>2. Quelle complication Thomas Hobbes ajoute-t-il ?</summary><p>Un second bateau reconstruit avec toutes les vieilles planches retirées, ce qui crée deux candidats au titre de bateau d'origine.</p></details>
+  <details><summary>3. « J'ai la même montre que mon frère » : identité numérique ou qualitative ?</summary><p>Qualitative : les deux montres se ressemblent, mais ce sont deux objets distincts.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> l'article « Ship of Theseus » de l'<i>Encyclopædia Britannica</i>, une bonne porte d'entrée (en anglais).</li>
+    <li><b>Lire :</b> John Locke, <i>Essai sur l'entendement humain</i>, livre II, chapitre 27 : « Identité et diversité ».</li>
+    <li><b>Fiche liée :</b> <a href="carbone-14.html">Le carbone 14</a>, qui a permis de dater l'âge de nos cellules.</li>
+    <li><b>Fiches à faire :</b> le paradoxe sorite (le tas de sable) · Héraclite · le sanctuaire d'Ise · l'identité personnelle selon Locke</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.britannica.com/topic/ship-of-Theseus">Encyclopædia Britannica – Ship of Theseus</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Ship_of_Theseus">Wikipedia – Ship of Theseus</a></li>
+    <li><a href="https://open.library.okstate.edu/introphilosophy/chapter/ship-of-theseus/">Oklahoma State University – Introduction to Philosophy, Ship of Theseus</a></li>
+    <li><a href="https://rintintin.colorado.edu/~vancecd/phil1020/Hobbes3.pdf">University of Colorado – Hobbes and the Ship of Theseus</a></li>
+    <li><a href="https://www.worldhistory.org/Ise_Grand_Shrine/">World History Encyclopedia – Ise Grand Shrine</a></li>
+    <li><a href="https://archeyes.com/ise-grand-shrine-ise-jingu-shinmei-zukuri/">ArchEyes – Ise Grand Shrine</a></li>
+    <li><a href="https://www.nature.com/articles/nrm1730">Nature Reviews – Le carbone 14 date nos cellules (2005)</a></li>
+    <li><a href="https://www.thenakedscientists.com/articles/interviews/do-we-get-new-body-every-7-years">The Naked Scientists – Do we get a new body every 7 years?</a></li>
+    <li><a href="https://www.guichetdusavoir.org/question/voir/31214">Guichet du savoir – Le couteau de Jeannot</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 9 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
