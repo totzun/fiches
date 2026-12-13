@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La théorie des cordes</title>
+<meta name="description" content="Fiche de culture générale : la théorie des cordes, l'idée que les particules sont de minuscules cordes qui vibrent, candidate à une théorie unifiant gravité et mécanique quantique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e8f0fb,#17233a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:500 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--c);stroke-width:2.5;fill:none}
+.fig .ln2{stroke:var(--mute);stroke-width:2;fill:none;stroke-dasharray:6 5}
+.fig .str{stroke:var(--c);stroke-width:3;fill:none;stroke-linecap:round}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:12px 0 0}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Physique théorique</span>
+  <h1>La théorie des cordes</h1>
+  <p><b>En une phrase :</b> l'hypothèse que les particules élémentaires ne sont pas des points mais de minuscules cordes qui vibrent, chaque mode de vibration donnant une particule différente ; c'est la candidate la plus étudiée pour réconcilier la gravité d'Einstein et la mécanique quantique, mais elle n'a encore jamais été confirmée par l'expérience.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une seule « brique », plusieurs notes.</b> Comme une corde de violon produit différentes notes, une corde fondamentale vibrant de différentes façons apparaîtrait à nos yeux comme un électron, un photon, un quark… Parmi ces vibrations, il y en a forcément une qui se comporte comme le graviton, la particule de la gravité.</li>
+    <li><b>Un prix à payer : des dimensions en plus.</b> Pour être cohérente, la théorie exige 10 dimensions d'espace-temps (11 dans sa version « M »), au lieu des 4 que nous percevons. Les dimensions supplémentaires seraient enroulées sur elles-mêmes, à une échelle infime.</li>
+    <li><b>Féconde, mais pas (encore) testée.</b> Elle a beaucoup apporté aux mathématiques et à l'étude des trous noirs, mais ses effets directs se joueraient à des énergies hors de portée de tout accélérateur. Elle reste une hypothèse, défendue par beaucoup, critiquée par d'autres.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔬</span>Zoom sur la matière : au fond, une corde ?</h2>
+  <svg viewBox="0 0 900 400" role="img" aria-label="Zoom successif : un morceau de matière contient des molécules, faites d'atomes, dont le noyau contient des protons faits de quarks ; selon la théorie des cordes, électrons et quarks seraient eux-mêmes de minuscules cordes vibrantes, chaque mode de vibration correspondant à une particule.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+    </defs>
+    <!-- Étape 1 : matière -->
+    <rect x="30" y="60" width="110" height="110" rx="10" style="fill:light-dark(#dfe7f5,#1d2638)" stroke="var(--line)" stroke-width="1.5"/>
+    <g fill="var(--mute)" opacity=".55"><circle cx="55" cy="85" r="6"/><circle cx="85" cy="95" r="6"/><circle cx="115" cy="82" r="6"/><circle cx="65" cy="125" r="6"/><circle cx="100" cy="135" r="6"/><circle cx="122" cy="150" r="6"/><circle cx="48" cy="155" r="6"/></g>
+    <text class="t" x="85" y="195" text-anchor="middle">Matière</text>
+    <text class="s" x="85" y="213" text-anchor="middle">≈ 1 cm</text>
+    <path class="ln" d="M148 115 L188 115" marker-end="url(#ar)"/>
+    <!-- Étape 2 : atome -->
+    <circle cx="255" cy="115" r="55" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 4"/>
+    <ellipse cx="255" cy="115" rx="55" ry="20" fill="none" stroke="var(--mute)" stroke-width="1.2" transform="rotate(35 255 115)"/>
+    <circle cx="255" cy="115" r="9" class="acc"/>
+    <circle cx="300" cy="140" r="5" fill="var(--ink)"/>
+    <text class="t" x="255" y="195" text-anchor="middle">Atome</text>
+    <text class="s" x="255" y="213" text-anchor="middle">≈ 10⁻¹⁰ m</text>
+    <path class="ln" d="M318 115 L358 115" marker-end="url(#ar)"/>
+    <!-- Étape 3 : proton et quarks -->
+    <circle cx="425" cy="115" r="50" style="fill:light-dark(#e8f0fb,#17233a)" stroke="var(--c)" stroke-width="2"/>
+    <circle cx="410" cy="98" r="10" class="acc"/><circle cx="442" cy="102" r="10" class="acc"/><circle cx="425" cy="134" r="10" class="acc"/>
+    <text class="t" x="425" y="195" text-anchor="middle">Proton → quarks</text>
+    <text class="s" x="425" y="213" text-anchor="middle">≈ 10⁻¹⁵ m</text>
+    <path class="ln" d="M485 115 L525 115" marker-end="url(#ar)"/>
+    <!-- Étape 4 : corde -->
+    <rect class="box" x="535" y="45" width="140" height="140" rx="12"/>
+    <path class="str" d="M560 115 C580 75, 600 75, 605 115 S630 155, 650 115"/>
+    <text class="t" x="605" y="205" text-anchor="middle" font-weight="600">Une corde ?</text>
+    <text class="s" x="605" y="223" text-anchor="middle">≈ 10⁻³⁵ m (hypothèse)</text>
+    <!-- Panneau des modes -->
+    <rect class="box" x="700" y="20" width="185" height="360" rx="14"/>
+    <text class="t" x="716" y="48" font-weight="600">Un mode = une particule</text>
+    <path class="str" d="M720 85 Q760 60 800 85" /><text class="s" x="812" y="90">mode 1</text>
+    <path class="str" d="M720 140 Q740 118 760 140 T800 140"/><text class="s" x="812" y="145">mode 2</text>
+    <path class="str" d="M720 195 Q733 175 746 195 T773 195 T800 195"/><text class="s" x="812" y="200">mode 3</text>
+    <ellipse cx="760" cy="255" rx="38" ry="16" class="str"/><text class="s" x="812" y="260">boucle</text>
+    <text class="s" x="716" y="305">Ex. : électron, photon,</text>
+    <text class="s" x="716" y="323">quark… et le graviton,</text>
+    <text class="s" x="716" y="341">vibration d'une corde</text>
+    <text class="s" x="716" y="359">fermée (en boucle).</text>
+    <!-- Bandeau -->
+    <text class="s" x="30" y="270">Chaque flèche = un zoom d'au moins 100 000 fois.</text>
+    <text class="s" x="30" y="290">Entre le quark et la corde supposée : environ 20 ordres de grandeur,</text>
+    <text class="s" x="30" y="310">bien au-delà de ce que le LHC peut sonder (≈ 10⁻¹⁹ m).</text>
+    <path class="ln2" d="M30 340 L670 340"/>
+    <text class="s" x="30" y="365">Correspondances simplifiées : les modes dessinés sont illustratifs.</text>
+  </svg>
+  <p class="cap">Schéma non à l'échelle. La taille des cordes (proche de la « longueur de Planck ») est une estimation théorique, jamais mesurée.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Discipline</dt><dd>Physique théorique, physique mathématique</dd>
+    <dt>Ambition</dt><dd>Une théorie quantique de la gravité, voire une description unifiée de toutes les forces</dd>
+    <dt>Objet de base</dt><dd>Cordes ouvertes ou fermées (boucles), et « branes » à plusieurs dimensions</dd>
+    <dt>Dimensions</dt><dd>10 (supercordes), 11 (théorie M) ; 26 pour la première version « bosonique »</dd>
+    <dt>Taille d'une corde</dt><dd>De l'ordre de 10⁻³⁵ m, proche de la longueur de Planck</dd>
+    <dt>Statut</dt><dd>Hypothèse non confirmée expérimentalement</dd>
+    <dt>Figures clés</dt><dd>Veneziano, Schwarz, Green, Witten, Maldacena</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">⭐</span>Cinq théories, une seule ?</h2>
+  <svg viewBox="0 0 440 300" role="img" aria-label="Schéma en étoile : au centre la théorie M, reliée à six cas limites : les cinq théories des supercordes (type I, type IIA, type IIB, hétérotique SO(32), hétérotique E8×E8) et la supergravité à 11 dimensions.">
+    <circle cx="220" cy="150" r="46" class="acc"/>
+    <text class="w" x="220" y="147" text-anchor="middle">Théorie M</text>
+    <text x="220" y="165" text-anchor="middle" style="fill:#fff;font:13px Inter,sans-serif">11 dimensions</text>
+    <g class="ln2">
+      <path d="M220 104 L220 52"/><path d="M262 130 L330 95"/><path d="M262 172 L330 207"/>
+      <path d="M220 196 L220 248"/><path d="M178 172 L110 207"/><path d="M178 130 L110 95"/>
+    </g>
+    <text class="t" x="220" y="40" text-anchor="middle">Type I</text>
+    <text class="t" x="338" y="90">Type IIA</text>
+    <text class="t" x="338" y="218">Type IIB</text>
+    <text class="t" x="220" y="268" text-anchor="middle">Hétérotique E8×E8</text>
+    <text class="t" x="102" y="218" text-anchor="end">Hétérotique</text>
+    <text class="t" x="102" y="236" text-anchor="end">SO(32)</text>
+    <text class="t" x="102" y="90" text-anchor="end">Supergravité</text>
+    <text class="t" x="102" y="108" text-anchor="end">à 11 dim.</text>
+  </svg>
+  <p class="cap">En 1995, Witten propose que les cinq versions des supercordes soient des facettes d'une même théorie, reliées par des « dualités ».</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>1968</b><span>Au CERN, Gabriele Veneziano trouve une formule élégante pour décrire les collisions de particules soumises à l'interaction forte. Sans le savoir, il vient de poser la première pierre.</span></li>
+    <li><b>1969–1970</b><span>Nambu, Nielsen et Susskind comprennent que cette formule décrit en fait des cordes vibrantes.</span></li>
+    <li><b>1974</b><span>Le Français Joël Scherk et l'Américain John Schwarz (et Tamiaki Yoneya au Japon) remarquent que la théorie contient le graviton : elle devient une candidate à la gravité quantique. Entre-temps, la chromodynamique quantique a gagné la bataille de l'interaction forte.</span></li>
+    <li><b>1984</b><span>Michael Green et John Schwarz montrent que des incohérences mathématiques (« anomalies ») s'annulent : c'est la <b>première révolution des supercordes</b>.</span></li>
+    <li><b>1995</b><span>Edward Witten propose la théorie M qui unifie les cinq versions ; Joseph Polchinski met en évidence les D-branes. C'est la <b>deuxième révolution</b>.</span></li>
+    <li><b>1996</b><span>Strominger et Vafa retrouvent, en comptant des états de cordes, l'entropie de certains trous noirs prédite par Bekenstein et Hawking.</span></li>
+    <li><b>1997</b><span>Juan Maldacena formule la correspondance AdS/CFT, qui deviendra l'article le plus cité de la physique des hautes énergies.</span></li>
+    <li><b>2003</b><span>On réalise que la théorie admet un « paysage » gigantesque de solutions (souvent estimé à 10⁵⁰⁰), ce qui complique toute prédiction.</span></li>
+    <li><b>2026</b><span>Une équipe du King's College de Londres montre, grâce à l'apprentissage automatique sur des millions de modèles, qu'une future détection de l'axion pourrait écarter une partie des modèles de cordes.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les concepts clés</h2>
+  <div class="mini">
+    <div><h3>La corde</h3><p>Objet à une dimension, ouverte (deux bouts) ou fermée (boucle), dont les vibrations produisent les particules.</p></div>
+    <div><h3>Les dimensions cachées</h3><p>Six dimensions en plus, repliées en formes complexes appelées variétés de Calabi-Yau.</p></div>
+    <div><h3>La supersymétrie</h3><p>Une symétrie qui associe à chaque particule de matière un partenaire de force ; indispensable aux supercordes, jamais observée.</p></div>
+    <div><h3>Les branes</h3><p>Des « membranes » de 2, 3 dimensions ou plus, sur lesquelles les cordes ouvertes peuvent s'accrocher. Notre univers pourrait en être une.</p></div>
+    <div><h3>L'holographie (AdS/CFT)</h3><p>Une gravité dans un volume équivaut à une théorie sans gravité sur sa frontière : comme un hologramme.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le problème de départ.</b> La physique repose sur deux piliers qui ne s'entendent pas. La relativité générale décrit la gravité et les grandes échelles ; la mécanique quantique décrit les particules. Quand on essaie de rendre la gravité « quantique » à la manière des autres forces, les calculs donnent des infinis impossibles à éliminer. C'est gênant pour comprendre le cœur des trous noirs ou les tout premiers instants du Big Bang.</p>
+  <p><b>L'idée des cordes.</b> Remplacer les particules ponctuelles par des cordes étale les interactions sur une petite distance et fait disparaître ces infinis. Mieux : la gravité n'est pas ajoutée à la main, elle sort d'elle-même de la théorie. En revanche, la cohérence mathématique impose la supersymétrie et des dimensions supplémentaires, qu'il faut cacher en les enroulant. Or il existe un nombre astronomique de façons de les enrouler, et chacune donne un univers aux lois légèrement différentes : c'est le problème du « paysage ».</p>
+  <figure>
+    <img src="https://commons.wikimedia.org/wiki/Special:FilePath/CalabiYau5.jpg?width=800" alt="Visualisation colorée d'une coupe en deux dimensions d'une variété de Calabi-Yau, une surface repliée en pétales imbriqués" loading="lazy" style="width:100%;max-width:520px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('figure').remove()">
+    <figcaption class="cap" style="text-align:center">Coupe en 2D d'une variété de Calabi-Yau (la « quintique »), forme possible des dimensions cachées. Andrew J. Hanson, licence CC BY-SA, <a href="https://commons.wikimedia.org/wiki/File:CalabiYau5.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <p style="margin-top:12px"><b>Une théorie sans juge de paix.</b> Les cordes seraient si petites qu'il faudrait un accélérateur de la taille d'une galaxie pour les voir directement. Les physiciens cherchent donc des traces indirectes : particules supersymétriques (non trouvées au LHC à ce jour), signatures dans le rayonnement fossile, particules hypothétiques comme l'axion. Pour ses défenseurs, la théorie est trop riche et trop cohérente pour être un hasard ; pour ses critiques (Lee Smolin, Peter Woit…), elle a absorbé des décennies d'efforts sans produire de prédiction vérifiable.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Même sans preuve expérimentale, la théorie des cordes a changé la physique. La correspondance AdS/CFT sert d'outil de calcul pour d'autres domaines : plasma de quarks et gluons, matériaux exotiques, information quantique. Elle a aussi relancé le débat sur le paradoxe de l'information des trous noirs.</p>
+  <p>Elle nourrit enfin une question de fond : qu'est-ce qu'une théorie scientifique si on ne peut pas la tester ? Les nouvelles approches (programme du « swampland », recherches assistées par IA) visent justement à en tirer des prédictions contrôlables.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La théorie des cordes est née d'un échec : elle devait expliquer l'interaction forte et a été battue par la chromodynamique quantique, avant d'être recyclée en théorie de la gravité.</li>
+    <li>Edward Witten, figure majeure du domaine, a reçu en 1990 la médaille Fields, la plus haute distinction en mathématiques, un cas unique pour un physicien.</li>
+    <li>Selon Witten, le « M » de théorie M peut signifier « magie », « mystère » ou « membrane », au choix, en attendant de mieux la comprendre.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est une théorie, donc c'est prouvé. »</b> Non : ici, « théorie » désigne un cadre mathématique. Aucune expérience ne l'a encore confirmée, contrairement à la relativité ou à la mécanique quantique.</li>
+    <li><b>« Les dimensions en plus, c'est des univers parallèles. »</b> Non : ce sont des directions supplémentaires de l'espace, minuscules et repliées, pas d'autres mondes.</li>
+    <li><b>Cordes ≠ cordes cosmiques.</b> Les « cordes cosmiques » sont des défauts hypothétiques gigantesques de l'espace, une idée différente (même si certains modèles de cordes en prévoient).</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Graviton</b></dt><dd style="margin:0 0 8px">Particule hypothétique qui transmettrait la gravité, comme le photon transmet la lumière.</dd>
+    <dt><b>Longueur de Planck</b></dt><dd style="margin:0 0 8px">Environ 1,6 × 10⁻³⁵ m : l'échelle où gravité et effets quantiques deviennent inséparables.</dd>
+    <dt><b>Compactification</b></dt><dd style="margin:0 0 8px">Le fait d'enrouler des dimensions sur elles-mêmes pour les rendre invisibles.</dd>
+    <dt><b>Dualité</b></dt><dd style="margin:0 0 8px">Équivalence cachée entre deux théories qui semblent différentes mais décrivent la même physique.</dd>
+    <dt><b>Paysage</b></dt><dd style="margin:0">L'ensemble immense des univers possibles permis par la théorie.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La théorie des cordes est née en 1968 d'une formule mathématique du XVIIIe siècle : la fonction bêta d'Euler, que Veneziano a utilisée pour décrire des collisions de particules, sans savoir qu'elle cachait des cordes vibrantes. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien de dimensions d'espace-temps exigent les théories des supercordes ?</summary><p>Dix (quatre visibles + six enroulées) ; onze pour la théorie M.</p></details>
+  <details><summary>2. Pourquoi la théorie des cordes intéresse-t-elle autant les spécialistes de la gravité ?</summary><p>Parce qu'une des vibrations de la corde fermée se comporte comme le graviton : la gravité y apparaît naturellement, dans un cadre quantique.</p></details>
+  <details><summary>3. Qu'est-ce qui a déclenché la « deuxième révolution des supercordes » en 1995 ?</summary><p>La proposition d'Edward Witten : les cinq théories des supercordes sont des cas limites d'une seule théorie, la théorie M.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>L'Univers élégant</i>, de Brian Greene, la grande introduction grand public (aussi adaptée en documentaire pour la télévision américaine).</li>
+    <li><b>Lire, l'autre camp :</b> <i>Rien ne va plus en physique !</i>, de Lee Smolin, une critique argumentée de la domination des cordes.</li>
+    <li><b>Fiche liée :</b> <a href="gps.html">Le GPS</a>, où la relativité générale, l'un des deux piliers que la théorie des cordes veut réconcilier, se vérifie chaque jour.</li>
+    <li><b>Fiches liées à faire :</b> la relativité générale · la mécanique quantique · les trous noirs · le boson de Higgs et le LHC</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://cerncourier.com/a/the-roots-and-fruits-of-string-theory/">CERN Courier – The roots and fruits of string theory (entretien avec G. Veneziano)</a></li>
+    <li><a href="https://arxiv.org/abs/0708.1917">J. H. Schwarz – The Early Years of String Theory: A Personal Perspective (arXiv)</a></li>
+    <li><a href="https://www.refletsdelaphysique.fr/articles/refdp/pdf/2010/05/refdp201022p8.pdf">Reflets de la physique – Histoire de la théorie des cordes</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/M-theory">Wikipedia – M-theory</a> et <a href="https://en.wikipedia.org/wiki/AdS/CFT_correspondence">AdS/CFT correspondence</a></li>
+    <li><a href="https://arxiv.org/abs/1112.0788">M. J. Duff – String and M-theory: answering the critics (arXiv)</a></li>
+    <li><a href="https://www.kcl.ac.uk/news/string-theory-finally-testable-with-power-of-ai">King's College London – String theory finally testable with power of AI (août 2026)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 13 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
