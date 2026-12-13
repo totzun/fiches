@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les marées</title>
+<meta name="description" content="Fiche de culture générale : comment la Lune et le Soleil font monter et descendre la mer deux fois par jour, et pourquoi certaines marées sont bien plus fortes que d'autres.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#23271a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--water:light-dark(#1f5fbf,#6fa3f0);--land:light-dark(#8a6a3b,#a88452);--sun:light-dark(#e3a008,#f2c14b);--moon:light-dark(#9aa0ab,#c9ced8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .tc{fill:var(--c);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14px Inter,sans-serif}
+.fig .ax{stroke:var(--mute);stroke-width:1.5;fill:none}
+.fig .gr{stroke:var(--line);stroke-width:1;fill:none}
+.fig .curve{stroke:var(--water);stroke-width:3.5;fill:none;stroke-linejoin:round}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.photos figure{margin:0}
+.photos figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.45}
+@media(max-width:600px){.photos{grid-template-columns:minmax(0,1fr)}}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Océans &amp; astronomie</span>
+  <h1>Les marées</h1>
+  <p><b>En une phrase :</b> deux fois par jour, environ, la mer monte puis redescend parce que la Lune, et dans une moindre mesure le Soleil, étirent les océans ; la forme des côtes peut transformer ce léger gonflement en un écart de plus de 15 mètres.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Deux bosses d'eau, pas une.</b> La Lune attire un peu plus fort l'océan qui lui fait face que le centre de la Terre, et un peu moins fort l'océan opposé. Résultat : deux renflements, et la Terre tourne dessous. D'où deux marées hautes toutes les 24 h 50 environ.</li>
+    <li><b>Le Soleil renforce ou contrarie.</b> Son effet vaut à peu près 46 % de celui de la Lune. Quand ils sont alignés (nouvelle et pleine lune), ce sont les grandes marées, ou vives-eaux ; quand ils forment un angle droit (quartiers), les petites marées, ou mortes-eaux.</li>
+    <li><b>Les côtes font le reste.</b> En plein océan, la marée ne dépasse guère un mètre. Mais dans une baie en entonnoir qui « résonne », elle s'amplifie : environ 16 m dans la baie de Fundy (Canada), jusqu'à 14-15 m dans la baie du Mont-Saint-Michel.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌕</span>Grandes et petites marées : une affaire d'alignement</h2>
+  <svg viewBox="0 0 900 420" role="img" aria-label="Deux situations. À gauche, vives-eaux : Soleil, Terre et Lune alignés, le renflement d'eau autour de la Terre est très allongé vers la Lune et à l'opposé, d'où de grandes marées avec un coefficient pouvant aller jusqu'à 120. À droite, mortes-eaux : la Lune forme un angle droit avec le Soleil, leurs effets se contrarient et le renflement est moins marqué, d'où de petites marées.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7a1f"/></marker>
+    </defs>
+    <!-- Panneau gauche : vives-eaux -->
+    <rect x="10" y="10" width="430" height="400" rx="14" fill="var(--c2)"/>
+    <text class="t" x="225" y="42" text-anchor="middle">Vives-eaux (grandes marées)</text>
+    <circle cx="52" cy="190" r="28" fill="var(--sun)"/>
+    <text class="s" x="52" y="240" text-anchor="middle">Soleil</text>
+    <path d="M86 190 H140" stroke="var(--c)" stroke-width="2" fill="none" marker-end="url(#ar)" opacity=".8"/>
+    <ellipse cx="230" cy="190" rx="82" ry="50" fill="var(--water)" opacity=".55"/>
+    <circle cx="230" cy="190" r="40" fill="var(--land)"/>
+    <text class="s" x="230" y="195" text-anchor="middle" style="fill:#fff">Terre</text>
+    <circle cx="380" cy="190" r="14" fill="var(--moon)"/>
+    <path d="M362 190 H320" stroke="var(--c)" stroke-width="2" fill="none" marker-end="url(#ar)" opacity=".8"/>
+    <text class="s" x="388" y="226" text-anchor="middle">Lune</text>
+    <text class="s" x="388" y="244" text-anchor="middle">nouvelle</text>
+    <text class="s" x="388" y="262" text-anchor="middle">ou pleine</text>
+    <text class="s" x="230" y="128" text-anchor="middle">basse mer</text>
+    <path class="lead" d="M150 198 V262"/><path class="lead" d="M310 198 V262"/>
+    <text class="s" x="150" y="280" text-anchor="middle">pleine mer</text>
+    <text class="s" x="290" y="280" text-anchor="middle">pleine mer</text>
+    <text class="b" x="225" y="325" text-anchor="middle">Lune et Soleil alignés :</text>
+    <text class="b" x="225" y="347" text-anchor="middle">leurs effets s'additionnent</text>
+    <text class="tc" x="225" y="381" text-anchor="middle">→ coefficient jusqu'à 120</text>
+
+    <!-- Panneau droit : mortes-eaux -->
+    <rect x="460" y="10" width="430" height="400" rx="14" fill="var(--c2)"/>
+    <text class="t" x="675" y="42" text-anchor="middle">Mortes-eaux (petites marées)</text>
+    <circle cx="502" cy="200" r="28" fill="var(--sun)"/>
+    <text class="s" x="502" y="250" text-anchor="middle">Soleil</text>
+    <path d="M536 200 H612" stroke="var(--c)" stroke-width="2" fill="none" marker-end="url(#ar)" opacity=".8"/>
+    <ellipse cx="690" cy="200" rx="56" ry="46" fill="none" stroke="var(--water)" stroke-width="1.8" stroke-dasharray="5 4"/>
+    <ellipse cx="690" cy="200" rx="48" ry="62" fill="var(--water)" opacity=".55"/>
+    <circle cx="690" cy="200" r="40" fill="var(--land)"/>
+    <text class="s" x="690" y="205" text-anchor="middle" style="fill:#fff">Terre</text>
+    <circle cx="690" cy="86" r="14" fill="var(--moon)"/>
+    <path d="M690 102 V128" stroke="var(--c)" stroke-width="2" fill="none" marker-end="url(#ar)" opacity=".8"/>
+    <text class="s" x="712" y="82">Lune</text>
+    <text class="s" x="712" y="100">(premier ou dernier quartier)</text>
+    <text class="s" x="760" y="220">pointillés :</text>
+    <text class="s" x="760" y="238">effet du Soleil</text>
+    <text class="b" x="675" y="325" text-anchor="middle">Lune et Soleil à angle droit :</text>
+    <text class="b" x="675" y="347" text-anchor="middle">leurs effets se contrarient</text>
+    <text class="tc" x="675" y="381" text-anchor="middle">→ coefficient bas (jusqu'à 20)</text>
+  </svg>
+  <p class="cap">Schéma non à l'échelle : le renflement d'eau est très exagéré (en plein océan, il ne fait que quelques dizaines de centimètres). La Terre tourne sous ces deux bosses : chaque côte passe deux fois par jour sous une « pleine mer ».</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📷</span>Six heures d'écart dans la baie de Fundy</h2>
+  <div class="photos">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/92/Bay_of_Fundy_-_Tide_Out.jpg/1280px-Bay_of_Fundy_-_Tide_Out.jpg" alt="Petit port de pêche de la baie de Fundy à marée basse : les bateaux colorés reposent sur la vase, au pied de hauts pontons de bois." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Marée basse</b> : les chalutiers posés sur la vase. Photo « Bay of Fundy – Tide Out », 8 juillet 2003, Dylan Kereluk, licence CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Tide_Out.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/e/e7/Bay_of_Fundy_-_Tide_In.jpg/1280px-Bay_of_Fundy_-_Tide_In.jpg" alt="Le même port de la baie de Fundy à marée haute : les mêmes bateaux flottent, l'eau arrive au bas de la cale de mise à l'eau." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Marée haute</b>, le même jour : les mêmes bateaux flottent. Photo « Bay of Fundy – Tide In », 8 juillet 2003, Dylan Kereluk, licence CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Bay_of_Fundy_-_Tide_In.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Cause</dt><dd>Différence d'attraction de la Lune (et du Soleil) entre les deux faces de la Terre</dd>
+    <dt>Rythme</dt><dd>Le plus souvent 2 pleines mers par 24 h 50 ; un cycle complet ≈ 12 h 25</dd>
+    <dt>Décalage</dt><dd>Les horaires reculent d'environ 50 minutes chaque jour</dd>
+    <dt>Part du Soleil</dt><dd>≈ 46 % de l'effet de la Lune</dd>
+    <dt>Coefficient</dt><dd>De 20 à 120 (moyenne 70), calculé pour Brest</dd>
+    <dt>Records</dt><dd>Baie de Fundy ≈ 16 m ; Mont-Saint-Michel jusqu'à ≈ 15 m</dd>
+    <dt>Méditerranée</dt><dd>Quelques dizaines de centimètres seulement</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>La Lune</h3><p>Le moteur principal : plus proche, elle « étire » davantage la Terre que le Soleil, pourtant bien plus massif.</p></div>
+    <div><h3>Le Soleil</h3><p>Le partenaire : il renforce les marées aux pleines et nouvelles lunes, les affaiblit aux quartiers.</p></div>
+    <div><h3>La forme des côtes</h3><p>Baies en entonnoir, plateaux peu profonds et résonance amplifient ou étouffent l'onde de marée.</p></div>
+    <div><h3>La rotation de la Terre</h3><p>Elle fait défiler chaque côte sous les renflements d'eau, d'où le rythme quotidien.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>IVe s. av. J.-C.</b><span>Le navigateur grec Pythéas, parti de Marseille vers l'Atlantique, relie le rythme des marées à la Lune.</span></li>
+    <li><b>1687</b><span>Isaac Newton, dans ses <i>Principia</i>, explique les marées par la gravitation de la Lune et du Soleil.</span></li>
+    <li><b>Années 1770</b><span>Pierre-Simon Laplace pose les équations qui décrivent comment l'océan réagit réellement : la théorie « dynamique », encore utilisée.</span></li>
+    <li><b>1872</b><span>Lord Kelvin conçoit une machine à engrenages qui calcule à l'avance les marées d'un port.</span></li>
+    <li><b>1966</b><span>Inauguration de l'usine marémotrice de la Rance, près de Saint-Malo (240 MW), longtemps la plus puissante du monde.</span></li>
+    <li><b>2011</b><span>La centrale de Sihwa, en Corée du Sud (254 MW), la dépasse.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi deux marées par jour.</b> L'attraction de la Lune diminue avec la distance. L'océan tourné vers elle est donc tiré un peu plus que le centre de la Terre, qui est lui-même tiré un peu plus que l'océan de la face opposée. Cette différence étire la Terre et ses océans comme un ballon allongé : une bosse côté Lune, une bosse à l'opposé. Comme la Lune avance sur son orbite pendant que la Terre tourne, il faut 24 h 50 pour retrouver la même position : la pleine mer arrive chaque jour un peu plus tard.</p>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Courbe de la hauteur d'eau sur 25 heures : deux pleines mers séparées d'environ 12 heures 25, et deux basses mers entre elles. L'écart de hauteur entre pleine et basse mer s'appelle le marnage.">
+    <defs>
+      <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7a1f"/></marker>
+    </defs>
+    <text class="t" x="20" y="22">Hauteur d'eau dans un port de l'Atlantique sur 25 heures</text>
+    <line class="gr" x1="173" y1="80" x2="880" y2="80"/><line class="gr" x1="367" y1="220" x2="880" y2="220"/>
+    <path class="ax" d="M80 60 V250 H866"/>
+    <text class="s" x="80" y="270" text-anchor="middle">0 h</text>
+    <text class="s" x="267" y="270" text-anchor="middle">6 h</text>
+    <text class="s" x="454" y="270" text-anchor="middle">12 h</text>
+    <text class="s" x="642" y="270" text-anchor="middle">18 h</text>
+    <text class="s" x="829" y="270" text-anchor="middle">24 h</text>
+    <text class="s" x="470" y="294" text-anchor="middle">heures</text>
+    <path class="curve" d="M80.0 146.3 L86.2 139.2 L92.5 132.3 L98.7 125.6 L105.0 119.1 L111.2 112.9 L117.4 107.1 L123.7 101.7 L129.9 96.8 L136.2 92.5 L142.4 88.8 L148.6 85.7 L154.9 83.2 L161.1 81.4 L167.4 80.4 L173.6 80.0 L179.8 80.4 L186.1 81.4 L192.3 83.2 L198.6 85.7 L204.8 88.8 L211.0 92.5 L217.3 96.8 L223.5 101.7 L229.8 107.1 L236.0 112.9 L242.2 119.1 L248.5 125.6 L254.7 132.3 L261.0 139.2 L267.2 146.3 L273.4 153.4 L279.7 160.4 L285.9 167.3 L292.2 174.1 L298.4 180.6 L304.6 186.8 L310.9 192.6 L317.1 198.0 L323.4 202.9 L329.6 207.3 L335.8 211.1 L342.1 214.2 L348.3 216.7 L354.6 218.5 L360.8 219.6 L367.0 220.0 L373.3 219.7 L379.5 218.6 L385.8 216.9 L392.0 214.5 L398.2 211.4 L404.5 207.7 L410.7 203.4 L417.0 198.5 L423.2 193.2 L429.4 187.4 L435.7 181.3 L441.9 174.8 L448.2 168.0 L454.4 161.1 L460.6 154.1 L466.9 147.0 L473.1 139.9 L479.4 133.0 L485.6 126.2 L491.8 119.7 L498.1 113.5 L504.3 107.6 L510.6 102.2 L516.8 97.3 L523.0 92.9 L529.3 89.1 L535.5 85.9 L541.8 83.4 L548.0 81.6 L554.2 80.4 L560.5 80.0 L566.7 80.3 L573.0 81.3 L579.2 83.0 L585.4 85.4 L591.7 88.4 L597.9 92.1 L604.2 96.4 L610.4 101.2 L616.6 106.5 L622.9 112.3 L629.1 118.4 L635.4 124.9 L641.6 131.6 L647.8 138.5 L654.1 145.6 L660.3 152.7 L666.6 159.7 L672.8 166.7 L679.0 173.4 L685.3 180.0 L691.5 186.2 L697.8 192.1 L704.0 197.5 L710.2 202.5 L716.5 206.9 L722.7 210.7 L729.0 213.9 L735.2 216.5 L741.4 218.4 L747.7 219.5 L753.9 220.0 L760.2 219.7 L766.4 218.8 L772.6 217.1 L778.9 214.8 L785.1 211.7 L791.4 208.1 L797.6 203.9 L803.8 199.1 L810.1 193.8 L816.3 188.0 L822.6 181.9 L828.8 175.4 L835.0 168.7 L841.3 161.8 L847.5 154.8 L853.8 147.7 L860.0 140.6"/>
+    <path d="M182 50 H552" stroke="var(--c)" stroke-width="2" fill="none" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+    <text class="tc" x="367" y="42" text-anchor="middle">≈ 12 h 25</text>
+    <text class="s" x="173" y="70" text-anchor="middle">pleine mer</text>
+    <text class="s" x="680" y="70" text-anchor="middle">pleine mer</text>
+    <path class="lead" d="M640 66 L568 78"/>
+    <text class="s" x="367" y="243" text-anchor="middle">basse mer</text>
+    <text class="s" x="755" y="243" text-anchor="middle">basse mer</text>
+    <path d="M876 86 V214" stroke="var(--c)" stroke-width="2" fill="none" marker-start="url(#ar2)" marker-end="url(#ar2)"/>
+    <text class="tc" x="892" y="150" text-anchor="middle" transform="rotate(-90 892 150)">marnage</text>
+  </svg>
+  <p class="cap">Courbe idéalisée d'une marée semi-diurne (deux pleines mers par jour), le cas des côtes françaises de l'Atlantique et de la Manche.</p>
+  <p style="margin-top:14px"><b>Pourquoi les côtes changent tout.</b> En réalité, l'eau ne suit pas sagement la Lune : les continents la bloquent. La marée se propage comme une onde géante qui tourne dans chaque bassin océanique et s'amplifie dans les golfes dont la forme « résonne » à son rythme, comme la Manche ou la baie de Fundy. À l'inverse, une mer presque fermée comme la Méditerranée, reliée à l'océan par l'étroit détroit de Gibraltar, n'a que de faibles marées.</p>
+  <p><b>Le coefficient de marée.</b> En France, on mesure la force de la marée par un nombre de 20 à 120, calculé par le Service hydrographique de la Marine (Shom) pour le port de Brest. 100 correspond à une grande marée d'équinoxe moyenne ; au-delà de 70, on parle de vives-eaux. Les plus forts coefficients tombent près des équinoxes, quand le Soleil est au-dessus de l'équateur.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>Sécurité et vie côtière.</b> Navigation, entrée des ports, pêche à pied, traversées à gué (comme vers le Mont-Saint-Michel) : tout dépend des horaires de marée. Une tempête qui tombe sur une grande marée provoque les pires submersions.</p>
+  <p><b>Énergie.</b> L'énergie des marées est renouvelable et parfaitement prévisible des années à l'avance, un atout rare. Les barrages restent peu nombreux, mais les hydroliennes, des « éoliennes sous-marines » posées dans les courants de marée, sont en développement, notamment pour le raz Blanchard, en Normandie, l'un des courants de marée les plus forts d'Europe.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le sol aussi a des marées : à Paris, la croûte terrestre monte et descend d'environ 30 cm au rythme de la Lune, sans qu'on le sente.</li>
+    <li>Au CERN, la mesure de l'énergie du grand anneau LEP (27 km) variait mystérieusement… au rythme de la Lune : la déformation du sol changeait très légèrement la longueur de l'anneau.</li>
+    <li>À chaque demi-cycle, environ 100 milliards de tonnes d'eau entrent et sortent de la baie de Fundy, deux fois le débit cumulé de tous les fleuves du monde.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« La Lune soulève l'eau seulement de son côté. »</b> Non : il y a aussi une bosse du côté opposé, d'où deux marées hautes par jour et non une.</li>
+    <li><b>« Grandes marées = pleine lune. »</b> Pas seulement : la nouvelle lune donne aussi des vives-eaux, avec en général un ou deux jours de retard sur la phase.</li>
+    <li><b>« Il n'y a pas de marée en Méditerranée. »</b> Elle existe, mais ne fait que quelques dizaines de centimètres, et le vent ou la pression de l'air la masquent souvent.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Marnage</b></dt><dd style="margin:0 0 8px">Différence de hauteur entre une pleine mer et la basse mer qui suit.</dd>
+    <dt><b>Vives-eaux / mortes-eaux</b></dt><dd style="margin:0 0 8px">Périodes de grandes marées (Lune et Soleil alignés) et de petites marées (à angle droit).</dd>
+    <dt><b>Étale</b></dt><dd style="margin:0 0 8px">Court moment, à pleine ou basse mer, où le niveau ne bouge presque plus et le courant s'arrête.</dd>
+    <dt><b>Estran</b></dt><dd style="margin:0 0 8px">Bande de littoral alternativement couverte et découverte par la mer.</dd>
+    <dt><b>Mascaret</b></dt><dd style="margin:0 0 8px">Vague qui remonte un fleuve à contre-courant au début de la marée montante (Dordogne, Seine autrefois).</dd>
+    <dt><b>Règle des douzièmes</b></dt><dd style="margin:0">Astuce de marin : en 6 heures, la mer monte de 1, 2, 3, 3, 2 puis 1 douzième du marnage, plus vite au milieu.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Les marées rallongent nos journées : en freinant la rotation de la Terre, elles ont ajouté environ deux heures au jour en 600 millions d'années, et la Lune s'éloigne de nous de 3,8 cm par an. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pourquoi y a-t-il deux marées hautes par jour, et non une ?</summary><p>Parce que la Lune étire les océans en deux renflements : un de son côté, un à l'opposé. La Terre tourne sous les deux en 24 h 50.</p></details>
+  <details><summary>2. À quelles phases de la Lune ont lieu les grandes marées ?</summary><p>À la nouvelle lune et à la pleine lune, quand Lune, Terre et Soleil sont alignés (avec un ou deux jours de décalage).</p></details>
+  <details><summary>3. Que signifie un coefficient de marée de 120 ?</summary><p>C'est le maximum de l'échelle française (20 à 120) : une marée exceptionnelle, de vives-eaux, où la mer monte très haut et se retire très loin.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> une grande marée dans la baie du Mont-Saint-Michel, ou l'usine marémotrice de la Rance, qui se visite près de Saint-Malo.</li>
+    <li><b>Consulter :</b> les prévisions officielles du Shom (maree.shom.fr), port par port.</li>
+    <li><b>Fiches à faire :</b> la Lune · le mascaret · l'énergie marémotrice et les hydroliennes</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Mar%C3%A9e">Wikipédia – Marée</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Coefficient_de_mar%C3%A9e">Wikipédia – Coefficient de marée</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Tide">Wikipedia – Tide</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Bay_of_Fundy">Wikipedia – Bay of Fundy</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Usine_mar%C3%A9motrice_de_la_Rance">Wikipédia – Usine marémotrice de la Rance</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Lunar_Laser_Ranging_experiments">Wikipedia – Lunar Laser Ranging experiments</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 13 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
