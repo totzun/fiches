@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le système métrique</title>
+<meta name="description" content="Fiche de culture générale : comment la Révolution française a inventé le mètre à partir de la taille de la Terre, et comment ce système décimal est devenu la langue commune des mesures dans le monde.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#137a7f;--c2:light-dark(#e3f1f1,#16282a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--earth:light-dark(#d6ebe9,#1f3a3b);--water:light-dark(#1f5fbf,#6fa3f0);--hl:light-dark(#d0661b,#f0954f);--cf:light-dark(#137a7f,#5cc8cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cf);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 16px Inter,sans-serif}
+.fig .tc{fill:var(--cf);font:600 15px Inter,sans-serif}
+.fig .th{fill:var(--hl);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14.5px Inter,sans-serif}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.photos figure{margin:0}
+.photos figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.45}
+@media(max-width:600px){.photos{grid-template-columns:minmax(0,1fr)}}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.ladder{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:6px;margin:6px 0 4px}
+.ladder div{background:var(--c2);border-radius:8px;padding:10px 4px;text-align:center;line-height:1.25}
+.ladder b{display:block;color:var(--c);font-size:16px}
+.ladder span{font-size:13.5px;color:var(--mute)}
+.ladder .u{background:var(--c);}.ladder .u b,.ladder .u span{color:#fff}
+@media(max-width:600px){.ladder{grid-template-columns:repeat(4,minmax(0,1fr))}}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Société · Mesures &amp; Révolution française</span>
+  <h1>Le système métrique</h1>
+  <p><b>En une phrase :</b> un système de mesures né sous la Révolution française, où tout se compte par dix à partir du mètre, tiré à l'origine de la taille de la Terre, et devenu la langue commune des mesures dans presque tous les pays du monde.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une mesure « pour tous les peuples ».</b> Avant 1789, chaque province, et souvent chaque ville, avait ses pieds, ses aunes et ses boisseaux, sources de fraudes et de disputes. Les révolutionnaires veulent une unité tirée de la nature, et non du corps d'un roi : le mètre, un dix-millionième de la distance du pôle Nord à l'équateur.</li>
+    <li><b>Tout découle du mètre, et tout va par dix.</b> Un cube de 10 cm de côté donne le litre ; ce litre rempli d'eau donne le kilogramme. Les multiples et sous-multiples (kilo-, centi-, milli-…) se déduisent en déplaçant une virgule.</li>
+    <li><b>Une adoption lente, puis mondiale.</b> Instauré en 1795, à moitié abandonné sous Napoléon, rendu obligatoire en France en 1840, il devient international avec la Convention du Mètre (1875) puis le Système international d'unités (SI, 1960). Les États-Unis restent le grand pays qui ne l'a pas adopté dans la vie courante.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📐</span>De la Terre au kilogramme</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="À gauche, un quart de la Terre vu en coupe, du pôle Nord à l'équateur en passant par la France : ce quart de méridien mesure par définition 10 millions de mètres. L'arc entre Dunkerque et Barcelone, environ 1 070 kilomètres, a été mesuré de 1792 à 1798 pour fixer le mètre. À droite, la chaîne qui en découle : un cube de 10 centimètres de côté, soit un décimètre cube, définit le litre ; ce litre rempli d'eau définit le kilogramme.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#137a7f"/></marker>
+    </defs>
+    <!-- Panneau gauche -->
+    <rect x="10" y="10" width="510" height="450" rx="14" fill="var(--c2)"/>
+    <text class="t" x="265" y="42" text-anchor="middle">1. Le mètre, tiré de la Terre</text>
+    <path d="M70 380 L70 80 A300 300 0 0 1 370 380 Z" fill="var(--earth)" stroke="var(--c)" stroke-width="1.5"/>
+    <path d="M70 80 A300 300 0 0 1 370 380" fill="none" stroke="var(--c)" stroke-width="3"/>
+    <path d="M258.8 146.9 A300 300 0 0 1 295 181.6" fill="none" stroke="var(--hl)" stroke-width="9" stroke-linecap="round"/>
+    <circle cx="70" cy="80" r="5" fill="var(--c)"/>
+    <text class="b" x="84" y="76">Pôle Nord</text>
+    <circle cx="370" cy="380" r="5" fill="var(--c)"/>
+    <text class="b" x="380" y="385">Équateur</text>
+    <circle cx="70" cy="380" r="4" fill="var(--mute)"/>
+    <text class="s" x="70" y="402" text-anchor="middle">centre de la Terre</text>
+    <path class="lead" d="M70 380 L258.8 146.9"/>
+    <path class="lead" d="M70 380 L295 181.6"/>
+    <text class="b" x="270" y="140">Dunkerque</text>
+    <text class="b" x="306" y="190">Barcelone</text>
+    <text class="th" x="345" y="222">arc mesuré 1792-1798</text>
+    <text class="th" x="345" y="241">≈ 1 070 km</text>
+    <text class="tc" x="150" y="324">quart de méridien</text>
+    <text class="tc" x="150" y="346">= 10 000 000 m</text>
+    <text class="b" x="265" y="430" text-anchor="middle">1 mètre = un dix-millionième de la</text>
+    <text class="b" x="265" y="450" text-anchor="middle">distance du pôle à l'équateur</text>
+
+    <!-- Panneau droit -->
+    <rect x="540" y="10" width="350" height="450" rx="14" fill="var(--c2)"/>
+    <text class="t" x="715" y="42" text-anchor="middle">2. Tout le reste s'en déduit</text>
+    <path d="M590 92 L610 74 L680 74 L660 92 Z" fill="var(--water)" opacity=".35" stroke="var(--c)" stroke-width="1.5"/>
+    <path d="M660 92 L680 74 L680 144 L660 162 Z" fill="var(--water)" opacity=".5" stroke="var(--c)" stroke-width="1.5"/>
+    <rect x="590" y="92" width="70" height="70" fill="var(--water)" opacity=".25" stroke="var(--c)" stroke-width="1.5"/>
+    <text class="s" x="625" y="180" text-anchor="middle">10 cm</text>
+    <text class="b" x="700" y="112">Cube de 10 cm</text>
+    <text class="b" x="700" y="134">de côté = 1 dm³</text>
+    <path d="M715 192 V222" stroke="var(--c)" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+    <rect x="575" y="230" width="280" height="50" rx="10" fill="var(--card)" stroke="var(--c)" stroke-width="1.5"/>
+    <text class="tc" x="715" y="261" text-anchor="middle">sa contenance = 1 litre</text>
+    <path d="M715 286 V316" stroke="var(--c)" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+    <rect x="575" y="324" width="280" height="50" rx="10" fill="var(--card)" stroke="var(--c)" stroke-width="1.5"/>
+    <text class="tc" x="715" y="355" text-anchor="middle">rempli d'eau = 1 kilogramme</text>
+    <text class="b" x="715" y="430" text-anchor="middle">Multiples et sous-multiples :</text>
+    <text class="b" x="715" y="450" text-anchor="middle">toujours par 10</text>
+  </svg>
+  <p class="cap">Schéma non à l'échelle. La Terre étant légèrement aplatie, on n'a mesuré qu'un arc de méridien en France et en Espagne, puis on en a déduit la longueur du quart entier. Le kilogramme visait l'eau pure à 4 °C.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📷</span>Les mètres de marbre de Paris</h2>
+  <div class="photos">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8f/Standard_metre%2C_rue_de_Vaugirard%2C_Paris_2025-09-05.jpg/1280px-Standard_metre%2C_rue_de_Vaugirard%2C_Paris_2025-09-05.jpg" alt="Plaque de marbre gravée du mot MÈTRE, scellée dans un mur de pierre de taille rue de Vaugirard, avec une réglette métallique graduée d'un mètre de long et une plaque explicative à gauche." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Rue de Vaugirard</b>, sous les arcades face au jardin du Luxembourg : le seul mètre étalon resté à son emplacement d'origine. Photo « Standard metre, rue de Vaugirard, Paris », 5 septembre 2025, The wub, licence CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Standard_metre,_rue_de_Vaugirard,_Paris_2025-09-05.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cb/M%C3%A8tre_%C3%89talon_Place_Vend%C3%B4me_-_Paris_I_%28FR75%29_-_2022-05-27_-_1.jpg/1280px-M%C3%A8tre_%C3%89talon_Place_Vend%C3%B4me_-_Paris_I_%28FR75%29_-_2022-05-27_-_1.jpg" alt="Mètre étalon de la place Vendôme : bloc de marbre clair portant l'inscription MÈTRE et une règle graduée, au-dessus d'une plaque de bronze qui rappelle son histoire." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Place Vendôme</b>, sur la façade du ministère de la Justice : l'autre survivant des seize mètres publics. Photo « Mètre Étalon Place Vendôme », 27 mai 2022, Chabe01, licence CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:M%C3%A8tre_%C3%89talon_Place_Vend%C3%B4me_-_Paris_I_(FR75)_-_2022-05-27_-_1.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+  <p class="cap">Entre 1796 et 1797, la Convention fait sceller seize mètres de marbre dans les lieux les plus fréquentés de Paris, pour que chacun puisse vérifier sa règle ou son aune. Deux subsistent.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Naissance</dt><dd>Loi du 18 germinal an III (7 avril 1795)</dd>
+    <dt>Principe</dt><dd>Unités tirées de la nature, divisées par 10</dd>
+    <dt>Mètre d'origine</dt><dd>1/10 000 000 du quart de méridien terrestre</dd>
+    <dt>Mètre actuel</dt><dd>Distance parcourue par la lumière dans le vide en 1/299 792 458 de seconde (depuis 1983)</dd>
+    <dt>Gardien</dt><dd>Bureau international des poids et mesures (BIPM), à Sèvres</dd>
+    <dt>Aujourd'hui</dt><dd>Le SI, avec 7 unités de base : mètre, kilogramme, seconde, ampère, kelvin, mole, candela</dd>
+    <dt>Grand absent</dt><dd>Les États-Unis (miles, pieds, livres au quotidien)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>L'Académie des sciences</h3><p>Chargée en 1790-1791 de choisir l'unité ; elle retient le méridien plutôt que le pendule.</p></div>
+    <div><h3>Delambre et Méchain</h3><p>Les deux astronomes qui arpentent, de 1792 à 1798, la méridienne de Dunkerque à Barcelone.</p></div>
+    <div><h3>La Convention du Mètre</h3><p>Traité signé à Paris le 20 mai 1875 par 17 pays ; il crée le BIPM.</p></div>
+    <div><h3>Le BIPM</h3><p>Installé au pavillon de Breteuil, à Sèvres, il veille sur les unités et leurs définitions.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>1790</b><span>Le 9 mars, Talleyrand propose à l'Assemblée nationale d'unifier les mesures de tout le royaume.</span></li>
+    <li><b>1791</b><span>L'Assemblée choisit comme base le quart du méridien terrestre ; l'expédition de mesure est lancée.</span></li>
+    <li><b>1795</b><span>La loi du 7 avril institue le système métrique décimal et ses noms : mètre, litre, gramme, are…</span></li>
+    <li><b>1799</b><span>Le 22 juin, le mètre et le kilogramme définitifs, en platine, sont déposés aux Archives.</span></li>
+    <li><b>1812</b><span>Napoléon autorise le retour de « mesures usuelles » (toise, livre, boisseau) calées sur le système métrique.</span></li>
+    <li><b>1840</b><span>La loi de 1837 entre en vigueur : le système métrique devient obligatoire en France, avec des sanctions.</span></li>
+    <li><b>1875</b><span>Convention du Mètre ; en 1889, des prototypes en platine iridié du mètre et du kilogramme deviennent les étalons mondiaux.</span></li>
+    <li><b>1960</b><span>Naissance du Système international d'unités (SI) ; le mètre n'est plus une barre de métal mais une longueur d'onde de lumière.</span></li>
+    <li><b>2019</b><span>Le 20 mai, toutes les unités sont redéfinies à partir de constantes de la physique ; le cylindre du kilogramme part à la retraite.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un chaos à abolir.</b> Sous l'Ancien Régime, le même mot désignait des longueurs ou des volumes différents d'une région à l'autre, voire d'un marché à l'autre : de quoi tromper l'acheteur ou le paysan qui payait ses redevances en grain. En 1789, de nombreux cahiers de doléances réclament des mesures uniformes. Unifier les mesures, c'est aussi unifier le pays et rendre le commerce plus honnête : le projet est autant politique que scientifique.</p>
+  <p><b>La logique décimale.</b> Plutôt que de diviser par 12 (le pied et ses pouces) ou par 16 (la livre et ses onces), on divise tout par 10, comme notre manière de compter. Les préfixes suivent une règle simple : grecs pour multiplier, latins pour diviser.</p>
+  <div class="ladder" role="list" aria-label="Échelle des préfixes, du plus grand au plus petit">
+    <div role="listitem"><b>kilo</b><span>× 1 000</span></div>
+    <div role="listitem"><b>hecto</b><span>× 100</span></div>
+    <div role="listitem"><b>déca</b><span>× 10</span></div>
+    <div role="listitem" class="u"><b>unité</b><span>m, g, L</span></div>
+    <div role="listitem"><b>déci</b><span>÷ 10</span></div>
+    <div role="listitem"><b>centi</b><span>÷ 100</span></div>
+    <div role="listitem"><b>milli</b><span>÷ 1 000</span></div>
+  </div>
+  <p class="cap" style="margin-bottom:14px">Passer d'un cran à l'autre revient à déplacer la virgule : 1,85 m = 18,5 dm = 185 cm = 1 850 mm. Le SI ajoute aujourd'hui des préfixes bien plus grands (méga, giga…) et plus petits (micro, nano…).</p>
+  <p><b>Un mètre de plus en plus abstrait.</b> La barre de platine de 1799 pouvait s'abîmer ou se dilater. On a donc rattaché le mètre à des phénomènes universels : la lumière du krypton en 1960, puis la vitesse de la lumière en 1983. Depuis 2019, les sept unités de base reposent sur des constantes fixées une fois pour toutes (vitesse de la lumière, constante de Planck…). Le rêve de 1790, une mesure « pour tous les temps, pour tous les peuples », est enfin atteint.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>Une langue commune.</b> Commerce mondial, médecine, ingénierie, science : sans unités partagées, une pièce fabriquée dans un pays ne s'emboîte pas dans une machine d'un autre, et un dosage peut devenir dangereux.</p>
+  <p><b>Le coût des erreurs.</b> En septembre 1999, la sonde Mars Climate Orbiter de la NASA (environ 327 millions de dollars) s'est perdue en arrivant sur Mars : un logiciel fournissait des données en unités anglo-saxonnes (livres-force) alors qu'un autre les attendait en unités du SI (newtons).</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La Révolution a aussi tenté l'heure décimale : des journées de 10 heures de 100 minutes. Décrétée en 1793, elle est abandonnée dès 1795 : nos montres n'ont jamais suivi.</li>
+    <li>Les mesures modernes par satellite montrent que le mètre de Delambre et Méchain était trop court d'environ 0,2 mm. On ne l'a jamais corrigé : c'est la règle qui fait foi, pas la Terre.</li>
+    <li>Le kilogramme étalon mondial, le « grand K », est un petit cylindre de platine iridié d'environ 39 mm de haut, gardé sous trois cloches de verre à Sèvres. Il a défini le kilogramme jusqu'au 19 mai 2019.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Système métrique et SI, c'est pareil. »</b> Presque : le SI (1960) est l'héritier moderne du système métrique, avec des unités en plus (ampère, kelvin, mole, candela) et des définitions fondées sur la physique.</li>
+    <li><b>« Le Royaume-Uni n'utilise pas le système métrique. »</b> Si, officiellement et largement ; mais les miles restent sur les panneaux routiers et la pinte au pub.</li>
+    <li><b>« Les États-Unis l'ignorent. »</b> Il y est légal depuis 1866 et omniprésent en science, en médecine et dans l'armée ; c'est la vie quotidienne qui reste aux pieds, aux livres et aux gallons.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Étalon</b></dt><dd style="margin:0 0 8px">Objet ou phénomène de référence qui matérialise une unité, auquel on compare les autres instruments.</dd>
+    <dt><b>Méridien</b></dt><dd style="margin:0 0 8px">Grand demi-cercle imaginaire reliant les deux pôles à la surface de la Terre.</dd>
+    <dt><b>Métrologie</b></dt><dd style="margin:0 0 8px">Science des mesures et de leur fiabilité.</dd>
+    <dt><b>Triangulation</b></dt><dd style="margin:0 0 8px">Méthode d'arpentage : on mesure les angles d'une chaîne de triangles entre clochers et sommets pour calculer de grandes distances.</dd>
+    <dt><b>Toise</b></dt><dd style="margin:0 0 8px">Unité de longueur de l'Ancien Régime, environ 1,95 m, à partir de laquelle on a d'abord exprimé le mètre.</dd>
+    <dt><b>Métrication</b></dt><dd style="margin:0">Passage d'un pays à un système de mesures métrique.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Rue de Vaugirard, face au Luxembourg, il reste un mètre de marbre scellé dans le mur depuis 1796 : c'est l'un des seize que la Convention avait installés dans Paris pour que les habitants apprennent la nouvelle mesure. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. À l'origine, à quoi correspondait un mètre ?</summary><p>À un dix-millionième de la distance du pôle Nord à l'équateur, mesurée le long d'un méridien.</p></details>
+  <details><summary>2. Entre quelles villes Delambre et Méchain ont-ils mesuré la méridienne ?</summary><p>Entre Dunkerque et Barcelone, de 1792 à 1798, en pleine Révolution et en partie pendant la guerre avec l'Espagne.</p></details>
+  <details><summary>3. Comment le kilogramme était-il relié au mètre ?</summary><p>C'était la masse d'un litre d'eau, c'est-à-dire d'un cube de 10 cm de côté (1 dm³) rempli d'eau pure.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Ken Alder, <i>Mesurer le monde, 1792-1799 : l'incroyable histoire de l'invention du mètre</i> (Flammarion), le récit de l'expédition de Delambre et Méchain.</li>
+    <li><b>Voir :</b> les mètres de marbre de la rue de Vaugirard et de la place Vendôme, à Paris ; le Musée des Arts et Métiers, qui expose instruments et étalons.</li>
+    <li><b>Fiches à faire :</b> la méridienne de Delambre et Méchain · le calendrier républicain · la vitesse de la lumière</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Syst%C3%A8me_m%C3%A9trique">Wikipédia – Système métrique</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/M%C3%A8tre">Wikipédia – Mètre</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/M%C3%A8tre_%C3%A9talon">Wikipédia – Mètre étalon</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/M%C3%A9ridienne_de_Delambre_et_M%C3%A9chain">Wikipédia – Méridienne de Delambre et Méchain</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Syst%C3%A8me_international_d%27unit%C3%A9s">Wikipédia – Système international d'unités</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Grand_K">Wikipédia – Grand K</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Mars_Climate_Orbiter">Wikipedia – Mars Climate Orbiter</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Metric_system">Wikipedia – Metric system</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 14 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
