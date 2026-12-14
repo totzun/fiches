@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La perspective linéaire</title>
+<meta name="description" content="Fiche de culture générale : comment les artistes florentins du XVe siècle ont inventé une méthode géométrique pour peindre la profondeur, avec un point de fuite et une ligne d'horizon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--cf:light-dark(#6b3fa0,#bb97ea);--c2:light-dark(#efe9f6,#231d2e);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--sky:light-dark(#dfe9f7,#1d2a3d);--hl:light-dark(#d0661b,#f0954f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cf);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cf)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cf)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 16px Inter,sans-serif}
+.fig .tc{fill:var(--cf);font:600 15px Inter,sans-serif}
+.fig .th{fill:var(--hl);font:600 14.5px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14.5px Inter,sans-serif}
+.fig .g{stroke:var(--cf);stroke-width:1.6;fill:none}
+.fig .ray{stroke:var(--hl);stroke-width:1.6;fill:none}
+.fig .lead{stroke:var(--mute);stroke-width:1.1;stroke-dasharray:3 3;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+figure.ph{margin:0}
+figure.ph figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.45}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cf);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Peinture de la Renaissance</span>
+  <h1>La perspective linéaire</h1>
+  <p><b>En une phrase :</b> une méthode géométrique mise au point à Florence au début du XVe siècle pour peindre la profondeur sur une surface plate : toutes les lignes qui s'éloignent du spectateur convergent vers un point de fuite placé sur la ligne d'horizon.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le tableau comme une fenêtre.</b> On imagine une vitre entre l'œil et la scène : chaque point de la scène se dessine là où le rayon qui va vers l'œil traverse la vitre. Un objet lointain y paraît donc plus petit.</li>
+    <li><b>Deux repères suffisent.</b> La ligne d'horizon, à la hauteur des yeux du spectateur, et le point de fuite, sur cette ligne, vers lequel filent toutes les lignes qui s'enfoncent droit dans le tableau : bords d'un carrelage, corniches, rails.</li>
+    <li><b>Une invention florentine.</b> L'architecte Brunelleschi en fait la démonstration vers 1415-1420, Masaccio l'applique dans une fresque célèbre vers 1425-1428, et Alberti en écrit les règles en 1435. Elle domine ensuite la peinture occidentale pendant près de cinq siècles.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📐</span>Comment ça marche</h2>
+  <svg viewBox="0 0 900 430" role="img" aria-label="À gauche, vue de côté : des rayons partent du haut et du bas d'un objet et vont jusqu'à l'œil ; ils traversent le tableau, placé entre les deux comme une fenêtre, et y dessinent une image plus petite que l'objet. À droite, le tableau vu de face : une ligne d'horizon à la hauteur des yeux, un point de fuite au centre, et un carrelage dont les lignes qui s'éloignent convergent toutes vers ce point, tandis que les rangées de carreaux se resserrent avec la distance.">
+    <!-- Panneau gauche -->
+    <rect x="10" y="10" width="410" height="410" rx="14" fill="var(--c2)"/>
+    <text class="t" x="215" y="42" text-anchor="middle">1. Vu de côté : la fenêtre</text>
+    <circle cx="60" cy="230" r="9" fill="var(--ink)"/>
+    <circle cx="63" cy="230" r="3.5" fill="var(--c2)"/>
+    <text class="b" x="60" y="264" text-anchor="middle">œil</text>
+    <path d="M60 230 L340 130" class="ray"/>
+    <path d="M60 230 L340 330" class="ray"/>
+    <path d="M60 230 H380" class="lead"/>
+    <line x1="190" y1="110" x2="190" y2="350" stroke="var(--mute)" stroke-width="3" opacity=".6"/>
+    <line x1="190" y1="183.6" x2="190" y2="276.4" stroke="var(--cf)" stroke-width="7" stroke-linecap="round"/>
+    <text class="b" x="190" y="98" text-anchor="middle">tableau (la « vitre »)</text>
+    <text class="tc" x="182" y="306" text-anchor="end">image réduite</text>
+    <rect x="326" y="130" width="28" height="200" rx="3" fill="var(--hl)" opacity=".75"/>
+    <text class="b" x="340" y="352" text-anchor="middle">objet</text>
+    <text class="s" x="262" y="222" text-anchor="middle">axe du regard</text>
+    <text class="b" x="215" y="402" text-anchor="middle">Plus l'objet est loin, plus son image rétrécit</text>
+
+    <!-- Panneau droit -->
+    <rect x="440" y="10" width="450" height="410" rx="14" fill="var(--c2)"/>
+    <text class="t" x="665" y="42" text-anchor="middle">2. Vu de face : le point de fuite</text>
+    <rect x="470" y="80" width="390" height="270" fill="var(--card)" stroke="var(--mute)" stroke-width="1.5"/>
+    <rect x="470" y="80" width="390" height="100" fill="var(--sky)"/>
+    <path class="g" d="M470.0 350 L607.6 230"/>
+    <path class="g" d="M518.8 350 L622.0 230"/>
+    <path class="g" d="M567.5 350 L636.3 230"/>
+    <path class="g" d="M616.2 350 L650.7 230"/>
+    <path class="g" d="M665.0 350 L665.0 230"/>
+    <path class="g" d="M713.8 350 L679.3 230"/>
+    <path class="g" d="M762.5 350 L693.7 230"/>
+    <path class="g" d="M811.2 350 L708.0 230"/>
+    <path class="g" d="M860.0 350 L722.4 230"/>
+    <path class="lead" d="M607.6 230 L665 180"/>
+    <path class="lead" d="M622.0 230 L665 180"/>
+    <path class="lead" d="M636.3 230 L665 180"/>
+    <path class="lead" d="M650.7 230 L665 180"/>
+    <path class="lead" d="M665.0 230 L665 180"/>
+    <path class="lead" d="M679.3 230 L665 180"/>
+    <path class="lead" d="M693.7 230 L665 180"/>
+    <path class="lead" d="M708.0 230 L665 180"/>
+    <path class="lead" d="M722.4 230 L665 180"/>
+    <path class="g" d="M543.1 286.2 H786.9"/>
+    <path class="g" d="M576.4 257.3 H753.6"/>
+    <path class="g" d="M595.4 240.7 H734.6"/>
+    <path class="g" d="M607.6 230.0 H722.4"/>
+    <line x1="470" y1="180" x2="860" y2="180" stroke="var(--hl)" stroke-width="2.5"/>
+    <circle cx="665" cy="180" r="7" fill="var(--hl)"/>
+    <text class="th" x="665" y="160" text-anchor="middle">point de fuite</text>
+    <text class="b" x="852" y="172" text-anchor="end">ligne d'horizon</text>
+    <text class="s" x="478" y="172">hauteur des yeux</text>
+    <text class="b" x="665" y="380" text-anchor="middle">Les lignes qui s'éloignent convergent ;</text>
+    <text class="b" x="665" y="402" text-anchor="middle">les rangées de carreaux se resserrent</text>
+  </svg>
+  <p class="cap">Schéma simplifié de la perspective « à un point de fuite », celle des peintres du Quattrocento. Les lignes parallèles au tableau (bords horizontaux des carreaux, verticales) restent parallèles.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Une ville sans habitants</h2>
+  <figure class="ph">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/75/Formerly_Piero_della_Francesca_-_Ideal_City_-_Galleria_Nazionale_delle_Marche_Urbino.jpg/1280px-Formerly_Piero_della_Francesca_-_Ideal_City_-_Galleria_Nazionale_delle_Marche_Urbino.jpg" alt="Tableau panoramique de la Renaissance : une grande place dallée et déserte, avec au centre un temple circulaire à colonnes et, de chaque côté, des palais aux façades régulières dont les lignes fuient vers le centre ; ciel bleu au-dessus." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption><b>La Cité idéale</b>, vers 1480, auteur inconnu (longtemps attribuée à Piero della Francesca), Galleria Nazionale delle Marche, Urbino. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Formerly_Piero_della_Francesca_-_Ideal_City_-_Galleria_Nazionale_delle_Marche_Urbino.jpg">Wikimedia Commons</a>. Le dallage de la place et les façades convergent vers la porte du temple : un véritable manifeste de la perspective.</figcaption>
+  </figure>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Autres noms</dt><dd>Perspective centrale, perspective conique, perspective « albertienne »</dd>
+    <dt>Naissance</dt><dd>Florence, vers 1415-1420</dd>
+    <dt>Inventeur présumé</dt><dd>Filippo Brunelleschi, architecte</dd>
+    <dt>Premier traité</dt><dd><i>De pictura</i>, Leon Battista Alberti (1435 en latin, 1436 en italien)</dd>
+    <dt>Outils</dt><dd>Ligne d'horizon, point de fuite, quadrillage du sol</dd>
+    <dt>Héritiers</dt><dd>Géométrie projective, photographie, images de synthèse en 3D</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Brunelleschi</h3><p>L'architecte de la coupole de Florence ; ses expériences devant le baptistère prouvent que la méthode marche.</p></div>
+    <div><h3>Masaccio</h3><p>Son ami peintre ; la fresque de la <i>Trinité</i> fait croire à une chapelle creusée dans le mur.</p></div>
+    <div><h3>Alberti</h3><p>Humaniste et architecte ; il met la méthode par écrit et lance l'image du tableau-fenêtre.</p></div>
+    <div><h3>Piero della Francesca</h3><p>Peintre et mathématicien ; il consacre à la perspective un traité entier.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>Antiquité</b><span>Les fresques romaines suggèrent déjà la profondeur, mais sans règle unique : les lignes ne convergent pas vers un même point.</span></li>
+    <li><b>1342</b><span>À Sienne, Ambrogio Lorenzetti peint un carrelage aux lignes convergentes, encore isolé dans le tableau.</span></li>
+    <li><b>v. 1415-1420</b><span>Brunelleschi peint le baptistère de Florence sur une tablette percée et le fait comparer, à l'aide d'un miroir, au vrai bâtiment.</span></li>
+    <li><b>v. 1425-1428</b><span>Masaccio peint la <i>Trinité</i> à Santa Maria Novella, l'une des premières grandes perspectives construites.</span></li>
+    <li><b>1435</b><span>Alberti rédige <i>De pictura</i>, premier exposé écrit de la méthode.</span></li>
+    <li><b>v. 1480</b><span>La <i>Cité idéale</i> d'Urbino fait de l'architecture en perspective le sujet même du tableau.</span></li>
+    <li><b>1525</b><span>Albrecht Dürer publie un manuel de mesure qui diffuse la méthode au nord des Alpes, avec des appareils pour dessiner en perspective.</span></li>
+    <li><b>1533</b><span>Holbein cache dans <i>Les Ambassadeurs</i> un crâne déformé, lisible seulement de biais : l'anamorphose, jeu savant avec les règles.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>L'expérience du baptistère.</b> Brunelleschi peint la façade du baptistère de Florence sur un petit panneau percé d'un trou. Le spectateur regarde par le trou, depuis l'arrière, un miroir tenu en face : il voit le reflet de la peinture. Quand on retire le miroir, le vrai bâtiment apparaît exactement au même endroit. La preuve est faite qu'une construction géométrique peut reproduire la vision.</p>
+  <p><b>De l'atelier à la géométrie.</b> Avant, les peintres suggéraient la profondeur par expérience, avec plusieurs points de fuite dans un même tableau : chez Van Eyck (<i>Les Époux Arnolfini</i>, 1434), les lignes du plancher, de la fenêtre et du lit ne se rejoignent pas au même endroit. Avec Alberti, la méthode devient une règle enseignable : on place la ligne d'horizon, on choisit un point de fuite, puis on trace le carrelage du sol, qui sert de grille pour situer et dimensionner chaque personnage.</p>
+  <p><b>Une vision du monde.</b> La perspective place le spectateur au centre : tout le tableau est construit pour un œil unique, immobile, à une distance précise. Elle accompagne l'humanisme de la Renaissance, qui met l'homme et la raison mathématique au cœur de la représentation.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>Partout dans nos images.</b> L'appareil photo applique mécaniquement la même projection que la vitre d'Alberti. Les jeux vidéo et les images de synthèse calculent la perspective en temps réel, et les architectes la font produire par leurs logiciels pour montrer un projet.</p>
+  <p><b>Une convention, pas une évidence.</b> Au XXe siècle, le cubisme l'a volontairement brisée, et bien d'autres traditions (estampe japonaise, icône byzantine) représentent l'espace autrement. Savoir qu'il s'agit d'une invention aide à regarder les images avec recul.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>L'expression « point de fuite » vient de l'idée que les lignes « fuient » vers l'horizon ; Alberti parlait de « point central ».</li>
+    <li>Des études géométriques ont montré que la <i>Trinité</i> de Masaccio, souvent présentée comme parfaite, comporte des erreurs de construction notables.</li>
+    <li>Dans une gravure de 1525, Dürer montre deux hommes qui « dessinent » un luth avec un fil tendu et un cadre : une machine à perspective, ancêtre lointain de l'appareil photo.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Avant la Renaissance, on ne savait pas peindre la profondeur. »</b> Faux : Romains, peintres byzantins ou Giotto la suggéraient. Ce qui est nouveau, c'est une règle géométrique unique et cohérente.</li>
+    <li><b>« La perspective, c'est comme on voit. »</b> Pas tout à fait : nous regardons avec deux yeux qui bougent sans cesse ; le tableau suppose un seul œil fixe.</li>
+    <li><b>« Il y a toujours un seul point de fuite. »</b> C'est le cas le plus simple ; un bâtiment vu de biais en demande deux, une vue en plongée trois.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Ligne d'horizon</b></dt><dd style="margin:0 0 8px">Ligne horizontale à la hauteur des yeux du spectateur, où se trouvent les points de fuite.</dd>
+    <dt><b>Point de fuite</b></dt><dd style="margin:0 0 8px">Point où semblent se rejoindre des lignes parallèles qui s'éloignent.</dd>
+    <dt><b>Raccourci</b></dt><dd style="margin:0 0 8px">Effet par lequel un objet vu dans l'axe du regard paraît écrasé, plus court qu'il n'est.</dd>
+    <dt><b>Quattrocento</b></dt><dd style="margin:0 0 8px">Le XVe siècle italien (les « années 1400 »), première Renaissance.</dd>
+    <dt><b>Anamorphose</b></dt><dd style="margin:0 0 8px">Image volontairement déformée qui ne se lit correctement que d'un point de vue particulier.</dd>
+    <dt><b>Perspective atmosphérique</b></dt><dd style="margin:0">Autre procédé : le lointain est peint plus pâle et plus bleuté, comme voilé par l'air.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La perspective a été inventée par un architecte, pas par un peintre : Brunelleschi, l'homme de la coupole de Florence, qui la démontrait avec une planchette trouée et un miroir. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Où se trouve le point de fuite dans un tableau en perspective ?</summary><p>Sur la ligne d'horizon, qui correspond à la hauteur des yeux du spectateur.</p></details>
+  <details><summary>2. Qui a écrit le premier traité exposant la méthode, et quand ?</summary><p>Leon Battista Alberti, dans <i>De pictura</i>, en 1435 (version italienne en 1436).</p></details>
+  <details><summary>3. À quoi Alberti compare-t-il le tableau ?</summary><p>À une fenêtre ouverte : la scène est ce qu'on voit à travers, découpée par le cadre.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> la <i>Trinité</i> de Masaccio à Santa Maria Novella (Florence) ; <i>Les Ambassadeurs</i> de Holbein à la National Gallery de Londres, à regarder de biais.</li>
+    <li><b>Lire :</b> Erwin Panofsky, <i>La Perspective comme forme symbolique</i> (1927), l'essai classique sur la perspective comme manière de penser l'espace.</li>
+    <li><b>Fiches à faire :</b> la coupole de Florence · l'anamorphose · le cubisme</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Perspective_centrale">Wikipédia – Perspective centrale</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Perspective_(repr%C3%A9sentation)">Wikipédia – Perspective (représentation)</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Filippo_Brunelleschi">Wikipédia – Filippo Brunelleschi</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/La_Trinit%C3%A9_(Masaccio)">Wikipédia – La Trinité (Masaccio)</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/De_pictura">Wikipédia – De pictura</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Perspective_(graphical)">Wikipedia – Perspective (graphical)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 14 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
