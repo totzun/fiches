@@ -1,0 +1,239 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La machine Enigma</title>
+<meta name="description" content="Fiche de culture générale : comment fonctionnait la machine à chiffrer Enigma, et comment mathématiciens polonais et Britanniques de Bletchley Park en ont percé le secret.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#ebeafb,#1c1d36);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#a3abbe);--line:light-dark(#d9d9d6,#333949);--card:light-dark(#fff,#1a1e28);--hl:light-dark(#b4541a,#f0a060);--cf:light-dark(#4338ca,#a5a0f8);--go:light-dark(#b4541a,#c8642a);--rt:light-dark(#1f7a6c,#4fc0ae);--lamp:light-dark(#f6c945,#f3cd5a);--bad:light-dark(#b42318,#c9382c);--good:light-dark(#2e9a5a,#4fc883)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cf);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cf)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cf)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 16px Inter,sans-serif}
+.fig .tc{fill:var(--cf);font:600 15px Inter,sans-serif}
+.fig .th{fill:var(--hl);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14.5px Inter,sans-serif}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3;fill:none}
+.fig .K{fill:#fff;font:600 24px Inter,sans-serif}
+.fig .k{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .n{fill:var(--cf);font:600 14.5px Inter,sans-serif}
+.fig .ok{fill:light-dark(#1f7a45,#6fdc9c);font:600 15px Inter,sans-serif}
+.fig .ko{fill:light-dark(#b42318,#f58a7f);font:600 15px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.photos figure{margin:0}
+.photos figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.45}
+@media(max-width:600px){.photos{grid-template-columns:minmax(0,1fr)}}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cf);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Cryptographie &amp; Seconde Guerre mondiale</span>
+  <h1>La machine Enigma</h1>
+  <p><b>En une phrase :</b> une machine à chiffrer électrique, utilisée par l'armée allemande pendant la Seconde Guerre mondiale, qui change de code à chaque lettre tapée et passait pour inviolable, jusqu'à ce que des mathématiciens polonais puis britanniques en percent le secret.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un code qui change à chaque lettre.</b> Derrière son clavier, des roues câblées (les rotors) tournent à chaque frappe : la même touche donne sans cesse une lettre différente. Un réglage quotidien secret, parmi près de 159 milliards de milliards, dit comment démarrer.</li>
+    <li><b>Les Polonais la percent les premiers.</b> Dès décembre 1932, Marian Rejewski reconstitue son câblage par les mathématiques, aidé de documents fournis par un espion des services français. En juillet 1939, la Pologne livre tout à ses alliés.</li>
+    <li><b>Bletchley Park passe à l'échelle industrielle.</b> Autour d'Alan Turing et Gordon Welchman, les Britanniques construisent des machines, les « bombes », pour retrouver les réglages du jour. Leur secret sera gardé jusqu'en 1974.</li>
+  </ol>
+</section>
+<section class="card full fig">
+  <h2><span class="ico">⚡</span>Que se passe-t-il quand on appuie sur une touche ?</h2>
+  <svg viewBox="0 0 894 480" role="img" aria-label="Trajet du courant dans Enigma quand on tape la lettre A : clavier, tableau de connexions qui change A en K, puis rotor droit, rotor central et rotor gauche qui donnent U, P et H, réflecteur qui renvoie D, retour par les trois rotors qui donnent G, R et W, tableau, et la lampe W s'allume. En dessous : taper six fois A donne six lettres différentes ou imprévisibles, W, F, B, H, V, O, parce que le rotor droit avance d'un cran à chaque frappe.">
+    <defs>
+      <marker id="g" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--go)"/></marker>
+      <marker id="r" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--rt)"/></marker>
+      <marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker>
+    </defs>
+    <rect x="6" y="8" width="882" height="318" rx="14" fill="var(--c2)"/>
+    <text class="t" x="24" y="38">1. On tape A : le courant fait l'aller-retour et allume W</text>
+    <text class="s" x="24" y="64"><tspan fill="var(--go)" font-weight="600">aller →</tspan><tspan dx="14" fill="var(--rt)" font-weight="600">← retour</tspan><tspan dx="14">Dans les cercles : la lettre en cours de route.</tspan></text>
+    <rect x="20" y="84" width="114" height="170" rx="10" fill="var(--card)" stroke="var(--c)" stroke-width="1.5"/><text class="n" x="77.0" y="276" text-anchor="middle">Clavier</text><text class="s" x="77.0" y="295" text-anchor="middle">et lampes</text><rect x="168" y="84" width="114" height="170" rx="10" fill="var(--card)" stroke="var(--c)" stroke-width="1.5"/><text class="n" x="225.0" y="276" text-anchor="middle">Tableau</text><text class="s" x="225.0" y="295" text-anchor="middle">de connexions</text><text class="s" x="225.0" y="312" text-anchor="middle">(A↔K, B↔M)</text><rect x="316" y="84" width="114" height="170" rx="26" fill="var(--card)" stroke="var(--c)" stroke-width="2.5"/><text class="n" x="373.0" y="276" text-anchor="middle">Rotor droit</text><text class="s" x="373.0" y="295" text-anchor="middle">avance à chaque</text><text class="s" x="373.0" y="312" text-anchor="middle">lettre tapée</text><rect x="464" y="84" width="114" height="170" rx="26" fill="var(--card)" stroke="var(--c)" stroke-width="2.5"/><text class="n" x="521.0" y="276" text-anchor="middle">Rotor central</text><text class="s" x="521.0" y="295" text-anchor="middle">avance parfois</text><rect x="612" y="84" width="114" height="170" rx="26" fill="var(--card)" stroke="var(--c)" stroke-width="2.5"/><text class="n" x="669.0" y="276" text-anchor="middle">Rotor gauche</text><text class="s" x="669.0" y="295" text-anchor="middle">avance rarement</text><rect x="760" y="84" width="114" height="170" rx="10" fill="var(--card)" stroke="var(--c)" stroke-width="1.5"/><text class="n" x="817.0" y="276" text-anchor="middle">Réflecteur</text><text class="s" x="817.0" y="295" text-anchor="middle">fait demi-tour</text><path d="M106 128 H810 Q844 128 844 170.0 Q844 212 810 212 H112" fill="none" stroke="none"/><path d="M104 128 H132.0" stroke="var(--go)" stroke-width="2.6" fill="none" marker-end="url(#g)"/><path d="M168.0 128 H280.0" stroke="var(--go)" stroke-width="2.6" fill="none" marker-end="url(#g)"/><path d="M316.0 128 H428.0" stroke="var(--go)" stroke-width="2.6" fill="none" marker-end="url(#g)"/><path d="M464.0 128 H576.0" stroke="var(--go)" stroke-width="2.6" fill="none" marker-end="url(#g)"/><path d="M612.0 128 H724.0" stroke="var(--go)" stroke-width="2.6" fill="none" marker-end="url(#g)"/><path d="M760.0 128 H806" stroke="var(--go)" stroke-width="2.6" fill="none" /><path d="M806 128 Q852 128 852 170.0 Q852 212 806 212" fill="none" stroke="var(--go)" stroke-width="2.6"/><path d="M806 212 H762.0" stroke="var(--rt)" stroke-width="2.6" fill="none" marker-end="url(#r)"/><path d="M726.0 212 H614.0" stroke="var(--rt)" stroke-width="2.6" fill="none" marker-end="url(#r)"/><path d="M578.0 212 H466.0" stroke="var(--rt)" stroke-width="2.6" fill="none" marker-end="url(#r)"/><path d="M430.0 212 H318.0" stroke="var(--rt)" stroke-width="2.6" fill="none" marker-end="url(#r)"/><path d="M282.0 212 H170.0" stroke="var(--rt)" stroke-width="2.6" fill="none" marker-end="url(#r)"/><path d="M134.0 212 H108" stroke="var(--rt)" stroke-width="2.6" fill="none" marker-end="url(#r)"/><circle cx="151.0" cy="128" r="15" fill="var(--c2)" stroke="var(--go)" stroke-width="2"/><text class="k" x="151.0" y="133.5" text-anchor="middle">A</text><circle cx="151.0" cy="212" r="15" fill="var(--c2)" stroke="var(--rt)" stroke-width="2"/><text class="k" x="151.0" y="217.5" text-anchor="middle">W</text><circle cx="299.0" cy="128" r="15" fill="var(--c2)" stroke="var(--go)" stroke-width="2"/><text class="k" x="299.0" y="133.5" text-anchor="middle">K</text><circle cx="299.0" cy="212" r="15" fill="var(--c2)" stroke="var(--rt)" stroke-width="2"/><text class="k" x="299.0" y="217.5" text-anchor="middle">W</text><circle cx="447.0" cy="128" r="15" fill="var(--c2)" stroke="var(--go)" stroke-width="2"/><text class="k" x="447.0" y="133.5" text-anchor="middle">U</text><circle cx="447.0" cy="212" r="15" fill="var(--c2)" stroke="var(--rt)" stroke-width="2"/><text class="k" x="447.0" y="217.5" text-anchor="middle">R</text><circle cx="595.0" cy="128" r="15" fill="var(--c2)" stroke="var(--go)" stroke-width="2"/><text class="k" x="595.0" y="133.5" text-anchor="middle">P</text><circle cx="595.0" cy="212" r="15" fill="var(--c2)" stroke="var(--rt)" stroke-width="2"/><text class="k" x="595.0" y="217.5" text-anchor="middle">G</text><circle cx="743.0" cy="128" r="15" fill="var(--c2)" stroke="var(--go)" stroke-width="2"/><text class="k" x="743.0" y="133.5" text-anchor="middle">H</text><circle cx="743.0" cy="212" r="15" fill="var(--c2)" stroke="var(--rt)" stroke-width="2"/><text class="k" x="743.0" y="217.5" text-anchor="middle">D</text><rect x="38" y="104" width="66" height="48" rx="10" fill="var(--go)"/><text x="71" y="137" text-anchor="middle" class="K">A</text><circle cx="71" cy="212" r="27" fill="var(--lamp)"/><text x="71" y="221" text-anchor="middle" class="K" style="fill:#2a2000">W</text>
+    <rect x="6" y="338" width="882" height="136" rx="14" fill="var(--c2)"/>
+    <text class="t" x="24" y="370">2. On retape A : tout a changé</text>
+    <text class="b" x="24" y="398">Le rotor droit a tourné d'un cran :</text>
+    <text class="b" x="24" y="419">le câblage n'est plus le même, donc</text>
+    <text class="b" x="24" y="440">la même touche donne une autre lettre.</text>
+    <rect x="431" y="364" width="42" height="36" rx="7" fill="var(--go)"/><text class="K" style="font-size:20px" x="452" y="389" text-anchor="middle">A</text><path d="M452 403 V417" stroke="var(--mute)" stroke-width="2" marker-end="url(#m)"/><circle cx="452" cy="440" r="20" fill="var(--lamp)"/><text class="K" style="fill:#2a2000;font-size:20px" x="452" y="447" text-anchor="middle">W</text><rect x="501" y="364" width="42" height="36" rx="7" fill="var(--go)"/><text class="K" style="font-size:20px" x="522" y="389" text-anchor="middle">A</text><path d="M522 403 V417" stroke="var(--mute)" stroke-width="2" marker-end="url(#m)"/><circle cx="522" cy="440" r="20" fill="var(--lamp)"/><text class="K" style="fill:#2a2000;font-size:20px" x="522" y="447" text-anchor="middle">F</text><rect x="571" y="364" width="42" height="36" rx="7" fill="var(--go)"/><text class="K" style="font-size:20px" x="592" y="389" text-anchor="middle">A</text><path d="M592 403 V417" stroke="var(--mute)" stroke-width="2" marker-end="url(#m)"/><circle cx="592" cy="440" r="20" fill="var(--lamp)"/><text class="K" style="fill:#2a2000;font-size:20px" x="592" y="447" text-anchor="middle">B</text><rect x="641" y="364" width="42" height="36" rx="7" fill="var(--go)"/><text class="K" style="font-size:20px" x="662" y="389" text-anchor="middle">A</text><path d="M662 403 V417" stroke="var(--mute)" stroke-width="2" marker-end="url(#m)"/><circle cx="662" cy="440" r="20" fill="var(--lamp)"/><text class="K" style="fill:#2a2000;font-size:20px" x="662" y="447" text-anchor="middle">H</text><rect x="711" y="364" width="42" height="36" rx="7" fill="var(--go)"/><text class="K" style="font-size:20px" x="732" y="389" text-anchor="middle">A</text><path d="M732 403 V417" stroke="var(--mute)" stroke-width="2" marker-end="url(#m)"/><circle cx="732" cy="440" r="20" fill="var(--lamp)"/><text class="K" style="fill:#2a2000;font-size:20px" x="732" y="447" text-anchor="middle">V</text><rect x="781" y="364" width="42" height="36" rx="7" fill="var(--go)"/><text class="K" style="font-size:20px" x="802" y="389" text-anchor="middle">A</text><path d="M802 403 V417" stroke="var(--mute)" stroke-width="2" marker-end="url(#m)"/><circle cx="802" cy="440" r="20" fill="var(--lamp)"/><text class="K" style="fill:#2a2000;font-size:20px" x="802" y="447" text-anchor="middle">O</text>
+  </svg>
+  <p class="cap">Lettres réellement calculées pour une Enigma militaire simplifiée : rotors I, II et III en position A-A-A, réflecteur B, deux câbles au lieu de dix. Le schéma est retourné : dans la machine, le courant entre par la droite.</p>
+</section>
+<section class="card full">
+  <h2><span class="ico">📷</span>La machine de près</h2>
+  <div class="photos">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/bd/Enigma_%28crittografia%29_-_Museo_scienza_e_tecnologia_Milano.jpg" alt="Machine Enigma noire, couvercle ouvert : 26 touches rondes, trois rangées d'ampoules et trois rotors crantés sur le dessus, câbles noirs branchés sur le tableau de connexions à l'avant." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Une Enigma</b> conservée au Musée des sciences et des techniques de Milan. Photo « Enigma (crittografia) », 23 avril 2012, Alessandro Nassiri, licence CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Enigma_(crittografia)_-_Museo_scienza_e_tecnologia_Milano.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/dd/Enigma_rotors_with_alphabet_rings.jpg/1280px-Enigma_rotors_with_alphabet_rings.jpg" alt="Gros plan sur trois rotors d'Enigma en place dans la machine : anneaux noirs portant les lettres de l'alphabet, molettes métalliques crantées et contacts dorés à droite." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Des rotors d'Enigma</b> et leur anneau alphabétique : chacun cache 26 fils qui mélangent les lettres. Photo « Enigma rotors with alphabet rings », 22 juillet 2011, TedColes, licence CC0, <a href="https://commons.wikimedia.org/wiki/File:Enigma_rotors_with_alphabet_rings.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nature</dt><dd>Machine à chiffrer électromécanique portable</dd>
+    <dt>Inventeur</dt><dd>Arthur Scherbius, ingénieur allemand (brevet demandé en 1918)</dd>
+    <dt>Mise en vente</dt><dd>1923, d'abord pour les entreprises</dd>
+    <dt>Pièces clés</dt><dd>26 touches, 26 lampes, 3 rotors (4 dans les sous-marins dès 1942), un réflecteur, un tableau de connexions</dd>
+    <dt>Réglages</dt><dd>Environ 159 × 10<sup>18</sup> (modèle militaire, 3 rotors choisis parmi 5, 10 câbles)</dd>
+    <dt>Production</dt><dd>Environ 40 000 exemplaires (estimation)</dd>
+    <dt>Point faible</dt><dd>Aucune lettre n'est jamais codée par elle-même</dd>
+  </dl>
+</section>
+<section class="card">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Marian Rejewski</h3><p>Mathématicien polonais ; il reconstitue le câblage en 1932, avec Jerzy Różycki et Henryk Zygalski.</p></div>
+    <div><h3>Hans-Thilo Schmidt</h3><p>Employé du chiffre allemand, il vend des documents aux services français dès 1931.</p></div>
+    <div><h3>Alan Turing</h3><p>Mathématicien britannique ; il conçoit la « bombe », livrée à partir de mars 1940.</p></div>
+    <div><h3>Gordon Welchman</h3><p>Son collègue de Cambridge ; son idée de « tableau diagonal » rend la bombe bien plus efficace.</p></div>
+  </div>
+</section>
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>1918</b><span>Scherbius demande un brevet pour une machine à rotors.</span></li>
+    <li><b>1926</b><span>La marine allemande l'adopte, bientôt suivie par l'armée de terre.</span></li>
+    <li><b>1932</b><span>En décembre, Rejewski perce la version militaire ; les Polonais lisent des messages dès janvier 1933.</span></li>
+    <li><b>1938</b><span>Le 15 décembre, deux rotors de plus : 60 combinaisons de roues au lieu de 6. Les moyens polonais ne suffisent plus.</span></li>
+    <li><b>1939</b><span>Les 26 et 27 juillet, près de Varsovie, les Polonais révèlent leurs méthodes aux Français et aux Britanniques.</span></li>
+    <li><b>1940</b><span>Le 18 mars, la première bombe, « Victory », arrive à Bletchley Park.</span></li>
+    <li><b>1942</b><span>Le 1er février, les sous-marins passent à quatre rotors : longs mois d'aveuglement, jusqu'aux documents saisis sur le U-559 fin octobre.</span></li>
+    <li><b>1974</b><span>Un ancien officier publie <i>The Ultra Secret</i> : le public découvre enfin l'histoire.</span></li>
+  </ul>
+</section>
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>À quoi servait-elle ?</b> La guerre moderne se commande par radio, et la radio s'écoute. Il fallait donc chiffrer vite, sur le terrain. Un opérateur tapait le texte, un second notait les lampes qui s'allumaient, et le résultat partait en morse. Grâce au réflecteur, la même machine, réglée pareil, faisait l'opération inverse : taper W redonnait A.</p>
+  <p><b>La faille.</b> Ce réflecteur si pratique a un effet pervers : le courant ne peut jamais revenir par son point d'entrée, donc A ne devient jamais A. Or les messages militaires sont répétitifs : bulletins météo, formules de politesse, « rien à signaler ». Si l'on devine un mot, on peut le faire glisser sous le message et éliminer toutes les positions où une lettre tomberait sur elle-même.</p>
+  <svg viewBox="0 0 800 330" role="img" aria-label="Le message chiffré WSBOXQBLXEIDISUNMB est comparé au mot supposé WETTERBERICHT, bulletin météo, glissé à six positions possibles. Cinq positions sont impossibles car une lettre y serait codée par elle-même ; une seule reste possible.">
+    <rect x="4" y="4" width="792" height="322" rx="14" fill="var(--c2)"/>
+    <text class="t" x="20" y="30">Où se cache « WETTERBERICHT » (bulletin météo) ?</text>
+    <text class="b" x="20" y="66">Message chiffré</text>
+    <rect x="176" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="191.5" y="66" text-anchor="middle">W</text><rect x="210" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="225.5" y="66" text-anchor="middle">S</text><rect x="244" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="259.5" y="66" text-anchor="middle">B</text><rect x="278" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="293.5" y="66" text-anchor="middle">O</text><rect x="312" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="327.5" y="66" text-anchor="middle">X</text><rect x="346" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="361.5" y="66" text-anchor="middle">Q</text><rect x="380" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="395.5" y="66" text-anchor="middle">B</text><rect x="414" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="429.5" y="66" text-anchor="middle">L</text><rect x="448" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="463.5" y="66" text-anchor="middle">X</text><rect x="482" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="497.5" y="66" text-anchor="middle">E</text><rect x="516" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="531.5" y="66" text-anchor="middle">I</text><rect x="550" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="565.5" y="66" text-anchor="middle">D</text><rect x="584" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="599.5" y="66" text-anchor="middle">I</text><rect x="618" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="633.5" y="66" text-anchor="middle">S</text><rect x="652" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="667.5" y="66" text-anchor="middle">U</text><rect x="686" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="701.5" y="66" text-anchor="middle">N</text><rect x="720" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="735.5" y="66" text-anchor="middle">M</text><rect x="754" y="44" width="31" height="32" rx="5" fill="var(--c)"/><text class="K" style="font-size:17px" x="769.5" y="66" text-anchor="middle">B</text><text class="ko" x="20" y="113">✗ impossible</text><rect x="176" y="92" width="31" height="30" rx="5" fill="var(--bad)"/><text class="k" style="fill:#fff" x="191.5" y="113" text-anchor="middle">W</text><rect x="210" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="225.5" y="113" text-anchor="middle">E</text><rect x="244" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="259.5" y="113" text-anchor="middle">T</text><rect x="278" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="293.5" y="113" text-anchor="middle">T</text><rect x="312" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="327.5" y="113" text-anchor="middle">E</text><rect x="346" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="361.5" y="113" text-anchor="middle">R</text><rect x="380" y="92" width="31" height="30" rx="5" fill="var(--bad)"/><text class="k" style="fill:#fff" x="395.5" y="113" text-anchor="middle">B</text><rect x="414" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="429.5" y="113" text-anchor="middle">E</text><rect x="448" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="463.5" y="113" text-anchor="middle">R</text><rect x="482" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="497.5" y="113" text-anchor="middle">I</text><rect x="516" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="531.5" y="113" text-anchor="middle">C</text><rect x="550" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="565.5" y="113" text-anchor="middle">H</text><rect x="584" y="92" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="599.5" y="113" text-anchor="middle">T</text><text class="ko" x="20" y="151">✗ impossible</text><rect x="210" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="225.5" y="151" text-anchor="middle">W</text><rect x="244" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="259.5" y="151" text-anchor="middle">E</text><rect x="278" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="293.5" y="151" text-anchor="middle">T</text><rect x="312" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="327.5" y="151" text-anchor="middle">T</text><rect x="346" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="361.5" y="151" text-anchor="middle">E</text><rect x="380" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="395.5" y="151" text-anchor="middle">R</text><rect x="414" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="429.5" y="151" text-anchor="middle">B</text><rect x="448" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="463.5" y="151" text-anchor="middle">E</text><rect x="482" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="497.5" y="151" text-anchor="middle">R</text><rect x="516" y="130" width="31" height="30" rx="5" fill="var(--bad)"/><text class="k" style="fill:#fff" x="531.5" y="151" text-anchor="middle">I</text><rect x="550" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="565.5" y="151" text-anchor="middle">C</text><rect x="584" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="599.5" y="151" text-anchor="middle">H</text><rect x="618" y="130" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="633.5" y="151" text-anchor="middle">T</text><text class="ko" x="20" y="189">✗ impossible</text><rect x="244" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="259.5" y="189" text-anchor="middle">W</text><rect x="278" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="293.5" y="189" text-anchor="middle">E</text><rect x="312" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="327.5" y="189" text-anchor="middle">T</text><rect x="346" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="361.5" y="189" text-anchor="middle">T</text><rect x="380" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="395.5" y="189" text-anchor="middle">E</text><rect x="414" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="429.5" y="189" text-anchor="middle">R</text><rect x="448" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="463.5" y="189" text-anchor="middle">B</text><rect x="482" y="168" width="31" height="30" rx="5" fill="var(--bad)"/><text class="k" style="fill:#fff" x="497.5" y="189" text-anchor="middle">E</text><rect x="516" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="531.5" y="189" text-anchor="middle">R</text><rect x="550" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="565.5" y="189" text-anchor="middle">I</text><rect x="584" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="599.5" y="189" text-anchor="middle">C</text><rect x="618" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="633.5" y="189" text-anchor="middle">H</text><rect x="652" y="168" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="667.5" y="189" text-anchor="middle">T</text><text class="ko" x="20" y="227">✗ impossible</text><rect x="278" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="293.5" y="227" text-anchor="middle">W</text><rect x="312" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="327.5" y="227" text-anchor="middle">E</text><rect x="346" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="361.5" y="227" text-anchor="middle">T</text><rect x="380" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="395.5" y="227" text-anchor="middle">T</text><rect x="414" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="429.5" y="227" text-anchor="middle">E</text><rect x="448" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="463.5" y="227" text-anchor="middle">R</text><rect x="482" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="497.5" y="227" text-anchor="middle">B</text><rect x="516" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="531.5" y="227" text-anchor="middle">E</text><rect x="550" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="565.5" y="227" text-anchor="middle">R</text><rect x="584" y="206" width="31" height="30" rx="5" fill="var(--bad)"/><text class="k" style="fill:#fff" x="599.5" y="227" text-anchor="middle">I</text><rect x="618" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="633.5" y="227" text-anchor="middle">C</text><rect x="652" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="667.5" y="227" text-anchor="middle">H</text><rect x="686" y="206" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="701.5" y="227" text-anchor="middle">T</text><text class="ok" x="20" y="265">✓ possible</text><rect x="312" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="327.5" y="265" text-anchor="middle">W</text><rect x="346" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="361.5" y="265" text-anchor="middle">E</text><rect x="380" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="395.5" y="265" text-anchor="middle">T</text><rect x="414" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="429.5" y="265" text-anchor="middle">T</text><rect x="448" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="463.5" y="265" text-anchor="middle">E</text><rect x="482" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="497.5" y="265" text-anchor="middle">R</text><rect x="516" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="531.5" y="265" text-anchor="middle">B</text><rect x="550" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="565.5" y="265" text-anchor="middle">E</text><rect x="584" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="599.5" y="265" text-anchor="middle">R</text><rect x="618" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="633.5" y="265" text-anchor="middle">I</text><rect x="652" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="667.5" y="265" text-anchor="middle">C</text><rect x="686" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="701.5" y="265" text-anchor="middle">H</text><rect x="720" y="244" width="31" height="30" rx="5" fill="var(--good)" opacity=".28"/><text class="k"  x="735.5" y="265" text-anchor="middle">T</text><text class="ko" x="20" y="303">✗ impossible</text><rect x="346" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="361.5" y="303" text-anchor="middle">W</text><rect x="380" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="395.5" y="303" text-anchor="middle">E</text><rect x="414" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="429.5" y="303" text-anchor="middle">T</text><rect x="448" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="463.5" y="303" text-anchor="middle">T</text><rect x="482" y="282" width="31" height="30" rx="5" fill="var(--bad)"/><text class="k" style="fill:#fff" x="497.5" y="303" text-anchor="middle">E</text><rect x="516" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="531.5" y="303" text-anchor="middle">R</text><rect x="550" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="565.5" y="303" text-anchor="middle">B</text><rect x="584" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="599.5" y="303" text-anchor="middle">E</text><rect x="618" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="633.5" y="303" text-anchor="middle">R</text><rect x="652" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="667.5" y="303" text-anchor="middle">I</text><rect x="686" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="701.5" y="303" text-anchor="middle">C</text><rect x="720" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="735.5" y="303" text-anchor="middle">H</text><rect x="754" y="282" width="31" height="30" rx="5" fill="var(--card)" stroke="var(--line)"/><text class="k"  x="769.5" y="303" text-anchor="middle">T</text>
+  </svg>
+  <p class="cap" style="margin-bottom:14px">En rouge, les lettres qui seraient codées par elles-mêmes : impossible avec Enigma, donc la position est éliminée. Exemple fabriqué pour la fiche avec le vrai fonctionnement de la machine.</p>
+  <p><b>De la devinette au réglage.</b> Une fois le mot placé, la bombe essayait à toute vitesse les positions des rotors et écartait celles qui menaient à une contradiction. Elle ne « lisait » pas les messages : elle réduisait des milliards de possibilités à quelques-unes, vérifiées ensuite à la main. Il y en avait 210 à la fin de la guerre. Les renseignements tirés de ces messages portaient un nom de code : Ultra.</p>
+</section>
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>Une guerre écourtée, sans doute.</b> L'historien officiel Harry Hinsley, ancien de Bletchley Park, estimait que sans Ultra la guerre aurait duré deux à quatre ans de plus. D'autres, comme John Keegan, parlent plutôt de quelques mois : on ne peut pas rejouer l'histoire.</p>
+  <p><b>Une leçon de sécurité toujours valable.</b> Un nombre vertigineux de combinaisons ne suffit pas. Enigma est tombée à cause d'un détail de conception, de procédures bâclées et d'utilisateurs prévisibles, exactement comme un mot de passe trop simple aujourd'hui.</p>
+</section>
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Une Enigma reconstituée par les Polonais aurait voyagé jusqu'à Londres, en août 1939, dans les bagages de l'acteur Sacha Guitry, pour ne pas éveiller les soupçons.</li>
+    <li>Un opérateur chargé d'envoyer un faux message se contenta d'appuyer sans arrêt sur L. À Bletchley, on remarqua un message sans un seul L : c'était un indice en or pour retrouver le câblage d'un rotor.</li>
+    <li>Le dernier message d'un réseau militaire allemand décrypté à Bletchley, le 7 mai 1945, depuis Cuxhaven, annonçait l'arrivée des troupes britanniques ; l'opérateur conclut en disant adieu et « fermeture définitive ».</li>
+  </ul>
+</section>
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Turing a cassé Enigma tout seul. »</b> Non : les Polonais l'ont percée sept ans avant lui, et des milliers de personnes travaillaient à Bletchley Park.</li>
+    <li><b>« Une fois cassée, elle l'était pour de bon. »</b> Les réglages changeaient chaque jour et différaient selon les réseaux : il fallait recommencer sans cesse.</li>
+    <li><b>« Colossus a été construit contre Enigma. »</b> Non : cet ancêtre de l'ordinateur visait une autre machine allemande, celle de Lorenz.</li>
+  </ul>
+</section>
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Chiffrer</b></dt><dd style="margin:0 0 8px">Transformer un texte lisible en texte incompréhensible à l'aide d'une clé.</dd>
+    <dt><b>Décrypter</b></dt><dd style="margin:0 0 8px">Retrouver le texte sans connaître la clé ; « déchiffrer », c'est le faire avec la clé.</dd>
+    <dt><b>Rotor</b></dt><dd style="margin:0 0 8px">Roue à 26 contacts par face, dont le câblage interne mélange les lettres.</dd>
+    <dt><b>Réflecteur</b></dt><dd style="margin:0 0 8px">Pièce qui relie les lettres deux par deux et renvoie le courant dans les rotors.</dd>
+    <dt><b>Mot probable</b></dt><dd style="margin:0 0 8px">Mot que l'on suppose présent dans le message ; les Britanniques disaient <i>crib</i>.</dd>
+    <dt><b>Ultra</b></dt><dd style="margin:0 0 8px">Nom de code des renseignements issus des messages décryptés.</dd>
+  </dl>
+</section>
+<section class="card shine full">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Ce qui a perdu Enigma, c'est qu'un A n'y devenait jamais un A. Cette petite règle, simple effet secondaire du réflecteur, permettait de repérer un simple “bulletin météo” au milieu du charabia. »</p>
+</section>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pourquoi la même touche ne donne-t-elle pas toujours la même lettre ?</summary><p>Parce qu'au moins un rotor tourne d'un cran à chaque frappe, ce qui modifie tout le trajet du courant.</p></details>
+  <details><summary>2. Qui a percé l'Enigma militaire en premier, et quand ?</summary><p>Le mathématicien polonais Marian Rejewski, en décembre 1932.</p></details>
+  <details><summary>3. À quoi servait la « bombe » de Turing ?</summary><p>À éliminer très vite les réglages incompatibles avec un mot supposé du message, pour retrouver la clé du jour.</p></details>
+</section>
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Simon Singh, <i>Histoire des codes secrets</i> (JC Lattès), très clair, d'Enigma à l'informatique quantique.</li>
+    <li><b>Voir :</b> Bletchley Park, au nord de Londres, devenu musée ; le film <i>Imitation Game</i> (2014), prenant mais très romancé.</li>
+    <li><b>Fiche liée :</b> <a href="pierre-de-rosette.html">La pierre de Rosette</a>, l'autre grand déchiffrement, où c'est aussi un nom deviné qui a ouvert le texte.</li>
+    <li><b>Fiches à faire :</b> Alan Turing · le chiffre de César · la bataille de l'Atlantique</li>
+  </ul>
+</section>
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Enigma_machine">Wikipedia – Enigma machine</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Enigma_(machine)">Wikipédia – Enigma (machine)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Cryptanalysis_of_the_Enigma">Wikipedia – Cryptanalysis of the Enigma</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Ultra_(cryptography)">Wikipedia – Ultra (cryptography)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 15 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
