@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le jeu d'échecs</title>
+<meta name="description" content="Fiche de culture générale sur le jeu d'échecs : son voyage de l'Inde à l'Europe, la révolution de la dame vers 1475, le mouvement des pièces, Deep Blue, vocabulaire et mini-quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#151313);--card:light-dark(#fff,#201c1b);--ink:light-dark(#1c1a19,#f2eeeb);--mute:light-dark(#5d5753,#b7aea9);--acc:#e0503d;--acc2:light-dark(#b03122,#ff9585);--soft:light-dark(#fde5e1,#3d1d18);--line:light-dark(#e7dfda,#38302d);--land:light-dark(#f3ece6,#2a2422);--ok:light-dark(#2e7d4f,#62c08a);--blue:light-dark(#1f5f8f,#7db8e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .5em}h2{font-size:26px;color:var(--acc2);font-weight:800}h3{font-size:20px}
+a{color:var(--acc2)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+.top{background:color-mix(in srgb,var(--acc) 82%,#000);color:#fff;padding:18px 0 34px;border-bottom:8px solid #1c1a19}
+.top a.lib{color:#fff;text-decoration:none;font-size:15px;display:inline-block;padding:6px 0}
+.top h1{font-size:clamp(40px,7vw,60px);font-weight:800;margin:14px 0 10px}
+.top .one{font-size:19px;max-width:62ch;margin:0}
+.chip{display:inline-block;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:2px 12px;font-size:14px;font-weight:600;margin:0 4px 6px 0}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;break-inside:avoid}
+.card p:last-child{margin-bottom:0}
+.full{grid-column:1/-1}.cap{font-size:14px;color:var(--mute);margin:.6em 0 0}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+figure img{width:100%;height:auto;border-radius:10px;display:block}
+.ess{background:var(--soft);border:0}.ess ol{margin:0;padding-left:1.3em}.ess li{margin:.35em 0}
+.scroll{overflow-x:auto}.scroll svg{width:100%;min-width:700px;height:auto;display:block}
+svg .t{fill:var(--ink);font:600 15px Barlow,sans-serif}svg .s{fill:var(--mute);font:14px Barlow,sans-serif}svg .b{font:800 19px "Barlow Condensed",Barlow,sans-serif;fill:var(--ink)}svg .w{fill:#fff}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--acc)}
+.tl li{position:relative;padding:0 0 12px 18px}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--acc)}
+.tl b{color:var(--acc2)}
+.id dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0}.id dt{font-weight:600}.id dd{margin:0;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.k{border:1px solid var(--line);border-radius:10px;padding:12px 14px;background:var(--land)}.k b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:20px;line-height:1.15;margin-bottom:4px}.k span{font-size:15px;color:var(--mute);display:block;line-height:1.45}
+.voc dl{margin:0}.voc dt{font-weight:600;color:var(--acc2)}.voc dd{margin:0 0 10px;font-size:16px}
+.card ul:not(.tl){margin:0;padding-left:1.2em}.card ul:not(.tl) li{margin:.4em 0}
+.q{border-top:1px solid var(--line);padding:12px 0}.q:first-of-type{border:0}.q p{margin:0 0 8px}
+.btn{font:600 15px Barlow,sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--acc);background:transparent;color:var(--acc2);cursor:pointer}
+.btn:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.q .a{display:none;margin:8px 0 0;color:var(--ok);font-weight:600}.q.open .a{display:block}
+
+:root{--rim:light-dark(#5b463a,#8d7565);--cl:light-dark(#f7eadb,#d9c6b2);--cd:light-dark(#c9a98c,#8f705a);--dot:light-dark(#c73422,#b3200f)}
+.pc{font:27px "DejaVu Sans","Segoe UI Symbol","Apple Symbols","Noto Sans Symbols 2",sans-serif;fill:#17120f}
+.bds{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}.bd svg{width:100%;height:auto;display:block}.bd h3{margin:10px 0 2px}.bd p{margin:0;font-size:15px;line-height:1.45;color:var(--mute)}.bd p b{color:var(--ink)}
+@media(max-width:760px){.bds{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.way{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:26px;list-style:none;margin:0!important;padding:0!important;counter-reset:w}
+.way li{position:relative;margin:0!important;border-top:5px solid var(--acc);padding-top:10px;font-size:15px;line-height:1.45;color:var(--mute)}
+.way li b{display:block;font:800 21px "Barlow Condensed",sans-serif;color:var(--ink)}.way li i{font-style:normal;font-weight:600;color:var(--acc2);display:block}
+.way li:not(:last-child)::after{content:"";position:absolute;right:-21px;top:-10px;border:8px solid transparent;border-left:12px solid var(--acc)}
+@media(max-width:760px){.way{grid-template-columns:minmax(0,1fr);gap:14px}.way li{border-top:0;border-left:5px solid var(--acc);padding:0 0 0 14px}.way li::after{display:none}}
+.play{display:grid;grid-template-columns:minmax(0,340px) minmax(0,1fr);gap:26px;align-items:center}.play svg{width:100%;height:auto;display:block}
+.pick{display:flex;flex-wrap:wrap;gap:8px;margin-bottom:16px}.pick .btn[aria-pressed=true]{background:var(--soft);box-shadow:inset 0 0 0 1px var(--acc)}
+.pick .g{font:20px "DejaVu Sans","Segoe UI Symbol","Apple Symbols",sans-serif;margin-right:4px}
+@media(max-width:760px){.play{grid-template-columns:minmax(0,1fr)}}
+
+@media(max-width:760px){.grid{grid-template-columns:minmax(0,1fr)}.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.cards{grid-template-columns:minmax(0,1fr)}}
+@media print{body{background:#fff;color:#000}.q .a{display:block}.btn{display:none}.top{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="lib" href="../index.html">← Bibliothèque</a>
+<h1>Le jeu d'échecs</h1>
+<p class="one"><b>En une phrase :</b> un jeu de stratégie sans aucun hasard, parti d'Asie il y a environ 1 500 ans, passé par la Perse et le monde arabe, et devenu le jeu moderne vers 1475 en Espagne, quand la dame est passée du rang de figurante à celui de pièce la plus puissante.</p>
+<p style="margin:14px 0 0"><span class="chip">Sport &amp; Loisirs</span><span class="chip">Jeux de stratégie</span><span class="chip">Perse</span><span class="chip">Moyen Âge</span></p>
+</div></header>
+<main class="wrap">
+<div class="grid">
+<section class="card ess full">
+<h2>L'essentiel en 3 points</h2>
+<ol>
+<li><b>Un grand voyageur.</b> Né en Asie, sans doute en Inde du Nord vers le VI<sup>e</sup> siècle, le jeu passe en Perse, puis dans le monde arabe, et atteint toute l'Europe vers l'an 1000.</li>
+<li><b>Une révolution, vers 1475.</b> En Espagne, la dame et le fou, jusque-là très faibles, deviennent des pièces à longue portée. Les parties s'accélèrent : c'est le jeu que l'on connaît aujourd'hui.</li>
+<li><b>Du salon au sport, puis à la machine.</b> Premier tournoi international en 1851, premier champion du monde en 1886. En 1997, l'ordinateur Deep Blue bat le champion en titre, Garry Kasparov.</li>
+</ol>
+</section>
+
+<section class="card full">
+<h2>Le jour où la dame a pris le pouvoir</h2>
+<div class="bds">
+<div class="bd"><svg viewBox="0 0 244 244" role="img" aria-label="Échiquier, pièce en d4. Avant : le vizir : une seule case en diagonale."><rect x="0" y="0" width="244" height="244" rx="5" fill="var(--rim)"/><rect x="2" y="2" width="30" height="30" fill="var(--cl)"/><rect x="32" y="2" width="30" height="30" fill="var(--cd)"/><rect x="62" y="2" width="30" height="30" fill="var(--cl)"/><rect x="92" y="2" width="30" height="30" fill="var(--cd)"/><rect x="122" y="2" width="30" height="30" fill="var(--cl)"/><rect x="152" y="2" width="30" height="30" fill="var(--cd)"/><rect x="182" y="2" width="30" height="30" fill="var(--cl)"/><rect x="212" y="2" width="30" height="30" fill="var(--cd)"/><rect x="2" y="32" width="30" height="30" fill="var(--cd)"/><rect x="32" y="32" width="30" height="30" fill="var(--cl)"/><rect x="62" y="32" width="30" height="30" fill="var(--cd)"/><rect x="92" y="32" width="30" height="30" fill="var(--cl)"/><rect x="122" y="32" width="30" height="30" fill="var(--cd)"/><rect x="152" y="32" width="30" height="30" fill="var(--cl)"/><rect x="182" y="32" width="30" height="30" fill="var(--cd)"/><rect x="212" y="32" width="30" height="30" fill="var(--cl)"/><rect x="2" y="62" width="30" height="30" fill="var(--cl)"/><rect x="32" y="62" width="30" height="30" fill="var(--cd)"/><rect x="62" y="62" width="30" height="30" fill="var(--cl)"/><rect x="92" y="62" width="30" height="30" fill="var(--cd)"/><rect x="122" y="62" width="30" height="30" fill="var(--cl)"/><rect x="152" y="62" width="30" height="30" fill="var(--cd)"/><rect x="182" y="62" width="30" height="30" fill="var(--cl)"/><rect x="212" y="62" width="30" height="30" fill="var(--cd)"/><rect x="2" y="92" width="30" height="30" fill="var(--cd)"/><rect x="32" y="92" width="30" height="30" fill="var(--cl)"/><rect x="62" y="92" width="30" height="30" fill="var(--cd)"/><rect x="92" y="92" width="30" height="30" fill="var(--cl)"/><rect x="122" y="92" width="30" height="30" fill="var(--cd)"/><rect x="152" y="92" width="30" height="30" fill="var(--cl)"/><rect x="182" y="92" width="30" height="30" fill="var(--cd)"/><rect x="212" y="92" width="30" height="30" fill="var(--cl)"/><rect x="2" y="122" width="30" height="30" fill="var(--cl)"/><rect x="32" y="122" width="30" height="30" fill="var(--cd)"/><rect x="62" y="122" width="30" height="30" fill="var(--cl)"/><rect x="92" y="122" width="30" height="30" fill="var(--cd)"/><rect x="122" y="122" width="30" height="30" fill="var(--cl)"/><rect x="152" y="122" width="30" height="30" fill="var(--cd)"/><rect x="182" y="122" width="30" height="30" fill="var(--cl)"/><rect x="212" y="122" width="30" height="30" fill="var(--cd)"/><rect x="2" y="152" width="30" height="30" fill="var(--cd)"/><rect x="32" y="152" width="30" height="30" fill="var(--cl)"/><rect x="62" y="152" width="30" height="30" fill="var(--cd)"/><rect x="92" y="152" width="30" height="30" fill="var(--cl)"/><rect x="122" y="152" width="30" height="30" fill="var(--cd)"/><rect x="152" y="152" width="30" height="30" fill="var(--cl)"/><rect x="182" y="152" width="30" height="30" fill="var(--cd)"/><rect x="212" y="152" width="30" height="30" fill="var(--cl)"/><rect x="2" y="182" width="30" height="30" fill="var(--cl)"/><rect x="32" y="182" width="30" height="30" fill="var(--cd)"/><rect x="62" y="182" width="30" height="30" fill="var(--cl)"/><rect x="92" y="182" width="30" height="30" fill="var(--cd)"/><rect x="122" y="182" width="30" height="30" fill="var(--cl)"/><rect x="152" y="182" width="30" height="30" fill="var(--cd)"/><rect x="182" y="182" width="30" height="30" fill="var(--cl)"/><rect x="212" y="182" width="30" height="30" fill="var(--cd)"/><rect x="2" y="212" width="30" height="30" fill="var(--cd)"/><rect x="32" y="212" width="30" height="30" fill="var(--cl)"/><rect x="62" y="212" width="30" height="30" fill="var(--cd)"/><rect x="92" y="212" width="30" height="30" fill="var(--cl)"/><rect x="122" y="212" width="30" height="30" fill="var(--cd)"/><rect x="152" y="212" width="30" height="30" fill="var(--cl)"/><rect x="182" y="212" width="30" height="30" fill="var(--cd)"/><rect x="212" y="212" width="30" height="30" fill="var(--cl)"/><circle cx="137" cy="167" r="9" fill="var(--dot)"/><circle cx="137" cy="107" r="9" fill="var(--dot)"/><circle cx="77" cy="167" r="9" fill="var(--dot)"/><circle cx="77" cy="107" r="9" fill="var(--dot)"/><text x="107" y="147" text-anchor="middle" class="pc">♛&#xFE0E;</text></svg><h3>Avant : le vizir</h3><p><b>4 cases</b> possibles : une seule case en diagonale.</p></div><div class="bd"><svg viewBox="0 0 244 244" role="img" aria-label="Échiquier, pièce en d4. Après : la dame : toutes les directions, sans limite."><rect x="0" y="0" width="244" height="244" rx="5" fill="var(--rim)"/><rect x="2" y="2" width="30" height="30" fill="var(--cl)"/><rect x="32" y="2" width="30" height="30" fill="var(--cd)"/><rect x="62" y="2" width="30" height="30" fill="var(--cl)"/><rect x="92" y="2" width="30" height="30" fill="var(--cd)"/><rect x="122" y="2" width="30" height="30" fill="var(--cl)"/><rect x="152" y="2" width="30" height="30" fill="var(--cd)"/><rect x="182" y="2" width="30" height="30" fill="var(--cl)"/><rect x="212" y="2" width="30" height="30" fill="var(--cd)"/><rect x="2" y="32" width="30" height="30" fill="var(--cd)"/><rect x="32" y="32" width="30" height="30" fill="var(--cl)"/><rect x="62" y="32" width="30" height="30" fill="var(--cd)"/><rect x="92" y="32" width="30" height="30" fill="var(--cl)"/><rect x="122" y="32" width="30" height="30" fill="var(--cd)"/><rect x="152" y="32" width="30" height="30" fill="var(--cl)"/><rect x="182" y="32" width="30" height="30" fill="var(--cd)"/><rect x="212" y="32" width="30" height="30" fill="var(--cl)"/><rect x="2" y="62" width="30" height="30" fill="var(--cl)"/><rect x="32" y="62" width="30" height="30" fill="var(--cd)"/><rect x="62" y="62" width="30" height="30" fill="var(--cl)"/><rect x="92" y="62" width="30" height="30" fill="var(--cd)"/><rect x="122" y="62" width="30" height="30" fill="var(--cl)"/><rect x="152" y="62" width="30" height="30" fill="var(--cd)"/><rect x="182" y="62" width="30" height="30" fill="var(--cl)"/><rect x="212" y="62" width="30" height="30" fill="var(--cd)"/><rect x="2" y="92" width="30" height="30" fill="var(--cd)"/><rect x="32" y="92" width="30" height="30" fill="var(--cl)"/><rect x="62" y="92" width="30" height="30" fill="var(--cd)"/><rect x="92" y="92" width="30" height="30" fill="var(--cl)"/><rect x="122" y="92" width="30" height="30" fill="var(--cd)"/><rect x="152" y="92" width="30" height="30" fill="var(--cl)"/><rect x="182" y="92" width="30" height="30" fill="var(--cd)"/><rect x="212" y="92" width="30" height="30" fill="var(--cl)"/><rect x="2" y="122" width="30" height="30" fill="var(--cl)"/><rect x="32" y="122" width="30" height="30" fill="var(--cd)"/><rect x="62" y="122" width="30" height="30" fill="var(--cl)"/><rect x="92" y="122" width="30" height="30" fill="var(--cd)"/><rect x="122" y="122" width="30" height="30" fill="var(--cl)"/><rect x="152" y="122" width="30" height="30" fill="var(--cd)"/><rect x="182" y="122" width="30" height="30" fill="var(--cl)"/><rect x="212" y="122" width="30" height="30" fill="var(--cd)"/><rect x="2" y="152" width="30" height="30" fill="var(--cd)"/><rect x="32" y="152" width="30" height="30" fill="var(--cl)"/><rect x="62" y="152" width="30" height="30" fill="var(--cd)"/><rect x="92" y="152" width="30" height="30" fill="var(--cl)"/><rect x="122" y="152" width="30" height="30" fill="var(--cd)"/><rect x="152" y="152" width="30" height="30" fill="var(--cl)"/><rect x="182" y="152" width="30" height="30" fill="var(--cd)"/><rect x="212" y="152" width="30" height="30" fill="var(--cl)"/><rect x="2" y="182" width="30" height="30" fill="var(--cl)"/><rect x="32" y="182" width="30" height="30" fill="var(--cd)"/><rect x="62" y="182" width="30" height="30" fill="var(--cl)"/><rect x="92" y="182" width="30" height="30" fill="var(--cd)"/><rect x="122" y="182" width="30" height="30" fill="var(--cl)"/><rect x="152" y="182" width="30" height="30" fill="var(--cd)"/><rect x="182" y="182" width="30" height="30" fill="var(--cl)"/><rect x="212" y="182" width="30" height="30" fill="var(--cd)"/><rect x="2" y="212" width="30" height="30" fill="var(--cd)"/><rect x="32" y="212" width="30" height="30" fill="var(--cl)"/><rect x="62" y="212" width="30" height="30" fill="var(--cd)"/><rect x="92" y="212" width="30" height="30" fill="var(--cl)"/><rect x="122" y="212" width="30" height="30" fill="var(--cd)"/><rect x="152" y="212" width="30" height="30" fill="var(--cl)"/><rect x="182" y="212" width="30" height="30" fill="var(--cd)"/><rect x="212" y="212" width="30" height="30" fill="var(--cl)"/><circle cx="137" cy="167" r="9" fill="var(--dot)"/><circle cx="167" cy="197" r="9" fill="var(--dot)"/><circle cx="197" cy="227" r="9" fill="var(--dot)"/><circle cx="137" cy="107" r="9" fill="var(--dot)"/><circle cx="167" cy="77" r="9" fill="var(--dot)"/><circle cx="197" cy="47" r="9" fill="var(--dot)"/><circle cx="227" cy="17" r="9" fill="var(--dot)"/><circle cx="77" cy="167" r="9" fill="var(--dot)"/><circle cx="47" cy="197" r="9" fill="var(--dot)"/><circle cx="17" cy="227" r="9" fill="var(--dot)"/><circle cx="77" cy="107" r="9" fill="var(--dot)"/><circle cx="47" cy="77" r="9" fill="var(--dot)"/><circle cx="17" cy="47" r="9" fill="var(--dot)"/><circle cx="137" cy="137" r="9" fill="var(--dot)"/><circle cx="167" cy="137" r="9" fill="var(--dot)"/><circle cx="197" cy="137" r="9" fill="var(--dot)"/><circle cx="227" cy="137" r="9" fill="var(--dot)"/><circle cx="77" cy="137" r="9" fill="var(--dot)"/><circle cx="47" cy="137" r="9" fill="var(--dot)"/><circle cx="17" cy="137" r="9" fill="var(--dot)"/><circle cx="107" cy="167" r="9" fill="var(--dot)"/><circle cx="107" cy="197" r="9" fill="var(--dot)"/><circle cx="107" cy="227" r="9" fill="var(--dot)"/><circle cx="107" cy="107" r="9" fill="var(--dot)"/><circle cx="107" cy="77" r="9" fill="var(--dot)"/><circle cx="107" cy="47" r="9" fill="var(--dot)"/><circle cx="107" cy="17" r="9" fill="var(--dot)"/><text x="107" y="147" text-anchor="middle" class="pc">♛&#xFE0E;</text></svg><h3>Après : la dame</h3><p><b>27 cases</b> possibles : toutes les directions, sans limite.</p></div><div class="bd"><svg viewBox="0 0 244 244" role="img" aria-label="Échiquier, pièce en d4. Avant : l'éléphant : un saut de deux cases en diagonale."><rect x="0" y="0" width="244" height="244" rx="5" fill="var(--rim)"/><rect x="2" y="2" width="30" height="30" fill="var(--cl)"/><rect x="32" y="2" width="30" height="30" fill="var(--cd)"/><rect x="62" y="2" width="30" height="30" fill="var(--cl)"/><rect x="92" y="2" width="30" height="30" fill="var(--cd)"/><rect x="122" y="2" width="30" height="30" fill="var(--cl)"/><rect x="152" y="2" width="30" height="30" fill="var(--cd)"/><rect x="182" y="2" width="30" height="30" fill="var(--cl)"/><rect x="212" y="2" width="30" height="30" fill="var(--cd)"/><rect x="2" y="32" width="30" height="30" fill="var(--cd)"/><rect x="32" y="32" width="30" height="30" fill="var(--cl)"/><rect x="62" y="32" width="30" height="30" fill="var(--cd)"/><rect x="92" y="32" width="30" height="30" fill="var(--cl)"/><rect x="122" y="32" width="30" height="30" fill="var(--cd)"/><rect x="152" y="32" width="30" height="30" fill="var(--cl)"/><rect x="182" y="32" width="30" height="30" fill="var(--cd)"/><rect x="212" y="32" width="30" height="30" fill="var(--cl)"/><rect x="2" y="62" width="30" height="30" fill="var(--cl)"/><rect x="32" y="62" width="30" height="30" fill="var(--cd)"/><rect x="62" y="62" width="30" height="30" fill="var(--cl)"/><rect x="92" y="62" width="30" height="30" fill="var(--cd)"/><rect x="122" y="62" width="30" height="30" fill="var(--cl)"/><rect x="152" y="62" width="30" height="30" fill="var(--cd)"/><rect x="182" y="62" width="30" height="30" fill="var(--cl)"/><rect x="212" y="62" width="30" height="30" fill="var(--cd)"/><rect x="2" y="92" width="30" height="30" fill="var(--cd)"/><rect x="32" y="92" width="30" height="30" fill="var(--cl)"/><rect x="62" y="92" width="30" height="30" fill="var(--cd)"/><rect x="92" y="92" width="30" height="30" fill="var(--cl)"/><rect x="122" y="92" width="30" height="30" fill="var(--cd)"/><rect x="152" y="92" width="30" height="30" fill="var(--cl)"/><rect x="182" y="92" width="30" height="30" fill="var(--cd)"/><rect x="212" y="92" width="30" height="30" fill="var(--cl)"/><rect x="2" y="122" width="30" height="30" fill="var(--cl)"/><rect x="32" y="122" width="30" height="30" fill="var(--cd)"/><rect x="62" y="122" width="30" height="30" fill="var(--cl)"/><rect x="92" y="122" width="30" height="30" fill="var(--cd)"/><rect x="122" y="122" width="30" height="30" fill="var(--cl)"/><rect x="152" y="122" width="30" height="30" fill="var(--cd)"/><rect x="182" y="122" width="30" height="30" fill="var(--cl)"/><rect x="212" y="122" width="30" height="30" fill="var(--cd)"/><rect x="2" y="152" width="30" height="30" fill="var(--cd)"/><rect x="32" y="152" width="30" height="30" fill="var(--cl)"/><rect x="62" y="152" width="30" height="30" fill="var(--cd)"/><rect x="92" y="152" width="30" height="30" fill="var(--cl)"/><rect x="122" y="152" width="30" height="30" fill="var(--cd)"/><rect x="152" y="152" width="30" height="30" fill="var(--cl)"/><rect x="182" y="152" width="30" height="30" fill="var(--cd)"/><rect x="212" y="152" width="30" height="30" fill="var(--cl)"/><rect x="2" y="182" width="30" height="30" fill="var(--cl)"/><rect x="32" y="182" width="30" height="30" fill="var(--cd)"/><rect x="62" y="182" width="30" height="30" fill="var(--cl)"/><rect x="92" y="182" width="30" height="30" fill="var(--cd)"/><rect x="122" y="182" width="30" height="30" fill="var(--cl)"/><rect x="152" y="182" width="30" height="30" fill="var(--cd)"/><rect x="182" y="182" width="30" height="30" fill="var(--cl)"/><rect x="212" y="182" width="30" height="30" fill="var(--cd)"/><rect x="2" y="212" width="30" height="30" fill="var(--cd)"/><rect x="32" y="212" width="30" height="30" fill="var(--cl)"/><rect x="62" y="212" width="30" height="30" fill="var(--cd)"/><rect x="92" y="212" width="30" height="30" fill="var(--cl)"/><rect x="122" y="212" width="30" height="30" fill="var(--cd)"/><rect x="152" y="212" width="30" height="30" fill="var(--cl)"/><rect x="182" y="212" width="30" height="30" fill="var(--cd)"/><rect x="212" y="212" width="30" height="30" fill="var(--cl)"/><circle cx="167" cy="197" r="9" fill="var(--dot)"/><circle cx="167" cy="77" r="9" fill="var(--dot)"/><circle cx="47" cy="197" r="9" fill="var(--dot)"/><circle cx="47" cy="77" r="9" fill="var(--dot)"/><text x="107" y="147" text-anchor="middle" class="pc">♝&#xFE0E;</text></svg><h3>Avant : l'éléphant</h3><p><b>4 cases</b> possibles : un saut de deux cases en diagonale.</p></div><div class="bd"><svg viewBox="0 0 244 244" role="img" aria-label="Échiquier, pièce en d4. Après : le fou : toute la diagonale, sans sauter."><rect x="0" y="0" width="244" height="244" rx="5" fill="var(--rim)"/><rect x="2" y="2" width="30" height="30" fill="var(--cl)"/><rect x="32" y="2" width="30" height="30" fill="var(--cd)"/><rect x="62" y="2" width="30" height="30" fill="var(--cl)"/><rect x="92" y="2" width="30" height="30" fill="var(--cd)"/><rect x="122" y="2" width="30" height="30" fill="var(--cl)"/><rect x="152" y="2" width="30" height="30" fill="var(--cd)"/><rect x="182" y="2" width="30" height="30" fill="var(--cl)"/><rect x="212" y="2" width="30" height="30" fill="var(--cd)"/><rect x="2" y="32" width="30" height="30" fill="var(--cd)"/><rect x="32" y="32" width="30" height="30" fill="var(--cl)"/><rect x="62" y="32" width="30" height="30" fill="var(--cd)"/><rect x="92" y="32" width="30" height="30" fill="var(--cl)"/><rect x="122" y="32" width="30" height="30" fill="var(--cd)"/><rect x="152" y="32" width="30" height="30" fill="var(--cl)"/><rect x="182" y="32" width="30" height="30" fill="var(--cd)"/><rect x="212" y="32" width="30" height="30" fill="var(--cl)"/><rect x="2" y="62" width="30" height="30" fill="var(--cl)"/><rect x="32" y="62" width="30" height="30" fill="var(--cd)"/><rect x="62" y="62" width="30" height="30" fill="var(--cl)"/><rect x="92" y="62" width="30" height="30" fill="var(--cd)"/><rect x="122" y="62" width="30" height="30" fill="var(--cl)"/><rect x="152" y="62" width="30" height="30" fill="var(--cd)"/><rect x="182" y="62" width="30" height="30" fill="var(--cl)"/><rect x="212" y="62" width="30" height="30" fill="var(--cd)"/><rect x="2" y="92" width="30" height="30" fill="var(--cd)"/><rect x="32" y="92" width="30" height="30" fill="var(--cl)"/><rect x="62" y="92" width="30" height="30" fill="var(--cd)"/><rect x="92" y="92" width="30" height="30" fill="var(--cl)"/><rect x="122" y="92" width="30" height="30" fill="var(--cd)"/><rect x="152" y="92" width="30" height="30" fill="var(--cl)"/><rect x="182" y="92" width="30" height="30" fill="var(--cd)"/><rect x="212" y="92" width="30" height="30" fill="var(--cl)"/><rect x="2" y="122" width="30" height="30" fill="var(--cl)"/><rect x="32" y="122" width="30" height="30" fill="var(--cd)"/><rect x="62" y="122" width="30" height="30" fill="var(--cl)"/><rect x="92" y="122" width="30" height="30" fill="var(--cd)"/><rect x="122" y="122" width="30" height="30" fill="var(--cl)"/><rect x="152" y="122" width="30" height="30" fill="var(--cd)"/><rect x="182" y="122" width="30" height="30" fill="var(--cl)"/><rect x="212" y="122" width="30" height="30" fill="var(--cd)"/><rect x="2" y="152" width="30" height="30" fill="var(--cd)"/><rect x="32" y="152" width="30" height="30" fill="var(--cl)"/><rect x="62" y="152" width="30" height="30" fill="var(--cd)"/><rect x="92" y="152" width="30" height="30" fill="var(--cl)"/><rect x="122" y="152" width="30" height="30" fill="var(--cd)"/><rect x="152" y="152" width="30" height="30" fill="var(--cl)"/><rect x="182" y="152" width="30" height="30" fill="var(--cd)"/><rect x="212" y="152" width="30" height="30" fill="var(--cl)"/><rect x="2" y="182" width="30" height="30" fill="var(--cl)"/><rect x="32" y="182" width="30" height="30" fill="var(--cd)"/><rect x="62" y="182" width="30" height="30" fill="var(--cl)"/><rect x="92" y="182" width="30" height="30" fill="var(--cd)"/><rect x="122" y="182" width="30" height="30" fill="var(--cl)"/><rect x="152" y="182" width="30" height="30" fill="var(--cd)"/><rect x="182" y="182" width="30" height="30" fill="var(--cl)"/><rect x="212" y="182" width="30" height="30" fill="var(--cd)"/><rect x="2" y="212" width="30" height="30" fill="var(--cd)"/><rect x="32" y="212" width="30" height="30" fill="var(--cl)"/><rect x="62" y="212" width="30" height="30" fill="var(--cd)"/><rect x="92" y="212" width="30" height="30" fill="var(--cl)"/><rect x="122" y="212" width="30" height="30" fill="var(--cd)"/><rect x="152" y="212" width="30" height="30" fill="var(--cl)"/><rect x="182" y="212" width="30" height="30" fill="var(--cd)"/><rect x="212" y="212" width="30" height="30" fill="var(--cl)"/><circle cx="137" cy="167" r="9" fill="var(--dot)"/><circle cx="167" cy="197" r="9" fill="var(--dot)"/><circle cx="197" cy="227" r="9" fill="var(--dot)"/><circle cx="137" cy="107" r="9" fill="var(--dot)"/><circle cx="167" cy="77" r="9" fill="var(--dot)"/><circle cx="197" cy="47" r="9" fill="var(--dot)"/><circle cx="227" cy="17" r="9" fill="var(--dot)"/><circle cx="77" cy="167" r="9" fill="var(--dot)"/><circle cx="47" cy="197" r="9" fill="var(--dot)"/><circle cx="17" cy="227" r="9" fill="var(--dot)"/><circle cx="77" cy="107" r="9" fill="var(--dot)"/><circle cx="47" cy="77" r="9" fill="var(--dot)"/><circle cx="17" cy="47" r="9" fill="var(--dot)"/><text x="107" y="147" text-anchor="middle" class="pc">♝&#xFE0E;</text></svg><h3>Après : le fou</h3><p><b>13 cases</b> possibles : toute la diagonale, sans sauter.</p></div>
+</div>
+<p class="cap">À gauche de chaque paire, la règle du shatranj, le jeu arabo-persan joué en Europe jusqu'au XV<sup>e</sup> siècle ; à droite, la règle moderne. Pièce placée au centre d'un échiquier vide ; les points marquent les cases qu'elle peut atteindre.</p>
+</section>
+
+<section class="card full">
+<h2>Un nom qui raconte le voyage</h2>
+<ul class="way">
+<li><b>Chaturanga</b><i>Inde, VI<sup>e</sup> s.</i>En sanskrit, « quatre membres » : les quatre corps de l'armée, fantassins, cavaliers, éléphants et chars.</li>
+<li><b>Chatrang</b><i>Perse, vers 600</i>Le jeu entre dans l'éducation des nobles. On annonce « shah ! », c'est-à-dire « roi ! ».</li>
+<li><b>Shatranj</b><i>Monde arabe, dès le VII<sup>e</sup> s.</i>Premiers grands joueurs. Les pièces prennent des formes abstraites.</li>
+<li><b>Échecs</b><i>Europe, avant l'an 1000</i>Le jeu arrive surtout par l'Espagne et l'Italie. Le mot « échecs » vient de « shah ».</li>
+<li><b>Échecs modernes</b><i>Valence, vers 1475</i>On parle du « jeu de la dame enragée », tant la nouvelle règle surprend.</li>
+</ul>
+<p class="cap">Parcours simplifié. L'origine exacte reste discutée : Inde du Nord, Asie centrale iranienne ou Chine ; les plus anciens textes solides sont persans.</p>
+</section>
+
+<section class="card">
+<figure>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1c/NMSLewisChessmen28.jpg/1280px-NMSLewisChessmen28.jpg" alt="Deux petites pièces d'échecs sculptées en ivoire de morse, sur fond noir : un roi couronné, assis, une épée sur les genoux, et une reine couronnée qui pose la main sur sa joue." loading="lazy" onerror="this.closest('figure').remove()">
+<figcaption>Roi et reine des figurines de Lewis, XII<sup>e</sup> siècle, ivoire de morse. Photo National Museums Scotland, CC BY-SA 4.0 – <a href="https://commons.wikimedia.org/wiki/File:NMSLewisChessmen28.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+<h3 style="margin-top:18px">Les figurines de Lewis</h3>
+<p>Découvertes en 1831 sur une île écossaise, sans doute sculptées en Norvège entre 1150 et 1200, ces pièces montrent comment l'Europe a rhabillé le jeu à son image : le vizir y est déjà une reine.</p>
+</section>
+
+<section class="card">
+<h2>Repères dans le temps</h2>
+<ul class="tl">
+<li><b>Vers 600</b> — Les premiers textes persans décrivent un jeu à deux armées de seize pièces.</li>
+<li><b>1283</b> — Le roi de Castille Alphonse X fait compiler un grand <i>Livre des jeux</i>.</li>
+<li><b>1475</b> — Un poème de Valence, <i>Scachs d'amor</i>, montre pour la première fois la dame moderne.</li>
+<li><b>1749</b> — Le Français Philidor publie le premier traité de stratégie raisonnée.</li>
+<li><b>1851</b> — Premier tournoi international, à Londres.</li>
+<li><b>1886</b> — Wilhelm Steinitz, premier champion du monde officiel.</li>
+<li><b>1924</b> — Création à Paris de la Fédération internationale (FIDE).</li>
+<li><b>1997</b> — Deep Blue, d'IBM, bat Kasparov 3½ à 2½.</li>
+<li><b>10 déc. 2026</b> — L'Ouzbek Javokhir Sindarov, 21 ans, prend le titre à l'Indien Gukesh, près de Genève.</li>
+</ul>
+</section>
+
+<section class="card full">
+<h2>Comment bougent les pièces</h2>
+<div class="play">
+<svg id="pb" viewBox="0 0 244 244" role="img" aria-label="Échiquier"></svg>
+<div>
+<div class="pick"><button type="button" class="btn" data-p="roi" aria-pressed="false"><span class="g" aria-hidden="true">♚&#xFE0E;</span>Roi</button><button type="button" class="btn" data-p="dame" aria-pressed="false"><span class="g" aria-hidden="true">♛&#xFE0E;</span>Dame</button><button type="button" class="btn" data-p="tour" aria-pressed="false"><span class="g" aria-hidden="true">♜&#xFE0E;</span>Tour</button><button type="button" class="btn" data-p="fou" aria-pressed="false"><span class="g" aria-hidden="true">♝&#xFE0E;</span>Fou</button><button type="button" class="btn" data-p="cavalier" aria-pressed="false"><span class="g" aria-hidden="true">♞&#xFE0E;</span>Cavalier</button><button type="button" class="btn" data-p="pion" aria-pressed="false"><span class="g" aria-hidden="true">♟&#xFE0E;</span>Pion</button></div>
+<div id="pt" aria-live="polite"></div>
+</div>
+</div>
+<p class="cap">Touchez une pièce pour voir ses déplacements. Les valeurs sont des repères d'usage, pas une règle du jeu.</p>
+</section>
+
+<section class="card full">
+<h2>Les mots clés de la partie</h2>
+<div class="cards">
+<div class="k"><b>Échec</b><span>Le roi est attaqué. Il faut parer tout de suite : fuir, s'interposer ou prendre l'attaquant.</span></div>
+<div class="k"><b>Mat</b><span>Le roi est attaqué et rien ne peut le sauver. La partie est finie ; on ne prend jamais le roi.</span></div>
+<div class="k"><b>Pat</b><span>Le joueur n'est pas en échec mais n'a plus aucun coup légal : la partie est nulle.</span></div>
+<div class="k"><b>Roque</b><span>Le roi se met à l'abri et la tour sort, en un seul coup. Une invention du XVI<sup>e</sup> siècle.</span></div>
+</div>
+</section>
+
+<section class="card full">
+<h2>Comprendre</h2>
+<p><b>Un jeu sans hasard.</b> Pas de dés, pas de cartes cachées : les deux joueurs voient tout et disposent des mêmes forces. Tout vient du calcul et du jugement. C'est ce qui a fait des échecs un exercice d'éducation, chez les nobles persans comme chez les chevaliers européens, puis un symbole de l'intelligence.</p>
+<p><b>Pourquoi la règle de 1475 a tout changé.</b> Dans l'ancien jeu, la mise en place durait longtemps et le mat était rare. Avec une dame et des fous qui traversent le plateau, une erreur se paie en quelques coups. Faire avancer un pion jusqu'au bout pour obtenir une dame devient un enjeu majeur. Il faut donc étudier les débuts de partie, et les premiers traités imprimés suivent vite. Certains historiens y voient aussi le reflet du pouvoir des reines de l'époque, mais cela reste une hypothèse.</p>
+<p><b>Un terrain de rivalité, puis un laboratoire.</b> De 1948 à la fin de l'URSS, les champions soviétiques dominent presque sans partage ; la seule exception est l'Américain Bobby Fischer, de 1972 à 1975, en pleine guerre froide. Les échecs servent aussi de banc d'essai à l'informatique : dès 1950, le mathématicien Claude Shannon explique comment programmer une machine pour y jouer. Aujourd'hui, les logiciels surpassent largement les meilleurs humains, qui s'en servent pour s'entraîner.</p>
+</section>
+
+<section class="card">
+<h2>Pourquoi c'est important aujourd'hui</h2>
+<p>On pouvait croire que la victoire des machines tuerait le jeu. C'est l'inverse : les sites de parties en ligne l'ont rendu plus populaire que jamais, avec des formats très rapides et des tournois suivis en direct.</p>
+<p>La fédération internationale réunit plus de 180 pays, et le titre mondial est passé ces dernières années de la Norvège à la Chine, à l'Inde, puis à l'Ouzbékistan. Le jeu a en quelque sorte repris la route de ses origines.</p>
+</section>
+
+<section class="card">
+<h2>Le saviez-vous ?</h2>
+<ul>
+<li>Selon la légende, le sage Sissa demanda en récompense un grain de blé sur la première case, deux sur la deuxième, quatre sur la troisième… Total : plus de 18 milliards de milliards de grains, soit environ 1 400 fois la récolte mondiale d'une année.</li>
+<li>Claude Shannon a estimé le nombre de parties possibles à au moins 10<sup>120</sup> : un 1 suivi de 120 zéros.</li>
+<li>Le fou français est un évêque en anglais, un coureur en allemand et toujours un éléphant en russe.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Pièges et idées reçues</h2>
+<p><b>« Échec et mat veut dire : le roi est mort. »</b> L'expression vient du persan <i>shah mat</i>, plutôt « le roi est sans recours ». La confusion vient de l'arabe, où <i>mata</i> signifie « il est mort ».</p>
+<p><b>« À l'origine, on y jouait à quatre, avec des dés. »</b> Théorie du XVIII<sup>e</sup> siècle, aujourd'hui abandonnée : la variante à quatre est attestée bien plus tard.</p>
+<p><b>« La reine. »</b> En français, les joueurs disent « la dame » ; l'abréviation R est déjà prise par le roi.</p>
+</section>
+
+<section class="card voc">
+<h2>Vocabulaire</h2>
+<dl>
+<dt>Classement Elo</dt><dd>Nombre qui mesure la force d'un joueur ; les meilleurs mondiaux dépassent 2 700.</dd>
+<dt>Grand maître</dt><dd>Le plus haut titre décerné à vie par la fédération internationale.</dd>
+<dt>Promotion</dt><dd>Transformation d'un pion arrivé sur la dernière rangée.</dd>
+<dt>Ouverture</dt><dd>Les premiers coups de la partie, souvent appris par cœur.</dd>
+<dt>Gambit</dt><dd>Sacrifice d'un pion ou d'une pièce au début, pour prendre l'initiative.</dd>
+</dl>
+</section>
+
+<section class="card ess full">
+<h2>Pour briller en société</h2>
+<p>Pourquoi un « fou » à côté du roi ? Par malentendu. En Perse, la pièce était un éléphant, <i>pil</i>, devenu <i>al-fil</i> en arabe, puis « alfin » ou « aufin » en ancien français. Le mot ne voulait plus rien dire pour personne : on a fini par entendre « fou », sans doute parce qu'un roi a toujours son bouffon.</p>
+</section>
+
+<section class="card full" id="quiz">
+<h2>Mini-quiz</h2>
+<div class="q"><p>1. Comment se déplaçait l'ancêtre de la dame avant le XV<sup>e</sup> siècle ?</p><button type="button" class="btn">Voir la réponse</button><p class="a">D'une seule case, en diagonale : c'était le vizir, une pièce très faible.</p></div>
+<div class="q"><p>2. Quelle est la différence entre le mat et le pat ?</p><button type="button" class="btn">Voir la réponse</button><p class="a">Au mat, le roi est attaqué et ne peut plus être sauvé : la partie est perdue. Au pat, il n'est pas attaqué mais aucun coup légal n'est possible : la partie est nulle.</p></div>
+<div class="q"><p>3. Que signifie « chaturanga » ?</p><button type="button" class="btn">Voir la réponse</button><p class="a">« Quatre membres » : les quatre corps de l'armée indienne (fantassins, cavaliers, éléphants, chars).</p></div>
+</section>
+
+<section class="card">
+<h2>Pour aller plus loin</h2>
+<ul>
+<li><b>Roman :</b> Stefan Zweig, <i>Le Joueur d'échecs</i>, une centaine de pages à lire d'une traite.</li>
+<li><b>Série :</b> <i>Le Jeu de la dame</i> (2020), l'ascension d'une joueuse prodige dans les années 1960.</li>
+<li><b>À voir :</b> les figurines de Lewis, au British Museum (Londres) et au Musée national d'Écosse (Édimbourg).</li>
+<li><b>Idées de fiches :</b> le jeu de go · Alan Turing · l'intelligence artificielle · Al-Andalus.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Sources</h2>
+<ul style="font-size:15px">
+<li><a href="https://fr.wikipedia.org/wiki/%C3%89checs">Wikipédia – Échecs</a></li>
+<li><a href="https://fr.wikipedia.org/wiki/Histoire_du_jeu_d%27%C3%A9checs">Wikipédia – Histoire du jeu d'échecs</a></li>
+<li><a href="https://en.wikipedia.org/wiki/History_of_chess">Wikipedia – History of chess</a></li>
+<li><a href="https://fr.wikipedia.org/wiki/Fou_(%C3%A9checs)">Wikipédia – Fou (échecs)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Checkmate">Wikipedia – Checkmate</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Lewis_chessmen">Wikipedia – Lewis chessmen</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Wheat_and_chessboard_problem">Wikipedia – Wheat and chessboard problem</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Deep_Blue_versus_Garry_Kasparov">Wikipedia – Deep Blue versus Garry Kasparov</a></li>
+<li><a href="https://en.wikipedia.org/wiki/World_Chess_Championship_2026">Wikipedia – World Chess Championship 2026</a></li>
+<li><a href="https://www.365chess.com/view/world-chess-championship-2026/">365Chess – Championnat du monde 2026</a></li>
+</ul>
+</section>
+</div>
+</main>
+<script>
+for (const q of document.querySelectorAll('.q')) {
+  const b = q.querySelector('button');
+  b.addEventListener('click', () => {
+    const o = q.classList.toggle('open');
+    b.textContent = o ? 'Masquer la réponse' : 'Voir la réponse';
+  });
+}
+
+{
+  const P = {
+    roi: ['♚', 'Le roi', 'Une case dans toutes les directions. Il est lent, mais toute la partie tourne autour de lui : le perdre, c\'est perdre.', 'valeur : infinie'],
+    dame: ['♛', 'La dame', 'Autant de cases qu\'elle veut, en ligne droite ou en diagonale. C\'est la pièce la plus puissante.', 'valeur : environ 9 pions'],
+    tour: ['♜', 'La tour', 'Autant de cases qu\'elle veut, en ligne droite. Redoutable dès que les colonnes se libèrent.', 'valeur : environ 5 pions'],
+    fou: ['♝', 'Le fou', 'Autant de cases qu\'il veut, en diagonale. Il reste donc toute la partie sur la même couleur.', 'valeur : environ 3 pions'],
+    cavalier: ['♞', 'Le cavalier', 'Deux cases tout droit, puis une de côté, en « L ». C\'est la seule pièce qui saute par-dessus les autres.', 'valeur : environ 3 pions'],
+    pion: ['♟', 'Le pion', 'Une case en avant, ou deux à son premier coup. Il prend en diagonale (cercles vides). Arrivé au bout, il se transforme en une autre pièce, le plus souvent une dame.', 'valeur : 1, c\'est l\'unité']
+  };
+  const D = [[1,1],[1,-1],[-1,1],[-1,-1]], O = [[1,0],[-1,0],[0,1],[0,-1]];
+  const board = document.getElementById('pb'), txt = document.getElementById('pt');
+  const show = k => {
+    const c = 3, r = k === 'pion' ? 6 : 4, full = [], ring = [];
+    const slide = ds => { for (const [a,b] of ds) for (let x=c+a,y=r+b; x>=0&&x<8&&y>=0&&y<8; x+=a,y+=b) full.push([x,y]); };
+    if (k === 'roi') for (const [a,b] of D.concat(O)) full.push([c+a,r+b]);
+    if (k === 'dame') slide(D.concat(O));
+    if (k === 'tour') slide(O);
+    if (k === 'fou') slide(D);
+    if (k === 'cavalier') for (const [a,b] of [[1,2],[2,1],[-1,2],[-2,1],[1,-2],[2,-1],[-1,-2],[-2,-1]]) full.push([c+a,r+b]);
+    if (k === 'pion') { full.push([c,r-1],[c,r-2]); ring.push([c-1,r-1],[c+1,r-1]); }
+    let s = '<rect width="244" height="244" rx="5" fill="var(--rim)"/>';
+    for (let y=0;y<8;y++) for (let x=0;x<8;x++) s += `<rect x="${2+x*30}" y="${2+y*30}" width="30" height="30" fill="var(--${(x+y)%2?'cd':'cl'})"/>`;
+    for (const [x,y] of full) s += `<circle cx="${17+x*30}" cy="${17+y*30}" r="9" fill="var(--dot)"/>`;
+    for (const [x,y] of ring) s += `<circle cx="${17+x*30}" cy="${17+y*30}" r="8" fill="none" stroke="var(--dot)" stroke-width="3"/>`;
+    s += `<text x="${17+c*30}" y="${27+r*30}" text-anchor="middle" class="pc">${P[k][0]}\uFE0E</text>`;
+    board.innerHTML = s; board.setAttribute('aria-label', `${P[k][1]} : ${P[k][2]}`);
+    txt.innerHTML = `<h3>${P[k][1]}</h3><p>${P[k][2]}</p><p class="cap">${P[k][3]}</p>`;
+    for (const b of document.querySelectorAll('.pick .btn')) b.setAttribute('aria-pressed', b.dataset.p === k);
+  };
+  for (const b of document.querySelectorAll('.pick .btn')) b.addEventListener('click', () => show(b.dataset.p));
+  show('cavalier');
+}
+
+</script>
+</body>
+</html>
