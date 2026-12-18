@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le calendrier grégorien</title>
+<meta name="description" content="Fiche de culture générale : pourquoi le pape Grégoire XIII a supprimé dix jours en octobre 1582, comment fonctionnent les années bissextiles, et comment ce calendrier est devenu celui du monde entier.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#137a7f;--c2:light-dark(#e3f1f1,#16292b);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--acc:light-dark(#137a7f,#4fc3c9);--gone:light-dark(#b8bcc6,#4a5060);--hot:light-dark(#c2410c,#f28a52);--ok:light-dark(#15803d,#4ade80);--no:light-dark(#b91c1c,#f87171)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .tc{fill:var(--acc);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14px Inter,sans-serif}
+.fig .d{fill:var(--ink);font:600 17px Inter,sans-serif}
+.fig .dg{fill:var(--gone);font:600 17px Inter,sans-serif;text-decoration:line-through}
+.fig .cell{fill:var(--card);stroke:var(--line);stroke-width:1.2}
+.fig .box{fill:var(--card);stroke:var(--acc);stroke-width:2}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.side{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:18px;align-items:start}
+.side figure{margin:0}
+.side figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.45}
+@media(max-width:700px){.side{grid-template-columns:minmax(0,1fr)}.side figure{max-width:360px}}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Société · Mesure du temps</span>
+  <h1>Le calendrier grégorien</h1>
+  <p><b>En une phrase :</b> le calendrier que presque tout le monde utilise aujourd'hui, instauré en 1582 par le pape Grégoire XIII pour corriger une dérive de dix jours du calendrier de Jules César, grâce à une règle plus fine des années bissextiles.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un calendrier qui prenait du retard.</b> Le calendrier julien, en vigueur depuis 45 av. J.-C., comptait une année de 365,25 jours, soit 11 minutes de trop par an. En 1582, l'écart avec le Soleil atteignait 10 jours, et la date de Pâques glissait.</li>
+    <li><b>Dix jours rayés d'un coup.</b> Le pape Grégoire XIII décide que le lendemain du jeudi 4 octobre 1582 sera le vendredi 15 octobre. Les jours de la semaine, eux, s'enchaînent normalement.</li>
+    <li><b>Trois bissextiles de moins tous les 400 ans.</b> Les années séculaires (1700, 1800, 1900…) ne sont plus bissextiles, sauf si elles sont divisibles par 400 (1600, 2000). Ce simple ajustement rend le calendrier juste à un jour près en plus de 3 000 ans.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📅</span>Le mois qui a perdu dix jours</h2>
+  <svg viewBox="0 0 900 400" role="img" aria-label="À gauche, le calendrier d'octobre 1582 dans les pays catholiques : lundi 1, mardi 2, mercredi 3, jeudi 4, puis directement vendredi 15, samedi 16, dimanche 17, et le mois continue jusqu'au dimanche 31. Les jours du 5 au 14 n'ont jamais existé. À droite, la cause : l'année julienne dure 365 jours 6 heures, l'année solaire réelle 365 jours 5 heures 48 minutes 45 secondes, soit environ 11 minutes de trop par an, qui se cumulent en 10 jours entre le concile de Nicée en 325 et 1582. L'année grégorienne moyenne dure 365 jours 5 heures 49 minutes 12 secondes.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    </defs>
+    <rect x="10" y="10" width="555" height="380" rx="14" fill="var(--c2)"/>
+    <text class="t" x="287" y="42" text-anchor="middle">Octobre 1582 (Rome, Espagne, Portugal)</text>
+    <g text-anchor="middle">
+      <text class="s" x="72" y="80">lun.</text><text class="s" x="142" y="80">mar.</text><text class="s" x="212" y="80">mer.</text><text class="s" x="282" y="80">jeu.</text><text class="s" x="352" y="80">ven.</text><text class="s" x="422" y="80">sam.</text><text class="s" x="492" y="80">dim.</text>
+    </g>
+    <g>
+      <rect class="cell" x="40" y="92" width="64" height="52" rx="6"/><rect class="cell" x="110" y="92" width="64" height="52" rx="6"/><rect class="cell" x="180" y="92" width="64" height="52" rx="6"/>
+      <rect x="250" y="92" width="64" height="52" rx="6" fill="var(--card)" stroke="var(--hot)" stroke-width="2.5"/>
+      <rect x="320" y="92" width="64" height="52" rx="6" fill="var(--card)" stroke="var(--hot)" stroke-width="2.5"/>
+      <rect class="cell" x="390" y="92" width="64" height="52" rx="6"/><rect class="cell" x="460" y="92" width="64" height="52" rx="6"/>
+      <rect class="cell" x="40" y="150" width="64" height="52" rx="6"/><rect class="cell" x="110" y="150" width="64" height="52" rx="6"/><rect class="cell" x="180" y="150" width="64" height="52" rx="6"/><rect class="cell" x="250" y="150" width="64" height="52" rx="6"/><rect class="cell" x="320" y="150" width="64" height="52" rx="6"/><rect class="cell" x="390" y="150" width="64" height="52" rx="6"/><rect class="cell" x="460" y="150" width="64" height="52" rx="6"/>
+      <rect class="cell" x="40" y="208" width="64" height="52" rx="6"/><rect class="cell" x="110" y="208" width="64" height="52" rx="6"/><rect class="cell" x="180" y="208" width="64" height="52" rx="6"/><rect class="cell" x="250" y="208" width="64" height="52" rx="6"/><rect class="cell" x="320" y="208" width="64" height="52" rx="6"/><rect class="cell" x="390" y="208" width="64" height="52" rx="6"/><rect class="cell" x="460" y="208" width="64" height="52" rx="6"/>
+    </g>
+    <g text-anchor="middle">
+      <text class="d" x="72" y="124">1</text><text class="d" x="142" y="124">2</text><text class="d" x="212" y="124">3</text><text class="d" x="282" y="124" style="fill:var(--hot)">4</text><text class="d" x="352" y="124" style="fill:var(--hot)">15</text><text class="d" x="422" y="124">16</text><text class="d" x="492" y="124">17</text>
+      <text class="d" x="72" y="182">18</text><text class="d" x="142" y="182">19</text><text class="d" x="212" y="182">20</text><text class="d" x="282" y="182">21</text><text class="d" x="352" y="182">22</text><text class="d" x="422" y="182">23</text><text class="d" x="492" y="182">24</text>
+      <text class="d" x="72" y="240">25</text><text class="d" x="142" y="240">26</text><text class="d" x="212" y="240">27</text><text class="d" x="282" y="240">28</text><text class="d" x="352" y="240">29</text><text class="d" x="422" y="240">30</text><text class="d" x="492" y="240">31</text>
+    </g>
+    <!-- jours supprimés -->
+    <text class="b" x="40" y="292">Jours qui n'ont jamais existé :</text>
+    <g text-anchor="middle">
+      <text class="dg" x="62" y="322">5</text><text class="dg" x="104" y="322">6</text><text class="dg" x="146" y="322">7</text><text class="dg" x="188" y="322">8</text><text class="dg" x="230" y="322">9</text><text class="dg" x="272" y="322">10</text><text class="dg" x="314" y="322">11</text><text class="dg" x="356" y="322">12</text><text class="dg" x="398" y="322">13</text><text class="dg" x="440" y="322">14</text>
+    </g>
+    <text class="tc" x="287" y="364" text-anchor="middle" style="fill:var(--hot)">Jeudi 4 octobre → le lendemain : vendredi 15 octobre</text>
+
+    <!-- Panneau droit -->
+    <rect x="580" y="10" width="310" height="380" rx="14" fill="var(--c2)"/>
+    <text class="t" x="735" y="42" text-anchor="middle">Pourquoi ? La durée de l'année</text>
+    <text class="s" x="600" y="78">Année julienne (moyenne)</text>
+    <text class="t" x="600" y="100">365 j 6 h</text>
+    <text class="s" x="600" y="136">Année solaire réelle</text>
+    <text class="t" x="600" y="158">365 j 5 h 48 min 45 s</text>
+    <text class="tc" x="600" y="196" style="fill:var(--hot)">≈ 11 min de trop par an</text>
+    <path d="M735 210 V236" stroke="var(--hot)" stroke-width="2" fill="none" marker-end="url(#ar)"/>
+    <text class="b" x="735" y="260" text-anchor="middle">de 325 (concile de Nicée)</text>
+    <text class="b" x="735" y="280" text-anchor="middle">à 1582 : ≈ 10 jours de retard</text>
+    <line x1="600" y1="302" x2="870" y2="302" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="s" x="600" y="328">Année grégorienne (moyenne)</text>
+    <text class="tc" x="600" y="350">365 j 5 h 49 min 12 s</text>
+    <text class="s" x="600" y="374">→ 1 jour d'écart en ≈ 3 200 ans</text>
+  </svg>
+  <p class="cap">Calendrier reconstitué : le 4 octobre 1582 était un jeudi. La France a fait le saut deux mois plus tard (du 9 au 20 décembre 1582), d'autres pays bien après.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧮</span>La règle des années bissextiles</h2>
+  <svg viewBox="0 0 900 250" role="img" aria-label="Arbre de décision : une année divisible par 4 est bissextile, sauf si elle est divisible par 100, à moins qu'elle ne soit aussi divisible par 400. Exemples : 2027 ordinaire, 2024 bissextile, 1900 et 2100 ordinaires, 2000 et 2400 bissextiles.">
+    <defs>
+      <marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#137a7f"/></marker>
+    </defs>
+    <rect class="box" x="20" y="20" width="210" height="56" rx="10"/>
+    <text class="t" x="125" y="53" text-anchor="middle">Divisible par 4 ?</text>
+    <rect class="box" x="335" y="20" width="210" height="56" rx="10"/>
+    <text class="t" x="440" y="53" text-anchor="middle">Divisible par 100 ?</text>
+    <rect class="box" x="650" y="20" width="230" height="56" rx="10"/>
+    <text class="t" x="765" y="53" text-anchor="middle">Divisible par 400 ?</text>
+    <path d="M232 48 H331" stroke="var(--acc)" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+    <text class="s" x="281" y="40" text-anchor="middle">oui</text>
+    <path d="M547 48 H646" stroke="var(--acc)" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+    <text class="s" x="596" y="40" text-anchor="middle">oui</text>
+
+    <path d="M125 78 V146" stroke="var(--acc)" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+    <text class="s" x="135" y="116">non</text>
+    <path d="M440 78 V146" stroke="var(--acc)" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+    <text class="s" x="450" y="116">non</text>
+    <path d="M720 78 L705 146" stroke="var(--acc)" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+    <text class="s" x="680" y="116" text-anchor="end">oui</text>
+    <path d="M810 78 L825 146" stroke="var(--acc)" stroke-width="2" fill="none" marker-end="url(#ar2)"/>
+    <text class="s" x="830" y="116">non</text>
+
+    <rect x="20" y="150" width="210" height="80" rx="10" fill="var(--card)" stroke="var(--no)" stroke-width="2"/>
+    <text class="t" x="125" y="180" text-anchor="middle" style="fill:var(--no)">Ordinaire (365 j)</text>
+    <text class="s" x="125" y="206" text-anchor="middle">ex. 2026, 2027</text>
+    <rect x="335" y="150" width="210" height="80" rx="10" fill="var(--card)" stroke="var(--ok)" stroke-width="2"/>
+    <text class="t" x="440" y="180" text-anchor="middle" style="fill:var(--ok)">Bissextile (366 j)</text>
+    <text class="s" x="440" y="206" text-anchor="middle">ex. 2024, 2028</text>
+    <rect x="615" y="150" width="134" height="80" rx="10" fill="var(--card)" stroke="var(--ok)" stroke-width="2"/>
+    <text class="t" x="682" y="180" text-anchor="middle" style="fill:var(--ok)">Bissextile</text>
+    <text class="s" x="682" y="206" text-anchor="middle">1600, 2000, 2400</text>
+    <rect x="757" y="150" width="134" height="80" rx="10" fill="var(--card)" stroke="var(--no)" stroke-width="2"/>
+    <text class="t" x="824" y="180" text-anchor="middle" style="fill:var(--no)">Ordinaire</text>
+    <text class="s" x="824" y="206" text-anchor="middle">1900, 2100</text>
+  </svg>
+  <p class="cap">Résultat : 97 années bissextiles par cycle de 400 ans au lieu de 100 dans le calendrier julien, soit une année moyenne de 365,2425 jours.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📜</span>Le document fondateur</h2>
+  <div class="side">
+    <div>
+      <p>La réforme est promulguée par la bulle pontificale <i>Inter gravissimas</i> (« Parmi les plus graves… », ses premiers mots), datée du 24 février 1582. Le texte explique que le calendrier s'est éloigné du cours du Soleil et de la Lune, fixe la suppression des dix jours et la nouvelle règle des années séculaires.</p>
+      <p>Le pape n'a autorité que sur l'Église catholique : seuls l'Espagne, le Portugal, les États pontificaux et une partie de l'Italie et de la Pologne appliquent la réforme dès octobre 1582. Les pays protestants et orthodoxes, méfiants envers une décision venue de Rome, attendront des décennies, voire des siècles.</p>
+    </div>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/17/Inter-grav.jpg" alt="Page imprimée en latin titrée « Calendarium Gregorianum perpetuum », avec en dessous « Gregorius episcopus servus servorum Dei » et le début du texte de la bulle Inter gravissimas orné d'une grande lettrine." loading="lazy" style="width:100%;height:auto;border-radius:10px;background:#fff" onerror="this.closest('figure').remove()">
+      <figcaption>Première page de la bulle <i>Inter gravissimas</i>, sous le titre « Calendarium Gregorianum perpetuum », 1582. Grégoire XIII, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Inter-grav.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Créé par</dt><dd>Bulle <i>Inter gravissimas</i> du pape Grégoire XIII, 24 février 1582</dd>
+    <dt>Concepteurs</dt><dd>Aloysius Lilius (principe), Christophorus Clavius (mise au point)</dd>
+    <dt>Type</dt><dd>Calendrier solaire : 12 mois, 365 ou 366 jours</dd>
+    <dt>Année moyenne</dt><dd>365,2425 jours</dd>
+    <dt>Cycle complet</dt><dd>400 ans (146 097 jours, soit exactement 20 871 semaines)</dd>
+    <dt>Écart avec le julien</dt><dd>10 jours en 1582 ; 13 jours aujourd'hui (jusqu'en 2100)</dd>
+    <dt>Dernières adoptions</dt><dd>Grèce (1923), Turquie (1926) pour l'usage civil</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Jules César</h3><p>Instaure en 45 av. J.-C. le calendrier julien, avec un jour bissextile tous les 4 ans sans exception.</p></div>
+    <div><h3>Grégoire XIII</h3><p>Pape de 1572 à 1585, il tranche et impose la réforme, qui porte son nom.</p></div>
+    <div><h3>Aloysius Lilius</h3><p>Médecin et astronome calabrais, auteur de la règle des 97 bissextiles en 400 ans ; mort avant la réforme.</p></div>
+    <div><h3>Christophorus Clavius</h3><p>Mathématicien jésuite allemand, il défend de supprimer les dix jours d'un seul coup et justifie la réforme dans un traité de 800 pages.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>45 av. J.-C.</b><span>Entrée en vigueur du calendrier julien, voulu par Jules César.</span></li>
+    <li><b>325</b><span>Le concile de Nicée fixe les règles de calcul de Pâques, avec l'équinoxe de printemps au 21 mars.</span></li>
+    <li><b>1582</b><span>Bulle <i>Inter gravissimas</i> (24 février). Le 4 octobre est suivi du 15 en Italie, Espagne et Portugal ; la France passe du 9 au 20 décembre.</span></li>
+    <li><b>1752</b><span>La Grande-Bretagne et ses colonies d'Amérique s'y rallient : le 2 septembre est suivi du 14.</span></li>
+    <li><b>1918</b><span>La Russie bolchevique l'adopte : le 31 janvier est suivi du 14 février.</span></li>
+    <li><b>1923</b><span>La Grèce, dernier pays d'Europe à l'adopter pour l'usage civil.</span></li>
+    <li><b>1926</b><span>La Turquie de Mustafa Kemal l'adopte pour tous les usages civils.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une affaire de Pâques avant tout.</b> La réforme n'est pas née d'un souci d'astronomie pure. Pâques se fête le dimanche qui suit la première pleine lune après l'équinoxe de printemps, fixé par convention au 21 mars. Or, au XVIe siècle, l'équinoxe réel tombait vers le 10 mars du calendrier julien : la fête la plus importante du christianisme s'éloignait peu à peu de sa saison. Le concile de Trente (1545-1563) charge la papauté d'y remédier.</p>
+  <p><b>Deux corrections en une.</b> Il fallait d'abord rattraper le retard accumulé : supprimer dix jours ramenait l'équinoxe au 21 mars, comme au temps de Nicée. Il fallait ensuite empêcher la dérive de recommencer : en retirant trois jours bissextiles tous les 400 ans, on raccourcit l'année moyenne de 11 minutes à 27 secondes près. Lilius avait proposé un rattrapage étalé sur 40 ans ; c'est l'avis de Clavius, tout en une fois, qui l'emporte.</p>
+  <p><b>Une adoption lente et politique.</b> En pleine rivalité entre catholiques et protestants, accepter une réforme papale revenait presque à prendre parti. L'Europe a ainsi vécu plus de trois siècles avec deux dates en circulation, qu'on distinguait par « vieux style » et « nouveau style ». C'est finalement le commerce, la diplomatie et le télégraphe, puis les révolutions du XXe siècle, qui l'ont imposé partout pour la vie civile.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>La langue commune des dates.</b> Les contrats, les vols, les marchés financiers et la norme internationale des dates (ISO 8601) reposent sur lui, partout dans le monde.</p>
+  <p><b>Mais il cohabite.</b> De nombreux pays gardent un autre calendrier pour les fêtes religieuses ou traditionnelles : calendriers musulman, hébraïque, chinois… L'Iran et l'Éthiopie ont même un autre calendrier officiel. Et plusieurs Églises orthodoxes, dont la russe, suivent encore le julien : leur Noël du 25 décembre tombe le 7 janvier de notre calendrier.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Isaac Newton est né le 25 décembre 1642… ou le 4 janvier 1643 : l'Angleterre suivait encore le calendrier julien.</li>
+    <li>Shakespeare et Cervantès sont tous deux réputés morts « le 23 avril 1616 », mais à dix jours d'écart : l'Espagne était passée au grégorien, pas l'Angleterre.</li>
+    <li>La Suède, qui avait tenté une transition en douceur, a dû rattraper une erreur en 1712 en ajoutant un… 30 février.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Une année sur quatre est bissextile, point. »</b> C'était la règle julienne. 1900 n'était pas bissextile et 2100 ne le sera pas ; 2000 l'était, car divisible par 400.</li>
+    <li><b>« C'est Grégoire XIII qui a fixé le Nouvel An au 1er janvier. »</b> Non : en France, c'est l'édit de Roussillon de Charles IX (1564) ; la bulle de 1582 ne change que le calcul des jours.</li>
+    <li><b>« Le XXIe siècle a commencé en 2000. »</b> Ce calendrier n'a pas d'année zéro : l'an 1 suit l'an 1 av. J.-C., donc le siècle a commencé le 1er janvier 2001.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Année tropique</b></dt><dd style="margin:0 0 8px">Durée moyenne entre deux équinoxes de printemps : environ 365 j 5 h 49 min.</dd>
+    <dt><b>Année bissextile</b></dt><dd style="margin:0 0 8px">Année de 366 jours, avec un 29 février.</dd>
+    <dt><b>Calendrier julien</b></dt><dd style="margin:0 0 8px">Calendrier romain instauré par Jules César, une bissextile tous les 4 ans.</dd>
+    <dt><b>Comput</b></dt><dd style="margin:0 0 8px">Ensemble des calculs qui fixent la date de Pâques et des fêtes mobiles.</dd>
+    <dt><b>Bulle pontificale</b></dt><dd style="margin:0 0 8px">Acte solennel du pape, désigné par ses premiers mots latins.</dd>
+    <dt><b>Vieux style / nouveau style</b></dt><dd style="margin:0">Mentions qui précisaient si une date suivait le julien ou le grégorien.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La révolution d'Octobre a eu lieu en novembre : le 25 octobre 1917 du calendrier julien, encore en vigueur en Russie, correspond au 7 novembre du nôtre. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel jour a suivi le jeudi 4 octobre 1582 dans les pays catholiques ?</summary><p>Le vendredi 15 octobre 1582 : dix dates ont été supprimées, mais pas de jour de la semaine.</p></details>
+  <details><summary>2. L'année 2100 sera-t-elle bissextile ?</summary><p>Non : elle est divisible par 100 mais pas par 400. L'année 2000, elle, l'était.</p></details>
+  <details><summary>3. Pourquoi l'Église voulait-elle réformer le calendrier ?</summary><p>Pour garder Pâques au printemps : la dérive du calendrier julien éloignait l'équinoxe réel du 21 mars fixé pour le calcul de la fête.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> à Rome, la basilique Sainte-Marie-des-Anges et sa grande méridienne de 1702, conçue notamment pour vérifier l'exactitude du calendrier.</li>
+    <li><b>Lire :</b> les articles « Calendrier grégorien » et « Calendrier julien » de Wikipédia, très complets sur les dates d'adoption pays par pays.</li>
+    <li><b>Fiche liée :</b> <a href="systeme-metrique.html">Le système métrique</a>, une autre grande unification des mesures.</li>
+    <li><b>Fiches à faire :</b> le calendrier républicain · le calcul de la date de Pâques · le calendrier musulman</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Calendrier_gr%C3%A9gorien">Wikipédia – Calendrier grégorien</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Gregorian_calendar">Wikipedia – Gregorian calendar</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Inter_gravissimas">Wikipedia – Inter gravissimas</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:Inter-grav.jpg">Wikimedia Commons – Inter-grav.jpg</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 18 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
