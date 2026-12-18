@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les aurores polaires</title>
+<meta name="description" content="Fiche de culture générale : comment le vent solaire et le champ magnétique terrestre allument les aurores boréales et australes, et pourquoi elles sont vertes, rouges ou violettes.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#23271a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--sun:light-dark(#e3a008,#f2c14b);--earth:light-dark(#1f5fbf,#4f86d6);--mag:light-dark(#6b7a1f,#b5c46a);--green:light-dark(#1f9d55,#46d07f);--red:light-dark(#c8324b,#f06a80);--violet:light-dark(#6a4fc9,#a58cf5)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(34px,5.6vw,54px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .tc{fill:var(--c);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:14px Inter,sans-serif}
+.fig .ax{stroke:var(--mute);stroke-width:1.5;fill:none}
+.fig .fl{stroke:var(--mag);stroke-width:1.6;fill:none;opacity:.8}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+.photos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.photos figure{margin:0}
+.photos figcaption{font-size:13.5px;color:var(--mute);margin-top:6px;line-height:1.45}
+@media(max-width:600px){.photos{grid-template-columns:minmax(0,1fr)}}
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,170px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig,figure{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Ciel &amp; Soleil</span>
+  <h1>Les aurores polaires</h1>
+  <p><b>En une phrase :</b> des voiles de lumière verte, rouge ou violette qui ondulent dans le ciel des régions polaires quand des particules venues du Soleil, guidées par le champ magnétique terrestre, viennent heurter la haute atmosphère vers 100 km d'altitude.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le Soleil fournit les particules.</b> Il souffle en permanence un « vent » de particules électriquement chargées, à environ 400 km/s. Lors d'une éruption, il en projette des nuages entiers, bien plus rapides.</li>
+    <li><b>Le champ magnétique les guide vers les pôles.</b> La Terre est entourée d'un bouclier magnétique, la magnétosphère, qui dévie la plupart de ces particules. Une partie s'y engouffre et descend le long des lignes de champ vers deux anneaux centrés sur les pôles magnétiques : les ovales auroraux.</li>
+    <li><b>L'atmosphère fait la lumière.</b> En percutant l'oxygène et l'azote de l'air, entre 80 et plusieurs centaines de kilomètres d'altitude, les particules les « excitent » ; ces atomes rendent l'énergie sous forme de lumière, verte ou rouge pour l'oxygène, bleu-violet pour l'azote.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌌</span>Comment naît une aurore</h2>
+  <svg viewBox="0 0 900 450" role="img" aria-label="Schéma en deux parties. À gauche : le Soleil envoie le vent solaire vers la Terre ; la magnétosphère, comprimée côté Soleil et étirée en longue queue de l'autre côté, dévie la plupart des particules, mais certaines descendent le long des lignes de champ vers deux anneaux lumineux autour des pôles, les ovales auroraux. À droite : une échelle d'altitude de 0 à 300 kilomètres montre que le rouge de l'oxygène domine au-dessus d'environ 200 kilomètres, le vert de l'oxygène entre environ 100 et 200 kilomètres, et le bleu-violet de l'azote vers 80 à 100 kilomètres, bien au-dessus des avions de ligne.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e3a008"/></marker>
+      <marker id="arg" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f9d55"/></marker>
+      <linearGradient id="gr" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--red)" stop-opacity=".15"/><stop offset="1" stop-color="var(--red)" stop-opacity=".7"/></linearGradient>
+      <linearGradient id="gg" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--green)" stop-opacity=".9"/><stop offset="1" stop-color="var(--green)" stop-opacity=".45"/></linearGradient>
+    </defs>
+
+    <!-- Panneau gauche -->
+    <rect x="10" y="10" width="565" height="430" rx="14" fill="var(--c2)"/>
+    <text class="t" x="292" y="42" text-anchor="middle">1. Du Soleil aux pôles</text>
+    <circle cx="68" cy="230" r="48" fill="var(--sun)"/>
+    <text class="s" x="68" y="302" text-anchor="middle">Soleil</text>
+    <text class="b" x="180" y="156" text-anchor="middle">vent solaire</text>
+    <text class="s" x="180" y="174" text-anchor="middle">≈ 400 km/s</text>
+    <path d="M128 192 q15 -8 30 0 t30 0 t30 0 t30 0" stroke="var(--sun)" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+    <path d="M128 230 q15 -8 30 0 t30 0 t30 0 t30 0" stroke="var(--sun)" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+    <path d="M128 268 q15 -8 30 0 t30 0 t30 0 t30 0" stroke="var(--sun)" stroke-width="2.2" fill="none" marker-end="url(#ar)"/>
+
+    <!-- magnétopause -->
+    <path d="M565 128 C450 112 335 132 318 230 C335 328 450 348 565 332" stroke="var(--mag)" stroke-width="2.4" fill="none" stroke-dasharray="7 5"/>
+    <text class="tc" x="455" y="106" text-anchor="middle" style="fill:var(--mag)">magnétosphère</text>
+    <!-- lignes de champ -->
+    <path class="fl" d="M414 198 C368 160 368 300 414 262"/>
+    <path class="fl" d="M412 200 C340 130 340 330 412 260"/>
+    <path class="fl" d="M428 198 C480 160 530 170 565 178"/>
+    <path class="fl" d="M428 262 C480 300 530 290 565 282"/>
+    <path class="fl" d="M432 202 C490 185 530 200 565 205"/>
+    <path class="fl" d="M432 258 C490 275 530 260 565 255"/>
+    <!-- particules canalisées -->
+    <path d="M548 196 C500 186 462 178 436 193" stroke="var(--green)" stroke-width="2.4" fill="none" marker-end="url(#arg)"/>
+    <path d="M548 264 C500 274 462 282 436 267" stroke="var(--green)" stroke-width="2.4" fill="none" marker-end="url(#arg)"/>
+    <!-- Terre -->
+    <circle cx="420" cy="230" r="32" fill="var(--earth)"/>
+    <text class="s" x="420" y="235" text-anchor="middle" style="fill:#fff">Terre</text>
+    <ellipse cx="420" cy="199" rx="15" ry="4.5" fill="none" stroke="var(--green)" stroke-width="3.5"/>
+    <ellipse cx="420" cy="261" rx="15" ry="4.5" fill="none" stroke="var(--green)" stroke-width="3.5"/>
+    <path class="lead" d="M408 196 L370 168"/>
+    <text class="b" x="300" y="150" text-anchor="middle">ovale auroral nord</text>
+    <path class="lead" d="M408 264 L340 306"/>
+    <text class="b" x="285" y="324" text-anchor="middle">ovale auroral sud</text>
+    <text class="s" x="500" y="368" text-anchor="middle">queue de la magnétosphère →</text>
+
+    <text class="b" x="292" y="400" text-anchor="middle">Le bouclier dévie la plupart des particules ;</text>
+    <text class="b" x="292" y="422" text-anchor="middle">certaines glissent le long des lignes de champ vers les pôles.</text>
+
+    <!-- Panneau droit -->
+    <rect x="590" y="10" width="300" height="430" rx="14" fill="var(--c2)"/>
+    <text class="t" x="740" y="42" text-anchor="middle">2. La couleur selon l'altitude</text>
+    <path class="ax" d="M660 72 V380"/>
+    <line class="lead" x1="655" y1="380" x2="880" y2="380" style="stroke-dasharray:none"/>
+    <text class="s" x="650" y="85" text-anchor="end">300 km</text>
+    <text class="s" x="650" y="185" text-anchor="end">200 km</text>
+    <text class="s" x="650" y="285" text-anchor="end">100 km</text>
+    <text class="s" x="650" y="384" text-anchor="end">sol</text>
+    <path class="ax" d="M655 80 H665 M655 180 H665 M655 280 H665"/>
+    <rect x="672" y="80" width="54" height="100" rx="4" fill="url(#gr)"/>
+    <rect x="672" y="180" width="54" height="100" rx="4" fill="url(#gg)"/>
+    <rect x="672" y="280" width="54" height="20" rx="4" fill="var(--violet)" opacity=".8"/>
+    <text class="t" x="738" y="116" style="fill:var(--red)">rouge</text>
+    <text class="s" x="738" y="134">oxygène, 630 nm</text>
+    <text class="s" x="738" y="152">au-delà de ≈ 200 km</text>
+    <text class="t" x="738" y="210" style="fill:var(--green)">vert</text>
+    <text class="s" x="738" y="228">oxygène, 557,7 nm</text>
+    <text class="s" x="738" y="246">le plus fréquent</text>
+    <text class="t" x="738" y="294" style="fill:var(--violet)">bleu-violet</text>
+    <text class="s" x="738" y="312">azote, vers 80-100 km</text>
+    <path class="ax" d="M672 370 H726"/>
+    <text class="s" x="738" y="374">avions : ≈ 10 km</text>
+    <text class="b" x="740" y="414" text-anchor="middle">Pic d'aurores vers 100 km</text>
+  </svg>
+  <p class="cap">Schéma non à l'échelle. La magnétosphère s'étend à environ 60 000 km côté Soleil et sa queue sur des millions de km ; les altitudes des couleurs sont des ordres de grandeur.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📷</span>Vue d'en bas, vue d'en haut</h2>
+  <div class="photos">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Aurora_borealis_above_Lyngenfjorden%2C_2012_March.jpg/1280px-Aurora_borealis_above_Lyngenfjorden%2C_2012_March.jpg" alt="Aurore boréale verte en grand arc au-dessus d'un fjord norvégien, entre des montagnes enneigées, sous un ciel étoilé." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Depuis le sol</b> : aurore boréale au-dessus du Lyngenfjord (Norvège). Photo « Aurora borealis above Lyngenfjorden », 4 mars 2012, Ximonic (Simo Räsänen), licence CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Aurora_borealis_above_Lyngenfjorden,_2012_March.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/31/Aurora_Seen_From_Space_by_NASA.jpg/1280px-Aurora_Seen_From_Space_by_NASA.jpg" alt="Aurore australe vue depuis la Station spatiale internationale : une bande verte près de la surface terrestre, surmontée d'une lueur rouge plus haut, avec un panneau de la station au premier plan." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Depuis l'espace</b> : aurore australe vue de la Station spatiale internationale ; on voit le vert en bas et le rouge plus haut. Photo NASA, 18 septembre 2011, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Aurora_Seen_From_Space_by_NASA.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Noms</dt><dd>Aurore boréale (nord), aurore australe (sud)</dd>
+    <dt>Cause</dt><dd>Particules du vent solaire guidées par le champ magnétique terrestre</dd>
+    <dt>Altitude</dt><dd>Surtout vers 100 km ; de ≈ 80 km à plusieurs centaines de km</dd>
+    <dt>Où ?</dt><dd>Ovales auroraux, vers 60-75° de latitude magnétique : Laponie, Islande, Alaska, nord du Canada, Antarctique</dd>
+    <dt>Quand ?</dt><dd>Toute l'année, mais il faut une nuit noire et un ciel dégagé</dd>
+    <dt>Rythme</dt><dd>Plus fréquentes au maximum du cycle solaire de 11 ans</dd>
+    <dt>Mesure</dt><dd>Indice Kp de 0 à 9 ; à Kp 8-9, visibles jusqu'en Europe du Sud</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le vent solaire</h3><p>Flot continu de particules chargées (électrons, protons) émis par la couronne du Soleil.</p></div>
+    <div><h3>L'éjection de masse coronale</h3><p>Énorme bulle de matière lancée par le Soleil ; elle déclenche les plus belles aurores 1 à 3 jours plus tard.</p></div>
+    <div><h3>La magnétosphère</h3><p>Bouclier magnétique de la Terre, écrasé côté Soleil, étiré en longue queue côté nuit.</p></div>
+    <div><h3>L'oxygène et l'azote</h3><p>Les gaz de l'air qui, frappés par les particules, émettent la lumière colorée.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères historiques</h2>
+  <ul class="tl">
+    <li><b>1619</b><span>Galilée emploie l'expression latine <i>aurora borealis</i>, « aurore du nord » ; Gassendi la popularise après une aurore vue dans toute la France en 1621.</span></li>
+    <li><b>1741</b><span>À Uppsala, Olof Hiorter et Anders Celsius constatent que les aurores font s'affoler l'aiguille des boussoles : un premier lien avec le magnétisme.</span></li>
+    <li><b>1859</b><span>« Événement de Carrington » : la plus forte tempête solaire connue. Aurores visibles jusqu'aux Caraïbes, télégraphes en panne ou fonctionnant sans pile.</span></li>
+    <li><b>Début XXe s.</b><span>Le Norvégien Kristian Birkeland recrée des aurores en laboratoire sur une sphère aimantée (la « terrella ») et pose les bases de leur explication.</span></li>
+    <li><b>1989</b><span>Le 13 mars, une tempête géomagnétique fait sauter le réseau d'Hydro-Québec : 9 heures de panne d'électricité.</span></li>
+    <li><b>2008</b><span>Les satellites THEMIS de la NASA identifient le déclencheur des sursauts d'aurores dans la queue de la magnétosphère.</span></li>
+    <li><b>Mai 2024</b><span>Première tempête de niveau maximal (G5) depuis 2003 : aurores photographiées jusqu'en Floride, au Mexique, en Espagne et au Portugal.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un éclairage au néon à l'échelle de la planète.</b> Le principe est celui d'un tube fluorescent : des particules rapides frappent des atomes de gaz, leur donnent un surplus d'énergie, et ces atomes s'en débarrassent en émettant de la lumière d'une couleur bien précise. Dans le ciel, les « projectiles » sont surtout des électrons accélérés dans la magnétosphère, et le gaz, c'est la haute atmosphère.</p>
+  <p><b>Pourquoi plusieurs couleurs.</b> Chaque gaz a sa signature. L'oxygène atomique émet du vert (557,7 nm) et du rouge (630 nm), l'azote surtout du bleu-violet. Mais le rouge de l'oxygène met jusqu'à deux minutes à sortir : il n'apparaît que très haut, là où l'air est si rare que l'atome a le temps de briller avant d'être bousculé par un voisin. Plus bas, les chocs sont plus fréquents et c'est le vert, émis en moins d'une seconde, qui domine. D'où ces rideaux verts au pied et parfois rougeâtres au sommet.</p>
+  <p><b>Pourquoi aux pôles, et pourquoi parfois plus au sud.</b> Les lignes du champ magnétique plongent vers la Terre près des pôles magnétiques : c'est là que les particules peuvent atteindre l'atmosphère, sur deux anneaux larges de quelques centaines de kilomètres. Quand une grosse éruption solaire frappe la magnétosphère, elle la comprime et l'agite : les ovales s'élargissent vers l'équateur, et les aurores deviennent visibles en France, voire bien plus au sud.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>La « météo de l'espace ».</b> Les tempêtes qui allument les aurores induisent aussi des courants dans les lignes électriques, perturbent les communications radio et le GPS, et freinent les satellites en orbite basse. Des agences, comme le centre de prévision de la NOAA aux États-Unis, surveillent le Soleil en continu pour donner l'alerte.</p>
+  <p><b>Tourisme et science participative.</b> Les aurores font vivre tout un tourisme d'hiver en Laponie, en Islande ou en Norvège. Et les appareils photo des téléphones, plus sensibles que l'œil, ont fait de millions de curieux des observateurs : c'est grâce à des amateurs qu'a été décrit en 2016 « STEVE », un ruban lumineux voisin des aurores.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>En 1859, des télégraphistes de Boston et de Portland ont débranché leurs piles et continué à échanger des messages pendant deux heures, uniquement grâce au courant induit par la tempête.</li>
+    <li>En finnois, l'aurore se dit <i>revontulet</i>, « les feux du renard » : selon une légende, un renard arctique allumerait le ciel en balayant la neige de sa queue.</li>
+    <li>Les aurores existent ailleurs : Jupiter, Saturne, Uranus, Neptune et même Mars en ont. Celles de Jupiter sont alimentées en partie par les volcans de sa lune Io.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Plus on va au nord, plus on en voit. »</b> Pas tout à fait : les aurores dessinent un anneau autour du pôle <i>magnétique</i>. Au pôle Nord lui-même, on en voit moins qu'à Tromsø ou à Fairbanks.</li>
+    <li><b>« C'est un reflet de la glace ou du soleil. »</b> Vieille idée, fausse : c'est de la lumière émise par l'air lui-même, très haut au-dessus des nuages.</li>
+    <li><b>« Il n'y en a qu'en hiver. »</b> Elles se produisent toute l'année ; mais en été polaire, le ciel ne devient jamais assez noir pour les voir.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Vent solaire</b></dt><dd style="margin:0 0 8px">Flux continu de particules chargées qui s'échappe du Soleil dans toutes les directions.</dd>
+    <dt><b>Magnétosphère</b></dt><dd style="margin:0 0 8px">Zone autour de la Terre dominée par son champ magnétique, qui fait écran au vent solaire.</dd>
+    <dt><b>Ovale auroral</b></dt><dd style="margin:0 0 8px">Anneau centré sur chaque pôle magnétique où les aurores sont les plus fréquentes.</dd>
+    <dt><b>Tempête géomagnétique</b></dt><dd style="margin:0 0 8px">Forte perturbation du champ magnétique terrestre après une éruption solaire ; classée de G1 à G5.</dd>
+    <dt><b>Indice Kp</b></dt><dd style="margin:0 0 8px">Note de 0 à 9 de l'agitation magnétique ; plus il est élevé, plus les aurores descendent vers le sud.</dd>
+    <dt><b>Cycle solaire</b></dt><dd style="margin:0">Alternance d'environ 11 ans entre un Soleil calme et un Soleil très actif, riche en taches et en éruptions.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le mot vient d'Aurore, déesse romaine de l'aube, et de Borée, dieu du vent du nord : c'est Galilée qui a baptisé ainsi, en 1619, cette “aube du nord” qui s'allume en pleine nuit. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. D'où viennent les particules qui produisent les aurores ?</summary><p>Du Soleil, via le vent solaire et les éruptions ; le champ magnétique terrestre les canalise vers les régions polaires.</p></details>
+  <details><summary>2. Quel gaz donne la couleur verte, la plus fréquente ?</summary><p>L'oxygène atomique, vers 100-200 km d'altitude (raie à 557,7 nm). Il donne aussi le rouge, plus haut.</p></details>
+  <details><summary>3. Pourquoi a-t-on pu voir des aurores en France en mai 2024 ?</summary><p>Une tempête géomagnétique de niveau maximal (G5) a comprimé la magnétosphère et élargi les ovales auroraux vers l'équateur.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Fabrice Mottez, <i>Aurores polaires : la Terre sous le vent du Soleil</i> (Belin, 2017).</li>
+    <li><b>Consulter :</b> les prévisions d'aurores en temps réel du Space Weather Prediction Center de la NOAA (swpc.noaa.gov).</li>
+    <li><b>Voir :</b> la Planeterrella, une reconstitution de la terrella de Birkeland présentée dans des musées et fêtes de la science en France.</li>
+    <li><b>Fiches à faire :</b> le cycle solaire · l'événement de Carrington · le champ magnétique terrestre</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Aurore_polaire">Wikipédia – Aurore polaire</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Aurora">Wikipedia – Aurora</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Carrington_Event">Wikipedia – Carrington Event</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/March_1989_geomagnetic_storm">Wikipedia – March 1989 geomagnetic storm</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/May_2024_solar_storms">Wikipedia – May 2024 solar storms</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 18 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
