@@ -1,0 +1,394 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le tableau périodique des éléments</title>
+<meta name="description" content="Fiche de culture générale : le tableau périodique de Mendeleïev, comment il range les 118 éléments chimiques et pourquoi il a permis de prédire des éléments inconnus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e8effa,#1a2436);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e);--sea:light-dark(#dfe9e6,#1f2d2b);--sky:light-dark(#efe7dc,#2a2620);--acc2:light-dark(#1f5fbf,#7fa8ec)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--acc2);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--acc2)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--acc2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:500 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:700 15px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:15px}
+.legend li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}
+.legend .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center}
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--acc2);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media(max-width:520px){.tl::before{left:5.4em}.tl li{grid-template-columns:4.6em minmax(0,1fr)}.tl li::after{left:calc(5.4em - 5px)}.tl b{white-space:normal}}
+.fig .el{fill:#fff;font:700 15px Inter,sans-serif}.fig .zn{fill:#fff;font:500 10.5px Inter,sans-serif;opacity:.9}.fig .zn2{fill:var(--ink);font:600 10.5px Inter,sans-serif}.fig .gn{fill:var(--mute);font:600 13px Inter,sans-serif}.sw{display:inline-block;width:14px;height:14px;border-radius:3px;vertical-align:-2px;margin-right:6px}.lg{display:flex;flex-wrap:wrap;gap:6px 18px;font-size:14.5px;margin-top:10px}.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}@media(max-width:700px){.figs{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Chimie</span>
+  <h1>Le tableau périodique des éléments</h1>
+  <p><b>En une phrase :</b> la grande carte de la matière, imaginée par Mendeleïev en 1869, qui range les 118 éléments chimiques connus selon leur nombre de protons, de sorte que ceux qui se ressemblent se retrouvent dans la même colonne.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un rangement qui révèle des familles.</b> Les éléments sont classés par numéro atomique croissant (le nombre de protons du noyau). En passant à la ligne au bon moment, les éléments aux propriétés semblables s'empilent en colonnes : c'est la « périodicité ».</li>
+    <li><b>Un outil de prédiction.</b> En 1869, Dmitri Mendeleïev laisse des cases vides et décrit à l'avance des éléments inconnus. Le gallium (1875), le scandium (1879) et le germanium (1886) viennent les remplir, avec les propriétés prévues.</li>
+    <li><b>Un tableau complet… pour l'instant.</b> Depuis 2016, ses 7 lignes sont pleines : 118 éléments, de l'hydrogène (1) à l'oganesson (118). Les derniers n'existent que quelques fractions de seconde, fabriqués en laboratoire.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧪</span>Le tableau d'un coup d'œil</h2>
+  <svg viewBox="0 0 900 540" role="img" aria-label="Tableau périodique simplifié : 118 éléments sur 7 lignes et 18 colonnes, colorés par bloc (s en orange, d en bleu, p en rose, f en vert, placé sous le tableau). Les cases du scandium, du gallium, du germanium et du technétium sont entourées : Mendeleïev les avait prédites.">
+    <text class="t" x="140" y="92">Ligne = période</text>
+    <text class="s" x="140" y="112">même nombre de couches d'électrons ;</text>
+    <text class="s" x="140" y="130">les propriétés changent de gauche à droite</text>
+    <text class="t" x="140" y="160">Colonne = groupe (famille)</text>
+    <text class="s" x="140" y="180">propriétés chimiques semblables</text>
+    <rect x="388" y="146" width="18" height="16" rx="3" fill="none" stroke="var(--ink)" stroke-width="3"/>
+    <text class="s" x="414" y="159">prédit par Mendeleïev</text>
+    <text class="gn" x="62.0" y="54" text-anchor="middle">1</text>
+<text class="gn" x="109.0" y="54" text-anchor="middle">2</text>
+<text class="gn" x="156.0" y="54" text-anchor="middle">3</text>
+<text class="gn" x="203.0" y="54" text-anchor="middle">4</text>
+<text class="gn" x="250.0" y="54" text-anchor="middle">5</text>
+<text class="gn" x="297.0" y="54" text-anchor="middle">6</text>
+<text class="gn" x="344.0" y="54" text-anchor="middle">7</text>
+<text class="gn" x="391.0" y="54" text-anchor="middle">8</text>
+<text class="gn" x="438.0" y="54" text-anchor="middle">9</text>
+<text class="gn" x="485.0" y="54" text-anchor="middle">10</text>
+<text class="gn" x="532.0" y="54" text-anchor="middle">11</text>
+<text class="gn" x="579.0" y="54" text-anchor="middle">12</text>
+<text class="gn" x="626.0" y="54" text-anchor="middle">13</text>
+<text class="gn" x="673.0" y="54" text-anchor="middle">14</text>
+<text class="gn" x="720.0" y="54" text-anchor="middle">15</text>
+<text class="gn" x="767.0" y="54" text-anchor="middle">16</text>
+<text class="gn" x="814.0" y="54" text-anchor="middle">17</text>
+<text class="gn" x="861.0" y="54" text-anchor="middle">18</text>
+<text class="gn" x="28" y="88" text-anchor="middle">1</text>
+<text class="gn" x="28" y="132" text-anchor="middle">2</text>
+<text class="gn" x="28" y="176" text-anchor="middle">3</text>
+<text class="gn" x="28" y="220" text-anchor="middle">4</text>
+<text class="gn" x="28" y="264" text-anchor="middle">5</text>
+<text class="gn" x="28" y="308" text-anchor="middle">6</text>
+<text class="gn" x="28" y="352" text-anchor="middle">7</text>
+<rect x="40" y="62" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="62.0" y="80" text-anchor="middle">H</text><text class="zn" x="62.0" y="95" text-anchor="middle">1</text>
+<rect x="839" y="62" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="861.0" y="80" text-anchor="middle">He</text><text class="zn" x="861.0" y="95" text-anchor="middle">2</text>
+<rect x="40" y="106" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="62.0" y="124" text-anchor="middle">Li</text><text class="zn" x="62.0" y="139" text-anchor="middle">3</text>
+<rect x="87" y="106" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="109.0" y="124" text-anchor="middle">Be</text><text class="zn" x="109.0" y="139" text-anchor="middle">4</text>
+<rect x="604" y="106" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="626.0" y="124" text-anchor="middle">B</text><text class="zn" x="626.0" y="139" text-anchor="middle">5</text>
+<rect x="651" y="106" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="673.0" y="124" text-anchor="middle">C</text><text class="zn" x="673.0" y="139" text-anchor="middle">6</text>
+<rect x="698" y="106" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="720.0" y="124" text-anchor="middle">N</text><text class="zn" x="720.0" y="139" text-anchor="middle">7</text>
+<rect x="745" y="106" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="767.0" y="124" text-anchor="middle">O</text><text class="zn" x="767.0" y="139" text-anchor="middle">8</text>
+<rect x="792" y="106" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="814.0" y="124" text-anchor="middle">F</text><text class="zn" x="814.0" y="139" text-anchor="middle">9</text>
+<rect x="839" y="106" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="861.0" y="124" text-anchor="middle">Ne</text><text class="zn" x="861.0" y="139" text-anchor="middle">10</text>
+<rect x="40" y="150" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="62.0" y="168" text-anchor="middle">Na</text><text class="zn" x="62.0" y="183" text-anchor="middle">11</text>
+<rect x="87" y="150" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="109.0" y="168" text-anchor="middle">Mg</text><text class="zn" x="109.0" y="183" text-anchor="middle">12</text>
+<rect x="604" y="150" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="626.0" y="168" text-anchor="middle">Al</text><text class="zn" x="626.0" y="183" text-anchor="middle">13</text>
+<rect x="651" y="150" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="673.0" y="168" text-anchor="middle">Si</text><text class="zn" x="673.0" y="183" text-anchor="middle">14</text>
+<rect x="698" y="150" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="720.0" y="168" text-anchor="middle">P</text><text class="zn" x="720.0" y="183" text-anchor="middle">15</text>
+<rect x="745" y="150" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="767.0" y="168" text-anchor="middle">S</text><text class="zn" x="767.0" y="183" text-anchor="middle">16</text>
+<rect x="792" y="150" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="814.0" y="168" text-anchor="middle">Cl</text><text class="zn" x="814.0" y="183" text-anchor="middle">17</text>
+<rect x="839" y="150" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="861.0" y="168" text-anchor="middle">Ar</text><text class="zn" x="861.0" y="183" text-anchor="middle">18</text>
+<rect x="40" y="194" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="62.0" y="212" text-anchor="middle">K</text><text class="zn" x="62.0" y="227" text-anchor="middle">19</text>
+<rect x="87" y="194" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="109.0" y="212" text-anchor="middle">Ca</text><text class="zn" x="109.0" y="227" text-anchor="middle">20</text>
+<rect x="134" y="194" width="44" height="40" rx="5" fill="#1f5fbf" stroke="var(--ink)" stroke-width="3"/><text class="el" x="156.0" y="212" text-anchor="middle">Sc</text><text class="zn" x="156.0" y="227" text-anchor="middle">21</text>
+<rect x="181" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="203.0" y="212" text-anchor="middle">Ti</text><text class="zn" x="203.0" y="227" text-anchor="middle">22</text>
+<rect x="228" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="250.0" y="212" text-anchor="middle">V</text><text class="zn" x="250.0" y="227" text-anchor="middle">23</text>
+<rect x="275" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="297.0" y="212" text-anchor="middle">Cr</text><text class="zn" x="297.0" y="227" text-anchor="middle">24</text>
+<rect x="322" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="344.0" y="212" text-anchor="middle">Mn</text><text class="zn" x="344.0" y="227" text-anchor="middle">25</text>
+<rect x="369" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="391.0" y="212" text-anchor="middle">Fe</text><text class="zn" x="391.0" y="227" text-anchor="middle">26</text>
+<rect x="416" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="438.0" y="212" text-anchor="middle">Co</text><text class="zn" x="438.0" y="227" text-anchor="middle">27</text>
+<rect x="463" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="485.0" y="212" text-anchor="middle">Ni</text><text class="zn" x="485.0" y="227" text-anchor="middle">28</text>
+<rect x="510" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="532.0" y="212" text-anchor="middle">Cu</text><text class="zn" x="532.0" y="227" text-anchor="middle">29</text>
+<rect x="557" y="194" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="579.0" y="212" text-anchor="middle">Zn</text><text class="zn" x="579.0" y="227" text-anchor="middle">30</text>
+<rect x="604" y="194" width="44" height="40" rx="5" fill="#c2467e" stroke="var(--ink)" stroke-width="3"/><text class="el" x="626.0" y="212" text-anchor="middle">Ga</text><text class="zn" x="626.0" y="227" text-anchor="middle">31</text>
+<rect x="651" y="194" width="44" height="40" rx="5" fill="#c2467e" stroke="var(--ink)" stroke-width="3"/><text class="el" x="673.0" y="212" text-anchor="middle">Ge</text><text class="zn" x="673.0" y="227" text-anchor="middle">32</text>
+<rect x="698" y="194" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="720.0" y="212" text-anchor="middle">As</text><text class="zn" x="720.0" y="227" text-anchor="middle">33</text>
+<rect x="745" y="194" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="767.0" y="212" text-anchor="middle">Se</text><text class="zn" x="767.0" y="227" text-anchor="middle">34</text>
+<rect x="792" y="194" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="814.0" y="212" text-anchor="middle">Br</text><text class="zn" x="814.0" y="227" text-anchor="middle">35</text>
+<rect x="839" y="194" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="861.0" y="212" text-anchor="middle">Kr</text><text class="zn" x="861.0" y="227" text-anchor="middle">36</text>
+<rect x="40" y="238" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="62.0" y="256" text-anchor="middle">Rb</text><text class="zn" x="62.0" y="271" text-anchor="middle">37</text>
+<rect x="87" y="238" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="109.0" y="256" text-anchor="middle">Sr</text><text class="zn" x="109.0" y="271" text-anchor="middle">38</text>
+<rect x="134" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="156.0" y="256" text-anchor="middle">Y</text><text class="zn" x="156.0" y="271" text-anchor="middle">39</text>
+<rect x="181" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="203.0" y="256" text-anchor="middle">Zr</text><text class="zn" x="203.0" y="271" text-anchor="middle">40</text>
+<rect x="228" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="250.0" y="256" text-anchor="middle">Nb</text><text class="zn" x="250.0" y="271" text-anchor="middle">41</text>
+<rect x="275" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="297.0" y="256" text-anchor="middle">Mo</text><text class="zn" x="297.0" y="271" text-anchor="middle">42</text>
+<rect x="322" y="238" width="44" height="40" rx="5" fill="#1f5fbf" stroke="var(--ink)" stroke-width="3"/><text class="el" x="344.0" y="256" text-anchor="middle">Tc</text><text class="zn" x="344.0" y="271" text-anchor="middle">43</text>
+<rect x="369" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="391.0" y="256" text-anchor="middle">Ru</text><text class="zn" x="391.0" y="271" text-anchor="middle">44</text>
+<rect x="416" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="438.0" y="256" text-anchor="middle">Rh</text><text class="zn" x="438.0" y="271" text-anchor="middle">45</text>
+<rect x="463" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="485.0" y="256" text-anchor="middle">Pd</text><text class="zn" x="485.0" y="271" text-anchor="middle">46</text>
+<rect x="510" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="532.0" y="256" text-anchor="middle">Ag</text><text class="zn" x="532.0" y="271" text-anchor="middle">47</text>
+<rect x="557" y="238" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="579.0" y="256" text-anchor="middle">Cd</text><text class="zn" x="579.0" y="271" text-anchor="middle">48</text>
+<rect x="604" y="238" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="626.0" y="256" text-anchor="middle">In</text><text class="zn" x="626.0" y="271" text-anchor="middle">49</text>
+<rect x="651" y="238" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="673.0" y="256" text-anchor="middle">Sn</text><text class="zn" x="673.0" y="271" text-anchor="middle">50</text>
+<rect x="698" y="238" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="720.0" y="256" text-anchor="middle">Sb</text><text class="zn" x="720.0" y="271" text-anchor="middle">51</text>
+<rect x="745" y="238" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="767.0" y="256" text-anchor="middle">Te</text><text class="zn" x="767.0" y="271" text-anchor="middle">52</text>
+<rect x="792" y="238" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="814.0" y="256" text-anchor="middle">I</text><text class="zn" x="814.0" y="271" text-anchor="middle">53</text>
+<rect x="839" y="238" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="861.0" y="256" text-anchor="middle">Xe</text><text class="zn" x="861.0" y="271" text-anchor="middle">54</text>
+<rect x="40" y="282" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="62.0" y="300" text-anchor="middle">Cs</text><text class="zn" x="62.0" y="315" text-anchor="middle">55</text>
+<rect x="87" y="282" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="109.0" y="300" text-anchor="middle">Ba</text><text class="zn" x="109.0" y="315" text-anchor="middle">56</text>
+<rect x="181" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="203.0" y="406" text-anchor="middle">La</text><text class="zn" x="203.0" y="421" text-anchor="middle">57</text>
+<rect x="228" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="250.0" y="406" text-anchor="middle">Ce</text><text class="zn" x="250.0" y="421" text-anchor="middle">58</text>
+<rect x="275" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="297.0" y="406" text-anchor="middle">Pr</text><text class="zn" x="297.0" y="421" text-anchor="middle">59</text>
+<rect x="322" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="344.0" y="406" text-anchor="middle">Nd</text><text class="zn" x="344.0" y="421" text-anchor="middle">60</text>
+<rect x="369" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="391.0" y="406" text-anchor="middle">Pm</text><text class="zn" x="391.0" y="421" text-anchor="middle">61</text>
+<rect x="416" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="438.0" y="406" text-anchor="middle">Sm</text><text class="zn" x="438.0" y="421" text-anchor="middle">62</text>
+<rect x="463" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="485.0" y="406" text-anchor="middle">Eu</text><text class="zn" x="485.0" y="421" text-anchor="middle">63</text>
+<rect x="510" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="532.0" y="406" text-anchor="middle">Gd</text><text class="zn" x="532.0" y="421" text-anchor="middle">64</text>
+<rect x="557" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="579.0" y="406" text-anchor="middle">Tb</text><text class="zn" x="579.0" y="421" text-anchor="middle">65</text>
+<rect x="604" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="626.0" y="406" text-anchor="middle">Dy</text><text class="zn" x="626.0" y="421" text-anchor="middle">66</text>
+<rect x="651" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="673.0" y="406" text-anchor="middle">Ho</text><text class="zn" x="673.0" y="421" text-anchor="middle">67</text>
+<rect x="698" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="720.0" y="406" text-anchor="middle">Er</text><text class="zn" x="720.0" y="421" text-anchor="middle">68</text>
+<rect x="745" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="767.0" y="406" text-anchor="middle">Tm</text><text class="zn" x="767.0" y="421" text-anchor="middle">69</text>
+<rect x="792" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="814.0" y="406" text-anchor="middle">Yb</text><text class="zn" x="814.0" y="421" text-anchor="middle">70</text>
+<rect x="839" y="388" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="861.0" y="406" text-anchor="middle">Lu</text><text class="zn" x="861.0" y="421" text-anchor="middle">71</text>
+<rect x="181" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="203.0" y="300" text-anchor="middle">Hf</text><text class="zn" x="203.0" y="315" text-anchor="middle">72</text>
+<rect x="228" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="250.0" y="300" text-anchor="middle">Ta</text><text class="zn" x="250.0" y="315" text-anchor="middle">73</text>
+<rect x="275" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="297.0" y="300" text-anchor="middle">W</text><text class="zn" x="297.0" y="315" text-anchor="middle">74</text>
+<rect x="322" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="344.0" y="300" text-anchor="middle">Re</text><text class="zn" x="344.0" y="315" text-anchor="middle">75</text>
+<rect x="369" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="391.0" y="300" text-anchor="middle">Os</text><text class="zn" x="391.0" y="315" text-anchor="middle">76</text>
+<rect x="416" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="438.0" y="300" text-anchor="middle">Ir</text><text class="zn" x="438.0" y="315" text-anchor="middle">77</text>
+<rect x="463" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="485.0" y="300" text-anchor="middle">Pt</text><text class="zn" x="485.0" y="315" text-anchor="middle">78</text>
+<rect x="510" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="532.0" y="300" text-anchor="middle">Au</text><text class="zn" x="532.0" y="315" text-anchor="middle">79</text>
+<rect x="557" y="282" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="579.0" y="300" text-anchor="middle">Hg</text><text class="zn" x="579.0" y="315" text-anchor="middle">80</text>
+<rect x="604" y="282" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="626.0" y="300" text-anchor="middle">Tl</text><text class="zn" x="626.0" y="315" text-anchor="middle">81</text>
+<rect x="651" y="282" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="673.0" y="300" text-anchor="middle">Pb</text><text class="zn" x="673.0" y="315" text-anchor="middle">82</text>
+<rect x="698" y="282" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="720.0" y="300" text-anchor="middle">Bi</text><text class="zn" x="720.0" y="315" text-anchor="middle">83</text>
+<rect x="745" y="282" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="767.0" y="300" text-anchor="middle">Po</text><text class="zn" x="767.0" y="315" text-anchor="middle">84</text>
+<rect x="792" y="282" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="814.0" y="300" text-anchor="middle">At</text><text class="zn" x="814.0" y="315" text-anchor="middle">85</text>
+<rect x="839" y="282" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="861.0" y="300" text-anchor="middle">Rn</text><text class="zn" x="861.0" y="315" text-anchor="middle">86</text>
+<rect x="40" y="326" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="62.0" y="344" text-anchor="middle">Fr</text><text class="zn" x="62.0" y="359" text-anchor="middle">87</text>
+<rect x="87" y="326" width="44" height="40" rx="5" fill="#e07b39"/><text class="el" x="109.0" y="344" text-anchor="middle">Ra</text><text class="zn" x="109.0" y="359" text-anchor="middle">88</text>
+<rect x="181" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="203.0" y="450" text-anchor="middle">Ac</text><text class="zn" x="203.0" y="465" text-anchor="middle">89</text>
+<rect x="228" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="250.0" y="450" text-anchor="middle">Th</text><text class="zn" x="250.0" y="465" text-anchor="middle">90</text>
+<rect x="275" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="297.0" y="450" text-anchor="middle">Pa</text><text class="zn" x="297.0" y="465" text-anchor="middle">91</text>
+<rect x="322" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="344.0" y="450" text-anchor="middle">U</text><text class="zn" x="344.0" y="465" text-anchor="middle">92</text>
+<rect x="369" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="391.0" y="450" text-anchor="middle">Np</text><text class="zn" x="391.0" y="465" text-anchor="middle">93</text>
+<rect x="416" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="438.0" y="450" text-anchor="middle">Pu</text><text class="zn" x="438.0" y="465" text-anchor="middle">94</text>
+<rect x="463" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="485.0" y="450" text-anchor="middle">Am</text><text class="zn" x="485.0" y="465" text-anchor="middle">95</text>
+<rect x="510" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="532.0" y="450" text-anchor="middle">Cm</text><text class="zn" x="532.0" y="465" text-anchor="middle">96</text>
+<rect x="557" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="579.0" y="450" text-anchor="middle">Bk</text><text class="zn" x="579.0" y="465" text-anchor="middle">97</text>
+<rect x="604" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="626.0" y="450" text-anchor="middle">Cf</text><text class="zn" x="626.0" y="465" text-anchor="middle">98</text>
+<rect x="651" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="673.0" y="450" text-anchor="middle">Es</text><text class="zn" x="673.0" y="465" text-anchor="middle">99</text>
+<rect x="698" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="720.0" y="450" text-anchor="middle">Fm</text><text class="zn" x="720.0" y="465" text-anchor="middle">100</text>
+<rect x="745" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="767.0" y="450" text-anchor="middle">Md</text><text class="zn" x="767.0" y="465" text-anchor="middle">101</text>
+<rect x="792" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="814.0" y="450" text-anchor="middle">No</text><text class="zn" x="814.0" y="465" text-anchor="middle">102</text>
+<rect x="839" y="432" width="44" height="40" rx="5" fill="#2e8b57"/><text class="el" x="861.0" y="450" text-anchor="middle">Lr</text><text class="zn" x="861.0" y="465" text-anchor="middle">103</text>
+<rect x="181" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="203.0" y="344" text-anchor="middle">Rf</text><text class="zn" x="203.0" y="359" text-anchor="middle">104</text>
+<rect x="228" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="250.0" y="344" text-anchor="middle">Db</text><text class="zn" x="250.0" y="359" text-anchor="middle">105</text>
+<rect x="275" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="297.0" y="344" text-anchor="middle">Sg</text><text class="zn" x="297.0" y="359" text-anchor="middle">106</text>
+<rect x="322" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="344.0" y="344" text-anchor="middle">Bh</text><text class="zn" x="344.0" y="359" text-anchor="middle">107</text>
+<rect x="369" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="391.0" y="344" text-anchor="middle">Hs</text><text class="zn" x="391.0" y="359" text-anchor="middle">108</text>
+<rect x="416" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="438.0" y="344" text-anchor="middle">Mt</text><text class="zn" x="438.0" y="359" text-anchor="middle">109</text>
+<rect x="463" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="485.0" y="344" text-anchor="middle">Ds</text><text class="zn" x="485.0" y="359" text-anchor="middle">110</text>
+<rect x="510" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="532.0" y="344" text-anchor="middle">Rg</text><text class="zn" x="532.0" y="359" text-anchor="middle">111</text>
+<rect x="557" y="326" width="44" height="40" rx="5" fill="#1f5fbf"/><text class="el" x="579.0" y="344" text-anchor="middle">Cn</text><text class="zn" x="579.0" y="359" text-anchor="middle">112</text>
+<rect x="604" y="326" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="626.0" y="344" text-anchor="middle">Nh</text><text class="zn" x="626.0" y="359" text-anchor="middle">113</text>
+<rect x="651" y="326" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="673.0" y="344" text-anchor="middle">Fl</text><text class="zn" x="673.0" y="359" text-anchor="middle">114</text>
+<rect x="698" y="326" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="720.0" y="344" text-anchor="middle">Mc</text><text class="zn" x="720.0" y="359" text-anchor="middle">115</text>
+<rect x="745" y="326" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="767.0" y="344" text-anchor="middle">Lv</text><text class="zn" x="767.0" y="359" text-anchor="middle">116</text>
+<rect x="792" y="326" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="814.0" y="344" text-anchor="middle">Ts</text><text class="zn" x="814.0" y="359" text-anchor="middle">117</text>
+<rect x="839" y="326" width="44" height="40" rx="5" fill="#c2467e"/><text class="el" x="861.0" y="344" text-anchor="middle">Og</text><text class="zn" x="861.0" y="359" text-anchor="middle">118</text>
+<rect x="134" y="282" width="44" height="40" rx="5" fill="none" stroke="#2e8b57" stroke-width="2" stroke-dasharray="4 3"/><text class="zn2" x="156.0" y="307" text-anchor="middle">57-71</text>
+<rect x="134" y="326" width="44" height="40" rx="5" fill="none" stroke="#2e8b57" stroke-width="2" stroke-dasharray="4 3"/><text class="zn2" x="156.0" y="351" text-anchor="middle">89-103</text>
+    <text class="s" x="40" y="404">Lanthanides</text>
+    <text class="s" x="40" y="448">Actinides</text>
+    <text class="t" x="40" y="500">← plus métallique</text>
+    <text class="t" x="860" y="500" text-anchor="end">plus non-métallique →</text>
+    <path d="M190 495 H700" stroke="var(--mute)" stroke-width="2" stroke-dasharray="5 5"/>
+    <text class="s" x="450" y="528" text-anchor="middle">Nombres en haut : groupes 1 à 18 · à gauche : périodes 1 à 7 · petit nombre dans la case : numéro atomique</text>
+  </svg>
+  <div class="lg">
+    <span><span class="sw" style="background:#e07b39"></span>Bloc s : métaux alcalins et alcalino-terreux (+ H, He)</span>
+    <span><span class="sw" style="background:#1f5fbf"></span>Bloc d : métaux de transition (fer, cuivre, or…)</span>
+    <span><span class="sw" style="background:#c2467e"></span>Bloc p : carbone, oxygène, halogènes, gaz nobles…</span>
+    <span><span class="sw" style="background:#2e8b57"></span>Bloc f : lanthanides et actinides, sortis du tableau pour gagner de la place</span>
+  </div>
+  <p class="cap">Forme standard à 18 colonnes, simplifiée. La place exacte du lanthane et du lutétium (groupe 3) fait encore débat chez les chimistes.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Créateur</dt><dd>Dmitri Mendeleïev (1834-1907), chimiste russe</dd>
+    <dt>Présentation</dt><dd>6 mars 1869, Société russe de chimie</dd>
+    <dt>Contenu</dt><dd>118 éléments, 7 périodes, 18 groupes</dd>
+    <dt>Critère</dt><dd>Numéro atomique (protons) depuis Moseley, 1913 ; masse atomique à l'origine</dd>
+    <dt>Éléments stables</dt><dd>80 éléments ont au moins un isotope stable (de 1 à 82, sauf technétium et prométhium)</dd>
+    <dt>Dernier complété</dt><dd>Noms des éléments 113, 115, 117 et 118 validés par l'UICPA le 28 novembre 2016</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🎯</span>Les prédictions de Mendeleïev</h2>
+  <p style="font-size:15px;color:var(--mute)">Nom provisoire (« eka » = « un » en sanskrit : un rang sous l'élément connu) → élément découvert</p>
+  <ul class="list">
+    <li><b>Eka-aluminium</b> → <b>gallium</b>, découvert en 1875 par le Français Paul-Émile Lecoq de Boisbaudran, sans connaître la prédiction.</li>
+    <li><b>Eka-bore</b> → <b>scandium</b>, découvert en 1879 par le Suédois Lars Fredrik Nilson.</li>
+    <li><b>Eka-silicium</b> → <b>germanium</b>, découvert en 1886 ; masse prévue 72, mesurée environ 72,6.</li>
+    <li><b>Eka-manganèse</b> → <b>technétium</b>, seulement obtenu en 1937, premier élément fabriqué artificiellement.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <div class="figs">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/b/bb/Mendeleev%27s_periodic_table_%281869_year%29.jpg" alt="Le tableau de Mendeleïev de 1869, en russe : des symboles d'éléments suivis de leur masse atomique, disposés en colonnes, avec des points d'interrogation pour les éléments manquants, comme « ? = 68 » et « ? = 70 »." loading="lazy" style="width:100%;height:auto;border-radius:10px;background:#fff" onerror="this.closest('figure').remove()">
+      <figcaption><b>Le tableau de 1869</b> : « Essai d'un système des éléments fondé sur leur masse atomique et leurs affinités chimiques ». Les « ? = 68 » et « ? = 70 » annoncent le gallium et le germanium. Dmitri Mendeleïev, 1869, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mendeleev%27s_periodic_table_(1869_year).jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Huge_Mendeleev_periodic_table_of_elements_in_Dubna.jpg/1280px-Huge_Mendeleev_periodic_table_of_elements_in_Dubna.jpg" alt="Façade d'un bâtiment à Dubna (Russie) couverte d'un immense tableau périodique coloré, jusqu'à l'oganesson, avec les lanthanides et actinides sur deux lignes en dessous." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Aujourd'hui</b> : tableau géant sur une façade de Dubna, ville russe où plusieurs éléments superlourds ont été synthétisés. Photo Salixinto, 28 juillet 2021, licence CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Huge_Mendeleev_periodic_table_of_elements_in_Dubna.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1817</b><span>L'Allemand Johann Döbereiner repère des « triades » : trois éléments semblables dont celui du milieu a une masse proche de la moyenne des deux autres.</span></li>
+    <li><b>1862-1864</b><span>Le Français Béguyer de Chancourtois enroule les éléments sur une hélice ; l'Anglais John Newlands propose sa « loi des octaves » ; l'Allemand Lothar Meyer publie une première classification.</span></li>
+    <li><b>6 mars 1869</b><span>Mendeleïev présente son tableau, avec des cases vides et des prédictions chiffrées.</span></li>
+    <li><b>1875-1886</b><span>Découverte du gallium, du scandium et du germanium : les prédictions se vérifient, le tableau s'impose.</span></li>
+    <li><b>1894</b><span>Ramsay et Rayleigh découvrent l'argon : toute une colonne nouvelle, celle des gaz nobles, s'ajoute.</span></li>
+    <li><b>1913</b><span>Henry Moseley montre que le bon critère est le numéro atomique (la charge du noyau), et non la masse.</span></li>
+    <li><b>1945</b><span>Glenn Seaborg place les actinides dans une ligne à part : le tableau prend sa forme moderne.</span></li>
+    <li><b>2016</b><span>Nihonium, moscovium, tennesse et oganesson complètent la 7e ligne.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le numéro atomique</h3><p>Le nombre de protons du noyau : il définit l'élément et fixe sa case.</p></div>
+    <div><h3>La période</h3><p>Une ligne du tableau ; on passe à la suivante quand une nouvelle couche d'électrons commence.</p></div>
+    <div><h3>Le groupe</h3><p>Une colonne : ses éléments ont le même nombre d'électrons externes, donc des réactions voisines.</p></div>
+    <div><h3>Les gaz nobles</h3><p>La dernière colonne (hélium, néon, argon…) : des gaz qui ne réagissent presque pas.</p></div>
+    <div><h3>Les superlourds</h3><p>Éléments au-delà de l'uranium, fabriqués en accélérateur, souvent instables en une fraction de seconde.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi ça marche ?</b> Les propriétés chimiques d'un atome dépendent surtout de ses électrons les plus extérieurs. Quand on ajoute un proton (et donc un électron) à chaque case, les électrons remplissent des couches successives. À chaque nouvelle couche, la même configuration externe revient : le sodium ressemble au lithium, le chlore au fluor. Le tableau rend visible ce retour régulier.</p>
+  <p><b>Le coup de génie de Mendeleïev.</b> D'autres avaient vu des régularités avant lui. Sa force fut d'oser : laisser des trous plutôt que forcer un élément dans la mauvaise case, corriger des masses atomiques qu'il jugeait fausses, et inverser l'ordre quand la chimie l'exigeait (tellure avant iode). Il ignorait l'existence des protons : la raison profonde de son classement ne fut comprise qu'au XXe siècle, avec la physique quantique.</p>
+  <p><b>Un tableau toujours ouvert.</b> Les éléments au-delà de 118 sont recherchés dans des laboratoires au Japon, en Russie, aux États-Unis et en Allemagne. Ils ouvriraient une 8e période, avec un nouveau type d'orbitales (bloc g) jamais observé.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le tableau est la boussole de toute la chimie : il permet de deviner comment un élément va réagir, quels composés il formera, ou par quoi remplacer un métal rare. Il guide la recherche de matériaux pour les batteries, les semi-conducteurs ou les médicaments.</p>
+  <p>Il est aussi un symbole universel de la science : l'ONU a fait de 2019, ses 150 ans, l'Année internationale du tableau périodique.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Mendeleïev racontait avoir vu l'agencement complet de son tableau en rêve, puis l'avoir noté au réveil.</li>
+    <li>Il n'a jamais reçu le prix Nobel, malgré plusieurs nominations entre 1905 et 1907 ; l'élément 101 porte son nom, le mendélévium.</li>
+    <li>Quatre éléments (yttrium, ytterbium, terbium, erbium) doivent leur nom au même village suédois, Ytterby, où l'on trouva le minerai qui les contenait.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Les éléments sont rangés par masse. »</b> Plus maintenant : c'est le numéro atomique. D'où quelques inversions, comme l'argon (plus lourd) avant le potassium.</li>
+    <li><b>« Mendeleïev a tout inventé seul. »</b> Newlands, Chancourtois, Meyer ou Odling ont proposé des classifications proches ; Mendeleïev s'est imposé grâce à ses prédictions.</li>
+    <li><b>« Le tableau est terminé. »</b> La 7e ligne est pleine, mais rien n'interdit de fabriquer l'élément 119 ou 120.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Élément chimique</b></dt><dd style="margin:0 0 8px">Ensemble des atomes qui ont le même nombre de protons.</dd>
+    <dt><b>Isotope</b></dt><dd style="margin:0 0 8px">Variante d'un élément avec un nombre de neutrons différent (carbone 12, carbone 14…).</dd>
+    <dt><b>Masse atomique</b></dt><dd style="margin:0 0 8px">Masse moyenne d'un atome de l'élément, critère de classement au XIXe siècle.</dd>
+    <dt><b>UICPA</b></dt><dd style="margin:0 0 8px">Union internationale de chimie pure et appliquée, qui valide les nouveaux éléments et leurs noms.</dd>
+    <dt><b>Halogènes</b></dt><dd style="margin:0">Groupe 17 (fluor, chlore, brome, iode) : des éléments très réactifs.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« En 1869, Mendeleïev a laissé des cases vides dans son tableau et décrit à l'avance des éléments que personne n'avait vus. Six ans plus tard, un chimiste français découvrait le gallium… et lui donnait raison. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Selon quel critère les éléments sont-ils rangés aujourd'hui ?</summary><p>Leur numéro atomique, c'est-à-dire le nombre de protons de leur noyau.</p></details>
+  <details><summary>2. Que représente une colonne du tableau ?</summary><p>Un groupe, ou famille : des éléments aux propriétés chimiques semblables (par exemple les gaz nobles dans la dernière colonne).</p></details>
+  <details><summary>3. Quel élément, découvert en 1875, a confirmé une prédiction de Mendeleïev ?</summary><p>Le gallium, qu'il appelait « eka-aluminium ».</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Primo Levi, <i>Le Système périodique</i> (1975), récits autobiographiques dont chaque chapitre porte le nom d'un élément.</li>
+    <li><b>Lire :</b> Sam Kean, <i>The Disappearing Spoon</i> (2010), anecdotes sur chaque case du tableau.</li>
+    <li><b>Explorer :</b> le tableau interactif de l'UICPA ou de la Société chimique de France, pour découvrir chaque élément.</li>
+    <li><b>Dans la Bibliothèque :</b> <a href="carbone-14.html">Le carbone 14</a>, un isotope célèbre du sixième élément.</li>
+    <li><b>Fiches liées à faire :</b> l'atome et ses particules · Marie Curie et la radioactivité · les terres rares</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Tableau_p%C3%A9riodique_des_%C3%A9l%C3%A9ments">Wikipédia – Tableau périodique des éléments</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Periodic_table">Wikipedia – Periodic table</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Mendeleev%27s_predicted_elements">Wikipedia – Mendeleev's predicted elements</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Dmitri_Mendeleev">Wikipedia – Dmitri Mendeleev</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 19 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
