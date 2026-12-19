@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le Radeau de la Méduse</title>
+<meta name="description" content="Fiche de culture générale : Le Radeau de la Méduse de Théodore Géricault (1818-1819), un naufrage réel devenu manifeste du romantisme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#261d33);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e);--sea:light-dark(#dfe9e6,#1f2d2b);--sky:light-dark(#efe7dc,#2a2620);--acc2:light-dark(#6b3fa0,#b48ce6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--acc2);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--acc2)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--acc2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:500 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:700 15px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.legend{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,270px),1fr));gap:8px 18px;margin:14px 0 0;padding:0;list-style:none;font-size:15px}
+.legend li{display:grid;grid-template-columns:28px minmax(0,1fr);gap:8px;align-items:start}
+.legend .n{display:inline-flex;width:26px;height:26px;border-radius:50%;background:var(--c);color:#fff;font-weight:700;font-size:14px;align-items:center;justify-content:center}
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--acc2);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media(max-width:520px){.tl::before{left:5.4em}.tl li{grid-template-columns:4.6em minmax(0,1fr)}.tl li::after{left:calc(5.4em - 5px)}.tl b{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Peinture romantique</span>
+  <h1>Le Radeau de la Méduse</h1>
+  <p><b>En une phrase :</b> l'immense toile de Théodore Géricault (1818-1819) qui transforme un naufrage réel et scandaleux en un drame universel, et fait entrer le romantisme dans la grande peinture française.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un fait divers vrai.</b> En juillet 1816, la frégate <i>Méduse</i> s'échoue au large de l'actuelle Mauritanie. Environ 150 hommes, entassés sur un radeau abandonné par les canots, dérivent près de deux semaines : 15 seulement sont retrouvés vivants.</li>
+    <li><b>Un tableau-choc.</b> Géricault, 27 ans, peint l'instant où les survivants aperçoivent au loin un navire, sans savoir s'il les a vus. La toile mesure environ 4,9 × 7,2 m : les corps du premier plan sont plus grands que nature.</li>
+    <li><b>Un tournant de l'art.</b> Au Salon de 1819, l'œuvre divise : elle rompt avec le calme néoclassique et devient un emblème du romantisme. Elle est au Louvre depuis 1824.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔺</span>Lire le tableau : une composition en tension</h2>
+  <svg viewBox="0 0 900 620" role="img" aria-label="Schéma simplifié de la composition du tableau : deux pyramides, celle du mât à gauche et celle des survivants à droite, une grande diagonale qui monte des cadavres en bas à gauche vers l'homme qui agite un tissu en haut à droite, une ligne d'horizon haute avec le navire Argus minuscule, et une vague menaçante à gauche.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+    </defs>
+    <!-- cadre -->
+    <rect x="20" y="15" width="860" height="590" rx="6" fill="var(--sky)" stroke="var(--line)" stroke-width="2"/>
+    <rect x="21" y="255" width="858" height="349" fill="var(--sea)"/>
+    <!-- horizon -->
+    <line x1="20" y1="255" x2="880" y2="255" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text class="s" x="868" y="247" text-anchor="end">horizon</text>
+    <!-- vague -->
+    <path d="M22 300 C60 200 120 170 175 205 C150 210 130 235 128 262 C90 250 60 270 22 330 Z" fill="var(--mute)" opacity=".35"/>
+    <!-- radeau (plancher) -->
+    <path d="M60 520 L840 455 L870 560 L90 600 Z" fill="#8a6a45" opacity=".35"/>
+    <!-- voile -->
+    <path d="M130 75 L415 150 L330 300 L185 430 Z" fill="var(--mute)" opacity=".22"/>
+    <!-- pyramide gauche (mât) -->
+    <path d="M310 22 L95 560 L560 560 Z" fill="none" stroke="var(--acc2)" stroke-width="3" stroke-dasharray="9 6"/>
+    <line x1="310" y1="22" x2="372" y2="430" stroke="var(--ink)" stroke-width="5" stroke-linecap="round"/>
+    <!-- pyramide droite (survivants) -->
+    <path d="M620 80 L410 560 L850 560 Z" fill="var(--c)" fill-opacity=".14" stroke="var(--acc2)" stroke-width="3"/>
+    <!-- grande diagonale -->
+    <path d="M110 500 L600 108" stroke="#d0661b" stroke-width="4" fill="none" marker-end="url(#ar)"/>
+    <!-- seconde diagonale vers l'Argus -->
+    <path d="M300 545 L770 262" stroke="#d0661b" stroke-width="2.5" fill="none" stroke-dasharray="7 6" marker-end="url(#ar)"/>
+    <!-- Argus -->
+    <path d="M778 251 l14 0 l-3 4 l-8 0 z M785 251 l0 -9" stroke="var(--ink)" stroke-width="1.6" fill="var(--ink)"/>
+    <!-- figure au sommet -->
+    <circle cx="620" cy="80" r="9" fill="var(--ink)"/>
+    <path d="M628 74 q16 -14 32 -6" stroke="#c0392b" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- numéros -->
+    <g font-family="Inter,sans-serif" font-weight="700" font-size="15" text-anchor="middle" fill="#fff">
+      <circle cx="160" cy="545" r="15" fill="var(--c)" stroke="#fff" stroke-width="2"/><text x="160" y="550">1</text>
+      <circle cx="270" cy="70" r="15" fill="var(--c)" stroke="#fff" stroke-width="2"/><text x="270" y="75">2</text>
+      <circle cx="660" cy="105" r="15" fill="var(--c)" stroke="#fff" stroke-width="2"/><text x="660" y="110">3</text>
+      <circle cx="420" cy="250" r="15" fill="var(--c)" stroke="#fff" stroke-width="2"/><text x="420" y="255">4</text>
+      <circle cx="790" cy="214" r="15" fill="var(--c)" stroke="#fff" stroke-width="2"/><text x="790" y="219">5</text>
+      <circle cx="70" cy="215" r="15" fill="var(--c)" stroke="#fff" stroke-width="2"/><text x="70" y="220">6</text>
+    </g>
+    <text class="t" x="560" y="588" text-anchor="middle">Le radeau : plancher instable, corps et tonneaux</text>
+  </svg>
+  <ol class="legend">
+    <li><span class="n">1</span><span><b>La base :</b> morts et mourants au premier plan, à la limite du cadre, presque dans l'espace du spectateur.</span></li>
+    <li><span class="n">2</span><span><b>Pyramide du mât :</b> la voile gonflée et le gréement guident l'œil vers la vague à gauche.</span></li>
+    <li><span class="n">3</span><span><b>Le sommet de l'espoir :</b> un homme noir, juché sur un tonneau, agite un tissu vers l'horizon.</span></li>
+    <li><span class="n">4</span><span><b>La grande diagonale :</b> elle monte des cadavres (bas gauche) vers les vivants (haut droit), du désespoir à l'espoir.</span></li>
+    <li><span class="n">5</span><span><b>L'Argus :</b> le navire sauveteur n'est qu'un point minuscule sur l'horizon.</span></li>
+    <li><span class="n">6</span><span><b>La vague :</b> une lame menace de submerger le radeau, contrepoint du salut espéré.</span></li>
+  </ol>
+  <p class="cap">Schéma simplifié et approximatif de la structure de l'œuvre (pas une reproduction), d'après les analyses citées par Wikipédia.</p>
+</section>
+
+<section class="card full">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/15/JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg/1280px-JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_%28Museo_del_Louvre%2C_1818-19%29.jpg" alt="Le tableau de Géricault : sur un radeau de planches battu par les vagues, sous un ciel d'orage, des naufragés épuisés ; à gauche des corps inertes et un homme âgé tenant un jeune mort, au centre le mât et sa voile, à droite un groupe qui se hisse vers un homme agitant un tissu au sommet." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption><b>L'œuvre</b> : Théodore Géricault, <i>Le Radeau de la Méduse</i>, 1818-1819, huile sur toile, 491 × 716 cm, musée du Louvre. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Artiste</dt><dd>Théodore Géricault (1791-1824), peintre romantique français</dd>
+    <dt>Dates</dt><dd>Peint de 1818 à 1819 ; environ 8 mois de travail sur la toile, 18 mois de projet</dd>
+    <dt>Technique</dt><dd>Huile sur toile</dd>
+    <dt>Format</dt><dd>491 × 716 cm, l'un des plus grands tableaux du Louvre</dd>
+    <dt>Titre initial</dt><dd><i>Scène d'un naufrage</i> (Salon de 1819)</dd>
+    <dt>Lieu</dt><dd>Musée du Louvre, Paris (grandes salles rouges de la peinture française)</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">📉</span>Le radeau en chiffres</h2>
+  <svg viewBox="0 0 440 260" role="img" aria-label="Barres : environ 400 personnes à bord de la Méduse, environ 149 sur le radeau, 15 retrouvés vivants le 17 juillet, une dizaine de survivants au final.">
+    <text class="s" x="0" y="16">Personnes (ordre de grandeur)</text>
+    <text class="t" x="0" y="52">Sur la Méduse</text>
+    <rect x="140" y="34" width="290" height="26" rx="5" fill="var(--mute)" opacity=".5"/><text class="t" x="420" y="53" text-anchor="end">≈ 400</text>
+    <text class="t" x="0" y="102">Sur le radeau</text>
+    <rect x="140" y="84" width="108" height="26" rx="5" fill="var(--c)"/><text class="t" x="256" y="103">≈ 149</text>
+    <text class="t" x="0" y="152">Retrouvés vivants</text>
+    <rect x="140" y="134" width="11" height="26" rx="3" fill="#d0661b"/><text class="t" x="160" y="153">15</text>
+    <text class="t" x="0" y="202">Survivants finaux</text>
+    <rect x="140" y="184" width="7" height="26" rx="3" fill="var(--bad)"/><text class="t" x="156" y="203">≈ 10</text>
+    <text class="s" x="0" y="246">13 jours de dérive, du 5 au 17 juillet 1816</text>
+  </svg>
+  <p class="cap">Les récits divergent légèrement : au moins 147, souvent 149 personnes sur le radeau.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>17 juin 1816</b><span>La frégate <i>Méduse</i> quitte l'île d'Aix pour reprendre possession du Sénégal, rendu à la France après la chute de Napoléon. Le capitaine, un noble revenu d'exil, n'a pas navigué depuis plus de 20 ans.</span></li>
+    <li><b>2 juillet 1816</b><span>Erreur de navigation : la frégate s'échoue sur le banc d'Arguin, à une soixantaine de kilomètres de la côte mauritanienne.</span></li>
+    <li><b>5-17 juillet</b><span>Le radeau, d'abord remorqué, est abandonné par les canots. Faim, soif, mutineries, folie et cannibalisme : le brick <i>Argus</i> recueille 15 hommes.</span></li>
+    <li><b>Nov. 1817</b><span>Deux rescapés, le chirurgien Henri Savigny et l'ingénieur Alexandre Corréard, publient leur récit : le scandale éclabousse la monarchie restaurée.</span></li>
+    <li><b>1818-1819</b><span>Géricault rencontre des survivants, fait construire une maquette du radeau, étudie des mourants et des cadavres, puis peint la toile.</span></li>
+    <li><b>25 août 1819</b><span>Présenté au Salon sous le titre <i>Scène d'un naufrage</i>, le tableau divise critiques et public ; il reçoit une médaille d'or mais l'État ne l'achète pas.</span></li>
+    <li><b>1820</b><span>Exposé à Londres (Egyptian Hall) : environ 40 000 visiteurs payants, près de 20 000 francs pour le peintre.</span></li>
+    <li><b>1824</b><span>Géricault meurt à 32 ans ; le Louvre achète la toile pour 6 005 francs.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Théodore Géricault</h3><p>Jeune peintre fortuné, passionné de chevaux et de sujets extrêmes, mort à 32 ans.</p></div>
+    <div><h3>La frégate Méduse</h3><p>Navire de guerre envoyé vers Saint-Louis du Sénégal, perdu par l'incompétence de son commandant.</p></div>
+    <div><h3>Savigny et Corréard</h3><p>Les rescapés dont le récit révèle le drame ; ils conseillent le peintre et posent pour lui.</p></div>
+    <div><h3>L'Argus</h3><p>Le brick qui retrouve le radeau, presque par hasard, en cherchant l'épave.</p></div>
+    <div><h3>Eugène Delacroix</h3><p>Ami de Géricault, il pose pour un mort du premier plan et en tire l'élan de ses grandes toiles.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un sujet d'actualité, pas d'histoire ancienne.</b> À l'époque, la « grande peinture » montre des héros antiques, des scènes bibliques ou des victoires. Géricault choisit un fait divers récent, sans héros, où les victimes sont des marins et des soldats anonymes. Le naufrage est aussi politique : le commandant devait son poste à la monarchie restaurée, et les libéraux font du tableau une accusation contre le pouvoir.</p>
+  <p><b>Une enquête avant le pinceau.</b> Géricault interroge les survivants, fait bâtir une maquette fidèle du radeau et va observer des mourants et des cadavres à la morgue de l'hôpital Beaujon. Il choisit de ne pas peindre le cannibalisme ni les massacres, mais l'instant ambigu où l'espoir renaît, alors que le navire s'éloigne encore.</p>
+  <p><b>Une rupture de style.</b> Les corps restent sculpturaux, hérités de Michel-Ange et de l'Antiquité, mais la composition est instable, les contrastes violents, les couleurs sombres. Placer un homme noir au sommet de la composition est aussi un geste fort, lu comme une prise de position contre la traite négrière. Le romantisme est en marche.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le tableau est devenu une image-symbole de la détresse en mer : il est régulièrement cité et détourné à propos des naufrages de migrants en Méditerranée, ou pour parler d'une situation désespérée (« c'est le radeau de la Méduse »).</p>
+  <p>Il pose aussi une question toujours actuelle : un artiste peut-il, et doit-il, représenter l'actualité tragique ? Géricault a ouvert la voie au reportage en peinture.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le jeune mort couché sur le ventre au premier plan a été peint d'après Eugène Delacroix, qui servait de modèle à son ami.</li>
+    <li>Les pieds bandés de plusieurs naufragés ne cachent pas une maladresse du peintre : les rescapés protégeaient ainsi leur peau constamment dans l'eau.</li>
+    <li>Le tableau s'assombrit de façon irréversible, à cause du bitume utilisé par Géricault pour ses ombres.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est une scène inventée. »</b> Non : le naufrage est réel, documenté par les rescapés, et plusieurs visages sont ceux de survivants.</li>
+    <li><b>« Le tableau montre le sauvetage. »</b> Non : il montre une première apparition du navire, qui ne les a pas vus ; l'<i>Argus</i> ne reviendra que deux heures plus tard.</li>
+    <li><b>« Le titre a toujours été celui-là. »</b> Au Salon, la toile s'appelle prudemment <i>Scène d'un naufrage</i>, pour ne pas viser trop directement le gouvernement.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Romantisme</b></dt><dd style="margin:0 0 8px">Mouvement (fin XVIIIe-XIXe s.) qui privilégie l'émotion, le drame, la nature déchaînée et l'individu.</dd>
+    <dt><b>Néoclassicisme</b></dt><dd style="margin:0 0 8px">Style inspiré de l'Antiquité, fait d'ordre, de dessin net et de calme, incarné par Jacques-Louis David.</dd>
+    <dt><b>Peinture d'histoire</b></dt><dd style="margin:0 0 8px">Le genre le plus prestigieux à l'époque : grands formats, sujets héroïques ou édifiants.</dd>
+    <dt><b>Salon</b></dt><dd style="margin:0 0 8px">L'exposition officielle de peinture à Paris, où se faisaient les réputations.</dd>
+    <dt><b>Composition pyramidale</b></dt><dd style="margin:0">Organisation des figures en triangle, qui guide le regard vers un sommet.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Au Louvre, regardez bien le jeune mort couché sur le ventre au premier plan du <i>Radeau de la Méduse</i> : c'est Delacroix qui a posé. Dix ans plus tard, il peindra <i>La Liberté guidant le peuple</i>, accrochée dans la même salle. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien d'hommes sont retrouvés vivants sur le radeau ?</summary><p>Quinze, sur environ 150 au départ ; une dizaine seulement survivront au final.</p></details>
+  <details><summary>2. Quel instant précis Géricault a-t-il choisi de peindre ?</summary><p>Le moment où les naufragés aperçoivent au loin le brick Argus et tentent de lui faire signe, sans savoir encore qu'ils seront sauvés.</p></details>
+  <details><summary>3. À quel mouvement artistique le tableau est-il associé ?</summary><p>Au romantisme, dont il est l'un des premiers manifestes en peinture française.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> le tableau au musée du Louvre (aile Denon, salle 700), et les esquisses préparatoires conservées au Louvre et dans d'autres musées.</li>
+    <li><b>Lire :</b> Alexandre Corréard et Henri Savigny, <i>Naufrage de la frégate La Méduse</i> (1817), le récit des rescapés, souvent réédité.</li>
+    <li><b>Lire :</b> Jonathan Miles, <i>Le Radeau de la Méduse</i> (trad. française 2015), pour l'histoire du naufrage et du tableau.</li>
+    <li><b>Dans la Bibliothèque :</b> <a href="le-pandemonium.html">Le Pandémonium (John Martin)</a>, un autre grand drame romantique en peinture.</li>
+    <li><b>Fiches liées à faire :</b> le romantisme · <i>La Liberté guidant le peuple</i> · la Restauration (1814-1830)</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Le_Radeau_de_La_M%C3%A9duse">Wikipédia – Le Radeau de La Méduse</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/The_Raft_of_the_Medusa">Wikipedia – The Raft of the Medusa</a></li>
+    <li><a href="https://commons.wikimedia.org/wiki/File:JEAN_LOUIS_TH%C3%89ODORE_G%C3%89RICAULT_-_La_Balsa_de_la_Medusa_(Museo_del_Louvre,_1818-19).jpg">Wikimedia Commons – reproduction du tableau</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 19 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
