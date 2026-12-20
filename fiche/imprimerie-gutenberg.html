@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'imprimerie de Gutenberg</title>
+<meta name="description" content="Fiche de culture générale : l'imprimerie à caractères mobiles de Gutenberg, comment elle fonctionne, la Bible à 42 lignes et la révolution du livre en Europe.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#eceafb,#1d1c36);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--box:light-dark(#f5f4fd,#1f1f38);--acc2:light-dark(#4338ca,#a9abf6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--acc2);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--acc2)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--acc2)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:700 15px Inter,sans-serif}
+.fig .a{fill:var(--acc2);font:700 15px Inter,sans-serif}
+.fig .big{fill:var(--acc2);font:700 34px "DM Serif Display",Georgia,serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--acc2);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.figs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}@media(max-width:700px){.figs{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.tl::before{left:5.4em}.tl li{grid-template-columns:4.6em minmax(0,1fr)}.tl li::after{left:calc(5.4em - 5px)}.tl b{white-space:normal}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Invention</span>
+  <h1>L'imprimerie de Gutenberg</h1>
+  <p><b>En une phrase :</b> vers 1450, à Mayence, Johannes Gutenberg réunit en un seul procédé des lettres en métal fondues en série, une encre grasse et une presse à vis : on peut enfin produire des livres identiques par centaines, et le savoir se met à circuler comme jamais.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un système plus qu'un objet.</b> Gutenberg n'invente ni la presse, ni le papier, ni même les caractères mobiles (connus en Chine et en Corée). Son génie est d'assembler un procédé complet : fonte des lettres en série, alliage adapté, encre à l'huile, presse.</li>
+    <li><b>La Bible à 42 lignes.</b> Imprimée entre 1452 et 1455 à environ 180 exemplaires, elle est le premier grand livre imprimé en Europe ; 49 exemplaires subsistent, dont une vingtaine complets.</li>
+    <li><b>Une explosion du livre.</b> En 1500, une cinquantaine d'années plus tard, environ 270 villes européennes ont des imprimeries et plus de 20 millions d'exemplaires ont été produits : la Renaissance, la Réforme et la science moderne en profiteront.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⚙️</span>De la lettre à la page, en 6 étapes</h2>
+  <svg viewBox="0 0 900 400" role="img" aria-label="Six étapes : 1, graver un poinçon en acier avec la lettre en relief ; 2, le frapper dans du cuivre pour obtenir une matrice en creux ; 3, couler l'alliage de plomb, étain et antimoine dans un moule à main pour fondre des caractères identiques ; 4, composer les lignes à l'envers dans une forme ; 5, encrer avec des balles de cuir et une encre à l'huile ; 6, presser la feuille avec la presse à vis. Après tirage, les caractères sont rangés et réutilisés.">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--acc2)"/></marker></defs>
+    <!-- ligne 1 -->
+    <rect x="20" y="20" width="250" height="140" rx="12" fill="var(--box)" stroke="var(--c)" stroke-width="2"/>
+    <circle cx="48" cy="48" r="16" fill="var(--c)"/><text class="w" x="48" y="53" text-anchor="middle">1</text>
+    <text class="t" x="74" y="54">Le poinçon</text>
+    <text class="s" x="40" y="86">On grave la lettre en relief,</text>
+    <text class="s" x="40" y="106">à l'envers, au bout d'une</text>
+    <text class="s" x="40" y="126">tige d'acier.</text>
+
+    <rect x="325" y="20" width="250" height="140" rx="12" fill="var(--box)" stroke="var(--c)" stroke-width="2"/>
+    <circle cx="353" cy="48" r="16" fill="var(--c)"/><text class="w" x="353" y="53" text-anchor="middle">2</text>
+    <text class="t" x="379" y="54">La matrice</text>
+    <text class="s" x="345" y="86">Le poinçon est frappé dans</text>
+    <text class="s" x="345" y="106">un bloc de cuivre : la lettre</text>
+    <text class="s" x="345" y="126">y laisse son empreinte en creux.</text>
+
+    <rect x="630" y="20" width="250" height="140" rx="12" fill="var(--box)" stroke="var(--c)" stroke-width="2"/>
+    <circle cx="658" cy="48" r="16" fill="var(--c)"/><text class="w" x="658" y="53" text-anchor="middle">3</text>
+    <text class="t" x="684" y="54">La fonte</text>
+    <text class="s" x="650" y="86">La matrice va dans un moule</text>
+    <text class="s" x="650" y="106">à main ; on y verse le métal :</text>
+    <text class="s" x="650" y="126">des milliers de lettres jumelles.</text>
+
+    <path d="M270 90H317" stroke="var(--acc2)" stroke-width="3" marker-end="url(#ar)"/>
+    <path d="M575 90H622" stroke="var(--acc2)" stroke-width="3" marker-end="url(#ar)"/>
+    <path d="M755 160V202" stroke="var(--acc2)" stroke-width="3" marker-end="url(#ar)"/>
+
+    <!-- ligne 2 -->
+    <rect x="630" y="210" width="250" height="140" rx="12" fill="var(--box)" stroke="var(--c)" stroke-width="2"/>
+    <circle cx="658" cy="238" r="16" fill="var(--c)"/><text class="w" x="658" y="243" text-anchor="middle">4</text>
+    <text class="t" x="684" y="244">La composition</text>
+    <text class="s" x="650" y="276">Lettre par lettre, l'ouvrier</text>
+    <text class="s" x="650" y="296">aligne les caractères, à l'envers,</text>
+    <text class="s" x="650" y="316">et serre la page dans une forme.</text>
+
+    <rect x="325" y="210" width="250" height="140" rx="12" fill="var(--box)" stroke="var(--c)" stroke-width="2"/>
+    <circle cx="353" cy="238" r="16" fill="var(--c)"/><text class="w" x="353" y="243" text-anchor="middle">5</text>
+    <text class="t" x="379" y="244">L'encrage</text>
+    <text class="s" x="345" y="276">Des balles de cuir étalent</text>
+    <text class="s" x="345" y="296">une encre grasse à l'huile,</text>
+    <text class="s" x="345" y="316">qui accroche au métal.</text>
+
+    <rect x="20" y="210" width="250" height="140" rx="12" fill="var(--c)"/>
+    <circle cx="48" cy="238" r="16" fill="#fff"/><text x="48" y="243" text-anchor="middle" style="fill:#4338ca;font:700 15px Inter,sans-serif">6</text>
+    <text class="w" x="74" y="244">La presse à vis</text>
+    <text x="40" y="276" style="fill:#fff;font:13.5px Inter,sans-serif">Un coup de levier presse</text>
+    <text x="40" y="296" style="fill:#fff;font:13.5px Inter,sans-serif">la feuille (papier ou vélin)</text>
+    <text x="40" y="316" style="fill:#fff;font:13.5px Inter,sans-serif">contre les caractères encrés.</text>
+
+    <path d="M630 280H583" stroke="var(--acc2)" stroke-width="3" marker-end="url(#ar)"/>
+    <path d="M325 280H278" stroke="var(--acc2)" stroke-width="3" marker-end="url(#ar)"/>
+
+    <!-- boucle de réutilisation -->
+    <path d="M145 350 C145 392 755 392 755 358" fill="none" stroke="var(--acc2)" stroke-width="2.5" stroke-dasharray="7 6" marker-end="url(#ar)"/>
+    <rect x="300" y="368" width="300" height="26" rx="13" fill="var(--card)"/>
+    <text class="a" x="450" y="386" text-anchor="middle">les lettres sont rangées et réutilisées</text>
+  </svg>
+  <p class="cap">Alliage des caractères : plomb, étain et antimoine, qui fond à basse température et durcit vite. Étapes 1 à 3 : une seule fois par lettre ; étapes 4 à 6 : pour chaque page.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Inventeur</dt><dd>Johannes Gutenberg (vers 1400-1468), orfèvre de Mayence</dd>
+    <dt>Lieu</dt><dd>Strasbourg (essais, vers 1436-1444) puis Mayence (atelier, 1448-1455)</dd>
+    <dt>Financeur</dt><dd>Le marchand Johann Fust, qui prête 800 florins en 1450, puis 800 de plus quelques années après</dd>
+    <dt>Chef-d'œuvre</dt><dd>La Bible à 42 lignes (1452-1455), en latin, environ 1 280 pages</dd>
+    <dt>Tirage</dt><dd>Environ 180 exemplaires, dont une partie sur vélin</dd>
+    <dt>Héritage</dt><dd>Les livres imprimés avant 1501 sont appelés incunables</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini" style="grid-template-columns:minmax(0,1fr)">
+    <div><h3>Les caractères mobiles</h3><p>Une lettre par petit bloc de métal, combinable à l'infini puis réutilisable.</p></div>
+    <div><h3>Le moule à main</h3><p>L'outil qui fond rapidement des lettres de taille parfaitement régulière.</p></div>
+    <div><h3>L'encre à l'huile</h3><p>Plus épaisse que l'encre à l'eau des copistes, elle tient sur le métal.</p></div>
+    <div><h3>Fust et Schoeffer</h3><p>Le financeur et l'ouvrier qui récupèrent l'atelier après le procès de 1455.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📚</span>Un changement d'échelle</h2>
+  <svg viewBox="0 0 900 290" role="img" aria-label="Comparaison : pendant les trois ans qu'un copiste met à recopier une Bible, l'atelier de Gutenberg en imprime environ 180, représentées par 180 petits livres.">
+    <defs><pattern id="bk" x="330" y="70" width="18" height="26" patternUnits="userSpaceOnUse"><rect x="0" y="0" width="12" height="20" rx="2" fill="var(--acc2)"/></pattern></defs>
+    <text class="t" x="150" y="46" text-anchor="middle">Un copiste</text>
+    <rect x="141" y="122" width="18" height="30" rx="3" fill="var(--mute)"/>
+    <text class="big" x="150" y="206" text-anchor="middle">1</text>
+    <text class="s" x="150" y="232" text-anchor="middle">Bible recopiée à la main</text>
+    <path d="M290 50V250" stroke="var(--line)" stroke-width="2"/>
+    <text class="t" x="600" y="46" text-anchor="middle">L'atelier de Gutenberg</text>
+    <rect x="330" y="70" width="540" height="156" fill="url(#bk)"/>
+    <text class="big" x="600" y="266" text-anchor="middle" style="font-size:28px">≈ 180 Bibles imprimées</text>
+    <text class="s" x="150" y="252" text-anchor="middle">dans le même temps (≈ 3 ans)</text>
+  </svg>
+  <p class="cap">Ordre de grandeur souvent cité ; chaque Bible imprimée restait décorée à la main (lettrines, titres en rouge).</p>
+</section>
+
+<section class="card full">
+  <div class="figs">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/46/Gutenberg%27s_printing_press_in_the_Gutenberg_Museum%2C_Mainz%2C_Germany_%2848988292696%29.jpg/1280px-Gutenberg%27s_printing_press_in_the_Gutenberg_Museum%2C_Mainz%2C_Germany_%2848988292696%29.jpg" alt="Grande presse en bois sombre avec sa vis centrale et son levier, son chariot où repose une forme remplie de caractères, et le cadre articulé où l'on pose la feuille." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Reconstitution de la presse de Gutenberg</b> au musée Gutenberg de Mayence : vis, levier, et à gauche le cadre où l'on fixe la feuille. Photo dronepicr, 9 octobre 2019, licence CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Gutenberg%27s_printing_press_in_the_Gutenberg_Museum,_Mainz,_Germany_(48988292696).jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg/1280px-Gutenberg_Bible%2C_New_York_Public_Library%2C_USA._Pic_01.jpg" alt="Bible de Gutenberg ouverte sous vitrine : deux colonnes serrées de texte latin en caractères gothiques sur chaque page, avec une lettrine peinte en rouge et bleu." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption><b>Une Bible de Gutenberg</b> (vers 1455), exemplaire de la New York Public Library : deux colonnes de 42 lignes en écriture gothique, lettrines ajoutées à la main. Photo Joshua Keller, 2009, licence CC BY 2.0, <a href="https://commons.wikimedia.org/wiki/File:Gutenberg_Bible,_New_York_Public_Library,_USA._Pic_01.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>XIe siècle</b><span>En Chine, l'artisan Bi Sheng imprime avec des caractères mobiles en argile cuite.</span></li>
+    <li><b>1377</b><span>En Corée, le <i>Jikji</i>, recueil bouddhique, est imprimé en caractères métalliques : le plus ancien livre de ce type conservé.</span></li>
+    <li><b>vers 1436-1444</b><span>À Strasbourg, Gutenberg mène des travaux secrets avec des associés ; un procès en 1439 en garde la trace.</span></li>
+    <li><b>1450</b><span>De retour à Mayence, il obtient le financement de Johann Fust.</span></li>
+    <li><b>1452-1455</b><span>Impression de la Bible à 42 lignes ; la plus ancienne lettre d'indulgence imprimée datée remonte au 22 octobre 1454.</span></li>
+    <li><b>1455</b><span>Fust gagne son procès contre Gutenberg et récupère l'atelier ; en 1457, il publie avec Schoeffer le Psautier de Mayence.</span></li>
+    <li><b>1470</b><span>Première imprimerie de France, installée à la Sorbonne par trois ouvriers allemands.</span></li>
+    <li><b>1500</b><span>Environ 270 villes d'Europe impriment ; plus de 20 millions d'exemplaires sont sortis des presses.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi en Europe, pourquoi à ce moment ?</b> Au XVe siècle, le papier, venu de Chine par le monde arabe, est devenu bon marché ; les universités, les écoles et une bourgeoisie lettrée réclament des livres que les copistes ne suffisent plus à fournir. L'alphabet latin, avec quelques dizaines de signes, se prête bien mieux aux caractères mobiles que les milliers de caractères chinois. Gutenberg, formé au travail des métaux, a les savoir-faire pour fondre des lettres précises.</p>
+  <p><b>Un inventeur ruiné.</b> L'aventure coûte une fortune. Gutenberg emprunte, ne peut rembourser et perd son atelier au profit de Fust en 1455. Il continue à imprimer à plus petite échelle, puis reçoit en 1465 une pension de l'archevêque de Mayence. Il meurt en 1468, presque oublié ; c'est seulement plus tard qu'on lui attribuera clairement l'invention.</p>
+  <p><b>Une diffusion fulgurante.</b> Ses ouvriers essaiment dans toute l'Europe, Venise devient une capitale du livre. Les prix baissent, les textes se fixent, les savants comparent les mêmes éditions. Dès 1517, les thèses de Luther sont imprimées et lues dans tout l'Empire en quelques semaines.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'imprimerie est souvent comparée à Internet : une technologie qui fait chuter le coût de la diffusion des idées, avec ses bienfaits (accès au savoir) et ses excès (pamphlets, fausses nouvelles, censure en retour).</p>
+  <p>Notre vocabulaire en garde la trace : on parle encore de « caractères », de « police » et de « casse » (majuscules et minuscules) sur nos écrans.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>« Haut de casse » et « bas de casse » désignent les majuscules et les minuscules parce qu'elles étaient rangées dans le haut et le bas du meuble à casiers du typographe.</li>
+    <li>Aucun portrait de Gutenberg réalisé de son vivant n'est connu : toutes ses images sont imaginées après sa mort.</li>
+    <li>Aucune Bible de Gutenberg complète n'a été vendue depuis 1978 ; on en estime aujourd'hui la valeur à plusieurs dizaines de millions de dollars.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Gutenberg a inventé l'imprimerie. »</b> L'impression existait déjà (planches de bois, caractères asiatiques). Il a inventé un procédé industriel de typographie qui a conquis l'Europe.</li>
+    <li><b>« Les Bibles de Gutenberg étaient toutes identiques. »</b> Le texte, oui ; mais chaque exemplaire était enluminé et relié à la demande de son acheteur.</li>
+    <li><b>« Le livre imprimé a tué le manuscrit du jour au lendemain. »</b> Les deux ont coexisté pendant des décennies.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Typographie</b></dt><dd style="margin:0 0 8px">Impression avec des caractères en relief assemblés ; par extension, l'art de disposer les lettres.</dd>
+    <dt><b>Incunable</b></dt><dd style="margin:0 0 8px">Livre imprimé en Europe avant 1501 (du latin « au berceau »).</dd>
+    <dt><b>Vélin</b></dt><dd style="margin:0 0 8px">Peau de veau très fine préparée pour l'écriture, plus luxueuse que le papier.</dd>
+    <dt><b>Casse</b></dt><dd style="margin:0 0 8px">Meuble à casiers où le typographe range ses caractères.</dd>
+    <dt><b>Xylographie</b></dt><dd style="margin:0">Impression à partir d'une planche de bois gravée d'un seul bloc.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Gutenberg a été ruiné par son invention : son financeur, Johann Fust, lui a pris son atelier en 1455, au moment même où sortait la célèbre Bible. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Dans quelle ville Gutenberg a-t-il imprimé sa Bible ?</summary><p>À Mayence, sa ville natale, en Allemagne, entre 1452 et 1455.</p></details>
+  <details><summary>2. Pourquoi l'appelle-t-on la « Bible à 42 lignes » ?</summary><p>Parce que la plupart de ses pages comptent deux colonnes de 42 lignes.</p></details>
+  <details><summary>3. Comment appelle-t-on les livres imprimés avant 1501 ?</summary><p>Des incunables.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le musée Gutenberg de Mayence, qui expose des Bibles de Gutenberg et une reconstitution de sa presse.</li>
+    <li><b>Lire :</b> Lucien Febvre et Henri-Jean Martin, <i>L'Apparition du livre</i> (1958), le classique sur les débuts de l'imprimerie.</li>
+    <li><b>Visiter :</b> le musée de l'Imprimerie et de la Communication graphique, à Lyon, grande ville du livre au XVIe siècle.</li>
+    <li><b>Fiches liées à faire :</b> la Réforme protestante · l'histoire du papier · l'Encyclopédie de Diderot et d'Alembert</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Johannes_Gutenberg">Wikipédia – Johannes Gutenberg</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Printing_press">Wikipedia – Printing press</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Gutenberg_Bible">Wikipedia – Gutenberg Bible</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 20 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
