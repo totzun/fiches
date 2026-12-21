@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le pari de Pascal</title>
+<meta name="description" content="Fiche de culture générale : le pari de Pascal, un calcul de joueur appliqué à l&#x27;existence de Dieu.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ct:light-dark(#4a5568,#aab7cc)}
+
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eceff4,#222833);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{color:var(--ct);font-size:clamp(22px,2.6vw,28px);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--ct)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+
+
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+
+
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:500 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--c);stroke-width:2.5;fill:none}
+.fig .ln2{stroke:var(--mute);stroke-width:2;fill:none;stroke-dasharray:6 5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+
+
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.bars .row{display:grid;grid-template-columns:minmax(0,11em) minmax(0,1fr);gap:10px;align-items:center;margin:9px 0;font-size:14.5px}
+.bars .tr{position:relative;height:22px;background:var(--line);border-radius:6px}
+.bars .rg{position:absolute;top:0;bottom:0;background:var(--c);border-radius:6px;color:#fff;font-size:12.5px;font-weight:600;display:flex;align-items:center;justify-content:center;white-space:nowrap}
+@media(max-width:520px){.bars .row{grid-template-columns:minmax(0,1fr)}.bars .row>span{margin-bottom:-6px}}
+
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--ct);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+
+
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+
+
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+
+.tl b{font-size:14px;padding-top:2px}
+figure{margin:14px 0 4px}figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+.leg{width:100%;border-collapse:collapse;font-size:15px;margin-top:12px}.leg th{text-align:left;font-size:13.5px;color:var(--mute);font-weight:600}.leg th,.leg td{padding:7px 10px 7px 0;border-bottom:1px solid var(--line);vertical-align:top}
+.n{display:inline-flex;width:24px;height:24px;border-radius:50%;background:var(--c);color:#fff;font-weight:600;font-size:13.5px;align-items:center;justify-content:center}
+@media print{.card,.hero{box-shadow:none}.quiz details>p{display:block}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+<header class="hero">
+  <span class="cat">Philosophie &amp; Religions · XVII<sup>e</sup> siècle</span>
+  <h1>Le pari de Pascal</h1>
+  <p><b>En une phrase :</b> puisque la raison ne peut pas trancher si Dieu existe, Pascal propose de raisonner comme un joueur : on a tout à gagner à parier qu'il existe, et presque rien à perdre.</p>
+</header>
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Ce n'est pas une preuve de l'existence de Dieu.</b> Pascal part au contraire de l'idée que la raison « n'y peut rien déterminer ». Il change de question : non plus « est-ce vrai ? », mais « que faut-il choisir ? ».</li>
+    <li><b>Un calcul de joueur.</b> D'un côté une mise finie, sa manière de vivre ; de l'autre un gain infini, le bonheur éternel. Même avec peu de chances de gagner, l'infini l'emporte.</li>
+    <li><b>Un raisonnement célèbre et très contesté.</b> Quel Dieu choisir ? Peut-on croire sur commande ? Les objections ont suivi dès le XVIII<sup>e</sup> siècle, mais la méthode annonce la théorie moderne de la décision.</li>
+  </ol>
+</section>
+<section class="card full fig">
+  <h2><span class="ico">🎲</span>Le pari en un tableau</h2>
+  <svg viewBox="0 0 900 480" role="img" aria-label="Tableau du pari : parier que Dieu est rapporte un gain infini s'il existe et une perte finie sinon ; parier contre fait manquer le gain infini s'il existe et rapporte un gain fini sinon."><text x="380" y="30" text-anchor="middle" font-family="Inter,sans-serif" font-size="18" font-weight="600" style="fill:var(--ink)">Si Dieu existe…</text><text x="720" y="30" text-anchor="middle" font-family="Inter,sans-serif" font-size="18" font-weight="600" style="fill:var(--ink)">S'il n'existe pas…</text><rect x="5" y="50" width="200" height="190" rx="12" style="fill:var(--c2);stroke:var(--ct)" stroke-width="1.5"/><text x="105" y="120" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" font-weight="600" style="fill:var(--ink)">Je parie</text><text x="105" y="143" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" font-weight="600" style="fill:var(--ink)">qu'il existe</text><text x="105" y="175" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="500" style="fill:var(--mute)">et je vis</text><text x="105" y="194" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="500" style="fill:var(--mute)">en croyant</text><rect x="5" y="255" width="200" height="190" rx="12" style="fill:var(--c2);stroke:var(--ct)" stroke-width="1.5"/><text x="105" y="325" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" font-weight="600" style="fill:var(--ink)">Je parie</text><text x="105" y="348" text-anchor="middle" font-family="Inter,sans-serif" font-size="17" font-weight="600" style="fill:var(--ink)">qu'il n'existe pas</text><text x="105" y="380" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="500" style="fill:var(--mute)">et je vis</text><text x="105" y="399" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="500" style="fill:var(--mute)">sans croire</text><rect x="220" y="50" width="325" height="190" rx="12" style="fill:var(--c);stroke:var(--c)" stroke-width="1.5"/><text x="382" y="130" text-anchor="middle" font-family="Inter,sans-serif" font-size="56" font-weight="600" style="fill:#fff">+ ∞</text><text x="382" y="172" text-anchor="middle" font-family="Inter,sans-serif" font-size="18" font-weight="600" style="fill:#fff">Je gagne tout</text><text x="382" y="200" text-anchor="middle" font-family="Inter,sans-serif" font-size="14" font-weight="500" style="fill:#fff">« une infinité de vie infiniment heureuse »</text><rect x="560" y="50" width="335" height="190" rx="12" style="fill:var(--card);stroke:var(--line)" stroke-width="1.5"/><text x="727" y="122" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" font-weight="600" style="fill:var(--ink)">une perte finie</text><text x="727" y="160" text-anchor="middle" font-family="Inter,sans-serif" font-size="14.5" font-weight="500" style="fill:var(--ink)">J'ai renoncé à certains plaisirs,</text><text x="727" y="182" text-anchor="middle" font-family="Inter,sans-serif" font-size="14.5" font-weight="500" style="fill:var(--ink)">le temps d'une vie</text><rect x="220" y="255" width="325" height="190" rx="12" style="fill:var(--card);stroke:var(--bad)" stroke-width="1.5"/><text x="382" y="327" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" font-weight="600" style="fill:var(--bad)">je manque tout</text><text x="382" y="365" text-anchor="middle" font-family="Inter,sans-serif" font-size="14.5" font-weight="500" style="fill:var(--ink)">Pascal parle de « misère »,</text><text x="382" y="387" text-anchor="middle" font-family="Inter,sans-serif" font-size="14.5" font-weight="500" style="fill:var(--ink)">sans chiffrer cette case</text><rect x="560" y="255" width="335" height="190" rx="12" style="fill:var(--card);stroke:var(--line)" stroke-width="1.5"/><text x="727" y="327" text-anchor="middle" font-family="Inter,sans-serif" font-size="24" font-weight="600" style="fill:var(--ink)">un gain fini</text><text x="727" y="365" text-anchor="middle" font-family="Inter,sans-serif" font-size="14.5" font-weight="500" style="fill:var(--ink)">J'ai profité de ces plaisirs,</text><text x="727" y="387" text-anchor="middle" font-family="Inter,sans-serif" font-size="14.5" font-weight="500" style="fill:var(--ink)">le temps d'une vie</text><text x="450" y="472" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="600" style="fill:var(--ct)">Une seule case contient l'infini : pour Pascal, c'est elle qui décide de tout.</text></svg>
+  <p class="cap">Présentation moderne : Pascal n'a pas dessiné de tableau. Ce que vaut la case « je manque tout » est discuté : simple privation pour certains commentateurs, perte infinie (l'enfer) pour d'autres.</p>
+</section>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Auteur</dt><dd>Blaise Pascal (1623-1662), mathématicien, physicien et penseur chrétien</dd>
+    <dt>Texte</dt><dd>Un fragment des <i>Pensées</i> intitulé « Infini rien »</dd>
+    <dt>Numéro</dt><dd>418 dans l'édition Lafuma, 233 dans l'édition Brunschvicg</dd>
+    <dt>Publication</dt><dd>1670, huit ans après sa mort</dd>
+    <dt>Destinataire</dt><dd>L'incroyant qui hésite, familier des jeux d'argent</dd>
+    <dt>Projet</dt><dd>Une défense de la religion chrétienne, restée inachevée</dd>
+  </dl>
+</section>
+<section class="card">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1623</b><span>Naissance à Clermont, en Auvergne.</span></li>
+    <li><b>1654</b><span>Avec Pierre de Fermat, il résout un problème de jeu de hasard et jette les bases du calcul des probabilités.</span></li>
+    <li><b>23 nov. 1654</b><span>« Nuit de feu » : une expérience mystique le tourne vers la religion.</span></li>
+    <li><b>1656-1662</b><span>Il couvre des papiers de notes pour son grand livre.</span></li>
+    <li><b>1662</b><span>Il meurt à 39 ans, le livre n'est pas écrit.</span></li>
+    <li><b>1670</b><span>Ses proches de Port-Royal publient les <i>Pensées</i>.</span></li>
+    <li><b>1746</b><span>Diderot formule l'objection la plus connue.</span></li>
+  </ul>
+</section>
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les quatre étapes du raisonnement</h2>
+  <div class="mini">
+    <div><h3>1. On ne peut pas savoir</h3><p>Dieu est, ou il n'est pas. La raison est incapable de trancher : c'est comme un jeu de pile ou face.</p></div>
+    <div><h3>2. On ne peut pas s'abstenir</h3><p>« Il faut parier », « vous êtes embarqués » : vivre, c'est déjà vivre comme si Dieu existait, ou non.</p></div>
+    <div><h3>3. On pèse gains et pertes</h3><p>« Si vous gagnez vous gagnez tout, et si vous perdez vous ne perdez rien. »</p></div>
+    <div><h3>4. On s'exerce à croire</h3><p>À qui n'y arrive pas, Pascal conseille d'agir comme les croyants : l'habitude ouvrira la voie à la foi.</p></div>
+  </div>
+</section>
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Parler aux joueurs leur langue.</b> Dans les salons parisiens, Pascal a fréquenté des esprits brillants, joueurs et peu dévots. L'un d'eux, le chevalier de Méré, lui a soumis un casse-tête : comment partager l'argent d'une partie interrompue avant la fin ? Sa solution consiste à peser chaque gain possible par la chance de l'obtenir. Le pari applique cette même balance à la plus grande des questions.</p>
+  <p><b>Pourquoi l'infini change tout.</b> Pascal avance par paliers. À pile ou face, risquer une vie pour en gagner deux est un jeu équitable. Pour trois, il serait imprudent de refuser. Alors, pour une éternité de bonheur ? Même avec une seule chance contre un très grand nombre, un gain infini pèse plus que n'importe quelle mise finie.</p>
+  <div class="fig" style="margin:18px 0 6px"><h3>De deux vies à l'infini : ce que rapporte le jeu en moyenne</h3><svg viewBox="0 0 900 270" role="img" aria-label="À pile ou face, miser une vie pour en gagner deux donne une moyenne d'une vie : jeu équitable. Pour trois vies, une vie et demie : jeu avantageux. Pour une infinité de vies, moyenne infinie."><text x="5" y="28" text-anchor="start" font-family="Inter,sans-serif" font-size="15" font-weight="600" style="fill:var(--ink)">La mise est toujours la même : 1 vie, à pile ou face (une chance sur deux)</text><text x="5" y="85" text-anchor="start" font-family="Inter,sans-serif" font-size="15" font-weight="600" style="fill:var(--ink)">2 vies à gagner</text><rect x="165" y="55" width="150" height="46" rx="6" style="fill:var(--c)"/><text x="329" y="84" text-anchor="start" font-family="Inter,sans-serif" font-size="15" font-weight="500" style="fill:var(--ink)">en moyenne 1 vie → jeu équitable</text><text x="5" y="151" text-anchor="start" font-family="Inter,sans-serif" font-size="15" font-weight="600" style="fill:var(--ink)">3 vies à gagner</text><rect x="165" y="121" width="225" height="46" rx="6" style="fill:var(--c)"/><text x="404" y="150" text-anchor="start" font-family="Inter,sans-serif" font-size="15" font-weight="500" style="fill:var(--ink)">en moyenne 1,5 vie → jeu avantageux</text><text x="5" y="217" text-anchor="start" font-family="Inter,sans-serif" font-size="15" font-weight="600" style="fill:var(--ink)">une infinité</text><path d="M171 187H850L892 210L850 233H171a6 6 0 0 1 -6 -6V193a6 6 0 0 1 6 -6Z" style="fill:var(--c)"/><text x="510" y="216" text-anchor="middle" font-family="Inter,sans-serif" font-size="15" font-weight="600" style="fill:#fff">moyenne infinie → refuser serait déraisonnable</text><path d="M315 45V174" style="stroke:var(--bad)" stroke-width="2.5" stroke-dasharray="6 5"/><text x="5" y="262" text-anchor="start" font-family="Inter,sans-serif" font-size="13.5" font-weight="500" style="fill:var(--mute)">Trait rouge : la mise (1 vie). Au-delà, le jeu rapporte en moyenne plus qu'il ne coûte.</text></svg></div>
+  <p class="cap">Moyenne = gain × chance de gagner. Ce calcul s'appelle aujourd'hui l'espérance.</p>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5a/Pens%C3%A9es%2C_Pascal%2C_Manuscrit_autographe%2C_entre_1656_et_1662%2C_BnF%2C_Manuscrits_-_Exposition_Blaise_Pascal_%C3%A0_la_Biblioth%C3%A8que_nationale_de_France.jpg/1280px-Pens%C3%A9es%2C_Pascal%2C_Manuscrit_autographe%2C_entre_1656_et_1662%2C_BnF%2C_Manuscrits_-_Exposition_Blaise_Pascal_%C3%A0_la_Biblioth%C3%A8que_nationale_de_France.jpg" alt="Feuille de papier ancienne couverte d'une écriture brune serrée et raturée, qui se poursuit de biais puis à la verticale dans les marges, collée dans un grand registre." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption><b>Le brouillon de Pascal.</b> Sur cette feuille, on déchiffre au milieu des ratures « Vous voulez aller à la foi et vous n'en savez pas le chemin », une phrase du pari. Faute de place, l'écriture tourne dans les marges. Manuscrit autographe des <i>Pensées</i>, entre 1656 et 1662, Bibliothèque nationale de France. Photo ActuaLitté, 2016, <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>, <a href="https://commons.wikimedia.org/wiki/File:Pens%C3%A9es,_Pascal,_Manuscrit_autographe,_entre_1656_et_1662,_BnF,_Manuscrits_-_Exposition_Blaise_Pascal_%C3%A0_la_Biblioth%C3%A8que_nationale_de_France.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <p style="margin-top:14px"><b>Un point de départ, pas d'arrivée.</b> Le texte ne s'arrête pas au calcul. L'interlocuteur se dit convaincu, mais incapable de croire. Pascal répond que l'obstacle n'est plus la raison, ce sont les passions, et qu'il faut changer de vie plutôt qu'accumuler des preuves. Le pari sert à ébranler l'indifférent, non à fabriquer un croyant.</p>
+</section>
+<section class="card full">
+  <h2><span class="ico">⚖️</span>Les grandes objections, et ce qu'on y répond</h2>
+  <div style="overflow-x:auto"><table class="leg"><thead><tr><th>Objection</th><th>L'argument</th><th>La réponse des défenseurs</th></tr></thead><tbody>
+    <tr><td><b>Quel Dieu ?</b><br>Diderot, 1746</td><td>Un imam pourrait raisonner de la même façon. Miser sur une religion, c'est risquer de se tromper de Dieu.</td><td>Le pari s'adresse à quelqu'un qui hésite entre deux options seulement, foi chrétienne ou incroyance.</td></tr>
+    <tr><td><b>L'intérêt ne prouve rien</b><br>Voltaire</td><td>Avoir intérêt à croire une chose n'est pas une preuve qu'elle existe.</td><td>Pascal est d'accord : il ne cherche pas à prouver, mais à décider dans l'incertitude.</td></tr>
+    <tr><td><b>Une foi calculée</b><br>William James, 1896</td><td>Une foi adoptée par calcul manquerait de sincérité, et Dieu ne s'y tromperait pas.</td><td>Le calcul n'est qu'un déclic ; la foi véritable doit venir ensuite.</td></tr>
+    <tr><td><b>L'infini dérègle le calcul</b><br>philosophes contemporains</td><td>Si le gain est infini, n'importe quelle chance, même ridicule, suffit. Tirer sa décision à pile ou face vaudrait alors autant que croire.</td><td>On peut comparer les options autrement, par exemple en préférant la plus probable.</td></tr>
+  </tbody></table></div>
+</section>
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le philosophe Ian Hacking y voit la première contribution bien comprise à la théorie de la décision, l'étude des choix faits sans certitude. Assureurs, médecins ou investisseurs pèsent eux aussi des gains et des pertes par leurs probabilités.</p>
+  <p>Le pari éclaire aussi un piège très actuel : que faire d'un risque minuscule aux conséquences immenses ? Si l'enjeu est assez grand, il peut écraser tout le reste du raisonnement, à tort ou à raison.</p>
+</section>
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>L'année de sa mort, Pascal lance à Paris l'une des premières lignes de transports en commun : des carrosses publics à itinéraire fixe.</li>
+    <li>Il n'est pas le premier à y penser. Vers l'an 300, l'écrivain chrétien Arnobe jugeait déjà plus raisonnable, entre deux choses incertaines, de croire celle qui apporte un espoir.</li>
+    <li>Le philosophe Nick Bostrom en a tiré une parodie, « l'agression de Pascal » : un voleur sans arme obtient votre portefeuille en promettant de vous rendre une somme astronomique.</li>
+  </ul>
+</section>
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Pascal prouve que Dieu existe. »</b> Non : il explique pourquoi, selon lui, il est raisonnable de miser sur son existence.</li>
+    <li><b>« Il suffit de faire semblant. »</b> Non plus : imiter les gestes des croyants est pour lui un moyen de devenir sincère, pas de tromper Dieu.</li>
+    <li><b>« Il faut 50 % de chances. »</b> Non : l'argument est construit pour tenir avec une chance très faible, à condition qu'elle ne soit pas nulle.</li>
+  </ul>
+</section>
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Libertin</b></dt><dd style="margin:0 0 8px">Au XVII<sup>e</sup> siècle, esprit libre à l'égard de la religion, avant de désigner un débauché.</dd>
+    <dt><b>Apologie</b></dt><dd style="margin:0 0 8px">Discours qui défend une personne, une idée ou une religion.</dd>
+    <dt><b>Croix ou pile</b></dt><dd style="margin:0 0 8px">L'ancien nom de pile ou face.</dd>
+    <dt><b>Espérance</b></dt><dd style="margin:0 0 8px">En mathématiques, gain moyen attendu : chaque gain multiplié par sa probabilité.</dd>
+    <dt><b>Port-Royal</b></dt><dd style="margin:0">Abbaye proche de Paris, foyer du jansénisme, courant catholique austère dont Pascal était proche.</dd>
+  </dl>
+</section>
+<section class="card shine full">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« On cite toujours le pari de Pascal comme un argument religieux. C'est aussi l'un des tout premiers calculs de décision en situation d'incertitude, et sa méthode vient d'une question de joueur : comment partager la cagnotte d'une partie interrompue ? »</p>
+</section>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Le pari cherche-t-il à démontrer que Dieu existe ?</summary><p>Non. Pascal part du principe que la raison ne peut pas trancher. Il montre quel choix lui paraît le plus avantageux.</p></details>
+  <details><summary>2. Pourquoi ne peut-on pas refuser de jouer, selon Pascal ?</summary><p>Parce que nous sommes déjà « embarqués » : toute manière de vivre revient à miser sur l'une des deux réponses.</p></details>
+  <details><summary>3. Que veut dire l'objection de Diderot sur l'imam ?</summary><p>Que le même raisonnement peut servir à toute religion promettant un bonheur infini. Il ne dit donc pas laquelle choisir.</p></details>
+</section>
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> le fragment « Infini rien » lui-même, quelques pages à peine, sur <a href="http://www.penseesdepascal.fr/">penseesdepascal.fr</a>, l'édition électronique des <i>Pensées</i>.</li>
+    <li><b>Voir :</b> <i>Blaise Pascal</i>, téléfilm de Roberto Rossellini (1971), avec Pierre Arditi.</li>
+    <li><b>Fiches à faire :</b> les probabilités, de Pascal à Bayes · Port-Royal et le jansénisme · le stoïcisme · le rasoir d'Ockham</li>
+  </ul>
+</section>
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://web.stanford.edu/~jsabol/certainty/readings/Pascal-PenseesFr.pdf">Pascal, <i>Pensées</i>, fragment 418 (texte français, numérotation Lafuma)</a></li>
+    <li><a href="https://plato.stanford.edu/archives/spr2024/entries/pascal-wager/">Alan Hájek, « Pascal's Wager », Stanford Encyclopedia of Philosophy</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Pari_de_Pascal">Wikipédia – Pari de Pascal</a> et <a href="https://en.wikipedia.org/wiki/Pascal%27s_wager">Pascal's wager</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Blaise_Pascal">Wikipédia – Blaise Pascal</a> et <a href="https://fr.wikipedia.org/wiki/Pens%C3%A9es_(Pascal)">Pensées</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 21 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
