@@ -1,0 +1,266 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le jeu de go</title>
+<meta name="description" content="Fiche de culture générale sur le jeu de go : règles en trois idées (libertés, capture, territoire), histoire de la Chine au Japon, complexité vertigineuse, victoire d'AlphaGo en 2016, vocabulaire et mini-quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#151313);--card:light-dark(#fff,#201c1b);--ink:light-dark(#1c1a19,#f2eeeb);--mute:light-dark(#5d5753,#b7aea9);--acc:#e0503d;--acc2:light-dark(#b8321f,#ff8a78);--soft:light-dark(#fde4df,#3a1c18);--line:light-dark(#e7dfda,#38302d);--land:light-dark(#f3ece6,#2a2422);--ok:light-dark(#2e7d4f,#62c08a);--board:light-dark(#e6c78e,#9a7a45);--grid:light-dark(#5a4320,#3a2b14)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .5em}h2{font-size:26px;color:var(--acc2);font-weight:800}
+a{color:var(--acc2)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}.cap{font-size:14px;color:var(--mute);margin:.6em 0 0}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
+.top{background:var(--acc);color:#fff;padding:18px 0 34px;border-bottom:8px solid #1c1a19}
+.top a.lib{color:#fff;text-decoration:none;font-size:14px;opacity:.92}
+.top h1{font-size:clamp(40px,7vw,60px);font-weight:800;margin:18px 0 10px}
+.top .one{font-size:19px;max-width:62ch;margin:0}
+.chip{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:2px 12px;font-size:14px;font-weight:600}
+.ess{background:var(--soft);border:0}.ess ol{margin:0;padding-left:1.3em}.ess li{margin:.35em 0}
+.sch svg{width:100%;height:auto;display:block}
+.sch .t{fill:var(--ink);font:600 15px Barlow,sans-serif}.sch .s{fill:var(--mute);font:13px Barlow,sans-serif}
+.sch .b{font:800 17px "Barlow Condensed",Barlow,sans-serif;fill:var(--acc2)}
+.sch .bd{fill:var(--board);stroke:var(--grid);stroke-width:3}
+.sch .gl{stroke:var(--grid);stroke-width:1.5}
+.sch .k{fill:#1c1a19;stroke:#000}.sch .wh{fill:#f7f5f2;stroke:#7d776f;stroke-width:1.5}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:15px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c);border:1px solid var(--b,transparent)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--acc)}
+.tl li{position:relative;padding:0 0 13px 18px}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--acc)}
+.tl b{color:var(--acc2);white-space:nowrap}
+.id dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0}.id dt{font-weight:600}.id dd{margin:0;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.kc{border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:10px;padding:12px 14px}.kc b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:20px}.kc span{font-size:15px;color:var(--mute)}@media(max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.cards{grid-template-columns:minmax(0,1fr)}}
+.voc dl{margin:0}.voc dt{font-weight:600;color:var(--acc2)}.voc dd{margin:0 0 10px;font-size:16px}
+.q{border-top:1px solid var(--line);padding:12px 0}.q:first-of-type{border:0}
+.q button{font:600 15px Barlow,sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--acc);background:transparent;color:var(--acc2);cursor:pointer}
+.q button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.q .a{display:none;margin:8px 0 0;color:var(--ok);font-weight:600}.q.open .a{display:block}
+@media print{body{background:#fff;color:#000}.card{break-inside:avoid}.q .a{display:block}.q button{display:none}.top{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="lib" href="../index.html">← Bibliothèque</a>
+<h1>Le jeu de go</h1>
+<p class="one"><b>En une phrase :</b> né en Chine il y a plus de 2 500 ans, le go oppose deux joueurs qui posent tour à tour des pierres noires et blanches sur un quadrillage de 19 × 19 lignes pour encercler le plus de territoire : des règles d'une grande simplicité pour l'un des jeux les plus complexes au monde.</p>
+<p style="margin:14px 0 0"><span class="chip">Sport &amp; Loisirs</span> <span class="chip">Jeux de stratégie</span> <span class="chip">Asie</span></p>
+</div></header>
+
+<main class="wrap">
+<div class="grid">
+<section class="card ess full">
+<h2>L'essentiel en 3 points</h2>
+<ol>
+<li><b>Le plus vieux jeu de stratégie encore pratiqué.</b> Mentionné en Chine dès l'époque de Confucius (V<sup>e</sup> siècle av. J.-C.), il passe en Corée puis au Japon, qui lui donne sa forme moderne et son nom occidental.</li>
+<li><b>Peu de règles, une profondeur immense.</b> On pose une pierre, on ne la déplace jamais ; une pierre ou un groupe privé de toute liberté est capturé ; à la fin, on compte le territoire encerclé.</li>
+<li><b>Le dernier bastion humain face aux machines.</b> L'ordinateur a battu le champion d'échecs en 1997, mais il a fallu attendre 2016 pour qu'AlphaGo, une intelligence artificielle de DeepMind, batte le Coréen Lee Sedol, l'un des meilleurs joueurs du monde.</li>
+</ol>
+</section>
+
+<section class="card full sch">
+<h2>Les règles du go en trois idées</h2>
+<svg viewBox="0 0 960 410" role="img" aria-label="Trois petits plateaux. 1 : une pierre blanche au centre a quatre libertés, les intersections voisines vides. 2 : quatre pierres noires occupent toutes ses libertés, la pierre blanche est capturée et retirée. 3 : en fin de partie, Noir a encerclé 5 intersections dans le coin en haut à gauche et Blanc 3 dans le coin en bas à droite ; chaque intersection encerclée vaut un point.">
+<!-- plateaux 5x5 : 44 px entre lignes ; origine bx = x0 + 62, by = 66 -->
+<!-- 1. libertés -->
+<text class="b" x="20" y="28">1 · Les libertés</text>
+<g transform="translate(82,66)">
+<rect class="bd" x="-16" y="-16" width="208" height="208" rx="4"/>
+<g class="gl"><line x1="0" y1="0" x2="176" y2="0"/><line x1="0" y1="44" x2="176" y2="44"/><line x1="0" y1="88" x2="176" y2="88"/><line x1="0" y1="132" x2="176" y2="132"/><line x1="0" y1="176" x2="176" y2="176"/><line x1="0" y1="0" x2="0" y2="176"/><line x1="44" y1="0" x2="44" y2="176"/><line x1="88" y1="0" x2="88" y2="176"/><line x1="132" y1="0" x2="132" y2="176"/><line x1="176" y1="0" x2="176" y2="176"/></g>
+<circle class="wh" cx="88" cy="88" r="19"/>
+<g fill="var(--acc)" stroke="#fff" stroke-width="2"><circle cx="88" cy="44" r="8"/><circle cx="44" cy="88" r="8"/><circle cx="132" cy="88" r="8"/><circle cx="88" cy="132" r="8"/></g>
+</g>
+<text class="s" x="170" y="306" text-anchor="middle">Une pierre « respire » par les intersections</text>
+<text class="s" x="170" y="324" text-anchor="middle">voisines vides : ici, ses 4 libertés</text>
+
+<!-- 2. capture -->
+<text class="b" x="330" y="28">2 · La capture</text>
+<g transform="translate(392,66)">
+<rect class="bd" x="-16" y="-16" width="208" height="208" rx="4"/>
+<g class="gl"><line x1="0" y1="0" x2="176" y2="0"/><line x1="0" y1="44" x2="176" y2="44"/><line x1="0" y1="88" x2="176" y2="88"/><line x1="0" y1="132" x2="176" y2="132"/><line x1="0" y1="176" x2="176" y2="176"/><line x1="0" y1="0" x2="0" y2="176"/><line x1="44" y1="0" x2="44" y2="176"/><line x1="88" y1="0" x2="88" y2="176"/><line x1="132" y1="0" x2="132" y2="176"/><line x1="176" y1="0" x2="176" y2="176"/></g>
+<circle class="k" cx="88" cy="44" r="19"/><circle class="k" cx="44" cy="88" r="19"/><circle class="k" cx="132" cy="88" r="19"/><circle class="k" cx="88" cy="132" r="19"/>
+<circle cx="88" cy="88" r="19" fill="none" stroke="#7d776f" stroke-width="2" stroke-dasharray="4 4"/>
+<g stroke="var(--acc)" stroke-width="4" stroke-linecap="round"><line x1="78" y1="78" x2="98" y2="98"/><line x1="98" y1="78" x2="78" y2="98"/></g>
+</g>
+<text class="s" x="480" y="306" text-anchor="middle">Noir occupe la dernière liberté :</text>
+<text class="s" x="480" y="324" text-anchor="middle">la pierre blanche est capturée et retirée</text>
+
+<!-- 3. territoire -->
+<text class="b" x="640" y="28">3 · Le territoire</text>
+<g transform="translate(702,66)">
+<rect class="bd" x="-16" y="-16" width="208" height="208" rx="4"/>
+<g class="gl"><line x1="0" y1="0" x2="176" y2="0"/><line x1="0" y1="44" x2="176" y2="44"/><line x1="0" y1="88" x2="176" y2="88"/><line x1="0" y1="132" x2="176" y2="132"/><line x1="0" y1="176" x2="176" y2="176"/><line x1="0" y1="0" x2="0" y2="176"/><line x1="44" y1="0" x2="44" y2="176"/><line x1="88" y1="0" x2="88" y2="176"/><line x1="132" y1="0" x2="132" y2="176"/><line x1="176" y1="0" x2="176" y2="176"/></g>
+<circle class="k" cx="88" cy="0" r="19"/><circle class="k" cx="88" cy="44" r="19"/><circle class="k" cx="44" cy="88" r="19"/><circle class="k" cx="0" cy="132" r="19"/>
+<g fill="#1c1a19"><rect x="-6" y="-6" width="12" height="12"/><rect x="38" y="-6" width="12" height="12"/><rect x="-6" y="38" width="12" height="12"/><rect x="38" y="38" width="12" height="12"/><rect x="-6" y="82" width="12" height="12"/></g>
+<circle class="wh" cx="176" cy="88" r="19"/><circle class="wh" cx="132" cy="132" r="19"/><circle class="wh" cx="88" cy="176" r="19"/>
+<g fill="#f7f5f2" stroke="#7d776f"><rect x="170" y="126" width="12" height="12"/><rect x="170" y="170" width="12" height="12"/><rect x="126" y="170" width="12" height="12"/></g>
+</g>
+<text class="s" x="790" y="306" text-anchor="middle">Coin d'un plateau en fin de partie :</text>
+<text class="s" x="790" y="324" text-anchor="middle">Noir encercle 5 points, Blanc 3</text>
+
+<rect x="20" y="346" width="920" height="54" rx="10" fill="var(--soft)" stroke="var(--acc)"/>
+<text class="t" x="36" y="368">Fin de partie : quand les deux joueurs passent leur tour, chacun compte son territoire et ses prisonniers.</text>
+<text class="s" x="36" y="389">Blanc reçoit le komi (6,5 ou 7,5 points selon les règles) pour compenser l'avantage de Noir, qui joue le premier.</text>
+</svg>
+<div class="legend"><span style="--c:var(--acc)">Libertés de la pierre</span><span style="--c:#1c1a19;--b:#7d776f">Territoire de Noir</span><span style="--c:#f7f5f2;--b:#7d776f">Territoire de Blanc</span></div>
+<p class="cap">Schéma simplifié sur des coins de plateau 5 × 5 ; une vraie partie se joue sur 19 × 19 lignes, soit 361 intersections. Les pierres se posent sur les intersections, pas dans les cases.</p>
+</section>
+
+<section class="card">
+<h2>Repères dans le temps</h2>
+<ul class="tl">
+<li><b>V<sup>e</sup> s. av. J.-C.</b> — Premières mentions écrites en Chine ; Confucius évoque le jeu dans ses <i>Entretiens</i>.</li>
+<li><b>Fin des Han</b> — Premiers traités de go (début du III<sup>e</sup> siècle).</li>
+<li><b>V<sup>e</sup>-VIII<sup>e</sup> s.</b> — Le jeu gagne la Corée, puis le Japon, où l'aristocratie l'adopte.</li>
+<li><b>XV<sup>e</sup> s.</b> — Au Japon, on commence la partie sur un plateau vide : naissance du go moderne.</li>
+<li><b>1603</b> — Le shogunat Tokugawa fait du go une institution d'État, avec ses écoles, dont la maison Hon'inbō.</li>
+<li><b>1881</b> — Le livre de l'Allemand Oskar Korschelt fait découvrir le jeu en Europe.</li>
+<li><b>1924</b> — Fondation de la Nihon Ki-in, la fédération japonaise de go.</li>
+<li><b>Mars 2016</b> — À Séoul, AlphaGo bat Lee Sedol 4 parties à 1.</li>
+</ul>
+</section>
+
+<section class="card id">
+<h2>Carte d'identité</h2>
+<dl>
+<dt>Noms</dt><dd>wéiqí (Chine), igo ou go (Japon), baduk (Corée)</dd>
+<dt>Origine</dt><dd>Chine, avant notre ère</dd>
+<dt>Plateau</dt><dd>le goban, 19 × 19 lignes, 361 intersections (9 × 9 ou 13 × 13 pour débuter)</dd>
+<dt>Matériel</dt><dd>181 pierres noires et 180 blanches</dd>
+<dt>But</dt><dd>encercler plus de territoire que l'adversaire</dd>
+<dt>Hasard</dt><dd>aucun</dd>
+<dt>Niveaux</dt><dd>de 30<sup>e</sup> kyū (débutant) à 1<sup>er</sup> kyū, puis de 1<sup>er</sup> à 9<sup>e</sup> dan</dd>
+<dt>Positions possibles</dt><dd>environ 10<sup>170</sup> positions légales</dd>
+</dl>
+</section>
+
+<section class="card">
+<figure>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5b/Go_game_board.jpg/1280px-Go_game_board.jpg" alt="Gros plan sur un plateau de go en bois clair quadrillé de lignes noires, couvert de pierres noires et blanches en forme de lentilles ; au premier plan, un bol rempli de pierres blanches." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+<figcaption>Une partie en cours lors d'un tournoi à Toulouse, 5 novembre 2022. Photo Culture Japon, licence CC BY-SA 4.0 – <a href="https://commons.wikimedia.org/wiki/File:Go_game_board.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+</section>
+
+<section class="card">
+<h2>Pourquoi c'est important aujourd'hui</h2>
+<p>Le go est pratiqué par des millions de joueurs en Asie de l'Est, où il a ses professionnels, ses chaînes de télévision et ses écoles. Il est aussi devenu un repère dans l'histoire de l'intelligence artificielle : la victoire d'AlphaGo en 2016, obtenue grâce à l'apprentissage profond plutôt qu'au calcul brut, a montré qu'une machine pouvait développer une forme d'intuition. Depuis, les joueurs professionnels s'entraînent avec des IA, qui ont bousculé des siècles de théorie sur les meilleures ouvertures.</p>
+</section>
+
+<section class="card full sch">
+<h2>Pourquoi le go a si longtemps résisté aux ordinateurs</h2>
+<svg viewBox="0 0 960 260" role="img" aria-label="Échelle logarithmique du nombre de positions légales : morpion, environ 5 500, soit 10 puissance 3,7 ; échecs, environ 10 puissance 44 ; atomes de l'Univers observable, environ 10 puissance 80 ; go, environ 10 puissance 170.">
+<!-- échelle : x = 300 + exposant * 3.5 -->
+<g stroke="var(--line)"><line x1="300" y1="14" x2="300" y2="210"/><line x1="475" y1="14" x2="475" y2="210" stroke-dasharray="3 5"/><line x1="650" y1="14" x2="650" y2="210" stroke-dasharray="3 5"/><line x1="825" y1="14" x2="825" y2="210" stroke-dasharray="3 5"/></g>
+<g class="s" text-anchor="middle"><text x="300" y="230">1</text><text x="475" y="230">10<tspan dy="-7" font-size="11">50</tspan><tspan dy="7"> </tspan></text><text x="650" y="230">10<tspan dy="-7" font-size="11">100</tspan><tspan dy="7"> </tspan></text><text x="825" y="230">10<tspan dy="-7" font-size="11">150</tspan><tspan dy="7"> </tspan></text></g>
+<text class="t" x="20" y="42">Morpion</text>
+<rect x="300" y="24" width="13" height="26" rx="3" fill="var(--mute)"/><text class="t" x="324" y="43">≈ 5 500 positions</text>
+<text class="t" x="20" y="86">Échecs</text>
+<rect x="300" y="68" width="154" height="26" rx="3" fill="var(--mute)"/><text class="t" x="464" y="87">≈ 10<tspan dy="-7" font-size="11">44</tspan><tspan dy="7"> </tspan></text>
+<text class="t" x="20" y="130">Atomes de l'Univers observable</text>
+<rect x="300" y="112" width="280" height="26" rx="3" fill="var(--line)" stroke="var(--mute)" stroke-dasharray="4 3"/><text class="t" x="590" y="131">≈ 10<tspan dy="-7" font-size="11">80</tspan><tspan dy="7"> </tspan></text>
+<text class="t" x="20" y="174">Go (19 × 19)</text>
+<rect x="300" y="156" width="595" height="26" rx="3" fill="var(--acc)"/><text class="t" x="316" y="175" style="fill:#fff">≈ 10<tspan dy="-7" font-size="11">170</tspan><tspan dy="7"> </tspan> positions légales</text>
+<text class="s" x="20" y="254">Échelle logarithmique : chaque graduation multiplie le nombre par 10<tspan dy="-7" font-size="11">50</tspan><tspan dy="7">.</tspan> Impossible de tout calculer, il faut « sentir » le jeu.</text>
+</svg>
+</section>
+
+<section class="card full">
+<h2>Les notions clés</h2>
+<div class="cards">
+<div class="kc"><b>Les deux yeux</b><span>Un groupe qui enferme deux espaces vides séparés ne peut plus jamais être capturé : il est « vivant ».</span></div>
+<div class="kc"><b>Le ko</b><span>Règle qui interdit de reprendre aussitôt une pierre pour recréer la position précédente : la partie ne tourne pas en boucle.</span></div>
+<div class="kc"><b>Le komi</b><span>Points offerts à Blanc pour compenser le premier coup de Noir ; le demi-point évite les parties nulles.</span></div>
+<div class="kc"><b>Le handicap</b><span>Le plus faible pose de 2 à 9 pierres d'avance : joueurs de niveaux différents peuvent s'affronter à armes égales.</span></div>
+</div>
+</section>
+
+<section class="card full">
+<h2>Comprendre</h2>
+<p><b>Un jeu de construction.</b> Aux échecs, on cherche à abattre un roi. Au go, on bâtit : chaque pierre posée reste en place (sauf capture) et contribue à délimiter des zones. La capture est plutôt rare, mais sa menace guide tout. Une partie se joue souvent sur plusieurs fronts à la fois, d'abord dans les coins, plus faciles à fermer grâce aux bords, puis le long des côtés et enfin au centre.</p>
+<p><b>De la Chine au Japon.</b> D'abord jeu de lettrés et de dirigeants en Chine, le go passe au Japon par les échanges culturels et bouddhistes. Les samouraïs y voient un entraînement à la stratégie. À partir de 1603, le shogunat entretient des maisons de go qui forment des professionnels : le niveau grimpe fortement. C'est par le Japon que l'Occident découvre le jeu à la fin du XIX<sup>e</sup> siècle, d'où son vocabulaire japonais.</p>
+<p><b>Le choc de 2016.</b> Le nombre de coups possibles à chaque tour (environ 250, contre 35 aux échecs) rendait impuissantes les méthodes qui avaient fait gagner Deep Blue. AlphaGo a combiné réseaux de neurones et apprentissage sur des millions de parties pour évaluer les positions. Son 37<sup>e</sup> coup de la 2<sup>e</sup> partie contre Lee Sedol, jugé d'abord absurde par les commentateurs, est resté célèbre. En 2019, Lee Sedol a pris sa retraite, estimant que l'IA ne pouvait plus être battue.</p>
+</section>
+
+<section class="card">
+<h2>Le saviez-vous ?</h2>
+<ul>
+<li>Le 6 août 1945, deux joueurs disputaient une finale de titre près d'Hiroshima. Le souffle de la bombe atomique a renversé le plateau ; ils ont replacé les pierres et terminé la partie.</li>
+<li>Avant les pendules, une partie de haut niveau pouvait durer une semaine ; en 1922, le temps de chaque joueur a été limité à 16 heures.</li>
+<li>Le prix Nobel Yasunari Kawabata a consacré un roman à une partie historique : <i>Le Maître ou le Tournoi de go</i>.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Pièges et idées reçues</h2>
+<p><b>« Le go est un jeu japonais. »</b> Il est chinois ; le Japon l'a perfectionné et transmis à l'Occident.</p>
+<p><b>« Il a 4 000 ans. »</b> Ce chiffre repose sur des légendes d'empereurs mythiques. Il est seulement sûr qu'il existe depuis avant notre ère.</p>
+<p><b>« On joue dans les cases, comme aux dames. »</b> Non : les pierres se posent sur les intersections des lignes.</p>
+</section>
+
+<section class="card voc">
+<h2>Vocabulaire</h2>
+<dl>
+<dt>Goban</dt><dd>Le plateau de jeu quadrillé.</dd>
+<dt>Liberté</dt><dd>Intersection vide voisine d'une pierre ou d'un groupe.</dd>
+<dt>Atari</dt><dd>Situation d'une pierre à qui il ne reste qu'une liberté : elle est menacée de capture.</dd>
+<dt>Tsumego</dt><dd>Problème de go à résoudre, l'exercice d'entraînement classique.</dd>
+<dt>Kyū et dan</dt><dd>Les grades des joueurs : on descend les kyū, puis on monte les dan.</dd>
+</dl>
+</section>
+
+<section class="card ess">
+<h2>Pour briller en société</h2>
+<p style="margin:0">Il y a environ 10<sup>170</sup> positions légales au go, contre à peu près 10<sup>80</sup> atomes dans l'Univers observable. Même si chaque atome contenait un univers entier, il n'y aurait toujours pas assez d'atomes pour écrire toutes les positions d'un goban.</p>
+</section>
+
+<section class="card full" id="quiz">
+<h2>Mini-quiz</h2>
+<div class="q"><p>1. Combien d'intersections compte un goban classique ?</p><button type="button">Voir la réponse</button><p class="a">361 (19 lignes × 19 lignes).</p></div>
+<div class="q"><p>2. De quoi un groupe a-t-il besoin pour ne jamais pouvoir être capturé ?</p><button type="button">Voir la réponse</button><p class="a">De deux « yeux », deux espaces vides séparés à l'intérieur du groupe.</p></div>
+<div class="q"><p>3. Quel programme a battu Lee Sedol en 2016, et sur quel score ?</p><button type="button">Voir la réponse</button><p class="a">AlphaGo, de DeepMind, 4 victoires à 1.</p></div>
+</section>
+
+<section class="card">
+<h2>Pour aller plus loin</h2>
+<ul>
+<li><b>Roman :</b> Yasunari Kawabata, <i>Le Maître ou le Tournoi de go</i>.</li>
+<li><b>Documentaire :</b> <i>AlphaGo</i> (Greg Kohs, 2017), le match de Séoul vu de l'intérieur.</li>
+<li><b>Manga :</b> <i>Hikaru no Go</i>, qui a donné envie de jouer à toute une génération.</li>
+<li><b>Pour jouer :</b> commencer sur un plateau 9 × 9, dans un club de la Fédération française de go.</li>
+<li><b>Fiche liée :</b> <a href="jeu-d-echecs.html">Le jeu d'échecs</a>. Idées de fiches : l'intelligence artificielle · le shōgi · l'époque d'Edo.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Sources</h2>
+<ul style="font-size:15px">
+<li><a href="https://fr.wikipedia.org/wiki/Go_(jeu)">Wikipédia – Go (jeu)</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Go_(game)">Wikipedia – Go (game)</a></li>
+<li><a href="https://deepmind.google/research/breakthroughs/alphago/">Google DeepMind – AlphaGo</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Go_game_board.jpg">Wikimedia Commons – Go game board</a></li>
+</ul>
+</section>
+</div>
+</main>
+<script>
+{
+  for (const q of document.querySelectorAll('.q')) {
+    const b = q.querySelector('button');
+    b.addEventListener('click', () => {
+      const o = q.classList.toggle('open');
+      b.textContent = o ? 'Masquer la réponse' : 'Voir la réponse';
+    });
+  }
+}
+</script>
+</body>
+</html>
