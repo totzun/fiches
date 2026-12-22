@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La loi de Gresham</title>
+<meta name="description" content="Fiche de culture générale sur la loi de Gresham, « la mauvaise monnaie chasse la bonne » : mécanisme, Grande Dévaluation d'Henri VIII, Oresme et Copernic, bimétallisme, loi de Thiers, vocabulaire et mini-quiz.">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;800&family=Barlow:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fbfaf8,#151313);--card:light-dark(#fff,#201c1b);--ink:light-dark(#1c1a19,#f2eeeb);--mute:light-dark(#5d5753,#b7aea9);--acc:#d0661b;--acc2:light-dark(#a24a0c,#f4a066);--soft:light-dark(#fbe8d8,#3a2416);--line:light-dark(#e7dfda,#38302d);--land:light-dark(#f3ece6,#2a2422);--ok:light-dark(#2e7d4f,#62c08a);--bad:light-dark(#b42318,#ff7b6e);--silver:light-dark(#c3c9d2,#8e98a4);--copper:light-dark(#a8642c,#b9773d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Barlow,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Barlow Condensed",Barlow,sans-serif;line-height:1.05;text-wrap:balance;margin:0 0 .5em}h2{font-size:26px;color:var(--acc2);font-weight:800}
+a{color:var(--acc2)}
+.wrap{max-width:1000px;margin:0 auto;padding:0 max(4vw,16px)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin:18px 0}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}.cap{font-size:14px;color:var(--mute);margin:.6em 0 0}
+figure{margin:0}figcaption{font-size:14px;color:var(--mute);margin-top:8px}
+@media(max-width:720px){.grid{grid-template-columns:minmax(0,1fr)}}
+.top{background:var(--acc);color:#fff;padding:18px 0 34px;border-bottom:8px solid #1c1a19}
+.top a.lib{color:#fff;text-decoration:none;font-size:14px;opacity:.92}
+.top h1{font-size:clamp(40px,7vw,60px);font-weight:800;margin:18px 0 10px}
+.top .one{font-size:19px;max-width:62ch;margin:0}
+.chip{display:inline-block;background:rgba(255,255,255,.18);border:1px solid rgba(255,255,255,.55);border-radius:99px;padding:2px 12px;font-size:14px;font-weight:600}
+.ess{background:var(--soft);border:0}.ess ol{margin:0;padding-left:1.3em}.ess li{margin:.35em 0}
+.sch svg{width:100%;height:auto;display:block}
+.sch .t{fill:var(--ink);font:600 15px Barlow,sans-serif}.sch .s{fill:var(--mute);font:13px Barlow,sans-serif}
+.sch .b{font:800 17px "Barlow Condensed",Barlow,sans-serif;fill:var(--acc2)}
+.sch .w{fill:#fff}.sch .c{font:800 26px "Barlow Condensed",Barlow,sans-serif;fill:#1c1a19}
+.legend{display:flex;flex-wrap:wrap;gap:8px 20px;margin-top:10px;font-size:15px}
+.legend span::before{content:"";display:inline-block;width:12px;height:12px;border-radius:3px;margin-right:6px;vertical-align:-1px;background:var(--c)}
+.tl{list-style:none;margin:0;padding:0;border-left:3px solid var(--acc)}
+.tl li{position:relative;padding:0 0 13px 18px}
+.tl li::before{content:"";position:absolute;left:-8px;top:7px;width:13px;height:13px;border-radius:50%;background:var(--acc)}
+.tl b{color:var(--acc2);white-space:nowrap}
+.id dl{display:grid;grid-template-columns:auto minmax(0,1fr);gap:6px 14px;margin:0}.id dt{font-weight:600}.id dd{margin:0;color:var(--mute)}
+.cards{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px}.k{border:1px solid var(--line);border-left:5px solid var(--acc);border-radius:10px;padding:12px 14px}.k b{display:block;font-family:"Barlow Condensed",sans-serif;font-size:20px}.k span{font-size:15px;color:var(--mute)}@media(max-width:760px){.cards{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:440px){.cards{grid-template-columns:minmax(0,1fr)}}
+.voc dl{margin:0}.voc dt{font-weight:600;color:var(--acc2)}.voc dd{margin:0 0 10px;font-size:16px}
+.q{border-top:1px solid var(--line);padding:12px 0}.q:first-of-type{border:0}
+.q button{font:600 15px Barlow,sans-serif;min-height:44px;padding:8px 16px;border-radius:99px;border:2px solid var(--acc);background:transparent;color:var(--acc2);cursor:pointer}
+.q button:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+.q .a{display:none;margin:8px 0 0;color:var(--ok);font-weight:600}.q.open .a{display:block}
+@media print{body{background:#fff;color:#000}.card{break-inside:avoid}.q .a{display:block}.q button{display:none}.top{-webkit-print-color-adjust:exact;print-color-adjust:exact}}
+</style>
+</head>
+<body>
+<header class="top"><div class="wrap">
+<a class="lib" href="../index.html">← Bibliothèque</a>
+<h1>La loi de Gresham</h1>
+<p class="one"><b>En une phrase :</b> quand deux monnaies doivent légalement être acceptées pour la même valeur alors que l'une vaut moins que l'autre, chacun dépense la mauvaise et garde la bonne, si bien que « la mauvaise monnaie chasse la bonne ».</p>
+<p style="margin:14px 0 0"><span class="chip">Économie</span> <span class="chip">Monnaie</span> <span class="chip">Histoire économique</span></p>
+</div></header>
+
+<main class="wrap">
+<div class="grid">
+<section class="card ess full">
+<h2>L'essentiel en 3 points</h2>
+<ol>
+<li><b>Un réflexe de bon sens.</b> Si une pièce riche en argent et une pièce appauvrie valent officiellement autant, on paie avec la mauvaise et on met la bonne de côté, on la fond ou on l'envoie à l'étranger. Bientôt, seule la mauvaise circule.</li>
+<li><b>Un nom trompeur.</b> Le financier anglais Thomas Gresham (1519-1579) l'a expliqué à Élisabeth I<sup>re</sup> en 1558, mais Aristophane, Nicole Oresme et Copernic l'avaient décrit avant lui. Le nom de « loi de Gresham » n'apparaît qu'en 1858.</li>
+<li><b>Une condition décisive.</b> La loi ne joue que si un cours légal fixe impose la même valeur aux deux monnaies. Quand chacun peut refuser la mauvaise, c'est l'inverse : la bonne chasse la mauvaise (la « loi de Thiers »).</li>
+</ol>
+</section>
+
+<section class="card full sch">
+<h2>Comment la mauvaise monnaie chasse la bonne</h2>
+<svg viewBox="0 0 960 440" role="img" aria-label="Schéma en trois temps. 1 : deux pièces, une bonne à 92,5 % d'argent et une mauvaise à 25 % d'argent, doivent par la loi être acceptées chacune pour 1 shilling. 2 : on dépense la mauvaise, qui circule de main en main ; la bonne est gardée, fondue pour son métal ou exportée. 3 : résultat, seule la mauvaise monnaie reste en circulation. Condition : un taux fixé par la loi ; sans lui, c'est la loi de Thiers.">
+<defs>
+<marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker>
+<marker id="aro" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--acc)"/></marker>
+</defs>
+<!-- 1. les deux pièces -->
+<text class="b" x="20" y="28">1 · Deux pièces, une valeur imposée</text>
+<circle cx="110" cy="122" r="58" fill="var(--silver)" stroke="var(--mute)" stroke-width="2"/>
+<circle cx="110" cy="122" r="46" fill="none" stroke="#fff" stroke-opacity=".6" stroke-dasharray="3 4"/>
+<text class="c" x="110" y="131" text-anchor="middle">1 s.</text>
+<circle cx="330" cy="122" r="58" fill="var(--copper)" stroke="var(--mute)" stroke-width="2"/>
+<circle cx="330" cy="122" r="46" fill="none" stroke="#fff" stroke-opacity=".5" stroke-dasharray="3 4"/>
+<text class="c" x="330" y="131" text-anchor="middle" style="fill:#fff">1 s.</text>
+<text x="220" y="134" text-anchor="middle" style="font:800 40px Barlow,sans-serif;fill:var(--acc2)">=</text>
+<text class="t" x="110" y="206" text-anchor="middle" style="fill:var(--ok)">Bonne pièce</text>
+<text class="s" x="110" y="226" text-anchor="middle">92,5 % d'argent</text>
+<text class="t" x="330" y="206" text-anchor="middle" style="fill:var(--bad)">Mauvaise pièce</text>
+<text class="s" x="330" y="226" text-anchor="middle">25 % d'argent (1551)</text>
+<rect x="30" y="244" width="390" height="34" rx="8" fill="var(--soft)" stroke="var(--acc)"/>
+<text class="t" x="225" y="267" text-anchor="middle">La loi : chacune vaut 1 shilling</text>
+
+<!-- 2. ce que fait chacun -->
+<text class="b" x="480" y="28">2 · Ce que fait chacun</text>
+<circle cx="500" cy="80" r="18" fill="var(--copper)" stroke="var(--mute)"/>
+<line x1="520" y1="80" x2="555" y2="80" stroke="var(--acc)" stroke-width="2.5" marker-end="url(#aro)"/>
+<rect x="560" y="56" width="380" height="48" rx="8" fill="var(--acc)"/>
+<text class="t w" x="576" y="86">Dépensée : elle passe de main en main</text>
+<circle cx="500" cy="190" r="18" fill="var(--silver)" stroke="var(--mute)"/>
+<g stroke="var(--mute)" stroke-width="2" marker-end="url(#ar)"><line x1="520" y1="184" x2="555" y2="145"/><line x1="520" y1="190" x2="555" y2="190"/><line x1="520" y1="196" x2="555" y2="235"/></g>
+<rect x="560" y="126" width="380" height="38" rx="8" fill="var(--land)" stroke="var(--line)"/>
+<text class="t" x="576" y="151">Gardée : on la thésaurise</text>
+<rect x="560" y="171" width="380" height="38" rx="8" fill="var(--land)" stroke="var(--line)"/>
+<text class="t" x="576" y="196">Fondue : vendue au poids du métal</text>
+<rect x="560" y="216" width="380" height="38" rx="8" fill="var(--land)" stroke="var(--line)"/>
+<text class="t" x="576" y="241">Exportée : elle vaut plus à l'étranger</text>
+<text class="s" x="560" y="276">La bonne pièce quitte la circulation par ces trois portes.</text>
+
+<!-- 3. résultat -->
+<text class="b" x="20" y="320">3 · Résultat</text>
+<rect x="20" y="334" width="920" height="50" rx="10" fill="#b42318"/>
+<text class="t w" x="480" y="365" text-anchor="middle" style="font-size:17px">Seule la mauvaise monnaie reste en circulation : « la mauvaise monnaie chasse la bonne »</text>
+<text class="s" x="20" y="410">Condition indispensable : un cours légal qui oblige à accepter les deux pièces pour la même valeur.</text>
+<text class="s" x="20" y="430">Si chacun peut refuser la mauvaise monnaie (en hyperinflation, par exemple), c'est l'inverse : la « loi de Thiers ».</text>
+</svg>
+<div class="legend"><span style="--c:var(--silver)">Bonne monnaie (métal ≈ valeur faciale)</span><span style="--c:var(--copper)">Mauvaise monnaie (métal &lt; valeur faciale)</span></div>
+<p class="cap">Schéma simplifié sur l'exemple anglais de la Grande Dévaluation : sous Édouard VI, en 1551, les pièces d'argent ne contiennent plus que 25 % d'argent, contre 92,5 % auparavant.</p>
+</section>
+
+<section class="card">
+<h2>Repères dans le temps</h2>
+<ul class="tl">
+<li><b>405 av. J.-C.</b> — Dans <i>Les Grenouilles</i>, Aristophane compare les mauvais politiciens qui l'emportent aux mauvaises pièces qui circulent.</li>
+<li><b>Vers 1360</b> — Nicole Oresme décrit le mécanisme dans son <i>Traité des monnaies</i>.</li>
+<li><b>1526</b> — Copernic, l'astronome, l'expose dans son traité sur la frappe de la monnaie.</li>
+<li><b>1544-1551</b> — Grande Dévaluation en Angleterre sous Henri VIII puis Édouard VI.</li>
+<li><b>1558</b> — Lettre de Thomas Gresham à Élisabeth I<sup>re</sup> : bonnes et mauvaises pièces ne peuvent circuler ensemble.</li>
+<li><b>1560</b> — Refonte : la mauvaise monnaie est retirée et remplacée par des pièces de bon aloi.</li>
+<li><b>1858</b> — L'économiste Henry Dunning Macleod baptise la « loi de Gresham ».</li>
+<li><b>1965</b> — Aux États-Unis, le demi-dollar passe de 90 % à 40 % d'argent ; les anciennes pièces disparaissent.</li>
+</ul>
+</section>
+
+<section class="card id">
+<h2>Carte d'identité</h2>
+<dl>
+<dt>Formule</dt><dd>« la mauvaise monnaie chasse la bonne »</dd>
+<dt>Bonne monnaie</dt><dd>celle dont le métal vaut à peu près sa valeur faciale</dd>
+<dt>Mauvaise monnaie</dt><dd>dévaluée, rognée ou fausse : son métal vaut moins</dd>
+<dt>Condition</dt><dd>un cours légal qui impose la même valeur aux deux</dd>
+<dt>Domaine</dt><dd>économie monétaire, histoire de la monnaie</dd>
+<dt>Inverse</dt><dd>loi de Thiers (nom donné par l'économiste Peter Bernholz)</dd>
+<dt>Autres noms</dt><dd>loi de Gresham-Copernic</dd>
+</dl>
+</section>
+
+<section class="card">
+<figure>
+<img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/51/Post_medieval_coin_hoard%2C_Small_purse_loss_of_Henry_VIII_coins_%28FindID_742669%29.jpg/1280px-Post_medieval_coin_hoard%2C_Small_purse_loss_of_Henry_VIII_coins_%28FindID_742669%29.jpg" alt="Sept pièces d'argent anciennes, usées et ternies, sur fond blanc ; trois sont des fragments cassés ; on devine sur certaines un profil couronné, sur d'autres une croix sur un écu." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+<figcaption>Petite bourse de pièces d'argent du règne d'Henri VIII (1509-1547), perdue puis retrouvée en Angleterre : pièces usées et fragments. Photo Birmingham Museums Trust, Teresa Gilmore (Portable Antiquities Scheme), 2015, licence CC BY 2.0 – <a href="https://commons.wikimedia.org/wiki/File:Post_Medieval_coin_hoard,_Small_purse_loss_of_Henry_VIII_coins_(FindID_742669).jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+</section>
+
+<section class="card">
+<h2>Pourquoi c'est important aujourd'hui</h2>
+<p>Nos pièces ne contiennent plus de métal précieux, mais la loi de Gresham reste un outil pour comprendre les monnaies. Elle explique pourquoi les États fixent avec soin les taux entre monnaies, pourquoi certaines pièces en cuivre ou en nickel sont protégées contre la fonte quand les métaux flambent, et pourquoi, dans les pays à forte inflation, les habitants se ruent sur le dollar. Son idée s'étend aussi au-delà de l'argent : quand on ne peut pas distinguer le bon du mauvais, le mauvais peut évincer le bon, comme dans le marché des voitures d'occasion.</p>
+</section>
+
+<section class="card full sch">
+<h2>Deux dégradations célèbres de la monnaie</h2>
+<svg viewBox="0 0 960 300" role="img" aria-label="Barres de teneur en argent : pièces anglaises avant 1544, 92,5 % ; en 1551, 25 % ; demi-dollar américain jusqu'en 1964, 90 % ; de 1965 à 1970, 40 % ; à partir de 1971, 0 %.">
+<!-- échelle : x = 300 + pct*6 -->
+<g stroke="var(--line)"><line x1="300" y1="14" x2="300" y2="252"/><line x1="450" y1="14" x2="450" y2="252" stroke-dasharray="3 5"/><line x1="600" y1="14" x2="600" y2="252" stroke-dasharray="3 5"/><line x1="750" y1="14" x2="750" y2="252" stroke-dasharray="3 5"/><line x1="900" y1="14" x2="900" y2="252" stroke-dasharray="3 5"/></g>
+<g class="s" text-anchor="middle"><text x="300" y="272">0 %</text><text x="450" y="272">25 %</text><text x="600" y="272">50 %</text><text x="750" y="272">75 %</text><text x="900" y="272">100 % d'argent</text></g>
+<text class="t" x="20" y="42">Angleterre, avant 1544</text>
+<rect x="300" y="24" width="555" height="26" rx="3" fill="var(--silver)"/><text class="t" x="314" y="43" style="fill:#1c1a19">92,5 %</text>
+<text class="t" x="20" y="86">Angleterre, 1551</text>
+<rect x="300" y="68" width="150" height="26" rx="3" fill="var(--copper)"/><text class="t" x="460" y="87">25 %</text>
+<text class="t" x="20" y="146">Demi-dollar US, jusqu'en 1964</text>
+<rect x="300" y="128" width="540" height="26" rx="3" fill="var(--silver)"/><text class="t" x="314" y="147" style="fill:#1c1a19">90 %</text>
+<text class="t" x="20" y="190">Demi-dollar US, 1965-1970</text>
+<rect x="300" y="172" width="240" height="26" rx="3" fill="var(--copper)"/><text class="t" x="550" y="191">40 %</text>
+<text class="t" x="20" y="234">Demi-dollar US, dès 1971</text>
+<rect x="300" y="216" width="3" height="26" fill="var(--copper)"/><text class="t" x="314" y="235">0 % (cuivre et nickel)</text>
+<text class="s" x="20" y="294">À chaque fois, les anciennes pièces, plus riches en argent, ont été gardées ou fondues et ont disparu des porte-monnaie.</text>
+</svg>
+</section>
+
+<section class="card full">
+<h2>Les acteurs clés</h2>
+<div class="cards">
+<div class="k"><b>Thomas Gresham</b><span>Financier de la Couronne anglaise à Anvers, fondateur de la Bourse de Londres (Royal Exchange), conseiller d'Élisabeth I<sup>re</sup>.</span></div>
+<div class="k"><b>Nicole Oresme</b><span>Savant normand du XIV<sup>e</sup> siècle, proche de Charles V, qui dénonce les manipulations de la monnaie par les princes.</span></div>
+<div class="k"><b>Nicolas Copernic</b><span>L'astronome du Soleil au centre était aussi chanoine et expert monétaire en Prusse.</span></div>
+<div class="k"><b>Henri VIII</b><span>Pour financer ses guerres, il réduit en secret l'argent des pièces : la Grande Dévaluation.</span></div>
+</div>
+</section>
+
+<section class="card full">
+<h2>Comprendre</h2>
+<p><b>Une monnaie qui vaut son poids.</b> Pendant des siècles, une pièce valait par son métal. Mais les princes en manque d'argent pouvaient frapper des pièces plus légères ou mêlées de cuivre tout en gardant la même valeur officielle : ils empochaient la différence. Les fraudeurs, eux, rognaient les bords des pièces pour récupérer un peu de métal. Dans tous les cas, une même valeur faciale recouvrait des contenus très différents.</p>
+<p><b>Le mécanisme.</b> La loi oblige à accepter toutes les pièces pour leur valeur officielle. Celui qui paie a donc intérêt à donner la plus mauvaise, et celui qui rend la monnaie fait de même. Les bonnes pièces, elles, valent davantage comme métal ou à l'étranger, où le cours légal ne s'applique pas : on les garde, on les fond, on les exporte. C'est ce qu'a vécu l'Angleterre après la Grande Dévaluation (1544-1551), jusqu'à la refonte de 1560 menée avec Gresham.</p>
+<p><b>Deux métaux, même piège.</b> Le même effet frappe les systèmes bimétalliques, où l'or et l'argent circulent avec un rapport légal fixe. Si ce rapport s'écarte du prix du marché, le métal sous-évalué disparaît. En 1717, Isaac Newton, alors directeur de la Monnaie, fixe la guinée d'or à 21 shillings : l'or est surévalué, l'argent part à l'étranger, et l'Angleterre glisse de fait vers l'étalon-or.</p>
+</section>
+
+<section class="card">
+<h2>Le saviez-vous ?</h2>
+<ul>
+<li>Henri VIII fut surnommé « Old Coppernose » (« vieux nez de cuivre ») : sur ses pièces dévaluées, la fine couche d'argent s'usait d'abord sur le nez de son effigie, laissant voir le cuivre.</li>
+<li>Les cannelures sur la tranche des pièces ont été conçues pour rendre visible le rognage.</li>
+<li>En 2007, quand le prix du cuivre et du nickel a flambé, les États-Unis ont interdit de fondre ou d'exporter en masse leurs pièces de 1 et 5 cents.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Pièges et idées reçues</h2>
+<p><b>« Gresham a découvert la loi. »</b> Non : Oresme et Copernic l'avaient analysée avant lui, et l'idée remonte à l'Antiquité. Le nom date de 1858.</p>
+<p><b>« La mauvaise monnaie gagne toujours. »</b> Seulement si la loi impose la même valeur aux deux. Sans contrainte, les gens préfèrent la bonne : c'est la loi de Thiers.</p>
+<p><b>« C'est une histoire de vieilles pièces. »</b> Le mécanisme vaut pour tout taux fixé trop loin du marché, y compris entre monnaies modernes.</p>
+</section>
+
+<section class="card voc">
+<h2>Vocabulaire</h2>
+<dl>
+<dt>Valeur faciale</dt><dd>La valeur inscrite sur la pièce ou le billet.</dd>
+<dt>Valeur intrinsèque</dt><dd>Ce que vaut le métal contenu dans la pièce.</dd>
+<dt>Cours légal</dt><dd>Obligation d'accepter une monnaie pour sa valeur officielle.</dd>
+<dt>Thésauriser</dt><dd>Garder de la monnaie au lieu de la dépenser.</dd>
+<dt>Bimétallisme</dt><dd>Système où l'or et l'argent servent tous deux de monnaie, à un rapport légal fixe.</dd>
+<dt>Seigneuriage</dt><dd>Gain de celui qui frappe la monnaie : écart entre sa valeur faciale et son coût.</dd>
+</dl>
+</section>
+
+<section class="card ess">
+<h2>Pour briller en société</h2>
+<p style="margin:0">Copernic n'a pas seulement mis le Soleil au centre de l'Univers : il a aussi expliqué, avant Gresham, pourquoi la mauvaise monnaie chasse la bonne. C'est pourquoi les économistes parlent parfois de « loi de Gresham-Copernic ».</p>
+</section>
+
+<section class="card full" id="quiz">
+<h2>Mini-quiz</h2>
+<div class="q"><p>1. Sans quelle condition la loi de Gresham ne fonctionne-t-elle pas ?</p><button type="button">Voir la réponse</button><p class="a">Un cours légal qui oblige à accepter bonne et mauvaise monnaie pour la même valeur.</p></div>
+<div class="q"><p>2. Quels sont les trois destins de la bonne monnaie ?</p><button type="button">Voir la réponse</button><p class="a">Elle est thésaurisée, fondue pour son métal ou exportée.</p></div>
+<div class="q"><p>3. Comment s'appelle le phénomène inverse, où la bonne monnaie chasse la mauvaise ?</p><button type="button">Voir la réponse</button><p class="a">La loi de Thiers.</p></div>
+</section>
+
+<section class="card">
+<h2>Pour aller plus loin</h2>
+<ul>
+<li><b>Livre :</b> Nicole Oresme, <i>Traité des monnaies</i>, un classique court du XIV<sup>e</sup> siècle, disponible en traduction française.</li>
+<li><b>Livre :</b> Adam Fergusson, <i>Quand la monnaie meurt</i>, sur l'hyperinflation allemande de 1923 (loi de Thiers en action).</li>
+<li><b>À voir :</b> le cabinet des Monnaies de la BnF, à Paris, et ses pièces anciennes.</li>
+<li><b>Fiches liées :</b> l'étalon-or · le bimétallisme et l'Union latine · l'hyperinflation de Weimar.</li>
+</ul>
+</section>
+
+<section class="card">
+<h2>Sources</h2>
+<ul style="font-size:15px">
+<li><a href="https://fr.wikipedia.org/wiki/Loi_de_Gresham">Wikipédia – Loi de Gresham</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Gresham%27s_law">Wikipedia – Gresham's law</a></li>
+<li><a href="https://en.wikipedia.org/wiki/Great_Debasement">Wikipedia – Great Debasement</a></li>
+<li><a href="https://www.royalmintmuseum.org.uk/collection/medals/elizabethan-recoinage-medal/">Royal Mint Museum – Elizabethan recoinage medal</a></li>
+<li><a href="https://commons.wikimedia.org/wiki/File:Post_Medieval_coin_hoard,_Small_purse_loss_of_Henry_VIII_coins_(FindID_742669).jpg">Wikimedia Commons – Small purse loss of Henry VIII coins</a></li>
+</ul>
+</section>
+</div>
+</main>
+<script>
+{
+  for (const q of document.querySelectorAll('.q')) {
+    const b = q.querySelector('button');
+    b.addEventListener('click', () => {
+      const o = q.classList.toggle('open');
+      b.textContent = o ? 'Masquer la réponse' : 'Voir la réponse';
+    });
+  }
+}
+</script>
+</body>
+</html>
