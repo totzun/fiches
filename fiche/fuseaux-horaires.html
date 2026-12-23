@@ -1,0 +1,323 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les fuseaux horaires</title>
+<meta name="description" content="Fiche de culture générale : les fuseaux horaires, ou comment le monde s'est mis d'accord pour découper la journée en 24 tranches à partir de Greenwich.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#137a7f;--c2:light-dark(#e0f1f1,#16292b);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--hl:light-dark(#137a7f,#5cc3c8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--hl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--hl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--hl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--hl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Société · Mesure du temps</span>
+  <h1>Les fuseaux horaires</h1>
+  <p><b>En une phrase :</b> le découpage du globe en tranches qui partagent la même heure légale, calées sur le méridien de Greenwich, pour que midi à l'horloge tombe à peu près quand le Soleil est au plus haut.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>15° = 1 heure.</b> La Terre fait un tour (360°) en 24 heures : en théorie, chaque fuseau couvre 15° de longitude et décale l'heure d'une heure.</li>
+    <li><b>Ce sont les trains qui ont imposé l'heure commune.</b> Avant eux, chaque ville vivait à son heure solaire ; les horaires ferroviaires ont exigé une heure unique, puis un système mondial adopté en 1884.</li>
+    <li><b>La carte réelle est politique.</b> Les frontières des fuseaux suivent celles des États : la Chine vit sur une seule heure, l'Inde décale d'une demi-heure, et la France vit à l'heure de Berlin plutôt qu'à celle de Londres.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌐</span>Le même instant autour du monde</h2>
+  <svg viewBox="0 0 900 330" role="img" aria-label="Bande des décalages horaires de UTC moins 12 à UTC plus 14. Quand il est midi UTC : minuit à l'île Baker, 2 h à Hawaï, 4 h à Los Angeles, 7 h à New York, 9 h à Rio, 12 h à Londres, 13 h à Paris, 15 h à Moscou, 17 h 30 à New Delhi, 20 h à Pékin, 21 h à Tokyo, 22 h à Sydney et 2 h le lendemain à Kiritimati.">
+    <text class="t" x="450" y="28" text-anchor="middle">Quand il est 12 h UTC (heure de Greenwich), quelle heure est-il ailleurs ?</text>
+    <rect x="24.2" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="40.0" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">−12</text>
+<rect x="55.8" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="87.3" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="103.1" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">−10</text>
+<rect x="118.8" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="150.4" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="166.2" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">−8</text>
+<rect x="181.9" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="213.5" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="229.2" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">−6</text>
+<rect x="245.0" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="276.5" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="292.3" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">−4</text>
+<rect x="308.1" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="339.6" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="355.4" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">−2</text>
+<rect x="371.2" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="402.7" y="150" width="31.5" height="40" fill="var(--c)" stroke="var(--line)" stroke-width="1"/>
+<text x="418.5" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="#fff">0</text>
+<rect x="434.2" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="465.8" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="481.5" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">+2</text>
+<rect x="497.3" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="528.8" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="544.6" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">+4</text>
+<rect x="560.4" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="591.9" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="607.7" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">+6</text>
+<rect x="623.5" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="655.0" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="670.8" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">+8</text>
+<rect x="686.5" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="718.1" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="733.8" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">+10</text>
+<rect x="749.6" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="781.2" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="796.9" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">+12</text>
+<rect x="812.7" y="150" width="31.5" height="40" fill="var(--card)" stroke="var(--line)" stroke-width="1"/>
+<rect x="844.2" y="150" width="31.5" height="40" fill="var(--c2)" stroke="var(--line)" stroke-width="1"/>
+<text x="860.0" y="175" text-anchor="middle" font-size="13" font-weight="600" fill="var(--ink)">+14</text>
+<line x1="40.0" y1="96" x2="40.0" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="40.0" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="28.0" y="70" text-anchor="start">Île Baker</text>
+<text class="t" x="28.0" y="90" text-anchor="start">00 h</text>
+<line x1="103.1" y1="190" x2="103.1" y2="207" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="103.1" cy="190" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="103.1" y="222" text-anchor="middle">Hawaï</text>
+<text class="t" x="103.1" y="242" text-anchor="middle">02 h</text>
+<line x1="166.2" y1="138" x2="166.2" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="166.2" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="166.2" y="112" text-anchor="middle">Los Angeles</text>
+<text class="t" x="166.2" y="132" text-anchor="middle">04 h</text>
+<line x1="260.8" y1="96" x2="260.8" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="260.8" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="260.8" y="70" text-anchor="middle">New York</text>
+<text class="t" x="260.8" y="90" text-anchor="middle">07 h</text>
+<line x1="323.8" y1="190" x2="323.8" y2="207" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="323.8" cy="190" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="323.8" y="222" text-anchor="middle">Rio</text>
+<text class="t" x="323.8" y="242" text-anchor="middle">09 h</text>
+<line x1="418.5" y1="190" x2="418.5" y2="207" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="418.5" cy="190" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="418.5" y="222" text-anchor="middle">Londres</text>
+<text class="t" x="418.5" y="242" text-anchor="middle">12 h</text>
+<line x1="450.0" y1="96" x2="450.0" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="450.0" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="450.0" y="70" text-anchor="middle">Paris</text>
+<text class="t" x="450.0" y="90" text-anchor="middle">13 h</text>
+<line x1="513.1" y1="190" x2="513.1" y2="207" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="513.1" cy="190" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="513.1" y="222" text-anchor="middle">Moscou</text>
+<text class="t" x="513.1" y="242" text-anchor="middle">15 h</text>
+<line x1="591.9" y1="138" x2="591.9" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="591.9" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="591.9" y="112" text-anchor="middle">New Delhi</text>
+<text class="t" x="591.9" y="132" text-anchor="middle">17 h 30</text>
+<line x1="670.8" y1="96" x2="670.8" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="670.8" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="670.8" y="70" text-anchor="middle">Pékin</text>
+<text class="t" x="670.8" y="90" text-anchor="middle">20 h</text>
+<line x1="702.3" y1="190" x2="702.3" y2="207" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="702.3" cy="190" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="702.3" y="222" text-anchor="middle">Tokyo</text>
+<text class="t" x="702.3" y="242" text-anchor="middle">21 h</text>
+<line x1="733.8" y1="138" x2="733.8" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="733.8" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="733.8" y="112" text-anchor="middle">Sydney</text>
+<text class="t" x="733.8" y="132" text-anchor="middle">22 h</text>
+<line x1="860.0" y1="96" x2="860.0" y2="150" stroke="var(--mute)" stroke-width="1.2"/>
+<circle cx="860.0" cy="150" r="5" fill="var(--c)" stroke="var(--card)" stroke-width="2"/>
+<text class="s" x="872.0" y="70" text-anchor="end">Kiritimati</text>
+<text class="t" x="872.0" y="90" text-anchor="end">02 h (le lendemain)</text>
+    <path d="M40 290 H860" stroke="var(--hl)" stroke-width="2" stroke-dasharray="5 4"/>
+    <text class="s" x="450" y="285" text-anchor="middle">même instant, deux dates : 0 h le 23 à l'île Baker, 2 h le 24 à Kiritimati</text>
+    <text class="t" x="450" y="312" text-anchor="middle">26 heures d'écart entre les deux extrêmes de la planète</text>
+  </svg>
+  <p class="cap">Décalages en heures par rapport à UTC, heures « normales » (sans heure d'été). La ligne de changement de date se situe entre les deux bouts de la bande, dans le Pacifique.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Référence</dt><dd>Méridien de Greenwich (0°), choisi en 1884</dd>
+    <dt>Heure de base</dt><dd>UTC, temps universel coordonné, réglé par des horloges atomiques</dd>
+    <dt>Amplitude</dt><dd>De UTC−12 à UTC+14, soit 26 heures</dd>
+    <dt>Nombre</dt><dd>Une quarantaine de décalages en usage, dont certains à la demi-heure ou au quart d'heure</dd>
+    <dt>Recordman</dt><dd>La France : 12 fuseaux avec ses outre-mer (13 avec la terre Adélie)</dd>
+    <dt>France métropole</dt><dd>UTC+1 en hiver, UTC+2 en été</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🗺️</span>La vraie carte</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8a/Standard_Time_Zones_of_the_World_%28August_2013%29.svg/1280px-Standard_Time_Zones_of_the_World_%28August_2013%29.svg.png" alt="Planisphère des fuseaux horaires : des bandes verticales colorées d'est en ouest, dont les limites se tordent pour suivre les frontières des pays, avec le décalage indiqué en haut de chaque bande." loading="lazy" style="width:100%;height:auto;border-radius:10px;background:#fff" onerror="this.closest('figure').remove()">
+    <figcaption>Fuseaux horaires standard du monde, août 2013. CIA (gouvernement des États-Unis), domaine public, <a href="https://commons.wikimedia.org/wiki/File:Standard_Time_Zones_of_the_World_(August_2013).svg">Wikimedia Commons</a>. Quelques pays ont changé d'heure depuis.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Avant 1850</b><span>Chaque ville règle ses horloges sur son propre midi solaire : quand il est midi à Paris, il est environ 11 h 33 à Brest.</span></li>
+    <li><b>1876-1879</b><span>L'ingénieur canadien Sandford Fleming propose de découper le monde en 24 fuseaux d'une heure.</span></li>
+    <li><b>18 nov. 1883</b><span>Les chemins de fer d'Amérique du Nord adoptent cinq fuseaux calés sur Greenwich : c'est « le jour des deux midis ».</span></li>
+    <li><b>Oct. 1884</b><span>À la conférence internationale du méridien, à Washington, Greenwich devient le méridien origine par 22 voix contre 1 ; la France et le Brésil s'abstiennent.</span></li>
+    <li><b>1891</b><span>La France unifie son heure sur celle de l'Observatoire de Paris, en avance de 9 min 21 s sur Greenwich.</span></li>
+    <li><b>1911</b><span>La France se range à l'heure de Greenwich.</span></li>
+    <li><b>1940</b><span>Sous l'occupation allemande, la France passe à l'heure d'Europe centrale ; elle la garde après la guerre.</span></li>
+    <li><b>1972</b><span>L'UTC, fondé sur les horloges atomiques, devient la référence mondiale, corrigée de secondes intercalaires.</span></li>
+    <li><b>2011</b><span>Les Samoa sautent le vendredi 30 décembre pour passer de l'autre côté de la ligne de changement de date.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le méridien de Greenwich</h3><p>La ligne nord-sud de longitude 0°, qui passe par l'observatoire royal près de Londres.</p></div>
+    <div><h3>UTC</h3><p>L'heure de référence mondiale ; chaque fuseau s'exprime en « UTC + ou − tant d'heures ».</p></div>
+    <div><h3>La ligne de changement de date</h3><p>Vers 180°, dans le Pacifique : en la franchissant vers l'ouest, on gagne un jour.</p></div>
+    <div><h3>L'heure d'été</h3><p>Une heure ajoutée en été dans certains pays, distincte du fuseau lui-même.</p></div>
+    <div><h3>Le midi solaire</h3><p>L'instant où le Soleil est au plus haut ; il varie selon la longitude, pas l'heure légale.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une invention du chemin de fer.</b> Tant qu'on voyageait à cheval, peu importait qu'il soit midi à Lyon quelques minutes avant Paris. Avec le train et le télégraphe, ces décalages ont semé le chaos dans les horaires : certaines gares affichaient plusieurs heures à la fois. Les compagnies britanniques ont adopté l'heure de Greenwich dès les années 1840, les Nord-Américains un système de fuseaux en 1883, puis les États ont suivi.</p>
+  <p><b>Pourquoi Greenwich ?</b> En 1884, la majorité des cartes marines du monde utilisaient déjà ce méridien, héritage de la puissance maritime britannique. La France défendait un méridien « neutre » et a longtemps traîné des pieds : en 1911, sa loi a défini l'heure légale comme l'heure de Paris « retardée de neuf minutes vingt et une secondes », sans prononcer le nom de Greenwich.</p>
+  <p><b>Géographie contre politique.</b> Les fuseaux ne suivent la règle des 15° que sur les océans. Sur terre, chaque pays choisit son heure : la Chine, large de plus de 60° de longitude, vit entièrement à l'heure de Pékin depuis 1949, si bien que dans l'ouest du pays le Soleil culmine vers 15 h. L'Inde a choisi un décalage d'une demi-heure (UTC+5:30), le Népal d'un quart d'heure (UTC+5:45). Et l'Espagne comme la France, géographiquement dans le fuseau de Londres, vivent à l'heure de l'Europe centrale.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 210" role="img" aria-label="Midi solaire moyen en hiver en France : environ 12 h 29 à Strasbourg, 12 h 51 à Paris et 13 h 18 à Brest, alors que l'horloge indique midi pour tous.">
+      <text class="t" x="20" y="26">En hiver, à quelle heure de l'horloge le Soleil est-il au plus haut ?</text>
+      <line x1="100" y1="110" x2="820" y2="110" stroke="var(--line)" stroke-width="6" stroke-linecap="round"/>
+      <g font-size="13.5" fill="var(--mute)" text-anchor="middle">
+        <line x1="100" y1="100" x2="100" y2="120" stroke="var(--mute)" stroke-width="2"/><text x="100" y="142">12 h 00</text>
+        <line x1="340" y1="104" x2="340" y2="116" stroke="var(--mute)"/><text x="340" y="142">12 h 30</text>
+        <line x1="580" y1="104" x2="580" y2="116" stroke="var(--mute)"/><text x="580" y="142">13 h 00</text>
+        <line x1="820" y1="104" x2="820" y2="116" stroke="var(--mute)"/><text x="820" y="142">13 h 30</text>
+      </g>
+      <text class="s" x="100" y="80" text-anchor="middle">midi à l'horloge</text>
+      <circle cx="332" cy="110" r="9" fill="var(--hl)"/><text class="t" x="332" y="80" text-anchor="middle">Strasbourg</text><text class="s" x="332" y="62" text-anchor="middle">≈ 12 h 29</text>
+      <circle cx="508" cy="110" r="9" fill="var(--hl)"/><text class="t" x="508" y="80" text-anchor="middle">Paris</text><text class="s" x="508" y="62" text-anchor="middle">≈ 12 h 51</text>
+      <circle cx="724" cy="110" r="9" fill="var(--hl)"/><text class="t" x="724" y="80" text-anchor="middle">Brest</text><text class="s" x="724" y="62" text-anchor="middle">≈ 13 h 18</text>
+      <text class="s" x="20" y="180">Avec l'heure d'été, ajoutez une heure : à Brest, le Soleil culmine vers 14 h 18 en été.</text>
+      <text class="s" x="20" y="200">Midi solaire moyen calculé d'après la longitude ; il varie encore d'environ ± 16 minutes selon la saison.</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les fuseaux horaires organisent le commerce mondial, les vols, les marchés financiers qui se relaient de Tokyo à Londres puis New York, et le télétravail entre continents. Les ordinateurs et les téléphones s'appuient sur une base de données mondiale des fuseaux, mise à jour plusieurs fois par an quand un pays change d'heure.</p>
+  <p>Le débat reste vif : faut-il garder l'heure d'été, revenir à l'heure solaire, ou unifier ? L'Union européenne a envisagé en 2018 de supprimer le changement d'heure, sans trancher depuis. Et la suppression des secondes intercalaires est prévue d'ici 2035.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Entre l'Afghanistan (UTC+4:30) et la Chine (UTC+8), on change d'heure de 3 h 30 en franchissant une simple frontière de montagne.</li>
+    <li>Le 31 décembre, les îles de la Ligne (Kiribati) sont les premières au monde à passer au Nouvel An, 26 heures avant les dernières îles inhabitées du Pacifique.</li>
+    <li>Le Népal a été le dernier pays à fixer son décalage, en 1986.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Il y a 24 fuseaux horaires. »</b> En théorie oui, en pratique il existe une quarantaine de décalages, de −12 à +14.</li>
+    <li><b>GMT et UTC, c'est pareil ?</b> Presque : GMT est l'ancienne heure solaire de Greenwich, UTC l'heure atomique qui l'a remplacée ; l'écart reste inférieur à une seconde.</li>
+    <li><b>Heure d'été ≠ fuseau horaire.</b> Changer d'heure en mars ne change pas de fuseau : on décale seulement l'heure légale dans le même fuseau.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Longitude</b></dt><dd style="margin:0 0 8px">Position est-ouest d'un lieu, mesurée en degrés depuis le méridien de Greenwich.</dd>
+    <dt><b>Méridien</b></dt><dd style="margin:0 0 8px">Ligne imaginaire reliant les deux pôles ; tous ses points ont le même midi solaire.</dd>
+    <dt><b>Heure légale</b></dt><dd style="margin:0 0 8px">L'heure officielle fixée par l'État, celle des horloges.</dd>
+    <dt><b>UTC</b></dt><dd style="margin:0 0 8px">Temps universel coordonné, l'échelle de temps mondiale de référence.</dd>
+    <dt><b>Seconde intercalaire</b></dt><dd style="margin:0">Seconde ajoutée de temps en temps à l'UTC pour suivre la rotation de la Terre, qui ralentit irrégulièrement.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La France est le pays qui compte le plus de fuseaux horaires au monde : douze grâce à ses outre-mer, de la Polynésie à la Nouvelle-Calédonie. Et en métropole, on vit à l'heure de Berlin depuis 1940. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien de degrés de longitude correspondent en théorie à une heure de décalage ?</summary><p>15°, puisque la Terre tourne de 360° en 24 heures.</p></details>
+  <details><summary>2. En quelle année et dans quelle ville le méridien de Greenwich a-t-il été choisi comme origine ?</summary><p>En 1884, à Washington, lors de la conférence internationale du méridien.</p></details>
+  <details><summary>3. Pourquoi la France n'est-elle pas à l'heure de Londres alors que le méridien de Greenwich la traverse ?</summary><p>Parce qu'elle est passée à l'heure d'Europe centrale en 1940, sous l'occupation, et ne l'a jamais quittée.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> l'Observatoire royal de Greenwich, à Londres, où une ligne au sol matérialise le méridien 0°.</li>
+    <li><b>Lire :</b> Jules Verne, <i>Le Tour du monde en quatre-vingts jours</i> (1872), dont le dénouement repose sur un jour gagné en voyageant vers l'est.</li>
+    <li><b>Fiches liées :</b> <a href="calendrier-gregorien.html">Le calendrier grégorien</a>, l'autre grande mise en ordre du temps · <a href="systeme-metrique.html">Le système métrique</a>, l'unification des mesures.</li>
+    <li><b>Fiches à faire :</b> l'heure d'été · la longitude et l'horloge de marine de Harrison · l'horloge atomique</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Time_zone">Wikipedia – Time zone</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Time_in_France">Wikipedia – Time in France</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/International_Meridian_Conference">Wikipedia – International Meridian Conference</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Coordinated_Universal_Time">Wikipedia – Coordinated Universal Time</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/International_Date_Line">Wikipedia – International Date Line</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 23 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
