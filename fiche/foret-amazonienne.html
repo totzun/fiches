@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La forêt amazonienne</title>
+<meta name="description" content="Fiche de culture générale : la forêt amazonienne, plus grande forêt tropicale du monde, partagée entre neuf pays ; sa biodiversité, son rôle dans le climat et l'évolution de la déforestation jusqu'au chiffre record de 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#1f2316);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f4f6e9,#252a1b);--cl:light-dark(#5d6a1a,#bccb6e);--bar:light-dark(#b9c38a,#4f5a26);--hot:light-dark(#b4541a,#e9935a);--water:light-dark(#2f7fb5,#7cb8e3);--leaf:light-dark(#3f7a2c,#7fbf63)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .grid{stroke:var(--line);stroke-width:1}
+.fig .bar{fill:var(--bar)}
+.fig .bar.hot{fill:var(--hot)}
+.fig .bar.now{fill:var(--cl)}
+.fig .lead{stroke:var(--mute);stroke-width:1}
+.fig .wt{fill:var(--water);font:600 14px Inter,sans-serif}
+.fig .lf{fill:var(--leaf);font:600 14px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Forêts</span>
+  <h1>La forêt amazonienne</h1>
+  <p><b>En une phrase :</b> la plus vaste forêt tropicale du monde, partagée entre neuf pays, abrite environ 390 milliards d'arbres et fabrique une partie de sa propre pluie ; un cinquième a déjà disparu, mais la déforestation au Brésil est tombée en 2026 à son plus bas niveau depuis 1988.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une forêt géante et partagée.</b> Elle couvre environ 5,5 millions de km² (dix fois la France métropolitaine) sur neuf pays. Le Brésil en possède 63 %. La France y est présente par la Guyane.</li>
+    <li><b>Un réservoir de vie et une machine à pluie.</b> Environ 16 000 espèces d'arbres, une espèce d'oiseau sur cinq dans le monde. Ses arbres renvoient dans l'air près de la moitié de la pluie qu'ils reçoivent, qui retombe plus loin.</li>
+    <li><b>Une forêt entamée.</b> Depuis 1970, 18 à 20 % de la forêt d'origine a disparu, surtout au profit de l'élevage. Au Brésil, la coupe a culminé en 1995 (29 059 km²) ; elle est tombée à 3 335 km² en 2026.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📉</span>La déforestation en Amazonie brésilienne, 1988-2026</h2>
+  <svg viewBox="0 0 900 420" role="img" aria-label="Diagramme en barres de la surface de forêt rasée chaque année en Amazonie brésilienne selon le programme satellite PRODES, de 1988 à 2026. Les valeurs oscillent entre 11 000 et 29 000 kilomètres carrés jusqu'en 2004, avec un record de 29 059 en 1995 et 27 772 en 2004, chutent à 4 571 en 2012, remontent à 13 038 en 2021, puis baissent jusqu'à 3 335 en 2026, le plus bas de la série.">
+    <text class="t" x="20" y="26">Surface de forêt rasée par an (km²), mesure satellite PRODES</text>
+    <text class="s" x="20" y="48">Année PRODES = d'août à juillet (2026 = août 2025 → juillet 2026)</text>
+<line x1="74" y1="350.0" x2="879.5" y2="350.0" class="grid"/>
+<text class="s" x="68" y="355.0" text-anchor="end">0</text>
+<line x1="74" y1="266.7" x2="879.5" y2="266.7" class="grid"/>
+<text class="s" x="68" y="271.7" text-anchor="end">10 000</text>
+<line x1="74" y1="183.3" x2="879.5" y2="183.3" class="grid"/>
+<text class="s" x="68" y="188.3" text-anchor="end">20 000</text>
+<line x1="74" y1="100.0" x2="879.5" y2="100.0" class="grid"/>
+<text class="s" x="68" y="105.0" text-anchor="end">30 000</text>
+<rect class="bar" x="82.0" y="174.6" width="16.5" height="175.4" rx="2"><title>1988 : 21 050 km²</title></rect>
+<text class="s" x="90.2" y="372" text-anchor="middle">1988</text>
+<rect class="bar" x="102.5" y="201.9" width="16.5" height="148.1" rx="2"><title>1989 : 17 770 km²</title></rect>
+<rect class="bar" x="123.0" y="235.6" width="16.5" height="114.4" rx="2"><title>1990 : 13 730 km²</title></rect>
+<rect class="bar" x="143.5" y="258.1" width="16.5" height="91.9" rx="2"><title>1991 : 11 030 km²</title></rect>
+<rect class="bar" x="164.0" y="235.1" width="16.5" height="114.9" rx="2"><title>1992 : 13 786 km²</title></rect>
+<rect class="bar" x="184.5" y="225.9" width="16.5" height="124.1" rx="2"><title>1993 : 14 896 km²</title></rect>
+<rect class="bar" x="205.0" y="225.9" width="16.5" height="124.1" rx="2"><title>1994 : 14 896 km²</title></rect>
+<rect class="bar hot" x="225.5" y="107.8" width="16.5" height="242.2" rx="2"><title>1995 : 29 059 km²</title></rect>
+<text class="b" x="233.8" y="99.8" text-anchor="middle">29 059</text>
+<text class="s" x="233.8" y="372" text-anchor="middle">1995</text>
+<rect class="bar" x="246.0" y="198.7" width="16.5" height="151.3" rx="2"><title>1996 : 18 161 km²</title></rect>
+<rect class="bar" x="266.5" y="239.8" width="16.5" height="110.2" rx="2"><title>1997 : 13 227 km²</title></rect>
+<rect class="bar" x="287.0" y="205.1" width="16.5" height="144.9" rx="2"><title>1998 : 17 383 km²</title></rect>
+<rect class="bar" x="307.5" y="206.2" width="16.5" height="143.8" rx="2"><title>1999 : 17 259 km²</title></rect>
+<rect class="bar" x="328.0" y="198.1" width="16.5" height="151.9" rx="2"><title>2000 : 18 226 km²</title></rect>
+<text class="s" x="336.2" y="372" text-anchor="middle">2000</text>
+<rect class="bar" x="348.5" y="198.6" width="16.5" height="151.4" rx="2"><title>2001 : 18 165 km²</title></rect>
+<rect class="bar" x="369.0" y="169.6" width="16.5" height="180.4" rx="2"><title>2002 : 21 650 km²</title></rect>
+<rect class="bar" x="389.5" y="138.4" width="16.5" height="211.6" rx="2"><title>2003 : 25 396 km²</title></rect>
+<rect class="bar hot" x="410.0" y="118.6" width="16.5" height="231.4" rx="2"><title>2004 : 27 772 km²</title></rect>
+<text class="b" x="418.2" y="110.6" text-anchor="middle">27 772</text>
+<rect class="bar" x="430.5" y="191.5" width="16.5" height="158.5" rx="2"><title>2005 : 19 014 km²</title></rect>
+<text class="s" x="438.8" y="372" text-anchor="middle">2005</text>
+<rect class="bar" x="451.0" y="230.9" width="16.5" height="119.0" rx="2"><title>2006 : 14 286 km²</title></rect>
+<rect class="bar" x="471.5" y="252.9" width="16.5" height="97.1" rx="2"><title>2007 : 11 651 km²</title></rect>
+<rect class="bar" x="492.0" y="242.4" width="16.5" height="107.6" rx="2"><title>2008 : 12 911 km²</title></rect>
+<rect class="bar" x="512.5" y="287.8" width="16.5" height="62.2" rx="2"><title>2009 : 7 464 km²</title></rect>
+<rect class="bar" x="533.0" y="291.7" width="16.5" height="58.3" rx="2"><title>2010 : 7 000 km²</title></rect>
+<text class="s" x="541.2" y="372" text-anchor="middle">2010</text>
+<rect class="bar" x="553.5" y="296.5" width="16.5" height="53.5" rx="2"><title>2011 : 6 418 km²</title></rect>
+<rect class="bar hot" x="574.0" y="311.9" width="16.5" height="38.1" rx="2"><title>2012 : 4 571 km²</title></rect>
+<line x1="582.2" y1="308.9" x2="582.2" y2="268" class="lead"/>
+<text class="b" x="582.2" y="262" text-anchor="middle">4 571</text>
+<rect class="bar" x="594.5" y="300.9" width="16.5" height="49.1" rx="2"><title>2013 : 5 891 km²</title></rect>
+<rect class="bar" x="615.0" y="308.2" width="16.5" height="41.8" rx="2"><title>2014 : 5 012 km²</title></rect>
+<rect class="bar" x="635.5" y="298.3" width="16.5" height="51.7" rx="2"><title>2015 : 6 207 km²</title></rect>
+<text class="s" x="643.8" y="372" text-anchor="middle">2015</text>
+<rect class="bar" x="656.0" y="284.2" width="16.5" height="65.8" rx="2"><title>2016 : 7 893 km²</title></rect>
+<rect class="bar" x="676.5" y="292.1" width="16.5" height="57.9" rx="2"><title>2017 : 6 947 km²</title></rect>
+<rect class="bar" x="697.0" y="287.2" width="16.5" height="62.8" rx="2"><title>2018 : 7 536 km²</title></rect>
+<rect class="bar" x="717.5" y="265.6" width="16.5" height="84.4" rx="2"><title>2019 : 10 129 km²</title></rect>
+<rect class="bar" x="738.0" y="259.6" width="16.5" height="90.4" rx="2"><title>2020 : 10 851 km²</title></rect>
+<text class="s" x="746.2" y="372" text-anchor="middle">2020</text>
+<rect class="bar hot" x="758.5" y="241.4" width="16.5" height="108.6" rx="2"><title>2021 : 13 038 km²</title></rect>
+<text class="b" x="766.8" y="233.4" text-anchor="middle">13 038</text>
+<rect class="bar" x="779.0" y="253.4" width="16.5" height="96.6" rx="2"><title>2022 : 11 594 km²</title></rect>
+<rect class="bar" x="799.5" y="274.5" width="16.5" height="75.5" rx="2"><title>2023 : 9 064 km²</title></rect>
+<rect class="bar" x="820.0" y="295.7" width="16.5" height="54.3" rx="2"><title>2024 : 6 518 km²</title></rect>
+<rect class="bar" x="840.5" y="302.2" width="16.5" height="47.8" rx="2"><title>2025 : 5 731 km²</title></rect>
+<rect class="bar now" x="861.0" y="322.2" width="16.5" height="27.8" rx="2"><title>2026 : 3 335 km²</title></rect>
+<line x1="869.2" y1="319.2" x2="869.2" y2="268" class="lead"/>
+<text class="b" x="869.2" y="262" text-anchor="middle">3 335</text>
+<text class="s" x="869.2" y="372" text-anchor="middle">2026</text>
+
+    <text class="s" x="38" y="400">record et points marquants</text>
+    <text class="s" x="288" y="400">2026 : estimation, plus bas depuis 1988</text>
+    <rect x="20" y="389" width="12" height="12" fill="var(--hot)"/>
+    <rect x="270" y="389" width="12" height="12" fill="var(--cl)"/>
+    <text class="s" x="880" y="400" text-anchor="end">Source : INPE, octobre 2026</text>
+  </svg>
+  <p class="cap">Les chiffres ne couvrent que l'Amazonie légale brésilienne et la coupe rase : la dégradation par les incendies ou l'exploitation sélective n'y figure pas.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Superficie</dt><dd>Environ 5,5 millions de km², sur un bassin de 7,3 millions de km²</dd>
+    <dt>Pays (9)</dt><dd>Brésil (63 %), Pérou, Colombie, Bolivie, Venezuela, Équateur, Guyana, Suriname, France (Guyane)</dd>
+    <dt>Arbres</dt><dd>Environ 390 milliards, de 16 000 espèces (estimation de 2013)</dd>
+    <dt>Faune connue</dt><dd>Au moins 2 200 poissons, 1 294 oiseaux, 427 mammifères, 428 amphibiens, 378 reptiles</dd>
+    <dt>Fleuve</dt><dd>L'Amazone, le plus puissant du monde par son débit</dd>
+    <dt>Déjà disparu</dt><dd>18 à 20 % de la forêt d'origine depuis 1970</dd>
+    <dt>Déforestation 2026</dt><dd>3 335 km² au Brésil (−42 % sur un an)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🖼️</span>Une mer d'arbres</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/18/Amazon_CIAT_%285%29.jpg/1280px-Amazon_CIAT_%285%29.jpg" alt="Vue aérienne de la forêt amazonienne : une canopée verte et continue s'étend jusqu'à l'horizon, mouchetée par les ombres de gros nuages blancs qui occupent la moitié supérieure du ciel bleu." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>La canopée amazonienne vue d'avion, 19 avril 2011. Photo : Neil Palmer / CIAT, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Amazon_CIAT_(5).jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1542</b><span>L'Espagnol Francisco de Orellana descend le fleuve. Son chroniqueur, Gaspar de Carvajal, raconte un combat contre des femmes guerrières : le fleuve prendra le nom des Amazones de la mythologie grecque.</span></li>
+    <li><b>1960</b><span>Ouverture de la route Belém-Brasília, l'une des premières grandes voies qui ouvrent la forêt aux colons, aux éleveurs et aux scieries.</span></li>
+    <li><b>1988</b><span>Début de la série PRODES : l'institut spatial brésilien (INPE) mesure chaque année la forêt rasée à partir d'images satellites.</span></li>
+    <li><b>1995</b><span>Record absolu de la série : 29 059 km² rasés en un an.</span></li>
+    <li><b>2004 → 2012</b><span>De 27 772 km² à 4 571 km² : surveillance, contrôles et aires protégées font chuter la déforestation de plus de 80 %.</span></li>
+    <li><b>2019-2021</b><span>Remontée à plus de 10 000 km² par an, jusqu'à 13 038 km² en 2021 ; vague d'incendies très médiatisée à l'été 2019.</span></li>
+    <li><b>Oct. 2026</b><span>L'INPE annonce 3 335 km² pour août 2025-juillet 2026 : le plus bas niveau jamais mesuré, soit une baisse de 71 % en quatre ans.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>La canopée</h3><p>Le toit de feuillage formé par la cime des arbres, où vit l'essentiel des insectes et une grande partie des animaux.</p></div>
+    <div><h3>Le fleuve Amazone</h3><p>Il draine tout le bassin, des Andes jusqu'à l'Atlantique, avec ses très nombreux affluents.</p></div>
+    <div><h3>Les peuples autochtones</h3><p>Présents depuis des millénaires, ils ont façonné la forêt ; leurs territoires sont parmi les mieux préservés.</p></div>
+    <div><h3>L'élevage</h3><p>Principal moteur de la déforestation : la plupart des terres défrichées deviennent des pâturages.</p></div>
+    <div><h3>L'INPE</h3><p>L'institut spatial brésilien, qui publie chaque année le chiffre de référence de la déforestation.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une forêt qui fait sa propre pluie.</b> Les vents de l'Atlantique apportent l'humidité de l'océan. Les arbres pompent l'eau du sol et la rejettent par leurs feuilles : c'est l'évapotranspiration. Près de la moitié des précipitations repartent ainsi dans l'air, forment de nouveaux nuages et retombent plus loin. Dans les zones les plus humides, une même molécule d'eau peut retomber en pluie jusqu'à six fois avant de quitter la région. Ces « rivières volantes » de vapeur arrosent bien au-delà de la forêt.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 270" role="img" aria-label="Schéma du recyclage de la pluie : l'humidité de l'océan Atlantique est poussée vers l'ouest par les vents ; elle tombe en pluie sur la forêt ; les arbres la renvoient dans l'air par évapotranspiration, environ la moitié ; elle retombe plus loin, jusqu'à six fois, avant d'atteindre les Andes.">
+      <defs>
+        <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f7fb5"/></marker>
+        <marker id="al" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3f7a2c"/></marker>
+      </defs>
+      <text class="t" x="20" y="26">La pluie recyclée par la forêt (schéma simplifié)</text>
+      <!-- océan à droite -->
+      <rect x="760" y="200" width="140" height="40" fill="var(--water)" opacity=".35"/>
+      <text class="wt" x="830" y="258" text-anchor="middle">Océan Atlantique</text>
+      <!-- Andes à gauche -->
+      <path d="M20 240 L60 140 L95 190 L125 120 L165 240 Z" fill="var(--mute)" opacity=".45"/>
+      <text class="b" x="92" y="258" text-anchor="middle">Andes</text>
+      <!-- sol forêt -->
+      <rect x="165" y="225" width="595" height="15" fill="var(--leaf)" opacity=".35"/>
+      <!-- arbres -->
+      <g fill="var(--leaf)">
+        <circle cx="230" cy="205" r="20"/><circle cx="330" cy="205" r="20"/><circle cx="430" cy="205" r="20"/><circle cx="530" cy="205" r="20"/><circle cx="630" cy="205" r="20"/><circle cx="715" cy="205" r="20"/>
+      </g>
+      <!-- nuages -->
+      <g fill="var(--chip)" stroke="var(--line)" stroke-width="1.5">
+        <ellipse cx="690" cy="80" rx="46" ry="20"/><ellipse cx="520" cy="80" rx="46" ry="20"/><ellipse cx="350" cy="80" rx="46" ry="20"/><ellipse cx="200" cy="80" rx="40" ry="18"/>
+      </g>
+      <!-- vent depuis océan -->
+      <path d="M840 190 C 830 120, 780 90, 742 84" fill="none" stroke="#2f7fb5" stroke-width="2.5" marker-end="url(#aw)"/>
+      <!-- transferts entre nuages -->
+      <path d="M640 80 H572" stroke="#2f7fb5" stroke-width="2.5" marker-end="url(#aw)"/>
+      <path d="M470 80 H402" stroke="#2f7fb5" stroke-width="2.5" marker-end="url(#aw)"/>
+      <path d="M300 80 H246" stroke="#2f7fb5" stroke-width="2.5" marker-end="url(#aw)"/>
+      <!-- pluies -->
+      <g stroke="#2f7fb5" stroke-width="2" stroke-dasharray="4 5">
+        <path d="M675 102 V180"/><path d="M505 102 V180"/><path d="M335 102 V180"/>
+      </g>
+      <!-- évapotranspiration -->
+      <g stroke="#3f7a2c" stroke-width="2.5" fill="none">
+        <path d="M630 182 C 615 150, 600 130, 590 104" marker-end="url(#al)"/>
+        <path d="M430 182 C 425 150, 435 130, 445 104" marker-end="url(#al)"/>
+        <path d="M230 182 C 222 150, 222 130, 210 102" marker-end="url(#al)"/>
+      </g>
+      <text class="wt" x="890" y="50" text-anchor="end">vents humides de l'océan</text>
+      <text class="wt" x="684" y="145">pluie</text>
+      <text class="lf" x="246" y="135">vapeur</text>
+      <text class="lf" x="246" y="153">renvoyée</text>
+      <text class="s" x="350" y="50" text-anchor="middle">jusqu'à 6 cycles pluie → vapeur → pluie</text>
+    </svg>
+  </div>
+  <p><b>Pourquoi on la coupe.</b> La déforestation consiste surtout à transformer la forêt en pâturages pour les bovins, puis en champs, notamment de soja. Les routes ouvrent le chemin : les coupes se concentrent le long des axes, en « arête de poisson ». S'y ajoutent l'orpaillage illégal, les barrages et les incendies, qui lors des grandes sécheresses ont détruit davantage de forêt que la coupe directe.</p>
+  <p><b>Le risque du point de bascule.</b> Moins d'arbres, c'est moins de vapeur, donc moins de pluie, donc des arbres qui meurent. Des climatologues comme Carlos Nobre estiment qu'au-delà de 20 à 25 % de forêt perdue, une partie de l'Amazonie pourrait se transformer en savane sèche. Le seuil exact est discuté, mais l'existence de ce cercle vicieux fait consensus.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'Amazonie stocke dans son bois et ses sols une quantité énorme de carbone. Quand elle brûle ou se décompose, ce carbone part dans l'atmosphère et aggrave le réchauffement. Plusieurs études concluent que certaines parties de la forêt rejettent déjà plus de CO₂ qu'elles n'en absorbent.</p>
+  <p>Le chiffre de 2026 montre qu'une baisse rapide est possible quand la surveillance et les contrôles sont renforcés. Il ne dit rien de la dégradation, ni de ce qui se passe dans les huit autres pays amazoniens. La COP30, conférence de l'ONU sur le climat, s'est tenue à Belém, aux portes de la forêt, en novembre 2025.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Il y a environ 50 fois plus d'arbres en Amazonie que d'êtres humains sur Terre.</li>
+    <li>Le parc amazonien de Guyane (près de 34 000 km²) est le plus grand parc national de France et de l'Union européenne.</li>
+    <li>La « forêt vierge » ne l'est pas tant : autour de plus de 3 000 sites archéologiques, on trouve davantage d'arbres utiles plantés jadis, comme le noyer du Brésil ou le cacaoyer.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est le poumon de la planète. »</b> Non : l'essentiel de l'oxygène vient du plancton océanique, et une forêt mûre consomme presque autant d'oxygène qu'elle en produit. Son vrai rôle est le stockage du carbone et la pluie.</li>
+    <li><b>« L'Amazonie, c'est le Brésil. »</b> Pas seulement : elle s'étend sur neuf pays, dont la France.</li>
+    <li><b>« Déforestation en baisse = forêt sauvée. »</b> Non : la forêt continue de reculer, simplement moins vite, et les incendies ou la dégradation ne sont pas comptés dans le chiffre officiel.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Canopée</b></dt><dd style="margin:0 0 8px">Étage supérieur de la forêt, formé par la cime des arbres.</dd>
+    <dt><b>Évapotranspiration</b></dt><dd style="margin:0 0 8px">Eau rejetée dans l'air par l'évaporation du sol et la transpiration des plantes.</dd>
+    <dt><b>Puits de carbone</b></dt><dd style="margin:0 0 8px">Milieu qui absorbe plus de CO₂ qu'il n'en rejette.</dd>
+    <dt><b>Point de bascule</b></dt><dd style="margin:0 0 8px">Seuil au-delà duquel un système change d'état sans retour possible.</dd>
+    <dt><b>Savanisation</b></dt><dd style="margin:0 0 8px">Transformation d'une forêt dense en savane herbeuse et sèche.</dd>
+    <dt><b>PRODES</b></dt><dd style="margin:0">Programme brésilien de mesure annuelle, par satellite, de la forêt rasée.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« En 2026, le Brésil a rasé 3 335 km² de forêt amazonienne : c'est encore un peu plus que la surface du Luxembourg, mais près de neuf fois moins qu'en 1995, l'année record. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Sur combien de pays s'étend la forêt amazonienne ?</summary><p>Neuf, dont le Brésil (63 % de la forêt) et la France, par la Guyane.</p></details>
+  <details><summary>2. Pourquoi l'expression « poumon de la planète » est-elle trompeuse ?</summary><p>Parce que l'oxygène vient surtout des océans et qu'une forêt mûre consomme presque autant d'oxygène qu'elle en produit ; son rôle clé est le carbone et la pluie.</p></details>
+  <details><summary>3. Quelle a été l'année record de déforestation au Brésil depuis 1988 ?</summary><p>1995, avec 29 059 km². Le plus bas niveau a été mesuré en 2026 : 3 335 km².</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le parc amazonien de Guyane, accessible depuis des communes comme Maripasoula ou Saül.</li>
+    <li><b>Suivre :</b> les chiffres annuels de l'INPE (programme PRODES) et les alertes mensuelles du système DETER.</li>
+    <li><b>Fiche liée :</b> <a href="photosynthese.html">La photosynthèse</a>, pour comprendre comment les arbres captent le carbone.</li>
+    <li><b>Fiches liées à faire :</b> le fleuve Amazone · la forêt du bassin du Congo · le cycle de l'eau</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/For%C3%AAt_amazonienne">Wikipédia – Forêt amazonienne</a></li>
+    <li><a href="https://www.gov.br/mma/pt-br/noticias-defeso-eleitoral/apresentacao-coletiva-prodes-2026_inpe.pdf/">INPE / ministère de l'Environnement du Brésil – présentation PRODES 2026 (série 1988-2026)</a></li>
+    <li><a href="https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/20251015Nota_tcnica_EstimativaPRODES_2025.pdf">INPE – note technique, estimation PRODES 2025</a></li>
+    <li><a href="https://www.greenpeace.org/brasil/imprensa/prodes-2026-registra-menor-taxa-da-historia-mas-futuro-da-meta-de-desmatamento-zero-depende-de-continuidade-e-vontade-politica-alerta-greenpeace/">Greenpeace Brasil – PRODES 2026, communiqué du 16 octobre 2026</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
