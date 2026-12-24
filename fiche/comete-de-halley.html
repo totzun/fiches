@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La comète de Halley</title>
+<meta name="description" content="Fiche de culture générale : la comète de Halley, la seule comète périodique visible à l'œil nu qui revient tous les 76 ans environ ; prochain passage en 2061.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#b99be6);--orb:light-dark(#9aa3b8,#56607a);--sun:#e0a21b;--hot:#d0661b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none;opacity:.55}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Astronomie</span>
+  <h1>La comète de Halley</h1>
+  <p><b>En une phrase :</b> un bloc de glace et de poussière d'une dizaine de kilomètres qui revient près du Soleil tous les 76 ans environ ; première comète dont on a prédit le retour, elle a fait triompher la physique de Newton et repassera en 2061.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>La seule comète « à courte période » visible à l'œil nu à chaque retour.</b> Son orbite, très allongée, la mène de l'intérieur de l'orbite terrestre jusqu'aux confins du système solaire, en 74 à 79 ans selon les perturbations des planètes.</li>
+    <li><b>Un retour prédit, une victoire scientifique.</b> En 1705, Edmond Halley montre grâce aux lois de Newton que les comètes de 1531, 1607 et 1682 sont un seul et même astre, et annonce son retour pour 1758. Elle réapparaît le 25 décembre 1758.</li>
+    <li><b>Une « boule de neige sale », vue de près en 1986.</b> La sonde européenne Giotto photographie son noyau : environ 15 km de long, noir comme du charbon, entouré d'une chevelure de gaz et de poussières.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🪐</span>Son orbite, à contresens des planètes</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="Schéma non à l'échelle de l'orbite de la comète de Halley : une ellipse très allongée qui passe près du Soleil, à l'intérieur de l'orbite de la Terre, et s'éloigne jusqu'au-delà de Neptune. La comète tourne en sens inverse des planètes. Elle était au plus loin en décembre 2023 et revient vers le Soleil pour juillet 2061.">
+    <defs>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+      <linearGradient id="tail" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#8cb6f0" stop-opacity=".95"/><stop offset="1" stop-color="#8cb6f0" stop-opacity="0"/></linearGradient>
+    </defs>
+    <!-- orbites planétaires (stylisées) -->
+    <g fill="none" stroke="var(--orb)" stroke-width="1.5" stroke-dasharray="5 5">
+      <circle cx="110" cy="215" r="60"/>
+      <circle cx="110" cy="215" r="140"/>
+      <circle cx="110" cy="215" r="230"/>
+      <path d="M806 142 A700 700 0 0 1 806 288"/>
+    </g>
+    <rect x="0" y="0" width="900" height="40" fill="var(--card)"/>
+    <text class="t" x="20" y="26">L'orbite de la comète de Halley (schéma stylisé, distances non à l'échelle)</text>
+    <text class="s" x="176" y="210">Terre</text>
+    <text class="s" x="256" y="210">Jupiter</text>
+    <text class="s" x="346" y="210">Saturne</text>
+    <text class="s" x="800" y="210" text-anchor="end">Neptune</text>
+    <!-- orbite de la comète -->
+    <ellipse cx="470" cy="215" rx="395" ry="120" fill="none" stroke="#1f5fbf" stroke-width="3"/>
+    <path d="M440 95.6 L500 95.6" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <path d="M500 334.4 L440 334.4" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <path d="M125 156 L95 156" stroke="#7a8399" stroke-width="2" marker-end="url(#ag)"/>
+    <!-- Soleil -->
+    <circle cx="110" cy="215" r="14" fill="var(--sun)"/>
+    <text class="b" x="110" y="248" text-anchor="middle">Soleil</text>
+    <!-- comète au périhélie (1986) avec queue -->
+    <path d="M94 168 L58 104 L76 100 Z" fill="url(#tail)"/>
+    <circle cx="96" cy="171" r="6" fill="#1f5fbf"/>
+    <text class="b" x="44" y="88">1986</text>
+    <!-- comète en 2026 -->
+    <circle cx="820" cy="270.6" r="7" fill="#d0661b"/><path d="M826 279 L846 336" stroke="#d0661b" stroke-width="1.5"/>
+    <text class="b" x="885" y="356" text-anchor="end" fill="var(--hot)">2026 : sur le chemin du retour</text>
+    
+    <!-- aphélie -->
+    <text class="b" x="885" y="64" text-anchor="end">Aphélie : 35 ua</text>
+    <text class="s" x="885" y="83" text-anchor="end">≈ distance de Pluton</text>
+    <text class="s" x="885" y="102" text-anchor="end">atteinte le 9 décembre 2023</text>
+    <!-- périhélie -->
+    <text class="b" x="20" y="384">Périhélie : 0,59 ua</text>
+    <text class="s" x="20" y="403">entre Vénus et la Terre</text>
+    <text class="s" x="20" y="422">prochain : 28 juillet 2061</text>
+    <!-- légende sens -->
+    <text class="s" x="520" y="384">━ comète : sens rétrograde (horaire ici)</text>
+    <text class="s" x="520" y="403">╌ planètes : sens inverse, flèche grise</text>
+    <text class="s" x="520" y="422">1 ua = distance Terre-Soleil ≈ 150 millions de km</text>
+  </svg>
+  <p class="cap">Vue de dessus, très simplifiée : l'orbite réelle est aussi inclinée de 18° sur le plan des planètes. La queue pointe toujours à l'opposé du Soleil.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom officiel</dt><dd>1P/Halley : la première comète périodique répertoriée</dd>
+    <dt>Période</dt><dd>Environ 76 ans (entre 74 et 79 ans)</dd>
+    <dt>Noyau</dt><dd>Environ 15 × 8 × 8 km, diamètre effectif ≈ 11 km</dd>
+    <dt>Aspect</dt><dd>Très sombre : il ne renvoie que 4 % de la lumière</dd>
+    <dt>Distances</dt><dd>De 0,59 ua (88 millions de km) à 35 ua (5,2 milliards de km) du Soleil</dd>
+    <dt>Dernier passage</dt><dd>Février 1986 (le plus mal placé depuis 2 000 ans)</dd>
+    <dt>Prochain</dt><dd>Périhélie prévu le 28 juillet 2061</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌠</span>Elle passe aussi chaque année</h2>
+  <p>La comète sème des poussières le long de son orbite. Deux fois par an, la Terre traverse ce sillage et les grains s'enflamment dans l'atmosphère en étoiles filantes :</p>
+  <ul class="list">
+    <li><b>les Êta Aquarides</b>, début mai ;</li>
+    <li><b>les Orionides</b>, fin octobre.</li>
+  </ul>
+  <p>Autrement dit : sans attendre 2061, chacun peut voir des « morceaux » de la comète de Halley.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>240 av. J.-C.</b><span>Première observation certaine, consignée dans une chronique chinoise, les <i>Mémoires historiques</i>.</span></li>
+    <li><b>1066</b><span>Vue en Angleterre comme un présage ; elle figure sur la tapisserie de Bayeux, l'année de la bataille d'Hastings.</span></li>
+    <li><b>1301</b><span>Observée par le peintre Giotto, qui peindrait l'étoile de Bethléem sous forme de comète dans l'<i>Adoration des mages</i> de la chapelle des Scrovegni (Padoue).</span></li>
+    <li><b>1705</b><span>Edmond Halley, avec les lois de Newton, identifie le même astre derrière les comètes de 1531, 1607 et 1682 et prédit son retour.</span></li>
+    <li><b>1758-1759</b><span>Repérée le 25 décembre 1758 par un astronome amateur allemand ; Clairaut, Lalande et Nicole-Reine Lepaute avaient calculé un passage au périhélie à un mois près (13 mars 1759).</span></li>
+    <li><b>1910</b><span>Premières photographies. La Terre traverse sa queue le 19 mai : panique, masques à gaz et « pilules anti-comète ».</span></li>
+    <li><b>Mars 1986</b><span>« L'armada Halley » : les sondes Vega 1 et 2 (URSS), Giotto (Europe), Suisei et Sakigake (Japon). Giotto passe à moins de 600 km du noyau.</span></li>
+    <li><b>2023 → 2061</b><span>Point le plus éloigné atteint le 9 décembre 2023 ; la comète revient, plus brillante qu'en 1986.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Vue en 1986… et peinte vers 1305</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/2a/Lspn_comet_halley.jpg/1280px-Lspn_comet_halley.jpg" alt="Photographie en couleur d'un ciel nocturne violet constellé d'étoiles : à gauche, la tête blanche et brillante de la comète, d'où partent vers la droite une large queue blanche et une fine queue bleutée." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>La comète de Halley photographiée le 8 mars 1986. Photo : NASA / W. Liller, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Lspn_comet_halley.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/82/Giotto_di_Bondone_-_No._18_Scenes_from_the_Life_of_Christ_-_2._Adoration_of_the_Magi_-_WGA09195.jpg" alt="Fresque de Giotto : sous un abri de bois, les Rois mages s'agenouillent devant l'Enfant tenu par sa mère, avec des chameaux à gauche ; dans le ciel bleu, en haut, une comète orangée à longue traîne figure l'étoile de Bethléem." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Giotto, <i>L'Adoration des mages</i>, fresque de la chapelle des Scrovegni à Padoue, vers 1304-1306 : l'étoile de Bethléem y prend la forme d'une comète. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Giotto_di_Bondone_-_No._18_Scenes_from_the_Life_of_Christ_-_2._Adoration_of_the_Magi_-_WGA09195.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le noyau</h3><p>Un agrégat lâche de glaces et de poussières, en forme de cacahuète, couvert d'une croûte noire.</p></div>
+    <div><h3>La chevelure (coma)</h3><p>Nuage de gaz et de poussières qui se forme à l'approche du Soleil, jusqu'à 230 000 km autour du noyau.</p></div>
+    <div><h3>La queue</h3><p>Poussée par le vent solaire, elle peut s'étirer sur plus de 100 millions de km, toujours dos au Soleil.</p></div>
+    <div><h3>Edmond Halley</h3><p>Astronome anglais (1656-1742), ami et éditeur de Newton ; il meurt avant de voir sa prédiction vérifiée.</p></div>
+    <div><h3>La sonde Giotto</h3><p>Mission de l'Agence spatiale européenne, baptisée en hommage au peintre florentin.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Des astres qu'on croyait errants.</b> Jusqu'au XVII<sup>e</sup> siècle, les comètes passent pour des phénomènes imprévisibles, souvent de mauvais augure. Avec la gravitation universelle de Newton, Halley a une intuition : si les comètes obéissent aux mêmes lois que les planètes, certaines doivent tourner sur des ellipses et revenir. En comparant 24 comètes, il remarque que celles de 1531, 1607 et 1682 ont presque la même trajectoire, espacées d'environ 76 ans. Le retour de 1758-1759, ralenti de 618 jours par l'attraction de Jupiter et de Saturne comme l'avaient calculé les mathématiciens français, est l'une des premières grandes confirmations de la physique newtonienne.</p>
+  <p><b>Comment une comète s'allume.</b> Loin du Soleil, le noyau est un bloc inerte et glacé. En s'approchant, il chauffe : ses glaces (surtout de l'eau, mais aussi du monoxyde et du dioxyde de carbone) passent directement à l'état de gaz, ce qu'on appelle la sublimation. Le gaz entraîne la poussière et forme la chevelure, puis le vent solaire et la lumière la repoussent en une longue queue. La sonde Giotto a montré que seule une petite partie de la surface est active : le reste est couvert d'une croûte de poussière sombre. D'où la formule des astronomes : plutôt une « motte de terre enneigée » qu'une « boule de neige sale ».</p>
+  <p><b>Une comète en sursis.</b> À chaque passage, Halley perd de la matière. Son orbite, perturbée par les planètes, devient chaotique sur le très long terme ; elle pourrait se briser, s'éteindre ou être éjectée du système solaire d'ici quelques dizaines à centaines de milliers d'années.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 200" role="img" aria-label="Anatomie d'une comète, échelles indicatives : noyau d'environ 11 kilomètres, chevelure jusqu'à 230 000 kilomètres, queue de plus de 100 millions de kilomètres, toujours orientée à l'opposé du Soleil.">
+      <defs><linearGradient id="t2" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#8cb6f0" stop-opacity=".9"/><stop offset="1" stop-color="#8cb6f0" stop-opacity="0"/></linearGradient>
+      <radialGradient id="coma"><stop offset="0" stop-color="#8cb6f0" stop-opacity=".8"/><stop offset="1" stop-color="#8cb6f0" stop-opacity="0"/></radialGradient></defs>
+      <text class="t" x="20" y="26">Anatomie d'une comète (tailles non à l'échelle)</text>
+      <circle cx="60" cy="100" r="22" fill="var(--sun)"/><text class="s" x="60" y="146" text-anchor="middle">Soleil</text>
+      <path d="M100 100 H150" stroke="var(--sun)" stroke-width="2" stroke-dasharray="4 4"/>
+      <text class="s" x="125" y="88" text-anchor="middle">lumière</text>
+      <path d="M232 100 L880 62 L880 138 Z" fill="url(#t2)"/>
+      <circle cx="230" cy="100" r="46" fill="url(#coma)"/>
+      <circle cx="230" cy="100" r="6" fill="#1f5fbf"/>
+      <text class="b" x="230" y="172" text-anchor="middle">Noyau ≈ 11 km</text>
+      <text class="s" x="230" y="191" text-anchor="middle">chevelure : jusqu'à 230 000 km</text>
+      <text class="b" x="560" y="172" text-anchor="middle">Queue : plus de 100 millions de km</text>
+      <text class="s" x="560" y="191" text-anchor="middle">toujours dirigée à l'opposé du Soleil</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les comètes sont des restes presque intacts de la formation du système solaire, il y a 4,6 milliards d'années : les étudier, c'est lire nos archives les plus anciennes. Halley a été la première à être vue de près, ouvrant la voie à la mission Rosetta sur la comète Tchourioumov-Guérassimenko (2014-2016).</p>
+  <p>Elle a aussi permis de trancher un débat : son eau contient beaucoup plus de deutérium que celle des océans terrestres, ce qui rend peu probable que des comètes de ce type aient apporté l'eau de la Terre.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Mark Twain, né en 1835 deux semaines après un passage de la comète, avait prédit qu'il « partirait avec elle ». Il est mort le 21 avril 1910, le lendemain du périhélie suivant.</li>
+    <li>L'empereur japonais Hirohito l'a vue deux fois : en 1910 à 8 ans, puis en 1986 à 84 ans.</li>
+    <li>Environ une observation de comète sur huit dans les archives historiques concerne la comète de Halley.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Halley l'a découverte. »</b> Non : on l'observait depuis plus de 2 000 ans. Halley a compris qu'elle revenait et a prédit son retour.</li>
+    <li><b>« Elle revient tous les 76 ans pile. »</b> Non : la période varie de 74 à 79 ans selon l'attraction des planètes géantes.</li>
+    <li><b>« La queue montre la direction du mouvement. »</b> Non : elle pointe à l'opposé du Soleil, et peut donc précéder la comète quand celle-ci s'en éloigne.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Périhélie / aphélie</b></dt><dd style="margin:0 0 8px">Point de l'orbite le plus proche / le plus éloigné du Soleil.</dd>
+    <dt><b>Unité astronomique (ua)</b></dt><dd style="margin:0 0 8px">Distance moyenne Terre-Soleil, environ 150 millions de km.</dd>
+    <dt><b>Orbite rétrograde</b></dt><dd style="margin:0 0 8px">Trajectoire parcourue dans le sens inverse de celui des planètes.</dd>
+    <dt><b>Sublimation</b></dt><dd style="margin:0 0 8px">Passage direct de l'état solide à l'état gazeux, sans fondre.</dd>
+    <dt><b>Comète périodique</b></dt><dd style="margin:0">Comète dont on connaît le retour ; « courte période » si elle revient en moins de 200 ans.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La comète de Halley est réapparue un soir de Noël, le 25 décembre 1758, exactement comme Halley l'avait prévu, seize ans après sa mort. Et la prochaine fois, c'est en juillet 2061. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelles comètes Halley a-t-il identifiées comme un même astre ?</summary><p>Celles de 1531, 1607 et 1682 ; il en déduit un retour pour 1758.</p></details>
+  <details><summary>2. Quelle sonde européenne a photographié son noyau en 1986, et pourquoi ce nom ?</summary><p>Giotto, en hommage au peintre qui aurait représenté la comète de 1301 dans son <i>Adoration des mages</i>.</p></details>
+  <details><summary>3. Quelles pluies d'étoiles filantes proviennent de ses poussières ?</summary><p>Les Êta Aquarides (début mai) et les Orionides (fin octobre).</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> l'<i>Adoration des mages</i> de Giotto, chapelle des Scrovegni à Padoue, et la scène de la comète sur la tapisserie de Bayeux (Normandie).</li>
+    <li><b>Observer :</b> les Orionides fin octobre ou les Êta Aquarides début mai, loin des lumières de la ville.</li>
+    <li><b>Explorer :</b> les pages de l'ESA consacrées aux missions Giotto et Rosetta.</li>
+    <li><b>Fiches liées à faire :</b> Isaac Newton et la gravitation · la tapisserie de Bayeux · la mission Rosetta</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Halley%27s_Comet">Wikipedia – Halley's Comet</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
