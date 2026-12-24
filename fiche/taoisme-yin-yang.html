@@ -1,0 +1,261 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le taoïsme et le yin-yang</title>
+<meta name="description" content="Fiche de culture générale : le taoïsme, philosophie et religion chinoise de la Voie (Tao), le non-agir, Lao-tseu et Tchouang-tseu, et le yin-yang, couple de forces complémentaires.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eef0f4,#1f2430);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f3f4f7,#232836);--cl:light-dark(#4a5568,#b8c2d4);--yin:#2a3140;--yang:#f6f1e4;--rim:light-dark(#4a5568,#8a94a6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .ax{stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie &amp; Religions · Chine</span>
+  <h1>Le taoïsme et le yin-yang</h1>
+  <p><b>En une phrase :</b> né en Chine il y a quelque 2 400 ans, le taoïsme invite à vivre en accord avec le Tao, la « Voie » qui règle le cours naturel des choses, porté par l'alternance de deux forces complémentaires, le yin et le yang.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une sagesse de la Voie.</b> Le Tao est le principe d'où naissent toutes choses et selon lequel elles évoluent. Le sage ne force rien : il pratique le <i>wu wei</i>, le « non-agir », une action sans effort ni contrainte, comme l'eau qui contourne l'obstacle.</li>
+    <li><b>Deux textes fondateurs.</b> Le <i>Tao te king</i>, attribué à Lao-tseu, et le <i>Zhuangzi</i>, de Tchouang-tseu, sont pour l'essentiel compilés entre 450 et 300 av. J.-C. environ, à l'époque des Royaumes combattants.</li>
+    <li><b>Une philosophie devenue religion.</b> À partir du II<sup>e</sup> siècle de notre ère naissent des communautés religieuses, avec prêtres, rituels, dieux et quête d'immortalité. Le taoïsme est l'un des « trois enseignements » chinois, avec le confucianisme et le bouddhisme.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">☯️</span>Le yin et le yang : deux forces qui se complètent</h2>
+  <svg viewBox="0 0 900 520" role="img" aria-label="À gauche, le symbole du taijitu : un cercle partagé en deux moitiés sombre et claire enlacées, chacune portant un point de la couleur opposée. À droite, des couples yin et yang : ombre et lumière, lune et soleil, terre et ciel, froid et chaud, souple et dur, bas et haut, féminin et masculin, repos et mouvement. En bas, la genèse du chapitre 42 du Tao te king : le Tao engendre l'Un, l'Un le Deux, le Deux le Trois, le Trois les dix mille êtres.">
+    <defs><marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker></defs>
+    <text class="t" x="20" y="26">Le taijitu, « diagramme du faîte suprême », et ce qu'il résume</text>
+    <!-- taijitu -->
+    <circle cx="175" cy="225" r="130" fill="var(--yang)"/>
+    <path d="M175 95 A130 130 0 0 1 175 355 A65 65 0 0 1 175 225 A65 65 0 0 0 175 95 Z" fill="var(--yin)"/>
+    <circle cx="175" cy="160" r="17" fill="var(--yin)"/>
+    <circle cx="175" cy="290" r="17" fill="var(--yang)"/>
+    <circle cx="175" cy="225" r="130" fill="none" stroke="var(--rim)" stroke-width="3"/>
+    <text class="b" x="175" y="385" text-anchor="middle">Chaque moitié grandit quand l'autre décroît,</text>
+    <text class="b" x="175" y="404" text-anchor="middle">et contient le germe de l'autre (les points).</text>
+    <!-- tableau -->
+    <path d="M360 60 V410" class="ax" stroke-dasharray="4 5"/>
+    <text class="h" x="510" y="72" text-anchor="middle">Yin 陰</text>
+    <text class="h" x="740" y="72" text-anchor="middle">Yang 陽</text>
+    <text class="s" x="510" y="92" text-anchor="middle">versant à l'ombre</text>
+    <text class="s" x="740" y="92" text-anchor="middle">versant au soleil</text>
+    <rect class="chip" x="400" y="105" width="220" height="285" rx="10"/>
+    <rect class="chip" x="630" y="105" width="220" height="285" rx="10"/>
+    <g class="b" text-anchor="middle">
+      <text x="510" y="138">Ombre</text><text x="740" y="138">Lumière</text>
+      <text x="510" y="171">Lune</text><text x="740" y="171">Soleil</text>
+      <text x="510" y="204">Terre</text><text x="740" y="204">Ciel</text>
+      <text x="510" y="237">Froid</text><text x="740" y="237">Chaud</text>
+      <text x="510" y="270">Souple</text><text x="740" y="270">Dur</text>
+      <text x="510" y="303">Bas</text><text x="740" y="303">Haut</text>
+      <text x="510" y="336">Féminin</text><text x="740" y="336">Masculin</text>
+      <text x="510" y="369">Repos, réceptivité</text><text x="740" y="369">Mouvement, action</text>
+    </g>
+    <!-- genèse -->
+    <text class="h" x="20" y="448">Genèse selon le Tao te king (chap. 42)</text>
+    <g>
+      <rect class="chip" x="20" y="464" width="110" height="44" rx="10"/><text class="b" x="75" y="491" text-anchor="middle">Tao</text>
+      <path d="M134 486 H170" stroke="#7a8399" stroke-width="2.5" marker-end="url(#ag)"/>
+      <rect class="chip" x="176" y="464" width="110" height="44" rx="10"/><text class="b" x="231" y="491" text-anchor="middle">l'Un</text>
+      <path d="M290 486 H326" stroke="#7a8399" stroke-width="2.5" marker-end="url(#ag)"/>
+      <rect class="chip" x="332" y="464" width="180" height="44" rx="10"/><text class="b" x="422" y="491" text-anchor="middle">le Deux : yin + yang</text>
+      <path d="M516 486 H552" stroke="#7a8399" stroke-width="2.5" marker-end="url(#ag)"/>
+      <rect class="chip" x="558" y="464" width="110" height="44" rx="10"/><text class="b" x="613" y="491" text-anchor="middle">le Trois</text>
+      <path d="M672 486 H708" stroke="#7a8399" stroke-width="2.5" marker-end="url(#ag)"/>
+      <rect class="chip" x="714" y="464" width="166" height="44" rx="10"/><text class="b" x="797" y="491" text-anchor="middle">les dix mille êtres</text>
+    </g>
+  </svg>
+  <p class="cap">Les couples ne sont pas « bien contre mal » : ce sont des pôles relatifs et interdépendants, dont l'équilibre change sans cesse, comme le jour et la nuit.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom chinois</dt><dd><i>Daojia</i> (l'école de la Voie, la philosophie) et <i>daojiao</i> (l'enseignement de la Voie, la religion)</dd>
+    <dt>Origine</dt><dd>Chine, période des Royaumes combattants (V<sup>e</sup>-III<sup>e</sup> s. av. J.-C.)</dd>
+    <dt>Figures</dt><dd>Lao-tseu (Laozi), Tchouang-tseu (Zhuangzi), Zhang Daoling</dd>
+    <dt>Textes</dt><dd><i>Tao te king</i>, <i>Zhuangzi</i>, <i>Liezi</i> ; un vaste canon, le <i>Daozang</i></dd>
+    <dt>Écoles actuelles</dt><dd>Zhengyi (rituels, prêtres mariés) et Quanzhen (vie monastique)</dd>
+    <dt>Statut</dt><dd>L'une des cinq religions officiellement reconnues en Chine</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🏺</span>La force du vide</h2>
+  <p>Le chapitre 11 du <i>Tao te king</i> donne des images simples : la roue tourne grâce au vide du moyeu, le vase sert par son creux, la maison par ses portes et ses fenêtres.</p>
+  <p>Leçon taoïste : ce qui semble « rien » (le vide, le souple, l'humble, l'inaction) est souvent ce qui rend l'action possible. Selon le chapitre 78, rien n'est plus souple que l'eau, et pourtant rien ne la surpasse pour venir à bout du dur.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>v. 450-300 av.</b><span>Compilation de l'essentiel du <i>Tao te king</i> et du <i>Zhuangzi</i>. L'existence même de Lao-tseu reste discutée.</span></li>
+    <li><b>II<sup>e</sup> s. av.</b><span>Sous les Han, l'historien Sima Tan range les « gens de la Voie » (<i>daojia</i>) parmi six écoles de pensée.</span></li>
+    <li><b>142</b><span>Zhang Daoling dit avoir eu une vision de Lao-tseu divinisé ; il fonde le mouvement d'où naîtront les Maîtres célestes, première organisation religieuse taoïste.</span></li>
+    <li><b>V<sup>e</sup> s.</b><span>Lu Xiujing (406-477) forge le mot <i>daojiao</i> et organise les écritures en « trois cavernes ».</span></li>
+    <li><b>618-907</b><span>Sous les Tang, apogée : des empereurs se disent descendants de Lao-tseu, et le <i>Tao te king</i> entre au programme des examens impériaux.</span></li>
+    <li><b>XII<sup>e</sup> s.</b><span>Wang Chongyang fonde l'école Quanzhen, ascétique et monastique.</span></li>
+    <li><b>Années 1370</b><span>Première attestation connue du symbole yin-yang « en tourbillon », chez le lettré Zhao Huiqian.</span></li>
+    <li><b>1957 / 1980</b><span>Création de l'Association taoïste chinoise, puis reprise des activités après la Révolution culturelle.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📜</span>Un Tao te king écrit sur soie</h2>
+  <div class="grid" style="margin-top:0;align-items:center">
+    <figure style="max-width:300px;justify-self:center">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/e/ed/Mawangdui_LaoTsu_Ms2.JPG" alt="Fragment de soie brunie, haut et étroit, couvert de colonnes verticales de caractères chinois anciens tracés à l'encre noire, séparées par de fines lignes rouges ; les bords sont déchirés et troués." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Manuscrit du <i>Tao te king</i> sur soie, tombe de Mawangdui (Changsha), II<sup>e</sup> siècle av. J.-C. Auteur inconnu, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mawangdui_LaoTsu_Ms2.JPG">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <div>
+      <p>Ce fragment provient d'une tombe aristocratique de l'époque Han, fouillée à Mawangdui, près de Changsha. Il compte parmi les plus anciennes copies connues du <i>Tao te king</i>.</p>
+      <p>On y lit le texte en colonnes verticales, de haut en bas et de droite à gauche. Ces manuscrits montrent que le livre circulait déjà il y a plus de deux mille ans.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini">
+    <div><h3>Tao (Dao)</h3><p>« La Voie » : le principe d'où tout naît, innommable, et le cours naturel des choses.</p></div>
+    <div><h3>De (Te)</h3><p>La « vertu » ou puissance qui émane de celui qui suit le Tao.</p></div>
+    <div><h3>Wu wei</h3><p>Le « non-agir » : agir sans forcer, sans intention crispée, en épousant les choses.</p></div>
+    <div><h3>Ziran</h3><p>Le naturel, la spontanéité : ce qui est « ainsi de soi-même ».</p></div>
+    <div><h3>Qi</h3><p>Le souffle vital qui circule dans l'univers et dans le corps, cible des exercices de longévité.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un contrepoint au confucianisme.</b> Le taoïsme naît dans une Chine morcelée et en guerre. Confucius répond au chaos par les rites, la hiérarchie et l'étude. Les taoïstes prennent le chemin inverse : se retirer, se défaire des désirs et des conventions, revenir à la simplicité. Le <i>Tao te king</i> donne aussi des conseils au prince : gouverner peu, laisser le peuple s'organiser. Le <i>Zhuangzi</i>, plein d'humour, se méfie davantage du pouvoir et préfère la liberté du sage.</p>
+  <p><b>Le yin-yang, une idée chinoise partagée.</b> Le couple yin-yang n'est pas propre au taoïsme : il appartient au fonds commun de la pensée chinoise, avec les cinq éléments et le <i>Yi king</i>, le « Classique des mutations ». À l'origine, les deux caractères désignent le versant ombragé et le versant ensoleillé d'une colline. Le monde est vu comme une alternance permanente : quand le yang atteint son sommet, le yin commence à monter, comme midi annonce le soir.</p>
+  <p><b>De la sagesse à la religion.</b> À partir de la fin des Han, le taoïsme devient aussi une religion organisée : les Maîtres célestes, les grandes écoles, des temples, un clergé (les <i>daoshi</i>) et un panthéon d'immortels. Beaucoup de pratiques visent à prolonger la vie et à cultiver le souffle : diététique, gymnastique, respiration, alchimie « externe » (élixirs), puis « interne » (méditation). Les chercheurs actuels insistent sur la continuité entre ces deux faces, philosophie et religion.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le taoïsme reste pratiqué en Chine, à Taïwan et dans la diaspora, et compte parmi les cinq religions reconnues par l'État chinois. Le monastère des Nuages blancs de Pékin forme toujours des moines.</p>
+  <p>Son influence dépasse largement ses fidèles : médecine chinoise et équilibre yin-yang, tai-chi et qigong pratiqués dans le monde entier, bouddhisme chan (ancêtre du zen), calligraphie et peinture de paysage. Le <i>Tao te king</i>, traduit dans de nombreuses langues, inspire encore bien des lecteurs.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Tchouang-tseu rêva qu'il était un papillon ; au réveil, il ne savait plus s'il était un homme qui avait rêvé d'être papillon, ou un papillon qui rêvait d'être un homme.</li>
+    <li>Le <i>Zhuangzi</i> raconte l'histoire d'un cuisinier si habile que son couteau, guidé par le Tao, découpe un bœuf sans jamais heurter un os.</li>
+    <li>La légende attribue l'invention du tai-chi à l'immortel taoïste Zhang Sanfeng ; les historiens n'en ont aucune preuve.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le yin, c'est le mal ; le yang, le bien. »</b> Non : ce sont deux forces complémentaires, aussi nécessaires l'une que l'autre, sans jugement moral.</li>
+    <li><b>« Le symbole ☯ date de Lao-tseu. »</b> Non : sa forme en tourbillon n'est attestée qu'au XIV<sup>e</sup> siècle, et les points n'apparaissent qu'à la fin de la dynastie Ming.</li>
+    <li><b>« Le non-agir, c'est la paresse. »</b> Non : c'est une action juste, sans forcer, au bon moment, comme l'artisan dont le geste est devenu naturel.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Tao te king</b></dt><dd style="margin:0 0 8px">« Livre de la Voie et de la Vertu », recueil de 81 courts chapitres poétiques.</dd>
+    <dt><b>Taijitu</b></dt><dd style="margin:0 0 8px">« Diagramme du faîte suprême » : le cercle yin-yang.</dd>
+    <dt><b>Daoshi</b></dt><dd style="margin:0 0 8px">Prêtre taoïste, spécialiste des rituels.</dd>
+    <dt><b>Immortel (xian)</b></dt><dd style="margin:0 0 8px">Être ayant atteint, par la pratique, une vie transcendée ; but de bien des techniques taoïstes.</dd>
+    <dt><b>Trois trésors</b></dt><dd style="margin:0">Compassion, modération, et ne pas oser se mettre au premier rang.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le taijitu tel qu'on le connaît, avec ses deux virgules et ses deux points, est bien plus jeune que le taoïsme : la spirale apparaît vers 1370, et les points à la fin des Ming. Lao-tseu ne l'a jamais vu. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Que signifie le mot « Tao » ?</summary><p>La « Voie » : à la fois le chemin, la méthode et le principe d'où naissent toutes choses.</p></details>
+  <details><summary>2. Que désignaient à l'origine les mots yin et yang ?</summary><p>Le versant à l'ombre et le versant au soleil d'une colline.</p></details>
+  <details><summary>3. Qui fonde en 142 le mouvement des Maîtres célestes ?</summary><p>Zhang Daoling, après une vision de Lao-tseu divinisé.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> le <i>Tao te king</i> (court, plusieurs traductions françaises) ; Anne Cheng, <i>Histoire de la pensée chinoise</i> ; Isabelle Robinet, <i>Histoire du taoïsme des origines au XIV<sup>e</sup> siècle</i>.</li>
+    <li><b>Voir :</b> les monts Wudang, haut lieu taoïste, ou le monastère des Nuages blancs à Pékin.</li>
+    <li><b>Fiche liée :</b> <a href="bouddhisme.html">Le bouddhisme</a>, l'un des « trois enseignements » chinois, dont la branche chan s'est nourrie du taoïsme.</li>
+    <li><b>Fiches à faire :</b> Confucius et le confucianisme · le Yi king · le tai-chi</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Tao%C3%AFsme">Wikipédia – Taoïsme</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Taoism">Wikipedia – Taoism</a></li>
+    <li><a href="https://handwiki.org/wiki/Taijitu">HandWiki – Taijitu</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
