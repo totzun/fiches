@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le rasoir d'Ockham</title>
+<meta name="description" content="Fiche de culture générale : le rasoir d'Ockham, principe de parcimonie attribué au philosophe franciscain Guillaume d'Ockham (XIVe siècle) : ne pas multiplier les hypothèses sans nécessité.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eef0f4,#1d2029);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f2f3f6,#232634);--cl:light-dark(#4a5568,#b4bfd3);--ok:light-dark(#2e7d4f,#7fd19f);--okbg:light-dark(#eaf5ee,#17271e);--ko:light-dark(#a33a3a,#f09a9a);--kobg:light-dark(#f9ecec,#2a1a1d)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hok{fill:var(--ok);font:600 16px Inter,sans-serif}
+.fig .hko{fill:var(--ko);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .okb{fill:var(--okbg);stroke:var(--ok);stroke-width:2}
+.fig .kob{fill:var(--kobg);stroke:var(--ko);stroke-width:2;stroke-dasharray:6 4}
+.fig .hyp{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .cut{stroke:var(--ko);stroke-width:2.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie & Religions · Logique</span>
+  <h1>Le rasoir d'Ockham</h1>
+  <p><b>En une phrase :</b> entre deux explications qui rendent aussi bien compte des faits, mieux vaut d'abord retenir celle qui fait appel au moins d'hypothèses ; ce principe de parcimonie porte le nom d'un moine philosophe du XIV<sup>e</sup> siècle, Guillaume d'Ockham.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>« Raser » le superflu.</b> Le rasoir coupe les hypothèses inutiles : on n'ajoute pas de cause, d'entité ou de supposition si celles qu'on a déjà suffisent à expliquer ce qu'on observe.</li>
+    <li><b>Un outil de méthode, pas une preuve.</b> Il ne dit pas quelle théorie est vraie. Il indique laquelle examiner en premier, à pouvoir explicatif égal. Si de nouveaux faits l'exigent, on adopte l'explication plus complexe.</li>
+    <li><b>Une idée plus ancienne que son nom.</b> Aristote et les penseurs médiévaux la formulaient déjà. Ockham l'a utilisée avec une efficacité redoutable, mais la formule latine célèbre et le mot « rasoir » sont apparus après sa mort.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🪒</span>Comment on se sert du rasoir</h2>
+  <svg viewBox="0 0 900 500" role="img" aria-label="Schéma : un même fait, un vase cassé, et deux explications. L'explication A, retenue, ne demande qu'une hypothèse : quelqu'un l'a fait tomber. L'explication B demande trois hypothèses : un lutin invisible existe, il est entré dans la pièce, et il a effacé ses traces. Le rasoir coupe B, car elle ajoute des hypothèses sans rien expliquer de plus. Une note rappelle que si un fait nouveau apparaît, on réexamine tout.">
+    <defs>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Deux explications pour un même fait : laquelle examiner d'abord ?</text>
+    <!-- fait observé -->
+    <rect class="chip" x="300" y="48" width="300" height="62" rx="12"/>
+    <text class="h" x="450" y="75" text-anchor="middle">Fait observé</text>
+    <text class="s" x="450" y="97" text-anchor="middle">un vase est cassé au sol</text>
+    <path d="M380 112 L235 162" stroke="#7a8399" stroke-width="2" marker-end="url(#ag)"/>
+    <path d="M520 112 L665 162" stroke="#7a8399" stroke-width="2" marker-end="url(#ag)"/>
+    <!-- explication A -->
+    <rect class="okb" x="40" y="168" width="370" height="232" rx="14"/>
+    <text class="hok" x="225" y="196" text-anchor="middle">Explication A : retenue</text>
+    <text class="s" x="225" y="216" text-anchor="middle">1 hypothèse</text>
+    <rect class="hyp" x="70" y="234" width="310" height="44" rx="10"/>
+    <text class="b" x="225" y="261" text-anchor="middle">Quelqu'un l'a fait tomber</text>
+    <text class="s" x="225" y="320" text-anchor="middle">Explique tout ce qu'on voit,</text>
+    <text class="s" x="225" y="339" text-anchor="middle">avec des causes déjà connues.</text>
+    <text class="s" x="225" y="372" text-anchor="middle">→ point de départ de l'enquête</text>
+    <!-- explication B -->
+    <rect class="kob" x="490" y="168" width="370" height="232" rx="14"/>
+    <text class="hko" x="675" y="196" text-anchor="middle">Explication B : rasée</text>
+    <text class="s" x="675" y="216" text-anchor="middle">3 hypothèses</text>
+    <rect class="hyp" x="520" y="234" width="310" height="40" rx="10"/>
+    <text class="b" x="675" y="259" text-anchor="middle">Un lutin invisible existe</text>
+    <rect class="hyp" x="520" y="284" width="310" height="40" rx="10"/>
+    <text class="b" x="675" y="309" text-anchor="middle">Il est entré dans la pièce</text>
+    <rect class="hyp" x="520" y="334" width="310" height="40" rx="10"/>
+    <text class="b" x="675" y="359" text-anchor="middle">Il a effacé toutes ses traces</text>
+    <!-- coup de rasoir -->
+    <path class="cut" d="M450 172 L450 396" stroke-dasharray="7 5"/>
+    <circle cx="450" cy="284" r="20" fill="var(--card)" stroke="var(--ko)" stroke-width="2"/>
+    <text x="450" y="292" text-anchor="middle" style="fill:var(--ko);font:600 20px Inter,sans-serif">✂</text>
+    <!-- bilan -->
+    <text class="b" x="450" y="436" text-anchor="middle">B n'explique rien de plus que A, mais ajoute deux hypothèses invérifiables.</text>
+    <text class="s" x="450" y="460" text-anchor="middle">Le rasoir ne prouve pas que B est fausse : il dit seulement de commencer par A.</text>
+    <text class="s" x="450" y="484" text-anchor="middle">Si un fait nouveau apparaît (une fenêtre ouverte, un chat…), on reprend l'examen.</text>
+  </svg>
+  <p class="cap">Exemple inspiré de ceux des manuels : les hypothèses « de sauvetage » ajoutées après coup sont précisément ce que le rasoir invite à couper.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Autres noms</dt><dd>Rasoir d'Occam, principe de parcimonie, principe d'économie, <i>lex parsimoniae</i></dd>
+    <dt>Formule d'Ockham</dt><dd><i>Numquam ponenda est pluralitas sine necessitate</i> : « il ne faut jamais poser la pluralité sans nécessité »</dd>
+    <dt>Formule célèbre</dt><dd><i>Entia non sunt multiplicanda praeter necessitatem</i> : absente de ses écrits, elle vient de John Punch (1639)</dd>
+    <dt>Le mot « rasoir »</dt><dd><i>Novacula Occami</i>, revendiqué par Libert Froidmont en 1649</dd>
+    <dt>Domaine</dt><dd>Logique, théorie de la connaissance, méthode scientifique</dd>
+    <dt>Version courante</dt><dd>« Pourquoi faire compliqué quand on peut faire simple ? »</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧑‍🏫</span>Qui était Guillaume d'Ockham ?</h2>
+  <p>Frère franciscain anglais, probablement né vers 1287 dans le village d'Ockham, dans le Surrey. Il étudie à Oxford et commente les <i>Sentences</i> de Pierre Lombard, le grand manuel de théologie de l'époque.</p>
+  <p>Convoqué en 1324 à la cour du pape, alors à Avignon, il s'oppose au pape Jean XXII sur la pauvreté des franciscains. Il s'enfuit en 1328, est excommunié et trouve refuge à Munich auprès de l'empereur Louis IV de Bavière. Il y meurt en avril 1347.</p>
+  <figure style="max-width:340px;margin:12px auto 0">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/Guillelmus_-_Quaestiones_in_quattuor_libros_sententiarum_-_4417303_Carta_25r.tif/lossy-page1-1280px-Guillelmus_-_Quaestiones_in_quattuor_libros_sententiarum_-_4417303_Carta_25r.tif.jpg" alt="Page imprimée en latin, en noir et blanc, en caractères gothiques sur deux colonnes, avec le titre « Prologi sententiarum » et « Questio I » en haut et de courtes notes dans la marge de gauche." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Début du prologue des <i>Questions sur les quatre livres des Sentences</i> de Guillaume d'Ockham, dans une édition ancienne imprimée en caractères gothiques. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Guillelmus_-_Quaestiones_in_quattuor_libros_sententiarum_-_4417303_Carta_25r.tif">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>IV<sup>e</sup> s. av. J.-C.</b><span>Aristote juge meilleure, toutes choses égales par ailleurs, la démonstration qui repose sur le moins de postulats.</span></li>
+    <li><b>XIII<sup>e</sup> s.</b><span>Robert Grosseteste puis Thomas d'Aquin reprennent l'idée : il est superflu d'expliquer par plusieurs principes ce qu'on peut expliquer par peu.</span></li>
+    <li><b>1317-1319</b><span>Ockham tient à Oxford ses leçons sur les <i>Sentences</i>, où figure la formule <i>Numquam ponenda est pluralitas sine necessitate</i>.</span></li>
+    <li><b>1328</b><span>Il fuit Avignon le 26 mai ; il est excommunié le 6 juin et rejoint Munich.</span></li>
+    <li><b>1347</b><span>Mort d'Ockham à Munich, le 9 ou le 10 avril.</span></li>
+    <li><b>1639</b><span>Le franciscain irlandais John Punch écrit <i>Entia non sunt multiplicanda praeter necessitatem</i>, la formule qu'on prête depuis à Ockham.</span></li>
+    <li><b>1649</b><span>Libert Froidmont dit avoir inventé l'expression « rasoir d'Occam » (<i>novacula occami</i>).</span></li>
+    <li><b>Vers 1960</b><span>Ray Solomonoff fonde la théorie de l'inférence inductive universelle, une version mathématique du rasoir.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini">
+    <div><h3>Parcimonie</h3><p>Ne pas utiliser plus d'éléments qu'il n'en faut pour expliquer un phénomène.</p></div>
+    <div><h3>« Toutes choses égales »</h3><p>Le rasoir ne s'applique qu'entre explications qui rendent aussi bien compte des faits.</p></div>
+    <div><h3>Hypothèse ad hoc</h3><p>Supposition ajoutée après coup pour sauver une théorie qui ne colle plus aux faits.</p></div>
+    <div><h3>Nominalisme</h3><p>La position d'Ockham : seuls les individus existent ; les « universaux » sont des noms ou des concepts.</p></div>
+    <div><h3>Anti-rasoir</h3><p>Le contrepoids : ne pas réduire les explications au point qu'elles deviennent insuffisantes.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une arme de logicien médiéval.</b> Au XIV<sup>e</sup> siècle, les philosophes débattent de l'existence des « universaux » : l'Homme, la Blancheur existent-ils en dehors des hommes et des objets blancs ? Ockham répond non. Pour expliquer le monde, il suffit des choses individuelles et des mots ou concepts qui les désignent ; inutile de peupler la réalité d'entités supplémentaires. Il emploie si souvent ce raisonnement qu'on lui en a attribué la paternité.</p>
+  <p><b>Pourquoi préférer le simple ?</b> D'abord par prudence : chaque hypothèse ajoutée est une occasion de plus de se tromper. Ensuite, comme le souligne Karl Popper, une théorie simple fait des prédictions plus nettes ; elle est donc plus facile à tester et à réfuter. Enfin, on peut toujours « sauver » une mauvaise explication en lui ajoutant des hypothèses : sans le rasoir, aucune ne serait jamais écartée.</p>
+  <p><b>Les limites.</b> Le simple n'est pas forcément le vrai. Au nom de la simplicité, on a longtemps douté des météorites ou de la dérive des continents. Ernst Mach refusait les atomes, invisibles et donc « superflus », jusqu'à ce que leur réalité s'impose. Einstein résumait l'équilibre à trouver : rendre les éléments de base aussi simples et peu nombreux que possible, sans renoncer à rendre compte d'une seule donnée de l'expérience.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>En science, il guide la construction des modèles. En statistique et en intelligence artificielle, il prend la forme de la lutte contre le « surapprentissage » : un modèle trop compliqué colle au bruit des données et prédit mal.</p>
+  <p>En médecine, on enseigne : « Quand vous entendez des sabots, pensez à des chevaux, pas à des zèbres. » Au quotidien, c'est un bon réflexe face aux théories du complot, qui empilent les hypothèses invérifiables pour expliquer des faits ordinaires.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Guillaume de Baskerville, le moine enquêteur du <i>Nom de la rose</i> d'Umberto Eco, est inspiré de Guillaume d'Ockham.</li>
+    <li>Un contemporain d'Ockham, Walter Chatton, lui opposa un « anti-rasoir » : si trois choses ne suffisent pas à vérifier une proposition, il faut en ajouter une quatrième, et ainsi de suite.</li>
+    <li>Ockham est mort à Munich juste avant que la Peste noire n'y arrive.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« L'explication la plus simple est toujours la bonne. »</b> Non : le rasoir dit seulement par où commencer, quand deux explications rendent aussi bien compte des faits.</li>
+    <li><b>« Simple veut dire simpliste ou évident. »</b> Non : il s'agit du nombre d'hypothèses, pas de la facilité de l'idée. Une théorie unifiée peut être très technique et pourtant plus économe.</li>
+    <li><b>« Ockham a écrit <i>Entia non sunt multiplicanda…</i> »</b> Non : cette formule ne figure dans aucun de ses écrits conservés ; elle date de 1639.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Heuristique</b></dt><dd style="margin:0 0 8px">Règle pratique qui oriente la recherche, sans garantir le résultat.</dd>
+    <dt><b>Entité</b></dt><dd style="margin:0 0 8px">Ce qu'on suppose exister : une chose, une cause, une force, un être.</dd>
+    <dt><b>Scolastique</b></dt><dd style="margin:0 0 8px">Philosophie et théologie enseignées dans les universités médiévales.</dd>
+    <dt><b>Universaux</b></dt><dd style="margin:0 0 8px">Notions générales (l'Homme, le Rouge) dont on débat pour savoir si elles existent hors de l'esprit.</dd>
+    <dt><b>Réfutable</b></dt><dd style="margin:0">Se dit d'une théorie qu'une observation pourrait, en principe, contredire.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le rasoir d'Ockham ne vient pas d'Ockham : la formule date de 1639 et le mot "rasoir" de 1649, trois siècles après sa mort. Par souci d'économie, on a tout mis sur le dos d'un seul homme. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Que « rase » le rasoir d'Ockham ?</summary><p>Les hypothèses ou entités inutiles, celles qui n'ajoutent rien à l'explication des faits.</p></details>
+  <details><summary>2. Dans quelle ville Guillaume d'Ockham a-t-il trouvé refuge après avoir fui Avignon ?</summary><p>À Munich, sous la protection de l'empereur Louis IV de Bavière.</p></details>
+  <details><summary>3. Quel dicton médical applique le rasoir au diagnostic ?</summary><p>« Quand vous entendez des sabots, pensez à des chevaux, pas à des zèbres » : chercher d'abord la cause la plus courante.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Le Nom de la rose</i> d'Umberto Eco (1980), enquête policière dans une abbaye du XIV<sup>e</sup> siècle, menée avec une logique très « ockhamienne ».</li>
+    <li><b>S'exercer :</b> devant une rumeur, compter les hypothèses qu'elle demande et chercher l'explication la plus économe qui rende compte des mêmes faits.</li>
+    <li><b>Fiches liées à faire :</b> la querelle des universaux · la théière de Russell · Karl Popper et la réfutabilité</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Rasoir_d%27Ockham">Wikipédia – Rasoir d'Ockham</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Occam%27s_razor">Wikipedia – Occam's razor</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/William_of_Ockham">Wikipedia – William of Ockham</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
