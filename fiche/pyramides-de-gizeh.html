@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les pyramides de Gizeh</title>
+<meta name="description" content="Fiche de culture générale : les pyramides de Gizeh, tombeaux des pharaons Khéops, Khéphren et Mykérinos, bâtis vers 2600-2500 av. J.-C. ; la seule des Sept Merveilles du monde antique encore debout.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#8c2335;--c2:light-dark(#f7eaed,#2a1a20);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fbf1f3,#301c24);--cl:light-dark(#8c2335,#e88a9c);--sand:light-dark(#e6cc95,#8a7144);--sandl:light-dark(#b38a45,#d1b071);--rock:light-dark(#efe7d9,#272219);--orb:light-dark(#9aa3b8,#56607a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .py{fill:var(--sand);stroke:var(--sandl);stroke-width:1.5}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;fill:none}
+.fig .room{fill:var(--c);stroke:none}
+.fig .pass{stroke:var(--c);stroke-width:3;fill:none;stroke-linecap:round}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Histoire · Égypte antique</span>
+  <h1>Les pyramides de Gizeh</h1>
+  <p><b>En une phrase :</b> trois tombeaux royaux bâtis vers 2600-2500 av. J.-C. pour les pharaons Khéops, Khéphren et Mykérinos, aux portes de l'actuel Caire ; la Grande Pyramide est la seule des Sept Merveilles du monde antique encore debout.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Des tombeaux, pas des énigmes.</b> Chaque pyramide est le cœur d'un complexe funéraire (temples, chaussée, pyramides de reines, barques) destiné à protéger le corps du roi et à assurer son culte après la mort.</li>
+    <li><b>Un chantier d'État hors norme.</b> La Grande Pyramide, celle de Khéops, compte environ 2,3 millions de blocs. Haute de 146,6 m à l'origine, elle est restée la plus haute construction humaine pendant plus de 3 700 ans.</li>
+    <li><b>Bâties par des ouvriers organisés, pas par des esclaves.</b> Les fouilles du village et des tombes des bâtisseurs montrent des équipes encadrées, nourries de pain, de bière, de bœuf et de poisson, et enterrées près du chantier.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📐</span>Les trois pyramides, à la même échelle</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Profils à l'échelle des trois grandes pyramides de Gizeh. Khéops : 146,6 mètres de haut à l'origine, 138,5 mètres aujourd'hui, 230 mètres de côté. Khéphren : 136,4 mètres aujourd'hui, 215,5 mètres de côté, posée sur un socle rocheux 10 mètres plus haut, si bien que son sommet paraît aussi haut que celui de Khéops. Mykérinos : 65,5 mètres à l'origine, 61 mètres aujourd'hui, 108,5 mètres de côté.">
+    <text class="t" x="20" y="26">Profils à l'échelle (vue de face, 1 px ≈ 0,7 m)</text>
+    <!-- sol, avec le socle surélevé de Khéphren -->
+    <path d="M0 390 H366 L378 376 H690 L702 390 H900" fill="none" stroke="var(--sandl)" stroke-width="2"/>
+    <rect x="0" y="391" width="900" height="6" fill="var(--rock)"/>
+    <!-- ligne d'altitude des sommets -->
+    <path d="M150 185 H880" stroke="var(--mute)" stroke-width="1" stroke-dasharray="4 5"/>
+    <!-- Khéops -->
+    <path d="M181 185 L172 196 L190 196 Z" fill="none" stroke="var(--sandl)" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <path class="py" d="M20 390 L172 196 H190 L342 390 Z"/>
+    <text class="h" x="181" y="128" text-anchor="middle">Khéops</text>
+    <text class="s" x="181" y="148" text-anchor="middle">146,6 m à l'origine</text>
+    <text class="s" x="181" y="166" text-anchor="middle">138,5 m aujourd'hui</text>
+    <!-- Khéphren -->
+    <path class="py" d="M382 376 L533 185 L684 376 Z"/>
+    <path d="M533 185 L517 205 H549 Z" fill="var(--card)" stroke="var(--sandl)" stroke-width="1.5"/>
+    <text class="h" x="533" y="128" text-anchor="middle">Khéphren</text>
+    <text class="s" x="533" y="148" text-anchor="middle">136,4 m, mais sur un socle</text>
+    <text class="s" x="533" y="166" text-anchor="middle">rocheux 10 m plus haut</text>
+    <path class="lead" d="M560 200 L600 214"/>
+    <text class="s" x="604" y="219">revêtement</text>
+    <text class="s" x="604" y="236">conservé au sommet</text>
+    <!-- Mykérinos -->
+    <path class="py" d="M724 390 L800 298 L876 390 Z"/>
+    <text class="h" x="800" y="248" text-anchor="middle">Mykérinos</text>
+    <text class="s" x="800" y="268" text-anchor="middle">65,5 m → 61 m</text>
+    <text class="s" x="880" y="180" text-anchor="end">même altitude des sommets</text>
+    <!-- bases -->
+    <text class="b" x="181" y="420" text-anchor="middle">côté : 230 m</text>
+    <text class="b" x="533" y="420" text-anchor="middle">côté : 215,5 m</text>
+    <text class="b" x="800" y="420" text-anchor="middle">côté : 108,5 m</text>
+    <!-- échelle -->
+    <path d="M20 452 H90" stroke="var(--ink)" stroke-width="2"/><path d="M20 446 V458 M90 446 V458" stroke="var(--ink)" stroke-width="2"/>
+    <text class="s" x="100" y="457">50 m</text>
+    <text class="s" x="880" y="457" text-anchor="end">pointillés : sommet disparu de Khéops</text>
+  </svg>
+  <p class="cap">Khéphren paraît plus grande que Khéops parce qu'elle est bâtie plus haut sur le plateau et qu'elle a gardé sa pointe. En réalité, Khéops la dépasse en hauteur et en volume. Profils simplifiés.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Lieu</dt><dd>Plateau de Gizeh, rive ouest du Nil, à environ 13 km du centre du Caire (Égypte)</dd>
+    <dt>Époque</dt><dd>IV<sup>e</sup> dynastie, Ancien Empire, vers 2600-2500 av. J.-C.</dd>
+    <dt>Pharaons</dt><dd>Khéops (Khoufou), son fils Khéphren (Khafrê), puis Mykérinos (Menkaourê), fils de Khéphren</dd>
+    <dt>Grande Pyramide</dt><dd>≈ 2,3 millions de blocs, ≈ 6 millions de tonnes, ≈ 2,6 millions de m³</dd>
+    <dt>Pente</dt><dd>Environ 51°50' pour Khéops, 53° pour Khéphren</dd>
+    <dt>Autour</dt><dd>Le grand Sphinx, des temples, des pyramides de reines, des cimetières, un village d'ouvriers</dd>
+    <dt>Patrimoine</dt><dd>Inscrit à l'UNESCO en 1979 (« Memphis et sa nécropole »)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🪨</span>D'où viennent les pierres ?</h2>
+  <ul class="list">
+    <li><b>Du plateau lui-même</b> pour l'essentiel : un calcaire local, truffé de fossiles de petits coquillages (nummulites), extrait juste au sud de la pyramide.</li>
+    <li><b>De Toura</b>, sur l'autre rive, à une dizaine de km, pour le calcaire blanc et fin du revêtement, acheminé par bateau.</li>
+    <li><b>D'Assouan</b>, à plus de 900 km au sud, pour le granite de la chambre du roi : certains blocs pèsent de 25 à 80 tonnes.</li>
+  </ul>
+  <p>Un bras du Nil, aujourd'hui disparu, arrivait alors au pied du plateau et servait de port.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>v. 2600 av. J.-C.</b><span>Règne de Khéops : construction de la Grande Pyramide, en une vingtaine d'années (environ 26 ans selon les estimations).</span></li>
+    <li><b>Après Khéops</b><span>Son fils Khéphren fait bâtir la deuxième pyramide ; on lui attribue aussi le grand Sphinx.</span></li>
+    <li><b>v. 2510 av. J.-C.</b><span>Achèvement de la pyramide de Mykérinos, la plus petite des trois. Le roi meurt avant la fin des travaux.</span></li>
+    <li><b>v. 450 av. J.-C.</b><span>L'historien grec Hérodote visite le site ; il attribue la Grande Pyramide à « Chéops » et lance la légende des esclaves.</span></li>
+    <li><b>820</b><span>Selon les chroniqueurs arabes, le calife al-Mamoun fait percer un tunnel pour entrer dans la Grande Pyramide.</span></li>
+    <li><b>1356</b><span>De nombreuses pierres du revêtement sont emportées pour bâtir au Caire, après des tremblements de terre.</span></li>
+    <li><b>1880-1882</b><span>L'égyptologue Flinders Petrie réalise les premières mesures précises.</span></li>
+    <li><b>2013 · 2017</b><span>Découverte du journal de Merer, carnet d'un chef d'équipe du chantier ; puis détection d'un grand vide caché dans Khéops.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Le site aujourd'hui</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/af/All_Gizah_Pyramids.jpg/1280px-All_Gizah_Pyramids.jpg" alt="Les trois pyramides de Gizeh sous un ciel bleu, vues du sud-ouest depuis le désert de sable : au premier plan, trois petites pyramides de reines en ruine ; derrière, la pyramide de Mykérinos, puis celle de Khéphren reconnaissable à son sommet encore lisse, et à droite celle de Khéops." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>De gauche à droite : les pyramides de reines, Mykérinos, Khéphren (avec son revêtement au sommet) et Khéops, en 2006. Photo : Ricardo Liberato, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:All_Gizah_Pyramids.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Khéops (Khoufou)</h3><p>Pharaon de la IV<sup>e</sup> dynastie, commanditaire de la Grande Pyramide, appelée à l'époque <i>Akhet-Khoufou</i>, « l'horizon de Khoufou ».</p></div>
+    <div><h3>Hémiounou</h3><p>Vizir de Khéops, considéré par certains comme l'architecte de la Grande Pyramide.</p></div>
+    <div><h3>Le grand Sphinx</h3><p>Lion à tête humaine taillé dans la roche, à l'est du site ; son visage serait celui de Khéphren.</p></div>
+    <div><h3>La barque de Khéops</h3><p>Navire démonté, retrouvé en 1954 dans une fosse au pied de la pyramide, puis remonté ; il est au Grand Musée égyptien.</p></div>
+    <div><h3>Le journal de Merer</h3><p>Papyrus d'un chef d'équipe qui raconte le transport du calcaire de Toura à Gizeh, la 27<sup>e</sup> année du règne de Khéops.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi une pyramide ?</b> Pour les Égyptiens, la mort ouvre un voyage vers l'au-delà. Le corps du roi doit être protégé, car une part de son être, le <i>ka</i>, reste attachée à lui. Sous l'Ancien Empire, seuls les rois et les reines ont droit à une pyramide : sa taille dit la place unique du pharaon. Sa forme évoque les rayons du soleil et une montée vers le dieu Rê. Le tombeau fonctionnait avec deux temples reliés par une chaussée, où des prêtres ont célébré le culte de Khéops pendant des siècles.</p>
+  <p><b>Comment l'a-t-on bâtie ?</b> Il n'y a pas de consensus sur tous les détails, mais l'essentiel est connu. Les blocs étaient taillés avec des ciseaux en cuivre, des maillets en bois et des outils de pierre, puis tirés sur des traîneaux, sur un sol mouillé pour mieux glisser. On montait les assises une à une, à l'aide de rampes selon la plupart des hypothèses. Une étude de 1999 estime la main-d'œuvre à environ 13 200 personnes en moyenne, 40 000 au plus fort du chantier. Les haleurs travaillaient en groupes de 40 hommes, répartis en quatre sous-équipes.</p>
+  <p><b>Une précision étonnante.</b> Les côtés de la base de Khéops ne diffèrent en moyenne que de 58 mm. Ils sont orientés vers les quatre points cardinaux à environ un dixième de degré près, sans doute grâce à l'observation du soleil ou des étoiles. À l'intérieur, trois chambres, des couloirs et la Grande Galerie, haute de 8,6 m. Aucune peinture ni inscription, sauf des graffitis d'équipes d'ouvriers au nom de Khéops.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 510" role="img" aria-label="Coupe nord-sud simplifiée de la Grande Pyramide. Depuis l'entrée d'origine, sur la face nord, un couloir descend dans le rocher jusqu'à une chambre souterraine inachevée. Un couloir ascendant en part et mène à la Grande Galerie, qui monte vers la chambre du roi, surmontée de chambres de décharge. Un couloir horizontal mène à la chambre de la reine, au centre. Au-dessus de la Grande Galerie, un grand vide a été détecté en 2017.">
+      <text class="t" x="20" y="26">À l'intérieur de Khéops (coupe nord-sud simplifiée)</text>
+      <!-- roche -->
+      <rect x="0" y="400" width="900" height="100" fill="var(--rock)"/>
+      <path d="M0 400 H900" stroke="var(--sandl)" stroke-width="2"/>
+      <!-- pyramide -->
+      <path class="py" d="M190 400 L450 69 L710 400 Z"/>
+      <!-- conduits -->
+      <path d="M464 294 L300 260" stroke="var(--sandl)" stroke-width="2.5" stroke-dasharray="2 4"/>
+      <path d="M484 294 L578 230" stroke="var(--sandl)" stroke-width="2.5" stroke-dasharray="2 4"/>
+      <!-- couloir descendant -->
+      <path class="pass" d="M220 362 L437 468"/>
+      <rect class="room" x="437" y="461" width="34" height="11" rx="1"/>
+      <!-- couloir ascendant -->
+      <path class="pass" d="M284 393 L364 352"/>
+      <!-- Grande Galerie -->
+      <path d="M364 352 L459 305 L459 289 L364 336 Z" fill="var(--c)" opacity=".8"/>
+      <!-- Big Void -->
+      <path d="M388 312 L446 283 L446 273 L388 302 Z" fill="none" stroke="var(--cl)" stroke-width="2" stroke-dasharray="4 3"/>
+      <!-- couloir horizontal et chambre de la reine -->
+      <path class="pass" d="M364 351 H444"/>
+      <rect class="room" x="443" y="339" width="15" height="13"/>
+      <!-- chambre du roi et chambres de décharge -->
+      <rect class="room" x="461" y="290" width="26" height="13"/>
+      <path d="M461 284 H487 M461 279 H487 M461 274 H487 M461 269 H487 M459 262 L474 254 L489 262" stroke="var(--c)" stroke-width="2.5" fill="none"/>
+      <!-- étiquettes gauche -->
+      <path class="lead" d="M182 200 L392 304"/>
+      <text class="b" x="176" y="198" text-anchor="end">Grand vide détecté</text>
+      <text class="s" x="176" y="216" text-anchor="end">en 2017 (≥ 30 m)</text>
+      <path class="lead" d="M182 252 L378 338"/>
+      <text class="b" x="176" y="256" text-anchor="end">Grande Galerie</text>
+      <path class="lead" d="M182 300 L300 384"/>
+      <text class="b" x="176" y="304" text-anchor="end">Couloir ascendant</text>
+      <text class="b" x="206" y="358" text-anchor="end">Entrée d'origine</text>
+      <text class="s" x="206" y="376" text-anchor="end">(face nord)</text>
+      <path class="lead" d="M170 446 L326 414"/>
+      <text class="b" x="20" y="452">Couloir descendant</text>
+      <text class="b" x="482" y="486">Chambre souterraine, inachevée</text>
+      <!-- étiquettes droite -->
+      <path class="lead" d="M728 196 L490 264"/>
+      <text class="b" x="734" y="200">Chambres</text>
+      <text class="s" x="734" y="218">de décharge</text>
+      <path class="lead" d="M728 262 L490 296"/>
+      <text class="b" x="734" y="266">Chambre du roi</text>
+      <text class="s" x="734" y="284">sarcophage de granite</text>
+      <path class="lead" d="M728 334 L460 346"/>
+      <text class="b" x="734" y="338">Chambre de la reine</text>
+      <text class="s" x="734" y="356">nom trompeur</text>
+      <text class="s" x="20" y="392">Nord</text>
+      <text class="s" x="880" y="392" text-anchor="end">Sud</text>
+      <path d="M770 485 H883" stroke="var(--ink)" stroke-width="2"/><path d="M770 479 V491 M883 479 V491" stroke="var(--ink)" stroke-width="2"/>
+      <text class="s" x="764" y="490" text-anchor="end">50 m</text>
+    </svg>
+  </div>
+  <p class="cap">Positions approximatives. Pointillés ocre : deux conduits partant de la chambre du roi vers les faces. Le grand vide, repéré grâce aux muons (particules venues du ciel), reste inaccessible.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Gizeh est l'un des sites les plus visités au monde et l'emblème de l'Égypte ancienne. C'est aussi un laboratoire : datation au carbone 14 du mortier, scans par muons, fouilles du village ouvrier ont transformé notre image du chantier.</p>
+  <p>Le site montre enfin comment fonctionnait l'un des premiers États de l'histoire : capable de planifier, de nourrir et d'organiser des milliers de travailleurs pendant des décennies.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le calcaire de Gizeh contient des fossiles : on y voit à l'œil nu de petits disques de nummulites, et même des dents de requin fossilisées.</li>
+    <li>Le rapport entre le périmètre et la hauteur de Khéops vaut presque exactement 2π. Coïncidence liée au choix de la pente ou volonté des bâtisseurs ? Les spécialistes en débattent.</li>
+    <li>En 1993, un petit robot envoyé dans un conduit de la chambre de la reine a buté, après 65 m de montée, sur une « porte » de calcaire munie de deux poignées de cuivre. En 2002, un autre robot l'a percée : une seconde dalle se cachait derrière.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Des esclaves les ont bâties. »</b> Non : cette idée vient des auteurs grecs. Les archéologues ont trouvé un village de travailleurs organisés, avec boulangeries, brasseries, et des tombes près des pyramides.</li>
+    <li><b>« Khéphren est la plus haute. »</b> Non, c'est une illusion : elle est posée plus haut et plus pentue. Khéops reste la plus grande.</li>
+    <li><b>« Elles sont alignées sur la ceinture d'Orion. »</b> Cette théorie populaire n'est pas retenue par les spécialistes ; l'orientation suit les points cardinaux.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Nécropole</b></dt><dd style="margin:0 0 8px">« Ville des morts » : vaste ensemble de tombeaux.</dd>
+    <dt><b>Complexe funéraire</b></dt><dd style="margin:0 0 8px">Pyramide + temple haut, chaussée, temple bas et annexes.</dd>
+    <dt><b>Revêtement</b></dt><dd style="margin:0 0 8px">Parement de calcaire blanc poli qui rendait les faces lisses.</dd>
+    <dt><b>Pyramidion</b></dt><dd style="margin:0 0 8px">Pierre de sommet, en forme de petite pyramide.</dd>
+    <dt><b>Mastaba</b></dt><dd style="margin:0 0 8px">Tombe rectangulaire à toit plat, réservée aux proches et aux hauts fonctionnaires.</dd>
+    <dt><b>Ka</b></dt><dd style="margin:0">Force vitale du défunt, qui a besoin du corps et d'offrandes.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« On a retrouvé en 2013 le carnet de bord d'un chef d'équipe de Khéops, Merer : il y note jour après jour ses livraisons de pierres par bateau pour la Grande Pyramide. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quels pharaons reposaient dans les trois grandes pyramides ?</summary><p>Khéops, son fils Khéphren et Mykérinos, de la IV<sup>e</sup> dynastie.</p></details>
+  <details><summary>2. Pourquoi la pyramide de Khéphren semble-t-elle plus haute que celle de Khéops ?</summary><p>Elle est bâtie sur un socle rocheux 10 m plus haut, sa pente est plus raide et elle a gardé sa pointe.</p></details>
+  <details><summary>3. D'où vient le granite de la chambre du roi ?</summary><p>D'Assouan, à plus de 900 km au sud, transporté par bateau sur le Nil.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le plateau de Gizeh et le Grand Musée égyptien voisin, où est exposée la barque de Khéops.</li>
+    <li><b>Explorer :</b> le Giza Project de l'université Harvard, qui met en ligne archives et modèles 3D du site.</li>
+    <li><b>Fiches liées :</b> <a href="pierre-de-rosette.html">La pierre de Rosette</a> · <a href="carbone-14.html">Le carbone 14</a></li>
+    <li><b>Fiches à faire :</b> les hiéroglyphes · les Sept Merveilles du monde · la momification</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Pyramides_de_Gizeh">Wikipédia – Pyramides de Gizeh</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza">Wikipedia – Great Pyramid of Giza</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Giza_pyramid_complex">Wikipedia – Giza pyramid complex</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Pyramid_of_Khafre">Wikipedia – Pyramid of Khafre</a> · <a href="https://en.wikipedia.org/wiki/Pyramid_of_Menkaure">Pyramid of Menkaure</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
