@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les Misérables de Victor Hugo</title>
+<meta name="description" content="Fiche de culture générale : Les Misérables, le roman de Victor Hugo publié en 1862, l'histoire de l'ancien forçat Jean Valjean, de Fantine, Cosette, Javert et Gavroche, entre Waterloo et l'insurrection de juin 1832.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#211a2e);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f0fb,#272035);--cl:light-dark(#6b3fa0,#c4a6ec);--edge:light-dark(#8a6bb5,#9d86c4)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .ws{fill:#fff;font:13.5px Inter,sans-serif;opacity:.92}
+.fig .e{fill:var(--cl);font:italic 13.5px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .main{fill:var(--c)}
+.fig .ln{stroke:var(--edge);stroke-width:2.2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.duo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:18px;align-items:start}
+@media(max-width:700px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Littérature</span>
+  <h1>Les Misérables de Victor Hugo</h1>
+  <p><b>En une phrase :</b> le grand roman de Victor Hugo, paru en 1862, qui suit l'ancien forçat Jean Valjean de sa sortie du bagne en 1815 jusqu'à sa mort, et fait de la misère du peuple de Paris le cœur d'une épopée.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>L'histoire d'un rachat.</b> Condamné pour le vol d'un pain, Jean Valjean sort de 19 ans de bagne plein de haine. Le pardon d'un évêque le transforme : il passera sa vie à faire le bien, poursuivi par l'inspecteur Javert.</li>
+    <li><b>Un plaidoyer contre la misère.</b> Hugo veut montrer comment la pauvreté, l'ignorance et une justice sans pitié fabriquent des « misérables », au double sens de malheureux et de criminels.</li>
+    <li><b>Un monument, et un succès mondial.</b> Cinq parties, 365 chapitres, plus de 650 000 mots : l'un des plus longs romans jamais écrits. Traduit dès 1862, il devient aussi, en 1985 à Londres, une comédie musicale record.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🕸️</span>Qui est qui ? Les liens autour de Jean Valjean</h2>
+  <svg viewBox="0 0 900 540" role="img" aria-label="Carte des personnages des Misérables. Au centre, Jean Valjean. En haut à gauche, Monseigneur Myriel, l'évêque de Digne, qui lui pardonne et lui donne les chandeliers. En haut à droite, l'inspecteur Javert, qui le traque sans relâche. À gauche, Fantine, à qui il promet de sauver sa fille. En bas à gauche, Cosette, fille de Fantine, qu'il élève. En bas au centre, Marius, qu'il sauve par les égouts et qui épouse Cosette. À droite, les Thénardier, qui lui tendent un piège ; ce sont les parents d'Éponine et de Gavroche, en bas à droite. Éponine aime Marius en secret.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--edge)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Les personnages principaux et ce qui les relie</text>
+    <!-- liens -->
+    <path class="ln" d="M240 122 L352 223" marker-end="url(#ar)"/>
+    <path class="ln" d="M660 122 L548 223" marker-end="url(#ar)"/>
+    <path class="ln" d="M322 270 L220 270" marker-end="url(#ar)"/>
+    <path class="ln" d="M150 302 L196 420" marker-end="url(#ar)"/>
+    <path class="ln" d="M380 310 L296 421" marker-end="url(#ar)"/>
+    <path class="ln" d="M480 310 L508 420" marker-end="url(#ar)"/>
+    <path class="ln" d="M330 460 L420 460" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <path class="ln" d="M680 270 L578 270" marker-end="url(#ar)"/>
+    <path class="ln" d="M790 302 L790 420" marker-end="url(#ar)"/>
+    <path class="ln" d="M690 460 L628 460" marker-end="url(#ar)"/>
+    <!-- étiquettes des liens -->
+    <text class="e" x="302" y="150">lui pardonne :</text>
+    <text class="e" x="302" y="168">les chandeliers</text>
+    <text class="e" x="596" y="150" text-anchor="end">le traque</text>
+    <text class="e" x="596" y="168" text-anchor="end">sans relâche</text>
+    <text class="e" x="275" y="258" text-anchor="middle">promesse</text>
+    <text class="e" x="275" y="292" text-anchor="middle">à sa mort</text>
+    <text class="e" x="160" y="372" text-anchor="end">sa fille</text>
+    <text class="e" x="352" y="376">l'élève</text>
+    <text class="e" x="352" y="394">en père</text>
+    <text class="e" x="510" y="366">le sauve</text>
+    <text class="e" x="510" y="384">par les égouts</text>
+    <text class="e" x="375" y="448" text-anchor="middle">s'aiment</text>
+    <text class="e" x="375" y="482" text-anchor="middle">mariage</text>
+    <text class="e" x="629" y="258" text-anchor="middle">lui tend</text>
+    <text class="e" x="629" y="292" text-anchor="middle">un piège</text>
+    <text class="e" x="802" y="366">leurs</text>
+    <text class="e" x="802" y="384">enfants</text>
+    <text class="e" x="659" y="448" text-anchor="middle">elle</text>
+    <text class="e" x="659" y="482" text-anchor="middle">l'aime</text>
+    <!-- personnages -->
+    <rect class="chip" x="60" y="58" width="200" height="64" rx="10"/>
+    <text class="b" x="160" y="84" text-anchor="middle">Mgr Myriel</text>
+    <text class="s" x="160" y="106" text-anchor="middle">évêque de Digne</text>
+    <rect class="chip" x="640" y="58" width="200" height="64" rx="10"/>
+    <text class="b" x="740" y="84" text-anchor="middle">Javert</text>
+    <text class="s" x="740" y="106" text-anchor="middle">inspecteur de police</text>
+    <rect class="chip" x="20" y="238" width="200" height="64" rx="10"/>
+    <text class="b" x="120" y="264" text-anchor="middle">Fantine</text>
+    <text class="s" x="120" y="286" text-anchor="middle">ouvrière abandonnée</text>
+    <rect class="main" x="330" y="230" width="240" height="80" rx="12"/>
+    <text class="w" x="450" y="262" text-anchor="middle">Jean Valjean</text>
+    <text class="ws" x="450" y="286" text-anchor="middle">ex-forçat, alias M. Madeleine</text>
+    <rect class="chip" x="680" y="238" width="200" height="64" rx="10"/>
+    <text class="b" x="780" y="264" text-anchor="middle">Les Thénardier</text>
+    <text class="s" x="780" y="286" text-anchor="middle">aubergistes, escrocs</text>
+    <rect class="chip" x="130" y="428" width="200" height="64" rx="10"/>
+    <text class="b" x="230" y="454" text-anchor="middle">Cosette</text>
+    <text class="s" x="230" y="476" text-anchor="middle">enfant maltraitée</text>
+    <rect class="chip" x="420" y="428" width="200" height="64" rx="10"/>
+    <text class="b" x="520" y="454" text-anchor="middle">Marius Pontmercy</text>
+    <text class="s" x="520" y="476" text-anchor="middle">jeune républicain</text>
+    <rect class="chip" x="690" y="428" width="200" height="64" rx="10"/>
+    <text class="b" x="790" y="454" text-anchor="middle">Éponine, Gavroche</text>
+    <text class="s" x="790" y="476" text-anchor="middle">tués sur la barricade</text>
+    <text class="s" x="20" y="526">Les flèches indiquent qui agit sur qui. Javert, lui, finit par laisser partir Valjean, puis se donne la mort.</text>
+  </svg>
+  <p class="cap">Carte simplifiée : le roman compte des dizaines d'autres personnages, souvent à peine entrevus, car pour Hugo la misère est anonyme.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Auteur</dt><dd>Victor Hugo (1802-1885), alors en exil à Guernesey</dd>
+    <dt>Parution</dt><dd>1862, en trois vagues : 30 mars (Bruxelles), 3 avril (Paris), puis mai et juin</dd>
+    <dt>Éditeur</dt><dd>Albert Lacroix, éditeur belge</dd>
+    <dt>Genre</dt><dd>Roman historique, social et philosophique, d'esprit romantique</dd>
+    <dt>Action</dt><dd>De 1815 (Waterloo) à 1833, entre Digne, Montreuil-sur-Mer, Montfermeil et Paris</dd>
+    <dt>Taille</dt><dd>5 parties, 48 livres, 365 chapitres, environ 655 000 mots</dd>
+    <dt>Statut</dt><dd>Domaine public, lisible gratuitement (Wikisource, Gallica)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📚</span>Les cinq parties</h2>
+  <ul class="list">
+    <li><b>I. Fantine</b> : l'évêque, la rédemption de Valjean devenu maire, la chute de Fantine.</li>
+    <li><b>II. Cosette</b> : Waterloo, puis Valjean arrache l'enfant aux Thénardier et se cache dans un couvent parisien.</li>
+    <li><b>III. Marius</b> : dix ans plus tard, un jeune homme rompt avec son grand-père royaliste et tombe amoureux.</li>
+    <li><b>IV. L'idylle rue Plumet et l'épopée rue Saint-Denis</b> : l'amour, puis la barricade de juin 1832.</li>
+    <li><b>V. Jean Valjean</b> : les égouts, la fin de Javert, le mariage et la mort du héros.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1845</b><span>Hugo commence un roman intitulé <i>Les Misères</i> ; son héros s'appelle encore « Jean Tréjean ».</span></li>
+    <li><b>1846</b><span>Il voit un homme arrêté pour le vol d'un pain : sans doute l'une des sources de Jean Valjean.</span></li>
+    <li><b>1848</b><span>La révolution de février interrompt l'écriture.</span></li>
+    <li><b>1851-1852</b><span>Opposé au coup d'État de Louis-Napoléon Bonaparte, Hugo part en exil ; il s'installe à Jersey puis à Guernesey.</span></li>
+    <li><b>1860</b><span>Il reprend le manuscrit à Guernesey, le 30 décembre, après douze ans d'arrêt.</span></li>
+    <li><b>1861</b><span>Il visite le champ de bataille de Waterloo et y achève le roman.</span></li>
+    <li><b>1862</b><span>Parution des cinq parties entre mars et juin, en Belgique et en France ; immense succès populaire.</span></li>
+    <li><b>1980 → 1985</b><span>Comédie musicale d'Alain Boublil et Claude-Michel Schönberg au Palais des Sports de Paris, puis version anglaise à Londres en octobre 1985.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Cosette, l'image qui a fait le tour du monde</h2>
+  <div class="duo">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/40/Cosette-sweeping-les-miserables-emile-bayard-1862.jpg/1280px-Cosette-sweeping-les-miserables-emile-bayard-1862.jpg" alt="Dessin en noir et blanc : une petite fille pieds nus, maigre, en robe trop grande et bonnet, balaie un sol mouillé avec un balai plus grand qu'elle, devant un mur de pierre et un seau en bois." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>La petite Cosette balayant chez les Thénardier, illustration d'Émile Bayard pour une édition illustrée du roman (XIX<sup>e</sup> siècle). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Cosette-sweeping-les-miserables-emile-bayard-1862.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <div>
+      <p>Chez les Thénardier, à Montfermeil, la fille de Fantine est traitée en servante : elle balaie, porte l'eau, dort sous l'escalier, tandis que ses parents adoptifs réclament à Fantine toujours plus d'argent pour « sa pension ».</p>
+      <p>Le dessin d'Émile Bayard est devenu l'emblème du roman : on le retrouve sur d'innombrables éditions, et l'affiche de la comédie musicale en est tirée.</p>
+      <p>C'est aussi à Montfermeil, près de la source où Cosette va chercher l'eau en pleine nuit de Noël, que Jean Valjean la rencontre et la prend par la main.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les personnages clés</h2>
+  <div class="mini">
+    <div><h3>Jean Valjean</h3><p>Paysan devenu forçat, puis industriel et maire sous un faux nom ; la figure de la bonté conquise sur le mal.</p></div>
+    <div><h3>Javert</h3><p>Policier inflexible, ancien garde du bagne de Toulon : pour lui, la loi passe avant tout.</p></div>
+    <div><h3>Fantine et Cosette</h3><p>La mère qui vend ses cheveux et ses dents pour sa fille ; l'enfant martyre devenue jeune fille aimée.</p></div>
+    <div><h3>Les Thénardier</h3><p>Aubergistes puis escrocs, ils incarnent la misère qui rend méchant.</p></div>
+    <div><h3>Gavroche</h3><p>Le gamin de Paris, gouailleur et courageux, tué en ramassant des cartouches sur la barricade.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un roman de toute une vie.</b> Hugo, qui a déjà écrit contre la peine de mort (<i>Le Dernier Jour d'un condamné</i>, 1829 ; <i>Claude Gueux</i>, 1834), commence le livre en 1845 alors qu'il est pair de France. Il l'abandonne en 1848, puis le reprend en exil, devenu farouche opposant à Napoléon III. Il note lui-même sur son manuscrit que « le pair de France s'est interrompu, et le proscrit a continué ». Il se documente avec soin : bagne de Toulon, salaires ouvriers, couvents, égouts de Paris, argot.</p>
+  <p><b>La faute à qui ?</b> Le roman pose une question : pourquoi un homme devient-il criminel ? La réponse d'Hugo : la misère, l'indifférence et un système répressif sans pitié. À sa sortie du bagne, Valjean reçoit 109 francs et 15 sous pour 19 ans de travail, et son passeport jaune d'ancien forçat lui ferme toutes les portes. Seuls l'éducation, l'aide et le respect peuvent empêcher le malheureux de devenir infâme. La préface résume ce programme : tant qu'il y aura « ignorance et misère », de tels livres « pourront ne pas être inutiles ».</p>
+  <p><b>Un roman-monde.</b> L'intrigue s'interrompt souvent pour de longues digressions : la bataille de Waterloo (19 chapitres), les couvents, l'argot, les égouts. Le livre mêle roman d'aventures (évasions, poursuites, coups de théâtre), fresque historique et méditation morale. Le combat intérieur de Valjean, comme celui de Javert, déchiré entre la loi et la conscience, en fait aussi une épopée de l'âme.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 190" role="img" aria-label="Le chemin moral de Jean Valjean en quatre étapes : le forçat haineux en 1815, le pardon de l'évêque, l'homme qui fait le bien sous un faux nom, et le sacrifice final, quand il s'efface de la vie de Cosette.">
+      <defs><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--edge)"/></marker></defs>
+      <text class="t" x="20" y="26">Le chemin de Jean Valjean, du bagne à la sainteté</text>
+      <rect class="chip" x="20" y="56" width="190" height="84" rx="10"/>
+      <text class="b" x="115" y="86" text-anchor="middle">1. Le forçat</text>
+      <text class="s" x="115" y="108" text-anchor="middle">19 ans de bagne,</text>
+      <text class="s" x="115" y="126" text-anchor="middle">rejeté de partout</text>
+      <path class="ln" d="M212 98 L238 98" marker-end="url(#a2)"/>
+      <rect class="chip" x="245" y="56" width="190" height="84" rx="10"/>
+      <text class="b" x="340" y="86" text-anchor="middle">2. Le pardon</text>
+      <text class="s" x="340" y="108" text-anchor="middle">l'évêque le couvre</text>
+      <text class="s" x="340" y="126" text-anchor="middle">devant les gendarmes</text>
+      <path class="ln" d="M437 98 L463 98" marker-end="url(#a2)"/>
+      <rect class="chip" x="470" y="56" width="190" height="84" rx="10"/>
+      <text class="b" x="565" y="86" text-anchor="middle">3. Le juste</text>
+      <text class="s" x="565" y="108" text-anchor="middle">M. Madeleine, maire,</text>
+      <text class="s" x="565" y="126" text-anchor="middle">puis père de Cosette</text>
+      <path class="ln" d="M662 98 L688 98" marker-end="url(#a2)"/>
+      <rect class="main" x="695" y="56" width="185" height="84" rx="10"/>
+      <text class="w" x="787" y="86" text-anchor="middle">4. Le sacrifice</text>
+      <text class="ws" x="787" y="108" text-anchor="middle">il se livre pour un</text>
+      <text class="ws" x="787" y="126" text-anchor="middle">innocent, puis s'efface</text>
+      <text class="s" x="20" y="172">À chaque étape, il choisit la conscience plutôt que son intérêt, souvent au prix de sa liberté.</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les questions du roman n'ont pas vieilli : pauvreté des enfants, exploitation, réinsertion des anciens détenus, place de la loi face à la conscience. Certains personnages sont devenus des noms communs : un « gavroche » désigne un gamin de Paris malicieux et effronté.</p>
+  <p>Le livre continue de vivre par ses adaptations : des dizaines de films et de séries, et une comédie musicale jouée sans interruption à Londres depuis 1985, la plus longue de l'histoire du West End.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Impatient de connaître l'accueil du livre, Hugo aurait envoyé à son éditeur un télégramme réduit à « ? ». La réponse : « ! ».</li>
+    <li>La nuit de noces de Cosette et Marius, le 16 février 1833, est la date anniversaire du début de l'amour d'Hugo et de Juliette Drouet.</li>
+    <li>L'accueil des écrivains fut sévère : Flaubert n'y voit « ni vérité ni grandeur », Lamartine juge le livre « très dangereux ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« La barricade, c'est la Révolution française. »</b> Non : il s'agit de l'insurrection républicaine des 5 et 6 juin 1832, à Paris, après la mort du général Lamarque, sous Louis-Philippe.</li>
+    <li><b>« Valjean a fait 19 ans de bagne pour un pain. »</b> Pas seulement : 5 ans pour le vol, et 14 de plus pour ses tentatives d'évasion.</li>
+    <li><b>« Javert est un méchant. »</b> Plutôt un honnête homme rigide : il croit à la loi et ne supporte pas de découvrir qu'un forçat peut être bon.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Bagne</b></dt><dd style="margin:0 0 8px">Établissement de travaux forcés, comme celui de Toulon où Valjean est enchaîné.</dd>
+    <dt><b>Digression</b></dt><dd style="margin:0 0 8px">Passage où le narrateur quitte l'intrigue pour traiter un autre sujet.</dd>
+    <dt><b>Rédemption</b></dt><dd style="margin:0 0 8px">Rachat moral d'une faute par une conduite nouvelle.</dd>
+    <dt><b>Argot</b></dt><dd style="margin:0 0 8px">Langue des voleurs et des bas-fonds, à laquelle Hugo consacre tout un livre.</dd>
+    <dt><b>Roman-feuilleton</b></dt><dd style="margin:0">Roman publié par épisodes dans un journal ; Hugo refuse ce mode pour la première édition.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Quand Valjean sort du bagne de Toulon, l'administration lui verse 109 francs et 15 sous pour 19 ans de travail. Hugo a tout calculé : le roman entier est un réquisitoire chiffré contre la misère. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel objet l'évêque Myriel donne-t-il à Jean Valjean, en plus de l'argenterie volée ?</summary><p>Deux chandeliers en argent, qu'il lui offre pour qu'il devienne un honnête homme.</p></details>
+  <details><summary>2. Quel événement historique sert de cadre à la barricade du roman ?</summary><p>L'insurrection républicaine des 5 et 6 juin 1832 à Paris, et non la Révolution de 1789.</p></details>
+  <details><summary>3. Où Victor Hugo a-t-il achevé l'écriture des Misérables ?</summary><p>En exil, à Guernesey, puis sur le champ de bataille de Waterloo, qu'il visite en 1861.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> le roman, gratuit sur Wikisource ; ou commencer par le chapitre « Tempête sous un crâne » (première partie), que Baudelaire admirait.</li>
+    <li><b>Visiter :</b> la Maison de Victor Hugo, place des Vosges à Paris, et Hauteville House, sa maison d'exil à Guernesey.</li>
+    <li><b>Écouter :</b> le feuilleton radiophonique de France Culture (2012), 14 épisodes, pour le 150<sup>e</sup> anniversaire du roman.</li>
+    <li><b>Fiches liées à faire :</b> Victor Hugo · la bataille de Waterloo · l'insurrection de juin 1832</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Les_Mis%C3%A9rables">Wikipédia – Les Misérables</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables">Wikipedia – Les Misérables</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Les_Mis%C3%A9rables_(musical)">Wikipedia – Les Misérables (musical)</a></li>
+    <li><a href="https://fr.wikisource.org/wiki/Les_Mis%C3%A9rables">Wikisource – le texte intégral</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
