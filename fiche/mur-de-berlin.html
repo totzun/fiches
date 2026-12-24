@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le mur de Berlin</title>
+<meta name="description" content="Fiche de culture générale : le mur de Berlin, construit par la RDA dans la nuit du 12 au 13 août 1961 et ouvert le 9 novembre 1989, symbole de la guerre froide et de l'Europe coupée en deux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#8c2335;--c2:light-dark(#f7eaec,#2a1820);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fbf0f2,#301c24);--cl:light-dark(#8c2335,#ec96a5);--conc:light-dark(#b8b2a8,#77726b);--metal:light-dark(#7a8399,#8f98ad);--sand:light-dark(#ecdcb4,#5a4e33);--land:light-dark(#efe9dd,#262420);--road:light-dark(#8d8a86,#4d4b48);--east:light-dark(#f6dfe3,#3a2029);--west:light-dark(#e2ecf6,#1c2a3b);--gdr:light-dark(#f3f1ec,#1f1e24);--wall:light-dark(#8c2335,#f07a8c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .n{fill:#fff;font:700 13px Inter,sans-serif}
+.fig .num{fill:var(--c)}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Histoire · Guerre froide</span>
+  <h1>Le mur de Berlin</h1>
+  <p><b>En une phrase :</b> élevé par la RDA dans la nuit du 12 au 13 août 1961 pour stopper la fuite de ses habitants vers l'Ouest, il a coupé Berlin en deux pendant plus de 28 ans avant de s'ouvrir, presque par accident, le 9 novembre 1989.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un mur pour empêcher de partir.</b> Entre 1949 et 1961, entre 2,6 et 3,6 millions d'Allemands de l'Est, sur environ 16 millions d'habitants, fuient la RDA, surtout par Berlin. Le régime ferme la dernière porte ouverte du rideau de fer.</li>
+    <li><b>Bien plus qu'un mur.</b> Un dispositif militaire de 155 km encerclant Berlin-Ouest : deux murs, une bande de terrain nu, des barbelés, des alarmes, 302 miradors en 1989, et l'ordre de tirer sur les fugitifs. Au moins 140 personnes y sont mortes.</li>
+    <li><b>Une chute en direct à la télévision.</b> Le 9 novembre 1989, un porte-parole annonce par erreur que les voyages sont libres « immédiatement ». La foule afflue aux postes-frontières, qui s'ouvrent dans la nuit. Moins d'un an plus tard, le 3 octobre 1990, l'Allemagne est réunifiée.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧱</span>Coupe de la « bande de la mort »</h2>
+  <svg viewBox="0 0 900 460" role="img" aria-label="Coupe schématique du dispositif frontalier du mur de Berlin dans son état final, de l'est vers l'ouest : mur d'arrière-plan de 2 à 3 mètres, clôture de signalisation, obstacles antichars, mirador, chemin de ronde éclairé, piste de contrôle hersée, fossé anti-véhicules, puis le mur frontière de 3,60 mètres face à Berlin-Ouest. La largeur totale va de 30 à 500 mètres.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8fa3"/></marker>
+      <pattern id="rake" width="8" height="8" patternUnits="userSpaceOnUse"><rect width="8" height="8" fill="var(--sand)"/><path d="M0 4H8" stroke="var(--metal)" stroke-width="1" opacity=".6"/></pattern>
+    </defs>
+    <text class="t" x="20" y="26">Le dispositif frontalier dans son état final (années 1980, schéma non à l'échelle)</text>
+    <text class="h" x="20" y="64">← Berlin-Est (RDA)</text>
+    <text class="h" x="880" y="64" text-anchor="end">Berlin-Ouest →</text>
+    <!-- sol -->
+    <rect x="20" y="260" width="782" height="14" fill="var(--land)"/>
+    <rect x="802" y="260" width="78" height="14" fill="var(--west)"/>
+    <line x1="20" y1="260" x2="880" y2="260" stroke="var(--metal)" stroke-width="1.5"/>
+    <!-- 1 mur arrière -->
+    <rect x="40" y="210" width="14" height="50" fill="var(--conc)" stroke="var(--metal)"/>
+    <!-- 2 clôture -->
+    <g stroke="var(--metal)" stroke-width="2"><path d="M110 260V220M160 260V220"/><path d="M110 226H160M110 238H160M110 250H160" stroke-width="1"/></g>
+    <!-- 3 antichars -->
+    <g stroke="var(--metal)" stroke-width="3" stroke-linecap="round"><path d="M200 258L220 238M200 238L220 258"/><path d="M234 258L254 238M234 238L254 258"/></g>
+    <!-- 4 mirador -->
+    <rect x="300" y="132" width="16" height="128" fill="var(--conc)" stroke="var(--metal)"/>
+    <rect x="288" y="108" width="40" height="26" fill="var(--conc)" stroke="var(--metal)"/>
+    <rect x="294" y="114" width="28" height="10" fill="var(--card)"/>
+    <rect x="285" y="102" width="46" height="7" fill="var(--metal)"/>
+    <!-- 5 chemin de ronde + lampadaire -->
+    <rect x="350" y="255" width="80" height="6" fill="var(--road)"/>
+    <path d="M445 260V162H462" stroke="var(--metal)" stroke-width="3" fill="none"/>
+    <circle cx="465" cy="166" r="6" fill="#e0a21b"/>
+    <!-- 6 piste de contrôle -->
+    <rect x="480" y="254" width="140" height="8" fill="url(#rake)"/>
+    <!-- 7 fossé -->
+    <path d="M640 260L660 288H700L720 260Z" fill="var(--bg)" stroke="var(--metal)" stroke-width="1.5"/>
+    <!-- 8 mur frontière -->
+    <rect x="760" y="188" width="16" height="72" fill="var(--conc)" stroke="var(--metal)"/>
+    <circle cx="768" cy="188" r="9" fill="var(--conc)" stroke="var(--metal)"/>
+    <!-- limite -->
+    <line x1="802" y1="150" x2="802" y2="260" stroke="var(--wall)" stroke-width="2" stroke-dasharray="5 4"/>
+    <text class="s" x="802" y="140" text-anchor="middle">limite du secteur</text>
+    <!-- numéros -->
+    <g>
+      <circle class="num" cx="47" cy="188" r="11"/><text class="n" x="47" y="193" text-anchor="middle">1</text>
+      <circle class="num" cx="135" cy="198" r="11"/><text class="n" x="135" y="203" text-anchor="middle">2</text>
+      <circle class="num" cx="227" cy="214" r="11"/><text class="n" x="227" y="219" text-anchor="middle">3</text>
+      <circle class="num" cx="308" cy="82" r="11"/><text class="n" x="308" y="87" text-anchor="middle">4</text>
+      <circle class="num" cx="390" cy="232" r="11"/><text class="n" x="390" y="237" text-anchor="middle">5</text>
+      <circle class="num" cx="550" cy="232" r="11"/><text class="n" x="550" y="237" text-anchor="middle">6</text>
+      <circle class="num" cx="680" cy="236" r="11"/><text class="n" x="680" y="241" text-anchor="middle">7</text>
+      <circle class="num" cx="768" cy="160" r="11"/><text class="n" x="768" y="165" text-anchor="middle">8</text>
+    </g>
+    <!-- largeur -->
+    <path d="M40 304H776" stroke="#8a8fa3" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <text class="s" x="408" y="326" text-anchor="middle">Largeur totale : d'environ 30 m à 500 m (Potsdamer Platz), selon la densité des immeubles</text>
+    <!-- légende -->
+    <g>
+      <text class="b" x="20" y="362">1 · Mur d'arrière-plan, 2 à 3 m</text>
+      <text class="b" x="20" y="388">2 · Clôture de signalisation à alarme</text>
+      <text class="b" x="20" y="414">3 · Obstacles antichars (par endroits)</text>
+      <text class="b" x="20" y="440">4 · Mirador (302 en 1989)</text>
+      <text class="b" x="460" y="362">5 · Chemin de ronde éclairé la nuit</text>
+      <text class="b" x="460" y="388">6 · Piste de contrôle hersée, pour voir les traces</text>
+      <text class="b" x="460" y="414">7 · Fossé contre les véhicules</text>
+      <text class="b" x="460" y="440">8 · Mur frontière de 3,60 m, face à l'Ouest</text>
+    </g>
+  </svg>
+  <p class="cap">L'ordre et la présence des éléments variaient selon les lieux. Devant le mur frontière, un mètre au moins de terrain appartenait encore à la RDA. Pas de mines autour de Berlin, contrairement à la frontière entre les deux Allemagnes.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Construit par</dt><dd>La RDA (Allemagne de l'Est), avec l'accord de Moscou</dd>
+    <dt>Nom officiel</dt><dd>« Rempart de protection antifasciste » ; « mur de la honte » à l'Ouest</dd>
+    <dt>Durée</dt><dd>Du 13 août 1961 au 9 novembre 1989, soit 10 315 jours</dd>
+    <dt>Longueur</dt><dd>155 km autour de Berlin-Ouest, dont 43,1 km entre les deux moitiés de la ville</dd>
+    <dt>Surveillance</dt><dd>Environ 14 000 gardes et 600 chiens ; 302 miradors en 1989</dd>
+    <dt>Bilan humain</dt><dd>Au moins 140 morts selon les historiens de Potsdam ; environ 5 000 évasions réussies</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">🗺️</span>Une île dans la RDA</h2>
+  <svg viewBox="0 0 440 340" role="img" aria-label="Carte très simplifiée : Berlin-Ouest, partagé en secteurs français au nord, britannique au centre et américain au sud, forme une enclave entièrement entourée par le mur, avec Berlin-Est à l'est et le territoire de la RDA tout autour.">
+    <rect x="0" y="0" width="440" height="340" rx="10" fill="var(--gdr)"/>
+    <text class="s" x="16" y="24">RDA</text>
+    <text class="s" x="424" y="328" text-anchor="end">RDA</text>
+    <path d="M40 120L120 50L225 44L240 110L220 170L250 270L120 290L50 220Z" fill="var(--west)"/>
+    <path d="M225 44L340 60L400 150L360 280L250 270L220 170L240 110Z" fill="var(--east)"/>
+    <path d="M44 150L235 128M58 228L232 210" stroke="var(--metal)" stroke-width="1.2" stroke-dasharray="4 4" fill="none"/>
+    <path d="M40 120L120 50L225 44L240 110L220 170L250 270L120 290L50 220Z" fill="none" stroke="var(--wall)" stroke-width="4" stroke-linejoin="round"/>
+    <text class="b" x="140" y="100" text-anchor="middle">Secteur français</text>
+    <text class="b" x="140" y="180" text-anchor="middle">Secteur britannique</text>
+    <text class="b" x="150" y="258" text-anchor="middle">Secteur américain</text>
+    <text class="b" x="315" y="150" text-anchor="middle">Berlin-Est</text>
+    <text class="s" x="315" y="169" text-anchor="middle">secteur soviétique,</text>
+    <text class="s" x="315" y="186" text-anchor="middle">capitale de la RDA</text>
+    <line x1="270" y1="314" x2="300" y2="314" stroke="var(--wall)" stroke-width="4"/>
+    <text class="s" x="306" y="319">le Mur</text>
+  </svg>
+  <p class="cap">Carte stylisée et approximative. Le Mur n'isolait pas l'Est : il encerclait l'Ouest, ses 43 km entre les deux Berlin et ses quelque 112 km face au reste de la RDA.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1945</b><span>L'Allemagne vaincue et Berlin sont partagés en quatre zones : soviétique, américaine, britannique et française.</span></li>
+    <li><b>1948-1949</b><span>Blocus de Berlin-Ouest par Staline (24 juin 1948 - 12 mai 1949) ; la ville est ravitaillée par un pont aérien.</span></li>
+    <li><b>1949</b><span>Naissance de la RFA à l'Ouest (mai) et de la RDA à l'Est (octobre). L'exode vers l'Ouest commence.</span></li>
+    <li><b>13 août 1961</b><span>Dans la nuit, 14 500 policiers et miliciens est-allemands bloquent rues et voies ferrées. Barbelés d'abord, béton ensuite.</span></li>
+    <li><b>Oct. 1961</b><span>À Checkpoint Charlie, dix chars américains et dix chars soviétiques se font face pendant trois jours, puis se retirent.</span></li>
+    <li><b>26 juin 1963</b><span>À Berlin-Ouest, John F. Kennedy déclare « Ich bin ein Berliner ».</span></li>
+    <li><b>12 juin 1987</b><span>Ronald Reagan lance devant la porte de Brandebourg : « Tear down this wall! », adressé à Gorbatchev.</span></li>
+    <li><b>9 nov. 1989</b><span>Ouverture du poste de la Bornholmer Straße peu après 23 h, puis des autres passages.</span></li>
+    <li><b>3 oct. 1990</b><span>Réunification allemande ; le 3 octobre est depuis la fête nationale.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Le Mur vu d'en haut</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/db/East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg/1280px-East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg" alt="Vue plongeante en couleur sur une large bande de terrain nu qui traverse la ville en diagonale, entre deux murs blancs, avec une longue rangée d'obstacles antichars en croix, des lampadaires et une clôture ; de part et d'autre, des immeubles et un parking." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>La bande frontalière vue depuis l'immeuble Axel Springer, à Berlin-Ouest, en août 1984 : obstacles antichars, lampadaires et chemin de ronde. Photo : GeorgeLouis, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:East_Berlin_Death_Strip_seen_from_Axel_Springer_Building_1984.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/Bernauer_strasse_luftbild.JPG/1280px-Bernauer_strasse_luftbild.JPG" alt="Photographie aérienne en noir et blanc : une église néogothique à haut clocher se dresse seule au milieu d'une bande de terrain dégagée qui traverse le quartier, entre des pâtés d'immeubles au premier plan et un parc arboré à l'arrière." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>La Bernauer Straße vers 1970 : l'église de la Réconciliation, isolée dans la zone interdite, sera démolie par la RDA en 1985. Photo : auteur inconnu (RFA), domaine public, <a href="https://commons.wikimedia.org/wiki/File:Bernauer_strasse_luftbild.JPG">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Walter Ulbricht</h3><p>Dirigeant de la RDA ; deux mois avant le Mur, il affirme : « Personne n'a l'intention de construire un mur ! »</p></div>
+    <div><h3>Erich Honecker</h3><p>Responsable de la sécurité au parti en 1961, il organise la construction ; il dirigera ensuite la RDA jusqu.en octobre 1989.</p></div>
+    <div><h3>Nikita Khrouchtchev</h3><p>Dirigeant soviétique qui donne son feu vert à la fermeture de la frontière début août 1961.</p></div>
+    <div><h3>Mikhaïl Gorbatchev</h3><p>En octobre 1989, il fait savoir aux dirigeants est-allemands qu'une répression armée est exclue.</p></div>
+    <div><h3>Günter Schabowski</h3><p>Porte-parole du parti, il annonce le 9 novembre 1989 la liberté de voyager « immédiatement ».</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une saignée qui menace la RDA.</b> Après 1945, Berlin est une anomalie : une ville partagée en secteurs, enclavée au cœur de la zone soviétique. Pour un Allemand de l'Est, il suffit de prendre le métro pour passer à l'Ouest. Ceux qui partent sont souvent jeunes et qualifiés ; on dit qu'ils « votent avec leurs pieds ». Au début d'août 1961, plus de 47 000 personnes s'enfuient en deux semaines. L'économie est-allemande, déjà fragile, ne peut pas suivre.</p>
+  <p><b>Une ville coupée du jour au lendemain.</b> L'opération, secrète, porte le nom de code « Muraille de Chine ». Le dimanche 13 août 1961, les Berlinois découvrent des barbelés au milieu des rues ; 69 points de passage sur 81 sont fermés dès le premier jour. Des familles et des amis sont séparés, 63 000 Berlinois de l'Est perdent leur emploi à l'Ouest. Les Occidentaux protestent, mais n'interviennent pas : leurs droits d'accès à Berlin-Ouest sont respectés. Le Mur devient pour 28 ans le symbole de la guerre froide.</p>
+  <p><b>Une ouverture que personne n'avait prévue.</b> En 1989, la Hongrie ouvre sa frontière avec l'Autriche et des milliers d'Allemands de l'Est s'enfuient par là. En RDA, les « manifestations du lundi » de Leipzig rassemblent 200 000 personnes le 16 octobre. Pour calmer le jeu, le régime prépare un assouplissement des voyages. Le 9 novembre, à 18 h 57, Schabowski le lit en conférence de presse sans en connaître le calendrier et répond : « Immédiatement. » Les télévisions de l'Ouest annoncent que le Mur est ouvert ; débordés, les gardes de la Bornholmer Straße lèvent la barrière sans ordre.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La chute du Mur ouvre une réaction en chaîne : réunification allemande en 1990, fin des régimes communistes d'Europe centrale, disparition de l'URSS le 26 décembre 1991. Plusieurs anciens pays de l'Est rejoignent ensuite l'Union européenne et l'OTAN.</p>
+  <p>Le Mur reste un repère universel quand on parle de frontières fortifiées et de liberté de circulation. À Berlin, une double rangée de pavés marque encore son tracé au sol, et le Mauerweg, un chemin pour piétons et cyclistes, suit l'ancienne frontière.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Des milliers de lapins vivaient dans le no man's land, à l'abri des promeneurs. À la chute du Mur, ils se sont dispersés dans la ville.</li>
+    <li>Pendant la division, des métros de Berlin-Ouest passaient sous Berlin-Est sans s'arrêter, devant des « stations fantômes » fermées et gardées.</li>
+    <li>Le 5 février 2018, le Mur était tombé depuis aussi longtemps qu'il avait existé : 10 315 jours dans les deux cas.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le Mur séparait l'Allemagne en deux. »</b> Non : il entourait Berlin-Ouest. La frontière entre RFA et RDA, longue de 1 393 km, était un autre dispositif, prolongé par le Mur.</li>
+    <li><b>« Le Mur a été abattu le 9 novembre. »</b> Ce soir-là, il est ouvert, pas démoli. Le démantèlement officiel commence le 13 juin 1990 et dure des mois.</li>
+    <li><b>« C'était un simple mur. »</b> C'était une bande fortifiée qui pouvait atteindre plusieurs centaines de mètres de large, avec deux murs et de nombreux obstacles.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>RDA / RFA</b></dt><dd style="margin:0 0 8px">République démocratique allemande (Est, communiste) / République fédérale d'Allemagne (Ouest).</dd>
+    <dt><b>Rideau de fer</b></dt><dd style="margin:0 0 8px">Image de la frontière qui sépare l'Europe de l'Ouest du bloc soviétique pendant la guerre froide.</dd>
+    <dt><b>Checkpoint Charlie</b></dt><dd style="margin:0 0 8px">Point de passage de la Friedrichstraße réservé aux étrangers et aux militaires alliés.</dd>
+    <dt><b>Mauerspechte</b></dt><dd style="margin:0 0 8px">Les « piverts du mur » : ceux qui, en 1989-1990, en arrachaient des morceaux au marteau.</dd>
+    <dt><b>Die Wende</b></dt><dd style="margin:0">« Le tournant » : le nom allemand des événements de 1989-1990.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le mot "mur" a été prononcé pour la première fois par Walter Ulbricht lui-même, le 15 juin 1961 : "Personne n'a l'intention de construire un mur !" Deux mois plus tard, les barbelés étaient posés. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel côté de la ville le Mur encerclait-il ?</summary><p>Berlin-Ouest, qui formait une enclave au milieu de la RDA, sur 155 km.</p></details>
+  <details><summary>2. Quel poste-frontière s'est ouvert le premier le 9 novembre 1989 ?</summary><p>Celui de la Bornholmer Straße, peu après 23 h, sous la pression de la foule.</p></details>
+  <details><summary>3. Pourquoi l'Allemagne fête-t-elle le 3 octobre plutôt que le 9 novembre ?</summary><p>Le 3 octobre 1990 est le jour de la réunification ; le 9 novembre rappelle aussi des dates sombres, comme la nuit de Cristal en 1938.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le mémorial de la Bernauer Straße à Berlin, avec un tronçon de dispositif frontalier conservé et une tour d'observation ; la East Side Gallery, au bord de la Spree.</li>
+    <li><b>Voir :</b> le film <i>Good Bye, Lenin!</i> (Wolfgang Becker, 2003), comédie sur la fin de la RDA.</li>
+    <li><b>Lire aussi :</b> <a href="crise-des-missiles-de-cuba.html">La crise des missiles de Cuba</a>, l'autre grande crise de la guerre froide, un an après la construction du Mur.</li>
+    <li><b>Fiches liées à faire :</b> la guerre froide · le blocus de Berlin · la réunification allemande</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Mur_de_Berlin">Wikipédia – Mur de Berlin</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Berlin_Wall">Wikipedia – Berlin Wall</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
