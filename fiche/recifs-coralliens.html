@@ -1,0 +1,324 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les récifs coralliens</title>
+<meta name="description" content="Fiche de culture générale : les récifs coralliens, constructions vivantes bâties par de minuscules animaux associés à des microalgues ; moins de 0,1 % des océans, au moins un quart des espèces marines, et un blanchissement record de 2023 à 2025.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f2f4e4,#1e2213);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f6f7ec,#232816);--cl:light-dark(#5a6819,#c5d36b);--sea:light-dark(#cfe6f2,#1d3546);--seal:light-dark(#5a9cc0,#6fb0d6);--vol:light-dark(#8d7b66,#6e6050);--coral:#d9734e;--zoo:#7a5414;--hot:#d0461b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .poly{fill:var(--coral);stroke:#9a4a2c;stroke-width:2}
+.fig .tent{stroke:var(--coral);stroke-width:7;stroke-linecap:round;fill:none}
+.fig .blp{fill:light-dark(#ffffff,#e9e6e0);fill-opacity:.75;stroke:var(--mute);stroke-width:2;stroke-dasharray:4 3}
+.fig .blt{stroke:light-dark(#d8d4cc,#cfcac0);stroke-width:7;stroke-linecap:round;fill:none}
+.fig .skel{fill:light-dark(#e2ddd0,#6a655a);stroke:var(--mute);stroke-width:1.5}
+.fig .zoo{fill:var(--zoo)}
+.fig .arr{stroke:var(--cl);stroke-width:2.5;fill:none}
+.fig .sea{fill:var(--sea)}
+.fig .vol{fill:var(--vol)}
+.fig .reef{fill:var(--coral)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Océans</span>
+  <h1>Les récifs coralliens</h1>
+  <p><b>En une phrase :</b> des constructions de calcaire bâties pendant des millénaires par de minuscules animaux, les polypes, associés à des microalgues ; ils couvrent moins de 0,1 % des océans mais abritent au moins un quart des espèces marines, et viennent de subir le pire blanchissement jamais observé.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le corail est un animal, pas une plante ni une pierre.</b> Chaque colonie réunit des milliers de polypes, cousins des méduses, qui fabriquent un squelette de calcaire. Empilés au fil des siècles, ces squelettes forment le récif.</li>
+    <li><b>Un duo indissociable.</b> Dans les tissus du corail vivent des microalgues, les zooxanthelles. Par photosynthèse, elles le nourrissent et lui donnent sa couleur ; en échange, il les abrite. D'où le besoin d'une eau chaude, claire et peu profonde.</li>
+    <li><b>Une alerte mondiale.</b> Quand l'eau reste trop chaude, le corail expulse ses algues et blanchit. Le quatrième épisode mondial (2023-2025) a touché 84 % de la surface des récifs de la planète, un record.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🪸</span>Le blanchissement, étape par étape</h2>
+  <svg viewBox="0 0 900 460" role="img" aria-label="Schéma en trois étapes. 1 : un polype de corail en bonne santé, coloré, contient des microalgues ; l'algue lui donne sucres et oxygène, le corail lui offre abri, CO2 et nutriments. 2 : coup de chaud, l'eau dépasse d'environ 1 degré le maximum habituel pendant des semaines et le corail expulse ses algues. 3 : le corail blanchi, transparent, laisse voir son squelette blanc ; il est vivant mais affamé. Ensuite, si le stress cesse vite, les algues reviennent et le corail retrouve son état initial ; si le stress dure, le corail meurt et des algues filamenteuses l'envahissent.">
+    <defs>
+      <marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+      <marker id="mz" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a5414"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Pourquoi un corail blanchit (schéma simplifié d'un polype)</text>
+
+    <!-- Panneau 1 -->
+    <rect class="chip" x="20" y="44" width="280" height="296" rx="12"/>
+    <text class="h" x="160" y="72" text-anchor="middle">1. En bonne santé</text>
+    <text class="s" x="160" y="94" text-anchor="middle">points bruns : microalgues</text>
+    <rect class="skel" x="100" y="250" width="120" height="28" rx="4"/>
+    <path class="tent" d="M128 172 L110 140 M145 170 L138 132 M160 170 L160 126 M175 170 L182 132 M192 172 L210 140"/>
+    <path class="poly" d="M115 250 C112 212 118 186 125 170 L195 170 C202 186 208 212 205 250 Z"/>
+    <g class="zoo"><circle cx="135" cy="190" r="4.5"/><circle cx="160" cy="186" r="4.5"/><circle cx="184" cy="192" r="4.5"/><circle cx="128" cy="214" r="4.5"/><circle cx="150" cy="208" r="4.5"/><circle cx="172" cy="212" r="4.5"/><circle cx="192" cy="222" r="4.5"/><circle cx="138" cy="234" r="4.5"/><circle cx="162" cy="232" r="4.5"/><circle cx="184" cy="240" r="4.5"/></g>
+    <text class="s" x="34" y="300">L'algue donne sucres et oxygène ;</text>
+    <text class="s" x="34" y="319">le corail lui offre un abri, du CO₂</text>
+    <text class="s" x="34" y="338" dy="-2">et des nutriments.</text>
+
+    <!-- Panneau 2 -->
+    <rect class="chip" x="310" y="44" width="280" height="296" rx="12"/>
+    <text class="h" x="450" y="72" text-anchor="middle">2. Coup de chaud</text>
+    <rect x="333" y="120" width="14" height="112" rx="7" fill="var(--card)" stroke="var(--hot)" stroke-width="2"/>
+    <rect x="337" y="140" width="6" height="96" fill="var(--hot)"/>
+    <circle cx="340" cy="244" r="13" fill="var(--hot)"/>
+    <text class="b" x="340" y="110" text-anchor="middle" style="fill:var(--hot)">+1 °C</text>
+    <rect class="skel" x="390" y="250" width="120" height="28" rx="4"/>
+    <path class="tent" d="M418 172 L400 140 M435 170 L428 132 M450 170 L450 126 M465 170 L472 132 M482 172 L500 140"/>
+    <path class="poly" d="M405 250 C402 212 408 186 415 170 L485 170 C492 186 498 212 495 250 Z" style="fill-opacity:.7"/>
+    <g class="zoo"><circle cx="425" cy="214" r="4.5"/><circle cx="452" cy="232" r="4.5"/><circle cx="474" cy="206" r="4.5"/><circle cx="530" cy="168" r="4.5"/><circle cx="548" cy="140" r="4.5"/><circle cx="566" cy="160" r="4.5"/><circle cx="556" cy="114" r="4.5"/></g>
+    <path d="M498 200 L540 186" stroke="#7a5414" stroke-width="2" fill="none" marker-end="url(#mz)"/>
+    <text class="s" x="324" y="300">L'eau dépasse d'environ 1 °C</text>
+    <text class="s" x="324" y="319">le maximum habituel pendant</text>
+    <text class="s" x="324" y="336">des semaines : les algues partent.</text>
+
+    <!-- Panneau 3 -->
+    <rect class="chip" x="600" y="44" width="280" height="296" rx="12"/>
+    <text class="h" x="740" y="72" text-anchor="middle">3. Corail blanchi</text>
+    <text class="s" x="740" y="94" text-anchor="middle">tissu transparent</text>
+    <rect class="skel" x="680" y="250" width="120" height="28" rx="4"/>
+    <path class="blt" d="M708 172 L690 140 M725 170 L718 132 M740 170 L740 126 M755 170 L762 132 M772 172 L790 140"/>
+    <path class="skel" d="M712 250 L716 196 L740 184 L764 196 L768 250 Z"/>
+    <path class="blp" d="M695 250 C692 212 698 186 705 170 L775 170 C782 186 788 212 785 250 Z"/>
+    <text class="s" x="740" y="228" text-anchor="middle" style="fill:#3a362e">squelette</text>
+    <text class="s" x="614" y="300">Sans ses algues, il perd couleur</text>
+    <text class="s" x="614" y="319">et nourriture : il est encore</text>
+    <text class="s" x="614" y="336">vivant, mais affamé.</text>
+
+    <!-- flèches entre panneaux -->
+    <path class="arr" d="M302 270 L308 270" marker-end="url(#ma)"/>
+    <path class="arr" d="M592 270 L598 270" marker-end="url(#ma)"/>
+
+    <!-- Issues -->
+    <path class="arr" d="M740 342 L740 366" marker-end="url(#ma)"/>
+    <path class="arr" d="M690 342 L560 368" marker-end="url(#ma)"/>
+    <rect class="chip" x="310" y="372" width="280" height="78" rx="12"/>
+    <text class="b" x="326" y="398">Le stress cesse vite</text>
+    <text class="s" x="326" y="418">les algues reviennent,</text>
+    <text class="s" x="326" y="437">le corail reprend des couleurs.</text>
+    <rect class="chip" x="600" y="372" width="280" height="78" rx="12" style="stroke:var(--hot)"/>
+    <text class="b" x="616" y="398" style="fill:var(--hot)">Le stress dure</text>
+    <text class="s" x="616" y="418">le corail meurt de faim, des algues</text>
+    <text class="s" x="616" y="437">filamenteuses le recouvrent.</text>
+    <path class="arr" d="M308 411 C220 411 160 400 160 352" marker-end="url(#ma)"/>
+    <text class="s" x="160" y="440" text-anchor="middle">retour à l'étape 1</text>
+  </svg>
+  <p class="cap">Un corail blanchi n'est pas mort : tout dépend de la durée et de l'intensité de la chaleur. Les seuils indiqués sont ceux qu'utilisent les satellites de surveillance, à titre indicatif.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Bâtisseurs</dt><dd>Les coraux durs, des cnidaires (comme les méduses et les anémones)</dd>
+    <dt>Matériau</dt><dd>Carbonate de calcium, sous forme d'aragonite</dd>
+    <dt>Surface</dt><dd>Moins de 0,1 % de l'océan mondial</dd>
+    <dt>Biodiversité</dt><dd>Au moins 25 % des espèces marines</dd>
+    <dt>Conditions</dt><dd>Eau idéale à 26-27 °C, claire, à moins de 150 m de profondeur</dd>
+    <dt>Croissance</dt><dd>De 1 à 25 cm par an en hauteur</dd>
+    <dt>Le plus grand</dt><dd>La Grande Barrière (Australie) : plus de 2 900 récifs sur 2 300 km</dd>
+    <dt>Et la France ?</dt><dd>Près de 60 000 km² grâce aux outre-mer, soit environ 10 % du total : 4<sup>e</sup> pays du monde</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌡️</span>Où en est-on fin 2026 ?</h2>
+  <ul class="list">
+    <li><b>2023-2025 :</b> quatrième épisode mondial de blanchissement, le plus étendu jamais mesuré. Il a touché 84 % de la surface récifale dans au moins 83 pays et territoires, et s'est probablement achevé mi-2025 (NOAA).</li>
+    <li><b>Août 2026 :</b> le réseau mondial de surveillance GCRMN estime que la couverture moyenne de corail vivant est passée de 30,2 % (1980-2009) à 27,3 % (2020-2024).</li>
+    <li><b>Tendance :</b> les épisodes reviennent désormais tous les 4 à 6 ans environ, contre une fois par décennie auparavant, ce qui laisse moins de temps pour récupérer.</li>
+  </ul>
+  <figure style="margin-top:12px">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/21/Bleachedcoral.jpg" alt="Photo sous-marine d'un vaste champ de coraux branchus : la plupart des branches sont d'un blanc éclatant, quelques zones restent brun-vert, et des poissons sombres nagent au-dessus." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Coraux branchus blanchis, photographiés en janvier 2005. Photo : Acropora (utilisateur de Wikipédia), CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Bleachedcoral.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>≈ 485 Ma</b><span>Apparition des premiers récifs coralliens, au début de l'Ordovicien.</span></li>
+    <li><b>≈ −20 000 ans</b><span>Début de la formation de la Grande Barrière actuelle, sur le plateau continental australien.</span></li>
+    <li><b>1842</b><span>Charles Darwin publie <i>La Structure et la distribution des récifs coralliens</i> et explique la naissance des atolls, une idée née pendant le voyage du <i>Beagle</i>.</span></li>
+    <li><b>1981</b><span>La Grande Barrière est inscrite au patrimoine mondial de l'Unesco.</span></li>
+    <li><b>1998</b><span>Premier épisode mondial de blanchissement observé, suivi de ceux de 2010 et de 2014-2017.</span></li>
+    <li><b>2023-2025</b><span>Quatrième épisode mondial, le plus vaste : 84 % des récifs exposés à une chaleur provoquant le blanchissement.</span></li>
+    <li><b>Août 2026</b><span>Rapport mondial du GCRMN : recul de la couverture corallienne et épisodes de plus en plus rapprochés.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le polype</h3><p>Petit animal en forme de sac à tentacules, souvent de quelques millimètres ; il se clone pour former une colonie.</p></div>
+    <div><h3>Les zooxanthelles</h3><p>Microalgues logées dans le corail ; elles lui fournissent sucres et oxygène par photosynthèse.</p></div>
+    <div><h3>Le squelette</h3><p>Sécrété sous le polype, en aragonite ; mort, il sert de socle à la génération suivante.</p></div>
+    <div><h3>Le poisson-perroquet</h3><p>Il broute les algues qui étoufferaient le corail et rejette du calcaire broyé, qui devient sable.</p></div>
+    <div><h3>L'acanthaster</h3><p>Étoile de mer « couronne d'épines » qui dévore les polypes ; ses pullulations ravagent des récifs entiers.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une ville bâtie par ses habitants.</b> Une larve de corail se fixe sur un fond dur et peu profond, puis se divise en milliers de polypes identiques. Chacun dépose sous lui un petit squelette de calcaire. Les générations s'empilent, d'autres organismes (algues calcaires, coquillages) cimentent l'ensemble, et le récif grandit de quelques centimètres par an. Comme les algues partenaires ont besoin de lumière, le récif ne prospère que dans une eau chaude, claire et proche de la surface.</p>
+  <p><b>L'énigme des atolls.</b> Pourquoi trouve-t-on des anneaux de corail au milieu du Pacifique, loin de toute terre ? Darwin propose en 1842 un scénario en trois temps : un récif se forme autour d'une île volcanique ; l'île s'enfonce lentement tandis que le corail monte pour rester près de la lumière ; à la fin, l'île a disparu et il ne reste qu'un anneau autour d'un lagon. Des forages menés dans les années 1950 sur l'atoll d'Enewetak ont bien trouvé de la roche volcanique sous plus d'un kilomètre de calcaire.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 240" role="img" aria-label="Les trois étapes de Darwin. 1 : récif frangeant collé aux flancs d'une île volcanique. 2 : l'île s'enfonce, le récif monte et se sépare de la côte par un lagon : c'est un récif-barrière. 3 : l'île a disparu sous l'eau, il reste un anneau de corail autour d'un lagon : c'est un atoll.">
+      <text class="t" x="20" y="26">De l'île volcanique à l'atoll : le scénario de Darwin (coupe stylisée)</text>
+      <!-- étape 1 -->
+      <rect class="sea" x="20" y="110" width="280" height="70"/>
+      <polygon class="vol" points="60,180 160,60 260,180"/>
+      <polygon class="reef" points="98,110 122,110 112,132 92,132"/>
+      <polygon class="reef" points="198,110 222,110 228,132 208,132"/>
+      <!-- étape 2 -->
+      <rect class="sea" x="310" y="110" width="280" height="70"/>
+      <polygon class="vol" points="350,180 450,90 550,180"/>
+      <polygon class="reef" points="358,180 366,110 392,110 396,180"/>
+      <polygon class="reef" points="504,180 508,110 534,110 542,180"/>
+      <!-- étape 3 -->
+      <rect class="sea" x="600" y="110" width="280" height="70"/>
+      <polygon class="vol" points="640,180 740,128 840,180"/>
+      <polygon class="reef" points="644,180 654,110 680,110 690,180"/>
+      <polygon class="reef" points="790,180 800,110 826,110 836,180"/>
+      <text class="s" x="740" y="124" text-anchor="middle" style="fill:var(--ink)">lagon</text>
+      <text class="s" x="450" y="82" text-anchor="middle">île</text>
+      <!-- niveau de la mer -->
+      <path d="M20 110 H300 M310 110 H590 M600 110 H880" stroke="var(--seal)" stroke-width="2" stroke-dasharray="6 4"/>
+      <text class="s" x="876" y="102" text-anchor="end">niveau de la mer</text>
+      <text class="b" x="160" y="206" text-anchor="middle">1. Récif frangeant</text>
+      <text class="s" x="160" y="226" text-anchor="middle">collé aux flancs de l'île</text>
+      <text class="b" x="450" y="206" text-anchor="middle">2. Récif-barrière</text>
+      <text class="s" x="450" y="226" text-anchor="middle">l'île s'enfonce, un lagon se forme</text>
+      <text class="b" x="740" y="206" text-anchor="middle">3. Atoll</text>
+      <text class="s" x="740" y="226" text-anchor="middle">l'île a disparu, l'anneau reste</text>
+    </svg>
+  </div>
+  <p><b>Un équilibre fragile.</b> Les coraux vivent près de leur limite de température. Une chaleur prolongée provoque le blanchissement ; le CO₂ dissous rend l'eau plus acide et freine la fabrication du squelette ; la pollution venue des terres, l'envasement et la surpêche des poissons brouteurs favorisent les algues qui étouffent le corail. Depuis 1950, la moitié des récifs tropicaux peu profonds ont disparu. Rien n'est figé pour autant : un récif épargné quelques années peut se reconstituer, comme l'a montré la remontée partielle de la couverture corallienne dans le nord de la Grande Barrière en 2026, après les pertes de 2024.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Un récif agit comme une digue naturelle : il peut absorber jusqu'à 97 % de l'énergie des vagues. Près de 200 millions de personnes, installées sur des côtes basses proches de récifs, bénéficient de cette protection. Les récifs nourrissent aussi des millions de pêcheurs et font vivre le tourisme de nombreux pays.</p>
+  <p>Ce sont enfin des sentinelles du climat : parmi les premiers écosystèmes à souffrir du réchauffement de l'océan, ils montrent à quelle vitesse il progresse. La France, présente en Nouvelle-Calédonie, en Polynésie, aux Antilles, à Mayotte ou à La Réunion, y a une responsabilité directe.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La Grande Barrière est la plus grande structure construite par des êtres vivants ; on la voit depuis l'espace.</li>
+    <li>Sur la Grande Barrière, des dizaines d'espèces de coraux libèrent leurs œufs la même nuit, au printemps austral : une ponte synchronisée par la température de l'eau et le cycle de la Lune.</li>
+    <li>Les Maldives sont entièrement formées de 26 atolls.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le corail est une plante, ou un caillou. »</b> Non : c'est une colonie d'animaux ; seules les algues qu'il héberge font de la photosynthèse.</li>
+    <li><b>« Corail blanchi = corail mort. »</b> Pas encore : il est affaibli et peut se remettre si l'eau refroidit à temps.</li>
+    <li><b>« Il n'y a de récifs que sous les tropiques. »</b> Il existe aussi des récifs de coraux d'eau froide, sans algues, dans les profondeurs, jusqu'au large de la Norvège.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Polype</b></dt><dd style="margin:0 0 8px">Individu du corail : un petit sac muni d'une bouche entourée de tentacules.</dd>
+    <dt><b>Symbiose</b></dt><dd style="margin:0 0 8px">Association durable de deux espèces qui y gagnent toutes deux.</dd>
+    <dt><b>Blanchissement</b></dt><dd style="margin:0 0 8px">Perte des algues du corail sous l'effet d'un stress, surtout la chaleur.</dd>
+    <dt><b>Atoll</b></dt><dd style="margin:0 0 8px">Anneau de récifs et d'îlots autour d'un lagon, sans île centrale.</dd>
+    <dt><b>Lagon</b></dt><dd style="margin:0 0 8px">Étendue d'eau calme isolée de la haute mer par un récif.</dd>
+    <dt><b>Acidification</b></dt><dd style="margin:0">Baisse du pH de l'océan due au CO₂ qu'il absorbe.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Les récifs coralliens occupent moins de 0,1 % des océans mais abritent au moins un quart des espèces marines. Et grâce à ses outre-mer, la France en possède environ 10 % : c'est le quatrième pays corallien du monde. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qui donne sa couleur et l'essentiel de sa nourriture au corail ?</summary><p>Les zooxanthelles, des microalgues qui vivent dans ses tissus et font de la photosynthèse.</p></details>
+  <details><summary>2. Quelles sont les trois étapes de la formation d'un atoll selon Darwin ?</summary><p>Récif frangeant autour d'une île volcanique, puis récif-barrière quand l'île s'enfonce, enfin atoll quand l'île a disparu.</p></details>
+  <details><summary>3. Quelle part des récifs a été touchée par le blanchissement mondial de 2023-2025 ?</summary><p>84 % de la surface des récifs de la planète, dans au moins 83 pays et territoires.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> le documentaire <i>Chasing Coral</i> (2017), qui filme en accéléré le blanchissement d'un récif.</li>
+    <li><b>Visiter :</b> l'Aquarium tropical du palais de la Porte Dorée, à Paris, ou Nausicaá à Boulogne-sur-Mer.</li>
+    <li><b>Lire :</b> les chiffres clés de la mer et du littoral du ministère de la Transition écologique, qui détaillent les récifs des outre-mer français.</li>
+    <li><b>Fiches liées à faire :</b> la Grande Barrière de corail · l'acidification des océans · Charles Darwin et le voyage du <i>Beagle</i></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Coral_reef">Wikipedia – Coral reef</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Great_Barrier_Reef">Wikipedia – Great Barrier Reef</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/R%C3%A9cif_corallien">Wikipédia – Récif corallien</a></li>
+    <li><a href="https://www.nesdis.noaa.gov/news/worlds-fourth-mass-coral-bleaching-event-likely-ended-2025">NOAA NESDIS – World's fourth mass coral bleaching event likely ended in 2025</a></li>
+    <li><a href="https://news.mongabay.com/2026/09/global-coral-reefs-get-less-time-to-recover-as-oceans-heat-up-report-finds/">Mongabay – rapport GCRMN <i>Status of Coral Reefs of the World: 2025</i> (septembre 2026)</a></li>
+    <li><a href="https://aims.gov.au/monitoring-great-barrier-reef/gbr-condition-summary-2025-26">AIMS – Great Barrier Reef condition summary 2025-26</a></li>
+    <li><a href="https://michaelkew.com/dispatches/2015/5/27/drilling-for-darwin">Michael Kew – Drilling for Darwin (forages d'Enewetak, 1952)</a></li>
+    <li><a href="https://www.statistiques.developpement-durable.gouv.fr/edition-numerique/chiffres-cles-mer-littoral/35-recifs-coralliens.php">SDES – Chiffres clés de la mer et du littoral : les récifs coralliens</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
