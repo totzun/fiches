@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les glaciers</title>
+<meta name="description" content="Fiche de culture générale : les glaciers, ces fleuves de glace qui avancent lentement sous leur propre poids, et leur recul accéléré, chiffres 2025 et 2026 à l'appui.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#23271a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#a2a9bb);--line:light-dark(#e3e3dc,#2c313d);--card:light-dark(#fff,#1a1e28);--chip:light-dark(#f4f6ea,#232819);--cl:light-dark(#5a6819,#c3d26a);--rock:light-dark(#d9d4cb,#3a3732);--rock2:light-dark(#b9b1a4,#57524a);--ice:light-dark(#cfe6f5,#3b5870);--snow:light-dark(#ffffff,#d9e2ea);--water:light-dark(#2f7fc1,#6fb2ea);--hot:light-dark(#c2410c,#f08a4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:var(--water);font:600 14px Inter,sans-serif}
+.fig .r{fill:var(--hot);font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Climat</span>
+  <h1>Les glaciers</h1>
+  <p><b>En une phrase :</b> des masses de glace nées de la neige accumulée pendant des siècles, qui s'écoulent lentement sous leur propre poids ; réservoirs d'eau douce de la planète, ils fondent aujourd'hui à un rythme record.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un glacier, c'est de la glace qui coule.</b> Il naît là où il tombe plus de neige qu'il n'en fond, année après année. Tassée, la neige devient glace, et au-delà d'une trentaine de mètres d'épaisseur cette glace se déforme et descend la pente.</li>
+    <li><b>Un trésor d'eau douce.</b> Avec les calottes de l'Antarctique et du Groenland, la glace terrestre stocke environ 70 % de l'eau douce du globe. Plus de 2 milliards de personnes dépendent de l'eau de fonte des quelque 275 000 glaciers de montagne.</li>
+    <li><b>Un recul qui s'accélère.</b> Les glaciers du monde ont perdu environ 5 % de leur glace entre 2000 et 2023. En Suisse, 2026 est la deuxième pire année jamais mesurée : plus de 5 % du volume a disparu en un été.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🏔️</span>Comment fonctionne un glacier</h2>
+  <svg viewBox="0 0 900 480" role="img" aria-label="Coupe schématique d'un glacier de vallée. En haut à gauche, la zone d'accumulation où la neige s'entasse et se transforme en névé, en firn puis en glace. Une ligne d'équilibre sépare cette zone de la zone d'ablation, en bas à droite, où la glace fond. La glace s'écoule vers l'aval, se fracture en crevasses sur les ruptures de pente et se termine par un front, ou langue, d'où sort un torrent, devant une moraine frontale.">
+    <defs>
+      <marker id="af" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+      <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f7fc1"/></marker>
+      <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Coupe d'un glacier de vallée (schéma stylisé, pas à l'échelle)</text>
+    <!-- roche -->
+    <path d="M0 150 C120 175 260 215 400 265 C520 305 640 345 760 378 L800 370 L820 362 L840 372 L900 384 L900 480 L0 480 Z" fill="var(--rock)"/>
+    <!-- glace -->
+    <path d="M0 92 C130 120 260 165 400 215 C520 262 640 310 735 352 L760 378 C640 345 520 305 400 265 C260 215 120 175 0 150 Z" fill="var(--ice)" stroke="var(--water)" stroke-width="1.5"/>
+    <!-- neige sur la zone d'accumulation -->
+    <path d="M0 92 C130 120 260 165 400 215 L400 205 C260 155 130 110 0 82 Z" fill="var(--snow)" stroke="var(--line)" stroke-width="1"/>
+    <!-- moraine frontale -->
+    <path d="M778 374 Q805 340 832 366" fill="var(--rock2)"/>
+    <!-- crevasses -->
+    <g stroke="var(--ink)" stroke-width="2" fill="none" opacity=".7">
+      <path d="M478 236 l6 14 l5 -12"/><path d="M506 247 l6 14 l5 -12"/><path d="M534 258 l6 14 l5 -12"/>
+    </g>
+    <!-- écoulement -->
+    <path d="M90 128 L230 172" stroke="var(--cl)" stroke-width="3" marker-end="url(#af)"/>
+    <path d="M560 293 L680 338" stroke="var(--cl)" stroke-width="3" marker-end="url(#af)"/>
+    <text class="h" x="150" y="210" transform="rotate(17 150 210)">écoulement</text>
+    <!-- chutes de neige -->
+    <g class="s"><text x="70" y="82">❄</text><text x="140" y="96">❄</text><text x="210" y="112">❄</text><text x="280" y="134">❄</text></g>
+    <!-- fonte -->
+    <path d="M600 298 L626 268" stroke="#c2410c" stroke-width="2" marker-end="url(#ah)"/>
+    <path d="M690 336 L716 306" stroke="#c2410c" stroke-width="2" marker-end="url(#ah)"/>
+    <!-- torrent -->
+    <path d="M760 384 C790 396 830 396 895 400" stroke="#2f7fc1" stroke-width="3" fill="none" marker-end="url(#aw)"/>
+    <!-- ligne d'équilibre -->
+    <path d="M430 92 L430 300" stroke="var(--ink)" stroke-width="1.5" stroke-dasharray="6 5"/>
+    <text class="b" x="430" y="66" text-anchor="middle">Ligne d'équilibre</text>
+    <text class="s" x="430" y="84" text-anchor="middle">gains = pertes</text>
+    <!-- zones -->
+    <text class="h" x="20" y="56">Zone d'accumulation</text>
+    <text class="s" x="230" y="56">neige gagnée &gt; fonte</text>
+    <text class="h" x="880" y="196" text-anchor="end">Zone d'ablation</text>
+    <text class="s" x="880" y="215" text-anchor="end">fonte &gt; neige gagnée</text>
+    <text class="r" x="662" y="262" text-anchor="middle">fonte</text>
+    <!-- étiquettes -->
+    <text class="b" x="510" y="222" text-anchor="middle">Crevasses</text>
+    <text class="b" x="660" y="420" text-anchor="middle">Front (langue)</text>
+    <path d="M700 406 L745 378" stroke="var(--ink)" stroke-width="1.2"/>
+    <text class="b" x="815" y="320" text-anchor="middle">Moraine</text>
+    <text class="s" x="815" y="338" text-anchor="middle">frontale</text>
+    <text class="w" x="880" y="425" text-anchor="end">Torrent de fonte</text>
+    <!-- encadré transformation -->
+    <rect class="chip" x="20" y="250" width="300" height="140" rx="10"/>
+    <text class="b" x="36" y="274">De la neige à la glace</text>
+    <rect x="36" y="286" width="22" height="18" rx="3" fill="var(--snow)" stroke="var(--line)"/><text class="s" x="66" y="300">neige fraîche, pleine d'air</text>
+    <rect x="36" y="310" width="22" height="18" rx="3" fill="var(--ice)" opacity=".45"/><text class="s" x="66" y="324">névé : grains arrondis</text>
+    <rect x="36" y="334" width="22" height="18" rx="3" fill="var(--ice)" opacity=".75"/><text class="s" x="66" y="348">firn : neige de plus d'un an</text>
+    <rect x="36" y="358" width="22" height="18" rx="3" fill="var(--water)" opacity=".75"/><text class="s" x="66" y="372">glace : bulles chassées, bleue</text>
+    <!-- bilan -->
+    <rect class="chip" x="20" y="404" width="560" height="62" rx="10"/>
+    <text class="b" x="36" y="428">Bilan de masse = neige gagnée − glace perdue (fonte, vêlage)</text>
+    <text class="s" x="36" y="451">Bilan négatif plusieurs années de suite : le glacier s'amincit et son front recule.</text>
+  </svg>
+  <p class="cap">Le glacier ne « recule » jamais vers le haut : la glace continue de descendre, mais le front fond plus vite qu'elle n'arrive.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nombre</dt><dd>Plus de 275 000 glaciers (hors calottes polaires)</dd>
+    <dt>Surface</dt><dd>Environ 700 000 km², plus que la France métropolitaine</dd>
+    <dt>Volume</dt><dd>Environ 170 000 km³ de glace, hors Antarctique et Groenland</dd>
+    <dt>Calottes</dt><dd>Antarctique et Groenland : 99 % de toute la glace glaciaire</dd>
+    <dt>Où ?</dt><dd>Sur tous les continents sauf l'Australie continentale, jusque sous l'équateur (Andes, Afrique de l'Est, Nouvelle-Guinée)</dd>
+    <dt>Record hors pôles</dt><dd>Le Pakistan, avec plus de 7 000 glaciers</dd>
+    <dt>Plus grand des Alpes</dt><dd>Le glacier d'Aletsch (Valais, Suisse) : 23,6 km de long en 2001</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧊</span>Les familles de glaciers</h2>
+  <ul class="list">
+    <li><b>Glacier de cirque</b> : petit, logé dans un creux en forme de fauteuil au sommet d'une montagne.</li>
+    <li><b>Glacier de vallée</b> : un véritable fleuve de glace, comme l'Aletsch ou la Mer de Glace.</li>
+    <li><b>Calotte glaciaire</b> : un dôme qui recouvre un massif, de moins de 50 000 km².</li>
+    <li><b>Inlandsis</b> (ou calotte polaire) : au-delà de 50 000 km² ; il n'en reste que deux, en Antarctique et au Groenland.</li>
+    <li><b>Glacier à front marin</b> : il se jette dans la mer et y lâche des icebergs.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Vers 1850</b><span>Fin du « petit âge glaciaire ». Les glaciers alpins sont à leur maximum récent ; ils reculent presque partout depuis.</span></li>
+    <li><b>1950-1985</b><span>Un léger refroidissement fait avancer de nombreux glaciers alpins ; le recul reprend et s'étend ensuite.</span></li>
+    <li><b>Depuis 1988</b><span>Les glaciers de référence suivis par le Service mondial de surveillance des glaciers (WGMS) perdent de la glace chaque année.</span></li>
+    <li><b>2001</b><span>Le site Jungfrau-Aletsch, en Suisse, est inscrit au patrimoine mondial de l'Unesco.</span></li>
+    <li><b>2014</b><span>En Islande, l'Okjökull perd son statut de glacier : trop mince, il ne s'écoule plus. Une plaque lui rend hommage en août 2019.</span></li>
+    <li><b>2022</b><span>Année record en Suisse : 6 % du volume des glaciers fond en un an.</span></li>
+    <li><b>28 mai 2025</b><span>Effondrement du glacier du Birch (Valais) : la coulée de glace et de roches ensevelit le village de Blatten, évacué neuf jours plus tôt.</span></li>
+    <li><b>2026</b><span>Plus de 5 % de perte en Suisse, deuxième pire année après 2022 ; près de 20 % du volume a disparu en cinq ans.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Le plus grand glacier des Alpes</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/88/Aletschgletscher-Eggishorn.jpg/1280px-Aletschgletscher-Eggishorn.jpg" alt="Vue d'hiver plongeante sur le glacier d'Aletsch : un large fleuve de glace enneigé descend en courbe entre des montagnes rocheuses sous un ciel bleu ; sa surface est striée de petites vagues de neige." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Le glacier d'Aletsch (Suisse) vu depuis l'Eggishorn, 26 décembre 2007. Photo : Tobias Alt, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Aletschgletscher-Eggishorn.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Les crevasses</h3><p>Fissures de la partie haute et rigide du glacier, quand la glace accélère ou s'élargit ; souvent cachées sous un pont de neige.</p></div>
+    <div><h3>Les séracs</h3><p>Blocs et tours de glace qui se forment là où des crevasses se croisent ; ils peuvent s'écrouler.</p></div>
+    <div><h3>Les moraines</h3><p>Bourrelets de roches et de graviers déposés par le glacier, sur ses côtés ou à son front ; elles marquent ses anciennes limites.</p></div>
+    <div><h3>Les moulins</h3><p>Puits creusés par l'eau de fonte, qui plonge dans le glacier et circule jusqu'à sa base.</p></div>
+    <div><h3>Le WGMS</h3><p>Le Service mondial de surveillance des glaciers, basé à Zurich, qui compile les mesures du monde entier.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une rivière très lente.</b> La neige qui ne fond pas pendant l'été s'empile. Sous le poids des couches suivantes, ses flocons s'arrondissent en névé, puis se soudent en firn, et l'air est peu à peu chassé : on obtient une glace dense. Dès qu'elle atteint une trentaine de mètres d'épaisseur, elle se déforme comme une pâte très épaisse et glisse aussi sur son lit, lubrifié par l'eau de fonte. Le glacier avance ainsi de quelques mètres à quelques centaines de mètres par an : sur la Konkordiaplatz, au cœur de l'Aletsch, la glace parcourt environ 180 m par an.</p>
+  <p><b>Un sculpteur de paysages.</b> En avançant, la glace arrache et râpe la roche. Elle transforme les vallées en V creusées par les rivières en vallées en U, découpe des cirques, des arêtes et des pics pointus, et laisse derrière elle moraines et lacs. Quand une vallée glaciaire est envahie par la mer, elle devient un fjord.</p>
+  <p><b>Pourquoi ils fondent si vite.</b> Le réchauffement climatique allonge la saison de fonte et fait monter la limite des neiges. La glace mise à nu, plus sombre que la neige, absorbe davantage de soleil et fond encore plus : c'est une boucle qui s'emballe. En 2026 en Suisse, après un hiver peu enneigé, l'isotherme 0 °C a dépassé 4 000 m pendant 76 jours, un record ; même à 3 500 m, la neige avait disparu en septembre.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 310" role="img" aria-label="Diagramme en barres de la part du volume des glaciers suisses perdue chaque année : 6 % en 2022, 4 % en 2023, 2,5 % en 2024, près de 3 % en 2025 et plus de 5 % en 2026.">
+      <text class="t" x="20" y="26">Glaciers suisses : part du volume perdue chaque année</text>
+      <g stroke="var(--line)" stroke-width="1">
+        <path d="M80 250 H880"/><path d="M80 183 H880" stroke-dasharray="4 4"/><path d="M80 117 H880" stroke-dasharray="4 4"/><path d="M80 50 H880" stroke-dasharray="4 4"/>
+      </g>
+      <text class="s" x="70" y="255" text-anchor="end">0 %</text>
+      <text class="s" x="70" y="188" text-anchor="end">2 %</text>
+      <text class="s" x="70" y="122" text-anchor="end">4 %</text>
+      <text class="s" x="70" y="55" text-anchor="end">6 %</text>
+      <rect x="125" y="50" width="100" height="200" rx="4" fill="#c2410c"/>
+      <rect x="275" y="117" width="100" height="133" rx="4" fill="#6b7a1f"/>
+      <rect x="425" y="167" width="100" height="83" rx="4" fill="#6b7a1f"/>
+      <rect x="575" y="153" width="100" height="97" rx="4" fill="#6b7a1f"/>
+      <rect x="725" y="83" width="100" height="167" rx="4" fill="#c2410c"/>
+      <text class="b" x="175" y="74" text-anchor="middle" style="fill:#fff">6 %</text><text class="b" x="175" y="94" text-anchor="middle" style="fill:#fff">record</text>
+      <text class="b" x="325" y="109" text-anchor="middle">4 %</text>
+      <text class="b" x="475" y="159" text-anchor="middle">2,5 %</text>
+      <text class="b" x="625" y="145" text-anchor="middle">≈ 3 %</text>
+      <text class="b" x="775" y="75" text-anchor="middle">plus de 5 %</text>
+      <text class="b" x="175" y="276" text-anchor="middle">2022</text>
+      <text class="b" x="325" y="276" text-anchor="middle">2023</text>
+      <text class="b" x="475" y="276" text-anchor="middle">2024</text>
+      <text class="b" x="625" y="276" text-anchor="middle">2025</text>
+      <text class="b" x="775" y="276" text-anchor="middle">2026</text>
+      <text class="s" x="20" y="300">Source : réseau suisse de mesure des glaciers GLAMOS / Académie suisse des sciences naturelles.</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p><b>L'eau.</b> En été et pendant les sécheresses, l'eau de fonte alimente les rivières, l'irrigation et les barrages, des Andes à l'Himalaya. Quand un glacier a trop maigri, ce débit d'appoint diminue, puis disparaît.</p>
+  <p><b>La mer.</b> En 2025, la fonte des glaciers (hors calottes polaires) a représenté environ 408 milliards de tonnes de glace, soit 1,1 mm de hausse du niveau des mers. Depuis 1975, le total atteint 26 mm.</p>
+  <p><b>Les risques.</b> Lacs glaciaires qui débordent, chutes de séracs, éboulements quand le pergélisol dégèle : le drame de Blatten en 2025 l'a rappelé. L'ONU a fait de 2025 l'Année internationale de la préservation des glaciers et du 21 mars leur Journée mondiale.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La glace de glacier est bleue parce qu'elle contient très peu de bulles d'air : l'eau absorbe le rouge et laisse passer le bleu.</li>
+    <li>La plaque de l'Okjökull est une « lettre au futur » ; elle mentionne le taux de CO₂ de l'air en août 2019 : 415 ppm.</li>
+    <li>Le mot « moraine » vient du parler des paysans des Alpes françaises, qui désignaient ainsi les talus de cailloux au bord des glaciers.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Un glacier qui recule remonte la pente. »</b> Non : la glace continue de descendre, mais le front fond plus vite qu'elle n'avance.</li>
+    <li><b>« Glacier, banquise, iceberg : c'est pareil. »</b> Non : le glacier naît sur la terre ferme, à partir de neige ; la banquise est de l'eau de mer gelée ; l'iceberg est un morceau de glacier tombé dans l'eau.</li>
+    <li><b>« La fonte de la banquise fait monter la mer. »</b> Presque pas : elle flotte déjà. Ce sont les glaciers et les calottes posés sur les terres qui élèvent le niveau des océans.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Accumulation / ablation</b></dt><dd style="margin:0 0 8px">Gains de neige d'un côté, pertes par fonte, sublimation ou vêlage de l'autre.</dd>
+    <dt><b>Ligne d'équilibre</b></dt><dd style="margin:0 0 8px">Altitude où, sur un an, le glacier gagne autant qu'il perd.</dd>
+    <dt><b>Névé, firn</b></dt><dd style="margin:0 0 8px">Étapes entre la neige et la glace : neige granuleuse, puis neige tassée de plus d'un an.</dd>
+    <dt><b>Vêlage</b></dt><dd style="margin:0 0 8px">Détachement de blocs au front d'un glacier qui finit dans l'eau, ce qui donne les icebergs.</dd>
+    <dt><b>Moraine</b></dt><dd style="margin:0">Accumulation de débris rocheux transportés puis déposés par un glacier.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« En 2026, deux glaciers suisses ont tout simplement disparu, dont celui de la Bella Tola en Valais. Et en cinq ans, la Suisse a perdu près d'un cinquième de sa glace. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Comment appelle-t-on la limite entre la zone où le glacier gagne de la masse et celle où il en perd ?</summary><p>La ligne d'équilibre.</p></details>
+  <details><summary>2. Quel glacier islandais a été le premier à perdre son statut, et quand ?</summary><p>L'Okjökull, en 2014 ; une plaque commémorative a été posée en août 2019.</p></details>
+  <details><summary>3. Quelle a été l'année record de fonte pour les glaciers suisses ?</summary><p>2022, avec 6 % du volume perdu ; 2026 arrive juste derrière, avec plus de 5 %.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> le site Jungfrau-Aletsch, inscrit à l'Unesco, ou la Mer de Glace à Chamonix, où des repères indiquent le niveau de la glace au fil des décennies.</li>
+    <li><b>Explorer :</b> les bilans annuels en ligne du WGMS (monde) et de GLAMOS (Suisse).</li>
+    <li><b>Fiches liées à faire :</b> le petit âge glaciaire · les calottes polaires · le pergélisol</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Glacier">Wikipedia – Glacier</a> · <a href="https://fr.wikipedia.org/wiki/Glacier_d%27Aletsch">Wikipédia – Glacier d'Aletsch</a></li>
+    <li><a href="https://wgms.ch/ncc_glaciers_in_2025/">WGMS – Global glacier mass change in 2025</a></li>
+    <li><a href="https://cnrs.fr/en/press/novel-study-reveals-significant-decline-glaciers-global-scale">CNRS – étude GlaMBIE (Nature, 2025)</a></li>
+    <li><a href="https://www.unifr.ch/news/en/35266/swiss-glaciers-lose-a-further-five-per-cent-of-their-volume/">Université de Fribourg – bilan GLAMOS 2026</a> · <a href="https://www.geo.uzh.ch/en/news/2025/glamos-2025.html">UZH – GLAMOS 2025</a> · <a href="https://geo.uzh.ch/en/news/2024/glamos-2024.html">2024</a> · <a href="https://geo.uzh.ch/en/news/2023/glamos-2023.html">2023</a></li>
+    <li><a href="https://wmo.int/media/press-release/unesco-and-wmo-launch-international-year-of-glaciers-preservation-2025">OMM – Année internationale de la préservation des glaciers 2025</a></li>
+    <li><a href="https://science.nasa.gov/earth/earth-observatory/glacier-collapse-buries-swiss-village-154387/">NASA Earth Observatory – effondrement du glacier du Birch</a> · <a href="https://www.smithsonianmag.com/smart-news/plaque-memorializes-first-icelandic-glacier-lost-climate-change-180972710/">Smithsonian – plaque de l'Okjökull</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
