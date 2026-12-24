@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le basket-ball</title>
+<meta name="description" content="Fiche de culture générale : le basket-ball, inventé en 1891 par James Naismith ; terrain, règles, postes, histoire de la NBA et de la FIBA, 3x3 et actualité récente.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#e0503d;--c2:light-dark(#fde6e2,#3a1d18);--bg:light-dark(#fbfaf8,#13131a);--ink:light-dark(#1a1620,#eeebf2);--mute:light-dark(#5f5a68,#a7a1b2);--line:light-dark(#e6e1e0,#2e2a34);--card:light-dark(#fff,#1c1b23);--chip:light-dark(#fdf1ee,#2a1c19);--cl:light-dark(#b8341f,#ff8a78);--wood:light-dark(#f2dfc0,#3a3024);--mark:light-dark(#7a4a1f,#e7d6bd);--key:light-dark(#f6b3a6,#6a2c22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .ln{fill:none;stroke:var(--mark);stroke-width:2.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}.cmp th,.cmp td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}.cmp th{color:var(--cl);font-weight:600}.cmp td:first-child{color:var(--mute)}
+.scroll{overflow-x:auto}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sport &amp; Loisirs · Sports collectifs</span>
+  <h1>Le basket-ball</h1>
+  <p><b>En une phrase :</b> inventé en 1891 par un professeur de sport pour occuper ses élèves pendant l'hiver, le basket oppose deux équipes de cinq joueurs qui cherchent à lancer un ballon dans un anneau placé à 3,05 m de haut.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un sport inventé sur commande.</b> En décembre 1891, à Springfield (Massachusetts), le Canadien James Naismith cloue deux caisses de pêches à 10 pieds (3,05 m) du sol. La hauteur n'a jamais changé depuis.</li>
+    <li><b>Des règles simples, un jeu rapide.</b> Un panier vaut 2 points, 3 s'il est tiré de loin, 1 sur lancer franc. On n'a pas le droit de courir balle en main : il faut dribbler. Et l'attaque doit tirer en moins de 24 secondes.</li>
+    <li><b>Un sport mondial.</b> Plus de 450 millions de pratiquants selon les estimations de 2013. La NBA américaine reste la ligue phare, mais l'Europe, l'Asie et l'Afrique fournissent de plus en plus de champions.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🏀</span>Le terrain, vu de dessus</h2>
+  <svg viewBox="0 0 900 560" role="img" aria-label="Plan d'un terrain de basket-ball aux normes FIBA, 28 mètres sur 15. À chaque extrémité, un panier, une raquette rectangulaire de 5,80 sur 4,90 mètres, un cercle de lancer franc et une ligne à trois points à 6,75 mètres du panier. Au milieu, la ligne médiane et le cercle central où a lieu l'entre-deux. Les tirs réussis à l'intérieur de la ligne valent 2 points, ceux de l'extérieur 3 points.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0503d"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Terrain aux normes FIBA (à l'échelle : 1 m = 28 px)</text>
+    <!-- cotes -->
+    <path d="M62 50 H838" stroke="#e0503d" stroke-width="2" marker-start="url(#am)" marker-end="url(#am)"/>
+    <rect x="425" y="40" width="50" height="20" fill="var(--card)"/>
+    <text class="b" x="450" y="55" text-anchor="middle">28 m</text>
+    <path d="M30 74 V486" stroke="#e0503d" stroke-width="2" marker-start="url(#am)" marker-end="url(#am)"/>
+    <rect x="18" y="262" width="24" height="40" fill="var(--card)"/>
+    <text class="b" x="36" y="282" text-anchor="middle" transform="rotate(-90 36 282)" dy="-4">15 m</text>
+    <!-- parquet -->
+    <rect x="58" y="70" width="784" height="420" fill="var(--wood)"/>
+    <!-- raquettes -->
+    <rect x="58" y="211.4" width="162.4" height="137.2" fill="var(--key)" stroke="var(--mark)" stroke-width="2.5"/>
+    <rect x="679.6" y="211.4" width="162.4" height="137.2" fill="var(--key)" stroke="var(--mark)" stroke-width="2.5"/>
+    <!-- contour et milieu -->
+    <rect class="ln" x="58" y="70" width="784" height="420"/>
+    <path class="ln" d="M450 70 V490"/>
+    <circle class="ln" cx="450" cy="280" r="50.4"/>
+    <!-- cercles de lancer franc -->
+    <circle class="ln" cx="220.4" cy="280" r="50.4"/>
+    <circle class="ln" cx="679.6" cy="280" r="50.4"/>
+    <!-- lignes à 3 points -->
+    <path class="ln" d="M58 95.2 H141.7 A189 189 0 0 1 141.7 464.8 H58"/>
+    <path class="ln" d="M842 95.2 H758.3 A189 189 0 0 0 758.3 464.8 H842"/>
+    <!-- zones sans passage en force -->
+    <path class="ln" d="M102.1 245 A35 35 0 0 1 102.1 315" stroke-width="1.8"/>
+    <path class="ln" d="M797.9 245 A35 35 0 0 0 797.9 315" stroke-width="1.8"/>
+    <!-- panneaux et paniers -->
+    <path d="M91.6 254.8 V305.2" stroke="var(--ink)" stroke-width="4"/>
+    <path d="M808.4 254.8 V305.2" stroke="var(--ink)" stroke-width="4"/>
+    <circle cx="102.1" cy="280" r="6.3" fill="none" stroke="#e0503d" stroke-width="3"/>
+    <circle cx="797.9" cy="280" r="6.3" fill="none" stroke="#e0503d" stroke-width="3"/>
+    <!-- annotations côté gauche -->
+    <text class="h" x="150" y="160" text-anchor="middle">2 points</text>
+    <text class="h" x="350" y="160" text-anchor="middle">3 points</text>
+    <text class="b" x="70" y="402">Panier : anneau de 45 cm</text>
+    <text class="s" x="70" y="420">à 3,05 m du sol</text>
+    <path d="M100 384 L102 294" stroke="#e0503d" stroke-width="1.8" marker-end="url(#am)"/>
+    <rect x="328" y="340" width="244" height="42" rx="6" fill="var(--wood)" stroke="var(--mark)" stroke-width="1"/>
+    <text class="b" x="450" y="357" text-anchor="middle">Cercle central</text>
+    <text class="s" x="450" y="374" text-anchor="middle">entre-deux pour l'engagement</text>
+    <!-- annotations côté droit -->
+    <path d="M797.9 280 L705 119" stroke="#e0503d" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#am)"/>
+    <text class="b" x="760" y="186">6,75 m</text>
+    <text class="b" x="586" y="420" text-anchor="middle">Ligne à 3 points</text>
+    <text class="s" x="586" y="438" text-anchor="middle">6,60 m dans les coins</text>
+    <text class="b" x="775" y="333" text-anchor="middle">Raquette</text>
+    <text class="s" x="772" y="368" text-anchor="middle">5,80 × 4,90 m</text>
+    <!-- légende -->
+    <text class="s" x="20" y="520"><tspan class="b">Lancer franc (1 point) :</tspan> tiré sans opposition depuis la ligne qui ferme la raquette, à 5,80 m de la ligne de fond.</text>
+    <text class="s" x="20" y="544"><tspan class="b">En NBA :</tspan> terrain de 28,65 × 15,24 m, ligne à 3 points à 7,24 m, quatre quarts-temps de 12 minutes.</text>
+  </svg>
+  <p class="cap">Le petit arc sous chaque panier (rayon 1,25 m) est la zone où l'arbitre ne siffle pas de passage en force contre l'attaquant.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Inventeur</dt><dd>James Naismith, professeur d'éducation physique canadien, à Springfield (États-Unis), en 1891</dd>
+    <dt>Équipes</dt><dd>5 joueurs sur le terrain, remplacements illimités</dd>
+    <dt>Durée (FIBA)</dt><dd>4 quarts-temps de 10 minutes, prolongations de 5 minutes en cas d'égalité</dd>
+    <dt>Ballon</dt><dd>650 g, 24 cm de diamètre, orange depuis la fin des années 1950</dd>
+    <dt>Fédération</dt><dd>FIBA, fondée à Genève le 18 juin 1932</dd>
+    <dt>Aux JO</dt><dd>Depuis 1936 (hommes), 1976 (femmes), 2021 (3x3)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⏱️</span>Les règles de temps</h2>
+  <ul class="list">
+    <li><b>24 secondes</b> pour tenter un tir (NBA depuis 1954). Après un rebond offensif, l'horloge repart à 14 secondes.</li>
+    <li><b>8 secondes</b> pour passer le milieu du terrain.</li>
+    <li><b>3 secondes</b> au maximum dans la raquette adverse pour un attaquant.</li>
+    <li><b>5 secondes</b> pour remettre le ballon en jeu.</li>
+  </ul>
+  <p>Fautes : un joueur est exclu à sa 5<sup>e</sup> faute personnelle (FIBA), à sa 6<sup>e</sup> en NBA.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Déc. 1891</b><span>James Naismith invente le jeu à Springfield et rédige 13 règles, dont la plupart sont toujours en vigueur.</span></li>
+    <li><b>1893</b><span>Premier match en Europe, à Paris, dans la salle du YMCA de la rue de Trévise.</span></li>
+    <li><b>1906</b><span>Les caisses de pêches laissent place à des anneaux métalliques fixés à un panneau.</span></li>
+    <li><b>1932</b><span>Création de la FIBA à Genève par huit pays. Quatre ans plus tard, le basket entre aux Jeux de Berlin.</span></li>
+    <li><b>1946-1949</b><span>La BAA est fondée, puis fusionne avec la NBL pour former la NBA.</span></li>
+    <li><b>1992</b><span>Pour la première fois, des joueurs professionnels sont admis aux JO : la « Dream Team » américaine gagne à Barcelone.</span></li>
+    <li><b>2024</b><span>Aux JO de Paris, les États-Unis battent la France dans les deux finales : 98-87 chez les hommes, 67-66 chez les femmes, 8<sup>e</sup> titre olympique d'affilée pour les Américaines.</span></li>
+    <li><b>Juin 2026</b><span>Les New York Knicks remportent le titre NBA face aux San Antonio Spurs, leur premier depuis 1973.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Aux origines</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/f8/Firstbasketball.jpg" alt="Photographie ancienne en noir et blanc d'un gymnase vide au parquet usé : au-dessus d'une double porte, un panier en lattes de bois est fixé en hauteur, et un ballon sombre est posé au sol." loading="lazy" style="width:100%;max-width:420px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('figure').remove()">
+    <figcaption>Un gymnase des tout débuts du basket-ball, avec son panier en bois accroché en hauteur et un ballon des premiers temps. Photographie d'auteur inconnu, datée de 1891 sur Commons, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Firstbasketball.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les cinq postes</h2>
+  <div class="mini">
+    <div><h3>Meneur (1)</h3><p>Le chef d'orchestre : il remonte la balle, annonce les combinaisons et distribue le jeu.</p></div>
+    <div><h3>Arrière (2)</h3><p>Rapide et adroit, spécialiste du tir de loin.</p></div>
+    <div><h3>Ailier (3)</h3><p>Polyvalent : il tire à 3 points comme il attaque le panier.</p></div>
+    <div><h3>Ailier fort (4)</h3><p>Joueur « intérieur » : rebonds, défense, jeu près du cercle.</p></div>
+    <div><h3>Pivot (5)</h3><p>Souvent le plus grand : il protège la raquette, contre et prend les rebonds.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un sport d'intérieur, sans brutalité.</b> Naismith cherche en 1891 un jeu qui se pratique en salle pendant l'hiver de la Nouvelle-Angleterre, sans les plaquages du football américain. D'où deux idées clés : on ne court pas balle en main, et le but est placé en hauteur, ce qui récompense l'adresse plus que la force. Au début, il n'y a presque pas de dribble : il ne devient central qu'avec des ballons plus réguliers, au milieu du XX<sup>e</sup> siècle.</p>
+  <p><b>Des règles qui poussent à l'attaque.</b> L'histoire du basket est une suite de règles pour accélérer le jeu : horloge des 24 secondes (1954 en NBA), tir à 3 points (né dans la ligue rivale ABA en 1967, adopté par la FIBA en 1984), ligne reculée à 6,75 m en 2010. Dans les années 2010, les équipes découvrent qu'un tir à 3 points rentre presque aussi souvent qu'un tir à mi-distance, en rapportant un point de plus : le jeu se tourne vers le tir lointain.</p>
+  <p><b>De l'Amérique au monde.</b> Le YMCA, organisation chrétienne de jeunesse, diffuse le jeu dès les années 1890, puis les soldats américains en 1917-1919. La NBA domine après 1970, mais les sélections européennes (Yougoslavie, Espagne, Serbie, France) et argentine contestent la suprématie américaine depuis les années 2000. Les rangs de la NBA comptent aujourd'hui de nombreux joueurs nés hors des États-Unis.</p>
+  <div class="scroll" style="margin-top:12px">
+  <table class="cmp">
+    <thead><tr><th scope="col"></th><th scope="col">FIBA (5x5)</th><th scope="col">NBA</th><th scope="col">3x3 (FIBA)</th></tr></thead>
+    <tbody>
+      <tr><td>Durée</td><td>4 × 10 min</td><td>4 × 12 min</td><td>10 min ou premier à 21 points</td></tr>
+      <tr><td>Terrain</td><td>28 × 15 m</td><td>28,65 × 15,24 m</td><td>15 × 11 m, un seul panier</td></tr>
+      <tr><td>Tir lointain</td><td>3 points, à 6,75 m</td><td>3 points, à 7,24 m</td><td>2 points (1 point à l'intérieur)</td></tr>
+      <tr><td>Temps pour tirer</td><td>24 s</td><td>24 s</td><td>12 s</td></tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le basket est l'un des sports les plus pratiqués au monde et l'un des plus regardés. Il se joue partout, d'un gymnase à un simple panier de rue : le streetball et le 3x3, olympique depuis Tokyo 2021, en sont les formes urbaines. Il se pratique aussi en fauteuil roulant.</p>
+  <p>En France, le basket a gagné en visibilité avec les deux médailles d'argent des Bleus et des Bleues aux JO de Paris 2024 et avec l'arrivée de joueurs français en vedette en NBA, comme Victor Wembanyama, premier choix de la draft 2023.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les premières caisses de pêches avaient un fond : après chaque panier, il fallait récupérer le ballon à la main, puis avec une longue perche.</li>
+    <li>Le 2 mars 1962, Wilt Chamberlain marque 100 points en un seul match NBA, un record jamais égalé.</li>
+    <li>Le ballon orange n'apparaît qu'à la fin des années 1950, pour être mieux vu des joueurs et du public ; avant, il était brun.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est un sport inventé par un Américain. »</b> Inventé aux États-Unis, oui, mais par un Canadien, James Naismith.</li>
+    <li><b>« Un dunk rapporte plus. »</b> Non : un dunk vaut 2 points, comme n'importe quel panier tiré à l'intérieur de la ligne.</li>
+    <li><b>« Le tir à 3 points existe depuis toujours. »</b> Non : il apparaît en 1967 dans l'ABA et n'arrive dans les règles FIBA qu'en 1984.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Raquette</b></dt><dd style="margin:0 0 8px">Zone rectangulaire peinte sous le panier.</dd>
+    <dt><b>Marcher</b></dt><dd style="margin:0 0 8px">Faute de qui fait plus de deux pas balle en main sans dribbler.</dd>
+    <dt><b>Rebond</b></dt><dd style="margin:0 0 8px">Ballon récupéré après un tir manqué, en attaque ou en défense.</dd>
+    <dt><b>Contre</b></dt><dd style="margin:0 0 8px">Tir adverse dévié pendant que le ballon monte.</dd>
+    <dt><b>Passe décisive</b></dt><dd style="margin:0 0 8px">Passe qui mène directement à un panier.</dd>
+    <dt><b>Double-pas</b></dt><dd style="margin:0">Tir en course après deux appuis ; avec la planche, on parle de lay-up.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le plus vieux terrain de basket du monde est à Paris : la salle du YMCA de la rue de Trévise, dans le 9<sup>e</sup> arrondissement, où s'est joué en 1893 le premier match en Europe. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. À quelle hauteur est placé l'anneau du panier ?</summary><p>À 3,05 m, soit 10 pieds, la hauteur des rampes du gymnase de Naismith en 1891.</p></details>
+  <details><summary>2. Combien de temps une équipe a-t-elle pour tenter un tir ?</summary><p>24 secondes (12 secondes en 3x3).</p></details>
+  <details><summary>3. Qui a remporté les finales olympiques de Paris 2024 ?</summary><p>Les États-Unis, contre la France, chez les hommes (98-87) comme chez les femmes (67-66).</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le Naismith Memorial Basketball Hall of Fame, à Springfield (Massachusetts).</li>
+    <li><b>Voir :</b> la salle historique du YMCA, rue de Trévise à Paris.</li>
+    <li><b>Jouer :</b> un 3x3 sur un terrain de quartier : il suffit d'un panier et de six joueurs.</li>
+    <li><b>Fiches liées à faire :</b> la NBA · les Jeux olympiques modernes · le handibasket</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Basket-ball">Wikipédia – Basket-ball</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Basketball_court">Wikipedia – Basketball court</a></li>
+    <li><a href="https://www.fiba.basketball/en/news/eight-straight-for-usa-after-denying-fearless-france-in-final-thriller">FIBA – Eight straight for USA after denying fearless France in Final thriller (2024)</a></li>
+    <li><a href="https://olympics.com/en/news/paris-2024-basketball-steph-curry-soars-us-beats-france-98-87-for-fifth-olympic-title">Olympics.com – USA beats France 98-87 (2024)</a></li>
+    <li><a href="https://abc7news.com/amp/post/new-york-knicks-win-first-nba-title-1973-94-90-victory-san-antonio-spurs-game-5/19292501/">ABC7 – Knicks win first NBA title since 1973 (juin 2026)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
