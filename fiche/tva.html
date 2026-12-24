@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La TVA</title>
+<meta name="description" content="Fiche de culture générale : la taxe sur la valeur ajoutée (TVA), impôt sur la consommation inventé en France en 1954 ; son mécanisme de collecte et de déduction, ses taux en France (20 %, 10 %, 5,5 %, 2,1 %) et son poids dans les recettes publiques.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#d0661b;--c2:light-dark(#fcf0e6,#2a1e15);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf4ec,#33251a);--cl:light-dark(#b4530f,#f2a467);--bar:light-dark(#d0661b,#e88a45);--bar2:light-dark(#f0b07e,#a4521a);--base:light-dark(#9aa3b8,#56607a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 14px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .ws{fill:#fff;font:13.5px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .main{fill:var(--c)}
+.fig .bar{fill:var(--bar)}
+.fig .bar2{fill:var(--bar2)}
+.fig .ln{stroke:var(--cl);stroke-width:2.2;fill:none}
+.fig .base{stroke:var(--base);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.rates{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}
+.rates div{background:var(--chip);border-radius:10px;padding:12px 14px}
+.rates .r{font:400 34px/1 "DM Serif Display",Georgia,serif;color:var(--cl)}
+.rates h3{margin:6px 0 4px;font-size:16px}
+.rates p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Économie · Fiscalité</span>
+  <h1>La TVA</h1>
+  <p><b>En une phrase :</b> un impôt sur la consommation, inventé en France en 1954, que les entreprises collectent à chaque étape de la production et que le consommateur final paie en totalité ; c'est la première recette fiscale du pays.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une taxe sur ce que chacun ajoute.</b> À chaque étape, l'entreprise facture la TVA sur ses ventes, déduit celle qu'elle a payée sur ses achats et reverse la différence à l'État. Au bout de la chaîne, seul le consommateur la supporte.</li>
+    <li><b>Quatre taux en France métropolitaine.</b> 20 % pour la plupart des achats, 10 % pour la restauration ou les transports, 5,5 % pour l'alimentation ou les livres, 2,1 % pour les médicaments remboursables.</li>
+    <li><b>Un impôt qui rapporte énormément.</b> Plus de 200 milliards d'euros par an, partagés entre l'État, la Sécurité sociale et les collectivités : aucun autre impôt ne pèse autant.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⛓️</span>Comment ça marche : l'exemple d'une table en bois</h2>
+  <svg viewBox="0 0 900 480" role="img" aria-label="Exemple de chaîne de production avec une TVA à 20 %. La scierie vend le bois 100 euros hors taxes : elle collecte 20 euros de TVA, n'en déduit aucune et verse 20 euros. Le fabricant vend la table 300 euros hors taxes : il collecte 60 euros, déduit les 20 payés à la scierie et verse 40 euros. Le magasin la vend 500 euros hors taxes : il collecte 100 euros, déduit 60 et verse 40. Le consommateur paie 600 euros toutes taxes comprises et ne récupère rien. L'État reçoit au total 20 plus 40 plus 40, soit 100 euros, c'est-à-dire 20 % du prix final hors taxes.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Une TVA à 20 %, collectée par morceaux (exemple chiffré simplifié)</text>
+    <!-- étapes -->
+    <rect class="chip" x="20" y="48" width="190" height="104" rx="10"/>
+    <text class="b" x="115" y="74" text-anchor="middle">1. La scierie</text>
+    <text class="s" x="115" y="96" text-anchor="middle">vend le bois</text>
+    <text class="h" x="115" y="118" text-anchor="middle">100 € HT</text>
+    <text class="s" x="115" y="136" text-anchor="middle">valeur ajoutée : 100 €</text>
+    <path class="ln" d="M212 96 L240 96" marker-end="url(#ar)"/>
+    <rect class="chip" x="245" y="48" width="190" height="104" rx="10"/>
+    <text class="b" x="340" y="74" text-anchor="middle">2. Le fabricant</text>
+    <text class="s" x="340" y="96" text-anchor="middle">vend la table</text>
+    <text class="h" x="340" y="118" text-anchor="middle">300 € HT</text>
+    <text class="s" x="340" y="136" text-anchor="middle">valeur ajoutée : 200 €</text>
+    <path class="ln" d="M437 96 L465 96" marker-end="url(#ar)"/>
+    <rect class="chip" x="470" y="48" width="190" height="104" rx="10"/>
+    <text class="b" x="565" y="74" text-anchor="middle">3. Le magasin</text>
+    <text class="s" x="565" y="96" text-anchor="middle">revend la table</text>
+    <text class="h" x="565" y="118" text-anchor="middle">500 € HT</text>
+    <text class="s" x="565" y="136" text-anchor="middle">valeur ajoutée : 200 €</text>
+    <path class="ln" d="M662 96 L690 96" marker-end="url(#ar)"/>
+    <rect class="main" x="695" y="48" width="190" height="104" rx="10"/>
+    <text class="w" x="790" y="74" text-anchor="middle">Le consommateur</text>
+    <text class="ws" x="790" y="96" text-anchor="middle">achète la table</text>
+    <text class="w" x="790" y="118" text-anchor="middle">600 € TTC</text>
+    <text class="ws" x="790" y="136" text-anchor="middle">ne récupère rien</text>
+    <!-- calculs -->
+    <text class="s" x="115" y="186" text-anchor="middle">collecte 20 €</text>
+    <text class="s" x="115" y="206" text-anchor="middle">déduit 0 €</text>
+    <text class="s" x="340" y="186" text-anchor="middle">collecte 60 €</text>
+    <text class="s" x="340" y="206" text-anchor="middle">déduit 20 €</text>
+    <text class="s" x="565" y="186" text-anchor="middle">collecte 100 €</text>
+    <text class="s" x="565" y="206" text-anchor="middle">déduit 60 €</text>
+    <text class="s" x="790" y="186" text-anchor="middle">a payé 100 € de TVA</text>
+    <text class="s" x="790" y="206" text-anchor="middle">dans le prix</text>
+    <!-- barres : 1,6 px par euro -->
+    <line class="base" x1="20" y1="420" x2="885" y2="420"/>
+    <rect class="bar" x="75" y="388" width="80" height="32" rx="3"/>
+    <text class="b" x="115" y="378" text-anchor="middle">verse 20 €</text>
+    <rect class="bar" x="300" y="356" width="80" height="64" rx="3"/>
+    <text class="b" x="340" y="346" text-anchor="middle">verse 40 €</text>
+    <rect class="bar" x="525" y="356" width="80" height="64" rx="3"/>
+    <text class="b" x="565" y="346" text-anchor="middle">verse 40 €</text>
+    <!-- total empilé -->
+    <rect class="bar" x="750" y="388" width="80" height="32"/>
+    <rect class="bar2" x="750" y="324" width="80" height="64"/>
+    <rect class="bar" x="750" y="260" width="80" height="64"/>
+    <text class="s" x="790" y="410" text-anchor="middle" style="fill:#fff">20</text>
+    <text class="s" x="790" y="361" text-anchor="middle" style="fill:var(--ink)">40</text>
+    <text class="s" x="790" y="297" text-anchor="middle" style="fill:#fff">40</text>
+    <text class="b" x="790" y="248" text-anchor="middle">État : 100 €</text>
+    <text class="s" x="20" y="448">Total reçu par l'État : 20 + 40 + 40 = 100 €, soit 20 % du prix final hors taxes (500 €).</text>
+    <text class="s" x="20" y="468">Chaque entreprise n'est taxée que sur sa propre valeur ajoutée : 20 % de 100, de 200 et de 200 €.</text>
+  </svg>
+  <p class="cap">Les entreprises ne font qu'avancer la taxe : elles la récupèrent sur leurs achats. C'est le client final qui la paie entièrement.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🏷️</span>Les taux en France métropolitaine</h2>
+  <div class="rates">
+    <div><span class="r">20 %</span><h3>Taux normal</h3><p>La plupart des biens et services : vêtements, meubles, électronique, alcool… et, depuis le 1<sup>er</sup> août 2025, les abonnements d'électricité et de gaz.</p></div>
+    <div><span class="r">10 %</span><h3>Taux intermédiaire</h3><p>Restauration sur place, transport de voyageurs, hôtels, certains travaux de rénovation, entrées de cinéma, musées et zoos.</p></div>
+    <div><span class="r">5,5 %</span><h3>Taux réduit</h3><p>Produits alimentaires, livres, spectacles vivants, protections hygiéniques, équipements pour personnes handicapées, travaux de rénovation énergétique.</p></div>
+    <div><span class="r">2,1 %</span><h3>Taux particulier</h3><p>Médicaments remboursables par la Sécurité sociale, presse d'information, premières représentations de certains spectacles.</p></div>
+  </div>
+  <p class="cap">Taux propres à la Corse (dont 13 %, 10 %, 2,1 % et 0,9 %) ; 8,5 % en taux normal en Guadeloupe, Martinique et à La Réunion ; pas de TVA, pour l'instant, en Guyane et à Mayotte.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom complet</dt><dd>Taxe sur la valeur ajoutée</dd>
+    <dt>Nature</dt><dd>Impôt indirect sur la consommation</dd>
+    <dt>Inventeur</dt><dd>Maurice Lauré, haut fonctionnaire des Impôts</dd>
+    <dt>Création</dt><dd>Loi du 10 avril 1954</dd>
+    <dt>Qui paie ?</dt><dd>Le consommateur final ; les entreprises la collectent et la reversent</dd>
+    <dt>Rendement</dt><dd>211 milliards d'euros de TVA déclarée par les entreprises en 2025</dd>
+    <dt>Partage</dt><dd>48 % pour l'État, le reste pour la Sécurité sociale et les collectivités</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧮</span>HT, TTC : le calcul</h2>
+  <ul class="list">
+    <li><b>Du HT au TTC :</b> on multiplie par 1,2 (à 20 %). 100 € HT deviennent 120 € TTC.</li>
+    <li><b>Du TTC au HT :</b> on divise par 1,2. 120 € TTC correspondent à 100 € HT.</li>
+    <li><b>La part de TVA dans un prix TTC</b> à 20 % est donc de 20/120, soit un sixième (environ 16,7 %), et non 20 %.</li>
+  </ul>
+  <p>Les exportations sont exonérées et les importations taxées : un produit est taxé là où il est consommé.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1919</b><span>L'industriel allemand Carl Friedrich von Siemens formule l'idée d'une taxe sur le chiffre d'affaires « perfectionnée ».</span></li>
+    <li><b>1954</b><span>Le 10 avril, la France crée la TVA moderne, conçue par Maurice Lauré. Elle remplace une taxe « en cascade » qui frappait plusieurs fois le même produit.</span></li>
+    <li><b>1966</b><span>Une loi du 6 janvier, portée par Valéry Giscard d'Estaing, étend la TVA au commerce de détail.</span></li>
+    <li><b>1967</b><span>Les premières directives européennes font de la TVA le système commun de la Communauté.</span></li>
+    <li><b>1977</b><span>La « sixième directive » fixe une base commune, toujours au cœur du droit européen de la TVA.</span></li>
+    <li><b>1993</b><span>Marché unique : fin des contrôles aux frontières intérieures, taux normal minimal fixé à 15 % dans l'Union.</span></li>
+    <li><b>2014</b><span>En France, le taux normal passe de 19,6 % à 20 %.</span></li>
+    <li><b>2025-2026</b><span>Abonnements d'énergie passés à 20 % (août 2025) ; généralisation de la facture électronique entre entreprises, qui doivent choisir une plateforme agréée au plus tard le 1<sup>er</sup> septembre 2026.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini">
+    <div><h3>TVA collectée</h3><p>La taxe que l'entreprise ajoute à ses prix de vente et encaisse auprès de ses clients.</p></div>
+    <div><h3>TVA déductible</h3><p>La taxe payée sur ses propres achats, qu'elle retire de ce qu'elle doit.</p></div>
+    <div><h3>Crédit de TVA</h3><p>Si la TVA déductible dépasse la TVA collectée, l'État rembourse la différence.</p></div>
+    <div><h3>Franchise en base</h3><p>Sous un certain chiffre d'affaires, une petite entreprise peut ne pas facturer la TVA.</p></div>
+    <div><h3>Maurice Lauré</h3><p>Inspecteur des finances (1917-2001), le « père de la TVA ».</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le problème de la cascade.</b> Avant 1954, la France taxait le chiffre d'affaires à chaque vente. Un produit passé par cinq entreprises était taxé cinq fois, taxe comprise : plus la chaîne était longue, plus il coûtait cher. Cela poussait les entreprises à tout faire elles-mêmes. L'idée de Maurice Lauré : ne taxer, à chaque étape, que la valeur réellement ajoutée, grâce au droit de déduire la taxe déjà payée. Le résultat ne dépend plus du nombre d'intermédiaires.</p>
+  <p><b>Un impôt efficace et discret.</b> La TVA rapporte beaucoup pour un coût de collecte faible, car ce sont les entreprises qui font le travail. Elle se contrôle d'elle-même : chacune déclare ses ventes et ses achats, ce qui permet des recoupements. Elle suit aussi l'activité : quand la consommation ralentit, les recettes baissent. Le modèle s'est imposé dans la plupart des pays ; parmi les pays développés, seuls les États-Unis ne l'ont pas adoptée, et utilisent une taxe sur les ventes fixée par chaque État.</p>
+  <p><b>Les critiques.</b> La TVA est dite « régressive » : comme les ménages modestes consomment presque tout leur revenu, elle pèse plus lourd pour eux. Une étude de 2006 estimait qu'elle représentait 11,5 % du revenu des 10 % les plus pauvres, contre 5,9 % pour les 10 % les plus riches. Les taux réduits sur l'alimentation ou les médicaments visent à corriger cet effet. Autre faiblesse : la fraude, comme la « fraude carrousel » qui exploite les échanges entre pays européens.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La TVA finance une grande part des services publics : en 2025, sur 610 milliards d'euros de recettes fiscales nettes en France, elle était le premier impôt, loin devant l'impôt sur le revenu (95 milliards). Chaque débat budgétaire passe donc par elle.</p>
+  <p>Changer un taux est un levier rapide mais sensible : il touche tout le monde, tout de suite, au moment de chaque achat. Pour suivre ces arbitrages, voir la fiche <a href="budget-de-l-etat.html">le budget de l'État</a>.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le taux normal a souvent changé : 23 % en 1970, 17,6 % en 1977, 20,6 % en 1995, 19,6 % en 2000, puis 20 % depuis le 1<sup>er</sup> janvier 2014.</li>
+    <li>Dans l'Union européenne, le taux normal le plus élevé est de 27 %, en Hongrie.</li>
+    <li>En Corse, certaines premières représentations de spectacles sont taxées à 0,9 % seulement.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Ce sont les entreprises qui paient la TVA. »</b> Elles la collectent et la reversent, mais la récupèrent sur leurs achats. La charge finale repose sur le consommateur.</li>
+    <li><b>« Un prix TTC à 20 % contient 20 % de TVA. »</b> Non : un sixième seulement, environ 16,7 %, car le taux s'applique au prix hors taxes.</li>
+    <li><b>« La TVA est une invention européenne. »</b> Elle est française ; l'Europe l'a ensuite adoptée et harmonisée.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Valeur ajoutée</b></dt><dd style="margin:0 0 8px">Différence entre le prix de vente d'une entreprise et le coût de ce qu'elle a acheté pour produire.</dd>
+    <dt><b>HT / TTC</b></dt><dd style="margin:0 0 8px">Hors taxes / toutes taxes comprises.</dd>
+    <dt><b>Impôt indirect</b></dt><dd style="margin:0 0 8px">Impôt payé au travers d'un prix, sans que le contribuable le verse lui-même au fisc.</dd>
+    <dt><b>Assujetti</b></dt><dd style="margin:0 0 8px">Personne ou entreprise soumise à l'obligation de facturer et déclarer la TVA.</dd>
+    <dt><b>Impôt régressif</b></dt><dd style="margin:0">Impôt qui pèse proportionnellement plus sur les petits revenus que sur les gros.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La TVA est l'une des rares inventions fiscales françaises qui ont conquis le monde : imaginée par un fonctionnaire des Impôts en 1954, elle est aujourd'hui pratiquée dans presque tous les pays développés, sauf les États-Unis. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Un fabricant vend 300 € HT un meuble dont le bois lui a coûté 100 € HT. Combien de TVA verse-t-il à l'État (taux de 20 %) ?</summary><p>40 € : il collecte 60 € sur sa vente et déduit les 20 € payés sur son achat.</p></details>
+  <details><summary>2. Quel taux s'applique en France aux livres et aux produits alimentaires ?</summary><p>Le taux réduit de 5,5 %.</p></details>
+  <details><summary>3. Qui a conçu la TVA, et en quelle année est-elle créée ?</summary><p>Maurice Lauré, inspecteur des finances ; elle est instaurée par la loi du 10 avril 1954.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Consulter :</b> la page « Quels sont les taux de TVA en vigueur ? » du ministère de l'Économie, mise à jour régulièrement.</li>
+    <li><b>Explorer :</b> les statistiques de la DGFiP sur les recettes fiscales, publiées chaque année.</li>
+    <li><b>Fiche liée :</b> <a href="budget-de-l-etat.html">Le budget de l'État</a></li>
+    <li><b>Fiches liées à faire :</b> l'impôt sur le revenu · la dette publique · le marché unique européen</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.economie.gouv.fr/cedef/les-fiches-pratiques/quels-sont-les-taux-de-tva-en-vigueur-en-france-et-dans-lunion">economie.gouv.fr – Quels sont les taux de TVA en vigueur en France et dans l'Union européenne ?</a></li>
+    <li><a href="https://www.impots.gouv.fr/node/28483">DGFiP Statistiques – La TVA économique augmente de 1,0 % en 2025</a></li>
+    <li><a href="https://www.vie-publique.fr/en-bref/302473-hausse-de-71-des-recettes-fiscales-en-2025">Vie publique – Hausse de 7,1 % des recettes fiscales en 2025</a></li>
+    <li><a href="https://www.sage.com/fr-fr/blog/loi-finances-2026/">Sage – Loi de finances 2026 : les changements pour les entreprises</a></li>
+    <li><a href="https://baremes.ipp.eu/parameters/taxation-indirecte/taxation_indirecte.tva.taux_normal/table/">Institut des politiques publiques – Barèmes IPP, taux normal de TVA</a></li>
+    <li><a href="https://www.herodote.net/10_avril_1954-evenement-19540410.php">Hérodote – 10 avril 1954, naissance de la TVA</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Taxe_sur_la_valeur_ajout%C3%A9e">Wikipédia – Taxe sur la valeur ajoutée</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
