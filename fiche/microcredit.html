@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le microcrédit</title>
+<meta name="description" content="Fiche de culture générale : le microcrédit, des prêts de faible montant pour ceux que les banques refusent ; son fonctionnement, Muhammad Yunus et la Grameen Bank, ses succès et ses dérives.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#d0661b;--c2:light-dark(#fbeee3,#2a1d14);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf3ea,#33241a);--cl:light-dark(#b4530f,#f0a46a);--neg:light-dark(#eef0f4,#23263a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--c);stroke-width:1.5}
+.fig .neg{fill:var(--neg);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Économie · Finance et développement</span>
+  <h1>Le microcrédit</h1>
+  <p><b>En une phrase :</b> prêter de petites sommes à ceux que les banques refusent, pour qu'ils lancent ou développent une activité ; une idée popularisée au Bangladesh par Muhammad Yunus, Nobel de la paix 2006, aux effets réels mais plus modestes qu'on ne l'a cru.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un crédit pour les « non bancables ».</b> Sans patrimoine à mettre en garantie ni historique de remboursement, les plus pauvres n'obtiennent pas de prêt classique. Le microcrédit remplace la garantie par la confiance, le groupe et l'accompagnement.</li>
+    <li><b>Une idée née au Bangladesh, devenue mondiale.</b> En 1976, Muhammad Yunus prête 27 dollars au total à 42 personnes dans le village de Jobra. Sa Grameen Bank devient une vraie banque en 1983 ; le secteur compte plus de 200 millions d'emprunteurs au début des années 2010.</li>
+    <li><b>Un outil utile, pas une baguette magique.</b> Six grandes évaluations publiées en 2015 concluent à des effets « modestement positifs, mais pas transformateurs ». Taux élevés et surendettement ont aussi terni son image.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔄</span>Comment le microcrédit contourne les refus des banques</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Schéma en trois lignes. Premier obstacle : pas de garantie ni de patrimoine ; réponse : la caution solidaire d'un groupe et la pression des pairs. Deuxième obstacle : de petits montants coûteux à gérer ; réponse : des agents de proximité, financés par des taux plus élevés, souvent 10 à 30 % par an. Troisième obstacle : pas d'historique ni de formation ; réponse : un accompagnement à la gestion. Résultat : un accès au crédit pour lancer ou développer une petite activité.">
+    <defs>
+      <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+    </defs>
+    <text class="h" x="210" y="30" text-anchor="middle">Pourquoi la banque refuse</text>
+    <text class="h" x="690" y="30" text-anchor="middle">Ce que fait le microcrédit</text>
+    <!-- ligne 1 -->
+    <rect class="neg" x="20" y="48" width="380" height="82" rx="10"/>
+    <text class="b" x="40" y="76">Pas de garantie</text>
+    <text class="s" x="40" y="100">Ni maison, ni terre, ni salaire à mettre en gage.</text>
+    <path d="M408 89 H470" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <rect class="chip" x="480" y="48" width="400" height="82" rx="10"/>
+    <text class="b" x="500" y="76">Caution solidaire</text>
+    <text class="s" x="500" y="100">Le groupe se porte garant : la pression des pairs</text>
+    <text class="s" x="500" y="118">remplace l'hypothèque.</text>
+    <!-- ligne 2 -->
+    <rect class="neg" x="20" y="148" width="380" height="82" rx="10"/>
+    <text class="b" x="40" y="176">Des prêts trop petits</text>
+    <text class="s" x="40" y="200">Sélection et suivi coûtent autant que le prêt.</text>
+    <path d="M408 189 H470" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <rect class="chip" x="480" y="148" width="400" height="82" rx="10"/>
+    <text class="b" x="500" y="176">Agents de proximité</text>
+    <text class="s" x="500" y="200">Leur coût est couvert par des taux plus élevés,</text>
+    <text class="s" x="500" y="218">souvent 10 à 30 % par an.</text>
+    <!-- ligne 3 -->
+    <rect class="neg" x="20" y="248" width="380" height="82" rx="10"/>
+    <text class="b" x="40" y="276">Aucun historique</text>
+    <text class="s" x="40" y="300">La banque ne peut pas juger du risque.</text>
+    <path d="M408 289 H470" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <rect class="chip" x="480" y="248" width="400" height="82" rx="10"/>
+    <text class="b" x="500" y="276">Accompagnement</text>
+    <text class="s" x="500" y="300">Formation et conseils de gestion, souvent</text>
+    <text class="s" x="500" y="318">liés à l'épargne et à la micro-assurance.</text>
+    <!-- résultat -->
+    <path d="M680 336 V372" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <rect x="180" y="384" width="700" height="66" rx="12" fill="#d0661b"/>
+    <text x="530" y="412" text-anchor="middle" fill="#fff" style="font:600 16px Inter,sans-serif">Un accès au crédit pour lancer ou développer</text>
+    <text x="530" y="434" text-anchor="middle" fill="#fff" style="font:600 16px Inter,sans-serif">une petite activité : élevage, couture, commerce…</text>
+  </svg>
+  <p class="cap">Schéma de principe. Depuis la fin des années 1990, de nombreuses institutions passent du prêt de groupe au prêt individuel.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Définition</dt><dd>Prêt de faible montant à une personne exclue du crédit bancaire</dd>
+    <dt>Famille</dt><dd>La microfinance : microcrédit, micro-épargne, micro-assurance</dd>
+    <dt>Pionnier</dt><dd>Muhammad Yunus, économiste bangladais, et la Grameen Bank</dd>
+    <dt>Emprunteurs</dt><dd>211 millions fin 2013, selon la Microcredit Summit Campaign</dd>
+    <dt>Public</dt><dd>Surtout des femmes : 74 % des clients en 2009, 96 % à la Grameen Bank en 2006</dd>
+    <dt>Taux d'intérêt</dt><dd>Souvent 10 à 30 % par an, parfois beaucoup plus</dd>
+    <dt>En France</dt><dd>Adie, fondée en 1989 par Maria Nowak</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">👥</span>La caution solidaire</h2>
+  <p>Dans le modèle d'origine, on n'emprunte pas seul. Les emprunteurs forment de petits groupes : si l'un ne rembourse pas, les autres en pâtissent, par exemple en perdant l'accès à de nouveaux prêts.</p>
+  <p>Chacun a donc intérêt à choisir des partenaires fiables et à les encourager. Le groupe fait le travail de sélection et de surveillance qu'une banque ne peut pas faire à bas coût. C'est ce qui explique des taux de remboursement souvent très élevés.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>XIX<sup>e</sup> s.</b><span>Ancêtres en Europe : monts-de-piété, caisses de crédit mutuel et banques populaires ; ailleurs, les tontines.</span></li>
+    <li><b>1976</b><span>À Jobra, au Bangladesh, Muhammad Yunus prête au total 27 dollars à 42 personnes. C'est le point de départ de la Grameen.</span></li>
+    <li><b>1983</b><span>La Grameen devient une banque à part entière.</span></li>
+    <li><b>1989</b><span>Maria Nowak fonde l'Adie, pour financer les créateurs d'entreprise exclus du crédit en France.</span></li>
+    <li><b>2005</b><span>Les Nations unies en font l'Année internationale du microcrédit.</span></li>
+    <li><b>13 oct. 2006</b><span>Prix Nobel de la paix pour Muhammad Yunus et la Grameen Bank.</span></li>
+    <li><b>2008-2010</b><span>Crises d'impayés et de surendettement au Maroc, au Pakistan, au Nicaragua et dans l'Andhra Pradesh (Inde).</span></li>
+    <li><b>2015</b><span>Publication de six évaluations par tirage au sort sur quatre continents : effets réels mais limités.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Muhammad Yunus</h3><p>Professeur d'économie bangladais, fondateur de la Grameen Bank, prix Nobel de la paix 2006.</p></div>
+    <div><h3>La Grameen Bank</h3><p>Banque bangladaise pionnière ; 6,7 millions d'emprunteurs en 2006, à 96 % des femmes.</p></div>
+    <div><h3>Les IMF</h3><p>Institutions de microfinance : ONG, coopératives, banques spécialisées ; plus de 3 000 dans le monde.</p></div>
+    <div><h3>Les investisseurs</h3><p>Fonds, souvent suisses, néerlandais ou belges, qui prêtent aux IMF l'argent qu'elles reprêtent.</p></div>
+    <div><h3>L'Adie</h3><p>Principal acteur français du microcrédit professionnel, pour chômeurs et travailleurs pauvres.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le problème : l'information et la garantie.</b> Pour prêter, une banque veut connaître l'emprunteur et pouvoir saisir un bien s'il ne rembourse pas. Un vendeur de rue ou une paysanne n'a ni bien ni dossier. Et sur un prêt de quelques dizaines d'euros, le coût de l'étude du dossier dépasse ce que rapportent les intérêts. Résultat : les plus pauvres se tournent vers des usuriers aux taux exorbitants, ou renoncent.</p>
+  <p><b>La réponse : de petits prêts de proximité.</b> Le microcrédit s'appuie sur des agents de terrain, des groupes d'emprunteurs solidaires et des remboursements réguliers. Ses taux restent élevés par rapport à un crédit bancaire, souvent 10 à 30 % par an, parce que gérer beaucoup de petits prêts dans des zones isolées coûte cher. Il cible surtout les femmes : les institutions y voient un levier d'émancipation, et elles sont réputées mieux rembourser.</p>
+  <p><b>Le bilan : moins miraculeux qu'annoncé.</b> Il est difficile de mesurer ses effets, car ceux qui empruntent ne ressemblent pas forcément à ceux qui n'empruntent pas. Les essais par tirage au sort publiés en 2015 montrent un tableau nuancé : un peu plus d'investissement dans de petites affaires, mais pas de recul massif de la pauvreté. Une bonne partie des prêts sert en fait à la consommation ou à faire face aux imprévus. Là où l'offre a explosé, certains ménages ont empilé les crédits jusqu'au surendettement. Le microcrédit apparaît aujourd'hui comme un service financier utile parmi d'autres, aux côtés de l'épargne, de l'assurance ou des transferts d'argent directs.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le microcrédit a lancé l'idée d'<b>inclusion financière</b> : donner à tous accès à un compte, à l'épargne, au crédit et à l'assurance. C'est aujourd'hui un objectif affiché des politiques de développement.</p>
+  <p>Son histoire a aussi changé la façon d'évaluer l'aide : il est devenu un cas d'école des essais randomisés, la méthode récompensée par le Nobel d'économie 2019 attribué à Banerjee, Duflo et Kremer.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Dès 1872, à Londres, lord Shaftesbury finançait de petits prêts d'une livre pour que de jeunes vendeuses de fleurs et de cresson achètent leur marchandise.</li>
+    <li>Le prix Nobel 2006 n'a pas été décerné en économie mais pour la paix : le comité a jugé qu'une paix durable passe par la sortie de la pauvreté.</li>
+    <li>Une étude publiée dans <i>Science</i> en 2015, sur six pays, a obtenu des progrès durables chez les plus pauvres en leur donnant un capital (des animaux, par exemple) avec un accompagnement, sans rien leur prêter.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le microcrédit est à taux faible ou nul. »</b> Non : ses taux sont souvent plus élevés que ceux des banques, pour couvrir le coût de gestion de petits prêts.</li>
+    <li><b>« Yunus a inventé le petit crédit aux pauvres. »</b> Non : tontines, monts-de-piété et caisses mutuelles existaient avant lui. Il l'a organisé à grande échelle.</li>
+    <li><b>« Il sort automatiquement de la pauvreté. »</b> Non : les évaluations rigoureuses trouvent des effets modestes, et le surendettement est un vrai risque.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Microfinance</b></dt><dd style="margin:0 0 8px">Ensemble des services financiers pour les exclus des banques : crédit, épargne, assurance.</dd>
+    <dt><b>Caution solidaire</b></dt><dd style="margin:0 0 8px">Engagement de plusieurs emprunteurs à répondre ensemble des dettes de chacun.</dd>
+    <dt><b>IMF</b></dt><dd style="margin:0 0 8px">Institution de microfinance, qui accorde et gère les microcrédits.</dd>
+    <dt><b>Tontine</b></dt><dd style="margin:0 0 8px">Cagnotte collective où chaque membre cotise et reçoit à tour de rôle la somme réunie.</dd>
+    <dt><b>Usure</b></dt><dd style="margin:0">Prêt à un taux abusif, très supérieur à la normale.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Tout le microcrédit moderne est parti de 27 dollars : la somme que Muhammad Yunus a prêtée en 1976 à 42 villageois du Bangladesh. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qui a reçu le prix Nobel de la paix 2006 pour le microcrédit ?</summary><p>Muhammad Yunus et la Grameen Bank, conjointement.</p></details>
+  <details><summary>2. Par quoi le microcrédit remplace-t-il la garantie bancaire classique ?</summary><p>Par la caution solidaire d'un groupe d'emprunteurs et la pression des pairs, avec un accompagnement.</p></details>
+  <details><summary>3. Pourquoi ses taux d'intérêt sont-ils souvent élevés ?</summary><p>Parce que sélectionner et suivre beaucoup de très petits prêts, parfois dans des zones isolées, coûte cher.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Muhammad Yunus, <i>Vers un monde sans pauvreté</i> (1997) ; Abhijit Banerjee et Esther Duflo, <i>Repenser la pauvreté</i>, pour un regard critique fondé sur les essais de terrain.</li>
+    <li><b>Lire aussi :</b> Isabelle Guérin, <i>La microfinance et ses dérives</i> (2015).</li>
+    <li><b>Fiches à faire :</b> les tontines · l'aide au développement · les essais randomisés en économie</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Microcr%C3%A9dit">Wikipédia – Microcrédit</a></li>
+    <li><a href="https://www.nobelprize.org/prizes/peace/2006/grameen/speedread/">Nobel Prize – Grameen Bank, Speed read</a></li>
+    <li><a href="https://knowledge.wharton.upenn.edu/article/muhammad-yunus-banker-to-the-worlds-poorest-citizens-makes-his-case/">Knowledge at Wharton – Muhammad Yunus, Banker to the World's Poorest Citizens</a></li>
+    <li><a href="https://econpapers.repec.org/RePEc:aea:aejapp:v:7:y:2015:i:1:p:1-21">Banerjee, Karlan et Zinman, « Six Randomized Evaluations of Microcredit », AEJ: Applied Economics, 2015</a></li>
+    <li><a href="https://www.adie.org/notre-histoire">Adie – Notre histoire</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
