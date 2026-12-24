@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le sumo</title>
+<meta name="description" content="Fiche de culture générale : le sumo, lutte japonaise aux racines shintoïstes ; règles, ring (dohyō), hiérarchie des lutteurs, tournois et rituels.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#e0503d;--c2:light-dark(#fde6e2,#3a1d18);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf1ee,#2a1c19);--cl:light-dark(#b8341f,#ff8a78);--clay:light-dark(#e6d3ad,#5a4a2c);--straw:light-dark(#b99a52,#c9ab62);--east:light-dark(#1f5fbf,#7fb0f0);--west:light-dark(#b8341f,#ff8a78)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .e{fill:var(--east);font:600 14px Inter,sans-serif}
+.fig .wl{fill:var(--west);font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sport &amp; Loisirs · Japon</span>
+  <h1>Le sumo</h1>
+  <p><b>En une phrase :</b> la lutte nationale du Japon, où deux colosses s'affrontent dans un cercle de 4,55 m : le premier qui en sort ou qui touche le sol avec autre chose que la plante des pieds a perdu.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Des règles d'une simplicité extrême.</b> On gagne en poussant l'adversaire hors du cercle ou en lui faisant toucher le sol avec n'importe quelle partie du corps sauf la plante des pieds. Un combat dure souvent quelques secondes.</li>
+    <li><b>Un sport et un rituel.</b> Hérité de cérémonies religieuses, le sumo conserve des gestes du shintō : le sel jeté pour purifier le ring, l'eau pour se rincer la bouche, les pieds frappés au sol pour chasser les mauvais esprits.</li>
+    <li><b>Une vie entièrement codifiée.</b> Les lutteurs professionnels vivent dans des écuries (<i>heya</i>) : repas, coiffure, tenue et emploi du temps y obéissent à une hiérarchie stricte, sous l'autorité de l'Association japonaise de sumo.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⭕</span>Le dohyō, et comment on y gagne</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Le ring de sumo vu de dessus : un cercle de 4,55 mètres de diamètre délimité par des ballots de paille de riz sur une plateforme d'argile, avec deux lignes de départ au centre. Un arbitre dirige le combat, cinq juges sont assis autour. On gagne en faisant sortir l'adversaire du cercle ou en lui faisant toucher le sol avec une autre partie du corps que la plante des pieds.">
+    <text class="t" x="20" y="28">Le ring vu de dessus (schéma simplifié)</text>
+    <!-- plateforme -->
+    <rect x="50" y="60" width="380" height="380" rx="6" fill="var(--clay)"/>
+    <!-- cercle de paille -->
+    <circle cx="240" cy="250" r="150" fill="none" stroke="var(--straw)" stroke-width="12" stroke-dasharray="26 4"/>
+    <!-- diamètre -->
+    <path d="M90 250 H390" stroke="var(--ink)" stroke-width="1.2" stroke-dasharray="5 5" opacity=".6"/>
+    <rect x="186" y="262" width="108" height="24" rx="6" fill="var(--card)" opacity=".9"/>
+    <text class="b" x="240" y="279" text-anchor="middle">⌀ 4,55 m</text>
+    <!-- lignes de départ -->
+    <rect x="200" y="214" width="6" height="40" rx="2" fill="#fff" stroke="var(--ink)" stroke-width=".8"/>
+    <rect x="274" y="214" width="6" height="40" rx="2" fill="#fff" stroke="var(--ink)" stroke-width=".8"/>
+    <!-- légendes avec traits -->
+    <path class="lead" d="M240 214 V140 H470"/>
+    <text class="b" x="478" y="137">Lignes de départ (<tspan font-style="italic">shikiri-sen</tspan>)</text>
+    <text class="s" x="478" y="156">les deux poings au sol, puis charge simultanée</text>
+    <path class="lead" d="M372 180 L470 84"/>
+    <text class="b" x="478" y="80">Ballots de paille de riz (<tspan font-style="italic">tawara</tspan>)</text>
+    <text class="s" x="478" y="99">ils marquent la limite du cercle</text>
+    <path class="lead" d="M420 400 L470 400"/>
+    <text class="b" x="478" y="397">Plateforme d'argile surélevée</text>
+    <text class="s" x="478" y="416">refaite par les assistants (<tspan font-style="italic">yobidashi</tspan>)</text>
+    <!-- comment gagner -->
+    <rect class="chip" x="470" y="188" width="410" height="178" rx="12"/>
+    <text class="h" x="490" y="216">On perd si l'on…</text>
+    <text class="b" x="490" y="244">1. sort du cercle,</text>
+    <text class="s" x="490" y="263">même sans toucher le sol à l'extérieur ;</text>
+    <text class="b" x="490" y="291">2. touche le sol avec autre chose</text>
+    <text class="b" x="490" y="310">que la plante des pieds.</text>
+    <text class="s" x="490" y="338">Interdit : coups de poing, coups de pied,</text>
+    <text class="s" x="490" y="356">étranglement, tirer les cheveux…</text>
+    <text class="s" x="20" y="462">Un arbitre (gyōji) dirige le combat ; cinq juges assis au bord du ring peuvent revoir sa décision.</text>
+  </svg>
+  <p class="cap">Proportions approximatives. Au sumo professionnel, il n'y a pas de catégories de poids : un lutteur peut affronter un adversaire deux fois plus lourd que lui.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom</dt><dd>相撲, <i>sumō</i> : « se frapper l'un l'autre »</dd>
+    <dt>Origine</dt><dd>Japon ; le seul pays où il existe en professionnel</dd>
+    <dt>Organisation</dt><dd>Association japonaise de sumo (réunifiée en 1925)</dd>
+    <dt>Tournois</dt><dd>6 par an (<i>honbasho</i>), de 15 jours chacun</dd>
+    <dt>Techniques</dt><dd>82 prises gagnantes officielles (<i>kimarite</i>)</dd>
+    <dt>Durée maximale</dt><dd>4 minutes en première division, avant une pause</dd>
+    <dt>Poids moyen</dt><dd>Première division : 125 kg en 1969, record de 166 kg en 2019</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🗓️</span>Le calendrier des tournois</h2>
+  <ul class="list">
+    <li><b>Tokyo</b> (Kokugikan de Ryōgoku) : janvier, mai, septembre ;</li>
+    <li><b>Osaka</b> : mars ;</li>
+    <li><b>Nagoya</b> : juillet ;</li>
+    <li><b>Fukuoka</b> : novembre.</li>
+  </ul>
+  <p>Chaque tournoi commence et finit un dimanche. Les lutteurs des deux premières divisions combattent tous les jours ; celui qui a le plus de victoires remporte le titre (<i>yūshō</i>), et le vainqueur de la première division reçoit la Coupe de l'Empereur.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🪜</span>La hiérarchie : six divisions</h2>
+  <svg viewBox="0 0 900 380" role="img" aria-label="Les six divisions du sumo professionnel, avec leurs effectifs : makuuchi, 42 lutteurs au maximum ; jūryō, 28 ; makushita, 120 ; sandanme, 180 ; jonidan, environ 200 ; jonokuchi, environ 50. Les deux premières forment les sekitori. La première division compte cinq rangs : yokozuna, ōzeki, sekiwake, komusubi, maegashira.">
+    <text class="t" x="20" y="28">Effectifs par division (barres à l'échelle), de la plus prestigieuse à la plus modeste</text>
+    <g>
+      <text class="b" x="20" y="70">1. Makuuchi</text><rect x="170" y="54" width="84" height="24" rx="4" fill="var(--c)"/><text class="s" x="262" y="71">42 au maximum</text>
+      <text class="b" x="20" y="110">2. Jūryō</text><rect x="170" y="94" width="56" height="24" rx="4" fill="var(--c)"/><text class="s" x="234" y="111">28</text>
+      <text class="b" x="20" y="150">3. Makushita</text><rect x="170" y="134" width="240" height="24" rx="4" fill="var(--mute)" opacity=".55"/><text class="s" x="418" y="151">120</text>
+      <text class="b" x="20" y="190">4. Sandanme</text><rect x="170" y="174" width="360" height="24" rx="4" fill="var(--mute)" opacity=".55"/><text class="s" x="538" y="191">180</text>
+      <text class="b" x="20" y="230">5. Jonidan</text><rect x="170" y="214" width="400" height="24" rx="4" fill="var(--mute)" opacity=".55"/><text class="s" x="578" y="231">≈ 200</text>
+      <text class="b" x="20" y="270">6. Jonokuchi</text><rect x="170" y="254" width="100" height="24" rx="4" fill="var(--mute)" opacity=".55"/><text class="s" x="278" y="271">≈ 50 · on y débute</text>
+    </g>
+    <!-- accolade sekitori -->
+    <path d="M440 54 Q452 54 452 70 V82 Q452 86 460 86 Q452 86 452 90 V102 Q452 118 440 118" class="lead"/>
+    <text class="h" x="470" y="80">Sekitori</text>
+    <text class="s" x="470" y="99">salaire, serviteurs, privilèges</text>
+    <!-- rangs de la makuuchi -->
+    <rect class="chip" x="660" y="48" width="225" height="236" rx="12"/>
+    <text class="b" x="676" y="74">Rangs de la makuuchi</text>
+    <text class="h" x="676" y="104">Yokozuna</text><text class="s" x="676" y="122">grand champion</text>
+    <text class="b" x="676" y="150">Ōzeki</text>
+    <text class="b" x="676" y="176">Sekiwake</text>
+    <text class="b" x="676" y="202">Komusubi</text>
+    <text class="b" x="676" y="228">Maegashira</text><text class="s" x="676" y="246">n° 1 à 17 environ,</text><text class="s" x="676" y="264">côté est et ouest</text>
+    <text class="s" x="20" y="320">Le classement (banzuke) est révisé après chaque tournoi : une majorité de victoires fait monter, une majorité de défaites fait descendre.</text>
+    <text class="s" x="20" y="342">Exception : un yokozuna ne peut pas être rétrogradé ; s'il ne gagne plus, il est censé prendre sa retraite.</text>
+  </svg>
+  <p class="cap">Effectifs indicatifs, d'après les règles de l'Association japonaise de sumo. Plusieurs yokozuna peuvent coexister, ou aucun.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>712</b><span>Le <i>Kojiki</i>, plus ancienne chronique du Japon, raconte que deux dieux se disputèrent la possession des îles japonaises dans un combat de lutte.</span></li>
+    <li><b>XII<sup>e</sup>-XIV<sup>e</sup> s.</b><span>Sous le shogunat de Kamakura, le sumo devient un entraînement militaire pour les samouraïs.</span></li>
+    <li><b>1578</b><span>Le seigneur de guerre Oda Nobunaga réunit 1 500 lutteurs dans son château ; on délimite des cercles pour les combats : l'ancêtre du dohyō.</span></li>
+    <li><b>1684</b><span>Après une interdiction à Edo (Tokyo), le sumo y est autorisé pour des œuvres de charité dans les sanctuaires shintō. Écuries, arbitres et cérémonies se fixent à cette époque.</span></li>
+    <li><b>1789</b><span>Le yokozuna obtient sa propre cérémonie d'entrée sur le ring ; Tanikaze est considéré comme le premier yokozuna historique.</span></li>
+    <li><b>1925</b><span>L'Association japonaise de sumo est réunifiée (28 décembre). Dès 1928, la radio NHK retransmet les tournois.</span></li>
+    <li><b>1949 · 1958</b><span>Les tournois passent de 10 à 15 jours, puis à six par an, le rythme actuel.</span></li>
+    <li><b>1985</b><span>Inauguration de l'actuel Kokugikan, la grande salle de sumo du quartier de Ryōgoku, à Tokyo.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Une figurine antique, un toit de sanctuaire</h2>
+  <div class="grid" style="margin-top:0">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/b/bd/%E8%88%9F%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E5%B0%8F%E7%BE%8E%E7%8E%89%E5%B8%82%29_%E5%87%BA%E5%9C%9F_%E5%9F%B4%E8%BC%AA_%E5%8A%9B%E5%A3%AB.JPG/1280px-%E8%88%9F%E5%A1%9A%E5%8F%A4%E5%A2%B3_%28%E5%B0%8F%E7%BE%8E%E7%8E%89%E5%B8%82%29_%E5%87%BA%E5%9C%9F_%E5%9F%B4%E8%BC%AA_%E5%8A%9B%E5%A3%AB.JPG" alt="Statuette en terre cuite orangée d'un homme debout, jambes écartées, portant une ceinture autour de la taille, exposée sur un socle dans une vitrine de musée." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Haniwa (figurine funéraire en terre cuite) représentant un lutteur, trouvé dans le tumulus de Funatsuka (Omitama, préfecture d'Ibaraki), époque des Kofun (III<sup>e</sup>-VII<sup>e</sup> siècle). Photo de 2022 : Saigen Jiro, domaine public, <a href="https://commons.wikimedia.org/wiki/File:%E8%88%9F%E5%A1%9A%E5%8F%A4%E5%A2%B3_(%E5%B0%8F%E7%BE%8E%E7%8E%89%E5%B8%82)_%E5%87%BA%E5%9C%9F_%E5%9F%B4%E8%BC%AA_%E5%8A%9B%E5%A3%AB.JPG">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7b/Ryogoku_Kokugikan_Tsuriyane_05212006.jpg/1280px-Ryogoku_Kokugikan_Tsuriyane_05212006.jpg" alt="Vue d'ensemble d'une grande salle bondée : au centre, au-dessus du ring, est suspendu un toit en bois de style sanctuaire shintō, orné de tentures violettes ; des bannières blanches calligraphiées pendent du plafond." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Le toit suspendu (<i>tsuriyane</i>), inspiré des sanctuaires shintō, au-dessus du dohyō du Kokugikan de Ryōgoku (Tokyo), le 21 mai 2006. Photo : Goki, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Ryogoku_Kokugikan_Tsuriyane_05212006.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le rikishi</h3><p>Le lutteur. Il combat sous un nom de ring (<i>shikona</i>), souvent choisi par son maître d'écurie.</p></div>
+    <div><h3>La heya</h3><p>L'écurie où vivent et s'entraînent les lutteurs, dirigée par un ancien lutteur. Une seule place par écurie pour un lutteur né à l'étranger.</p></div>
+    <div><h3>Le mawashi</h3><p>La ceinture de combat, seule prise solide autorisée : une bande de 9 à 14 m enroulée autour de la taille.</p></div>
+    <div><h3>Le chonmage</h3><p>Le chignon huilé, hérité des samouraïs de l'époque d'Edo ; on le coupe lors de la cérémonie de retraite.</p></div>
+    <div><h3>Le gyōji</h3><p>L'arbitre en costume de cour, qui désigne le vainqueur en pointant son éventail de guerre (<i>gunbai</i>).</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>D'un rite agricole à un spectacle de masse.</b> Le sumo serait né de danses rituelles pour obtenir de bonnes récoltes. Longtemps pratiqué à la cour impériale, il devient sous les samouraïs un exercice de combat, puis un divertissement populaire : les seigneurs entretiennent leurs propres lutteurs. À l'époque d'Edo (1603-1867), il prend sa forme moderne, avec des tournois réguliers, des écuries et des arbitres. Après 1868, le Japon qui s'occidentalise le juge un temps archaïque, mais l'empereur Meiji organise un tournoi en 1884 et en fait un symbole national.</p>
+  <p><b>Un combat très bref, préparé longuement.</b> Avant l'affrontement, les deux lutteurs répètent un rituel d'échauffement, le <i>shikiri</i> : ils lèvent haut chaque jambe et frappent le sol (<i>shiko</i>), jettent du sel, s'accroupissent face à face. Le combat commence quand les deux posent les poings au sol et chargent en même temps (<i>tachi-ai</i>). Deux grands styles s'opposent ensuite : saisir le mawashi pour pousser ou projeter l'adversaire, ou le repousser à coups de paumes sans le saisir.</p>
+  <p><b>Le prix du poids.</b> Si le poids est un atout, l'obligation d'être lourd ne s'est imposée qu'au début du XX<sup>e</sup> siècle, quand les écuries ont adopté le <i>chankonabe</i>, un ragoût très riche en protéines servi en quantité, avec du riz. La santé en pâtit : l'espérance de vie des lutteurs serait d'environ 65 ans, une quinzaine d'années de moins que celle des hommes japonais.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le sumo reste l'un des grands spectacles télévisés du Japon et un conservatoire de traditions. Il s'est aussi mondialisé : depuis les années 1990, des lutteurs venus de Hawaï, de Mongolie ou d'Europe de l'Est ont atteint les plus hauts rangs, et les Mongols les ont longtemps dominés. Akebono, né aux États-Unis, a été le premier yokozuna non japonais.</p>
+  <p>Il fait aussi débat : les femmes ne peuvent ni combattre chez les professionnels ni monter sur le dohyō, une règle rattachée à d'anciennes notions religieuses d'impureté. Le sumo amateur, lui, compte des compétitions féminines et des catégories de poids, et une Fédération internationale (créée en 1992) milite pour son entrée aux Jeux olympiques.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Avant 1928, le rituel d'échauffement pouvait durer une heure ou plus ; il a été limité à quelques minutes pour les retransmissions radio.</li>
+    <li>Pendant les tournois, le <i>chankonabe</i> se prépare au poulet : l'animal se tient sur deux pattes, comme un lutteur qui ne doit jamais se retrouver « à quatre pattes ».</li>
+    <li>Le dernier match nul (<i>hikiwake</i>) déclaré chez les professionnels remonte à septembre 1974.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Il suffit d'être gros. »</b> Non : vitesse, équilibre et technique comptent ; des lutteurs légers battent régulièrement des géants.</li>
+    <li><b>« Un sumo, c'est le lutteur. »</b> En français, l'usage l'admet ; mais en japonais <i>sumō</i> désigne le sport, et le lutteur se dit <i>rikishi</i>.</li>
+    <li><b>« Le yokozuna est le vainqueur du dernier tournoi. »</b> Non : c'est un rang à vie, accordé en général après deux titres consécutifs comme ōzeki et sur des critères de dignité.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Dohyō</b></dt><dd style="margin:0 0 8px">Le ring : plateforme d'argile et cercle de paille de 4,55 m.</dd>
+    <dt><b>Yokozuna</b></dt><dd style="margin:0 0 8px">« Corde horizontale » : le grand champion, qui porte une épaisse corde tressée lors de sa cérémonie.</dd>
+    <dt><b>Kimarite</b></dt><dd style="margin:0 0 8px">Technique gagnante, annoncée au public après chaque combat (82 sont reconnues).</dd>
+    <dt><b>Banzuke</b></dt><dd style="margin:0 0 8px">Le classement officiel publié avant chaque tournoi.</dd>
+    <dt><b>Honbasho</b></dt><dd style="margin:0 0 8px">Tournoi officiel, qui compte pour le classement.</dd>
+    <dt><b>Chankonabe</b></dt><dd style="margin:0">Ragoût mijoté à table, plat de base des écuries.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le ring de sumo est né d'un tournoi géant : en 1578, Oda Nobunaga a réuni 1 500 lutteurs dans son château, et on a tracé des cercles pour faire combattre plusieurs paires à la fois. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelles sont les deux façons de perdre un combat ?</summary><p>Sortir du cercle, ou toucher le sol avec une partie du corps autre que la plante des pieds.</p></details>
+  <details><summary>2. Combien de tournois officiels par an, et de combien de jours ?</summary><p>Six tournois de 15 jours : trois à Tokyo, un à Osaka, un à Nagoya et un à Fukuoka.</p></details>
+  <details><summary>3. Pourquoi les lutteurs jettent-ils du sel avant le combat ?</summary><p>Pour purifier symboliquement le ring, un geste hérité du shintō.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> un tournoi au Kokugikan de Ryōgoku (Tokyo), en janvier, mai ou septembre ; on peut aussi assister à l'entraînement matinal de certaines écuries.</li>
+    <li><b>Regarder :</b> <i>Sanctuary</i> (Netflix, 2023), série japonaise de fiction sur la vie dans une écurie de sumo.</li>
+    <li><b>Goûter :</b> un <i>chankonabe</i>, proposé par de nombreux restaurants du quartier de Ryōgoku.</li>
+    <li><b>Fiches liées à faire :</b> le shintoïsme · les samouraïs · le judo</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Sumo">Wikipédia – Sumo</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Sumo">Wikipedia – Sumo</a></li>
+    <li><a href="https://www.japantimes.co.jp/sports/2018/09/21/sumo/sumo-101-yokozuna/">The Japan Times – Sumo 101: Yokozuna</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
