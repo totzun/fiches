@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La carte à puce</title>
+<meta name="description" content="Fiche de culture générale : la carte à puce, brevetée par Roland Moreno en 1974, un mini-ordinateur sécurisé glissé dans un rectangle de plastique de 85,60 × 53,98 mm.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#eceefb,#1d1f3a);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f0f1fc,#232548);--cl:light-dark(#4338ca,#a9acf6);--gold:#d9b44a;--gold2:#b58f2a;--hot:light-dark(#c25e12,#f0a565)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .g{fill:#3a2a00;font:600 13px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .pad{fill:var(--gold);stroke:var(--gold2);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Électronique</span>
+  <h1>La carte à puce</h1>
+  <p><b>En une phrase :</b> un petit ordinateur sécurisé noyé dans un rectangle de plastique, breveté par le Français Roland Moreno en 1974, qui garde ses secrets pour lui et sert aujourd'hui à payer, téléphoner, voyager et prouver son identité.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une puce qui calcule, pas seulement une mémoire.</b> Contrairement à la piste magnétique, que l'on peut lire et recopier, la puce contient le plus souvent un microprocesseur qui vérifie le code et chiffre les échanges sans jamais livrer ses secrets.</li>
+    <li><b>Une invention française des années 1970.</b> Roland Moreno dépose son premier brevet le 25 mars 1974 ; Michel Ugon, chez Bull, réunit en 1978 processeur et mémoire sur une seule puce. Le grand public la découvre avec la Télécarte en 1983, puis la carte bancaire en 1992.</li>
+    <li><b>Partout, souvent invisible.</b> Carte SIM, carte Vitale, passe de transport, passeport : des milliards de puces sont fabriquées chaque année, de plus en plus en mode sans contact.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔎</span>Anatomie d'une carte à puce</h2>
+  <svg viewBox="0 0 900 466" role="img" aria-label="Schéma d'une carte au format ID-1, de 85,60 sur 53,98 millimètres et 0,76 millimètre d'épaisseur. À gauche, une plaque de contacts dorés ; la puce est cachée dessous. Une antenne peut faire le tour de la carte pour le sans-contact. Un agrandissement montre les huit contacts de la norme ISO 7816 : C1 alimentation, C2 remise à zéro, C3 horloge, C4 réservé, C5 masse, C6 tension de programmation inutilisée, C7 données, C8 réservé.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Une carte au format « ID-1 » (dimensions à l'échelle, contacts agrandis à droite)</text>
+
+    <!-- la carte -->
+    <rect x="20" y="60" width="428" height="270" rx="16" fill="var(--chip)" stroke="var(--cl)" stroke-width="2.5"/>
+    <!-- antenne -->
+    <rect x="38" y="78" width="392" height="234" rx="10" fill="none" stroke="var(--hot)" stroke-width="2" stroke-dasharray="7 5"/>
+    <rect x="46" y="86" width="376" height="218" rx="8" fill="none" stroke="var(--hot)" stroke-width="2" stroke-dasharray="7 5"/>
+    <!-- micromodule -->
+    <rect class="pad" x="72" y="150" width="64" height="54" rx="8"/>
+    <g stroke="var(--gold2)" stroke-width="1.5"><path d="M104 150V204"/><path d="M72 163.5H136M72 177H136M72 190.5H136"/></g>
+    <text class="b" x="160" y="168">Micromodule</text>
+    <text class="s" x="160" y="186">contacts dorés ;</text>
+    <text class="s" x="160" y="203">la puce est cachée dessous</text>
+    <text class="s" x="234" y="290" text-anchor="middle" fill="var(--hot)" style="fill:var(--hot)">antenne dans l'épaisseur (cartes sans contact)</text>
+
+    <!-- cotes -->
+    <path d="M20 352H448" stroke="var(--mute)" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <text class="b" x="234" y="374" text-anchor="middle">85,60 mm</text>
+    <path d="M462 60V330" stroke="var(--mute)" stroke-width="1.5" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <text class="b" x="470" y="200">53,98</text>
+    <text class="b" x="470" y="218">mm</text>
+    <text class="s" x="20" y="404">Épaisseur : 0,76 mm. Même format que la plupart des cartes bancaires, d'identité et de transport.</text>
+
+    <!-- lien vers zoom -->
+
+    <!-- zoom des 8 contacts -->
+    <rect x="644" y="102" width="132" height="226" rx="14" fill="var(--gold)" stroke="var(--gold2)" stroke-width="2"/>
+    <g class="pad"><rect x="652" y="110" width="54" height="48" rx="6"/><rect x="652" y="166" width="54" height="48" rx="6"/><rect x="652" y="222" width="54" height="48" rx="6"/><rect x="652" y="278" width="54" height="42" rx="6"/>
+    <rect x="714" y="110" width="54" height="48" rx="6"/><rect x="714" y="166" width="54" height="48" rx="6"/><rect x="714" y="222" width="54" height="48" rx="6"/><rect x="714" y="278" width="54" height="42" rx="6"/></g>
+    <g class="g" text-anchor="middle">
+      <text x="679" y="139" class="g">VCC</text><text x="679" y="195" class="g">RST</text><text x="679" y="251" class="g">CLK</text><text x="679" y="304" class="g">—</text>
+      <text x="741" y="139" class="g">GND</text><text x="741" y="195" class="g">VPP</text><text x="741" y="251" class="g">I/O</text><text x="741" y="304" class="g">—</text>
+    </g>
+    <g text-anchor="end">
+      <text class="b" x="632" y="132">C1 Alimentation</text>
+      <text class="b" x="632" y="188">C2 Remise à zéro</text>
+      <text class="b" x="632" y="244">C3 Horloge</text>
+      <text class="b" x="632" y="298">C4 Réservé</text>
+    </g>
+    <text class="b" x="788" y="132">C5 Masse</text>
+    <text class="b" x="788" y="188">C6 Inutilisé</text>
+    <text class="b" x="788" y="244">C7 Données</text>
+    <text class="b" x="788" y="298">C8 Réservé</text>
+    <text class="h" x="710" y="88" text-anchor="middle">Les 8 contacts</text>
+    <text class="s" x="710" y="352" text-anchor="middle">norme ISO/CEI 7816</text>
+    <text class="s" x="20" y="427">Le lecteur fournit le courant (C1) et le rythme (C3) ; tout le dialogue passe par un seul fil de données (C7).</text>
+    <text class="s" x="20" y="450">La disposition et la forme des contacts varient d'un fabricant à l'autre ; leur rôle et leur position sont normalisés.</text>
+  </svg>
+  <p class="cap">C6 servait à fournir une tension de programmation aux toutes premières puces ; les cartes actuelles ne l'utilisent plus.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Inventeur</dt><dd>Roland Moreno (1945-2012), brevet du 25 mars 1974</dd>
+    <dt>Format</dt><dd>ID-1 : 85,60 × 53,98 mm, 0,76 mm d'épaisseur</dd>
+    <dt>Contenu</dt><dd>Un microprocesseur, de la mémoire morte, un peu de mémoire vive, une mémoire de stockage (EEPROM ou flash)</dd>
+    <dt>Liaison</dt><dd>Par contacts, sans contact (ondes radio), ou les deux (cartes « mixtes »)</dd>
+    <dt>Normes</dt><dd>ISO/CEI 7816 (contacts), ISO/CEI 14443 (sans contact), EMV (paiement)</dd>
+    <dt>Production</dt><dd>10,5 milliards de puces pour cartes en 2015, dont 5,44 milliards de cartes SIM</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📡</span>Et le sans-contact ?</h2>
+  <p>Une carte sans contact n'a pas de pile. Une antenne, faite de quelques spires moulées dans le plastique, capte le champ radio émis par le terminal.</p>
+  <ul class="list">
+    <li>Ce signal est converti en <b>courant</b> pour alimenter la puce…</li>
+    <li>… et en <b>horloge</b> qui synchronise les échanges.</li>
+  </ul>
+  <p>Il faut donc approcher la carte à quelques centimètres : loin du lecteur, elle est inerte. Les passes de transport comme Navigo sont des cartes mixtes, lisibles avec ou sans contact.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">💳</span>Ce qui se passe quand on paie avec la puce</h2>
+  <svg viewBox="0 0 900 220" role="img" aria-label="Cinq étapes d'un paiement par carte à puce : 1, le terminal alimente la puce ; 2, la carte répond et se présente ; 3, le code tapé est comparé à l'intérieur de la puce ; 4, la puce calcule un code unique pour la transaction ; 5, la banque vérifie ce code et accepte ou refuse.">
+    <defs><marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker></defs>
+    <text class="t" x="20" y="26">Un paiement « avec code », en 5 temps (simplifié)</text>
+    <g class="chip">
+      <rect x="20" y="50" width="152" height="150" rx="12"/><rect x="202" y="50" width="152" height="150" rx="12"/><rect x="384" y="50" width="152" height="150" rx="12"/><rect x="566" y="50" width="152" height="150" rx="12"/><rect x="748" y="50" width="132" height="150" rx="12"/>
+    </g>
+    <g stroke="var(--cl)" stroke-width="2.5" marker-end="url(#an)"><path d="M174 125H198"/><path d="M356 125H380"/><path d="M538 125H562"/><path d="M720 125H744"/></g>
+    <g class="h"><text x="34" y="80">1. Contact</text><text x="216" y="80">2. Bonjour</text><text x="398" y="80">3. Le code</text><text x="580" y="80">4. Le sceau</text><text x="762" y="80">5. La banque</text></g>
+    <g class="s">
+      <text x="34" y="108">Le terminal</text><text x="34" y="127">alimente la puce</text><text x="34" y="146">et lui donne</text><text x="34" y="165">son horloge.</text>
+      <text x="216" y="108">La carte répond</text><text x="216" y="127">et annonce</text><text x="216" y="146">comment elle</text><text x="216" y="165">va dialoguer.</text>
+      <text x="398" y="108">Le code tapé est</text><text x="398" y="127">comparé dans la</text><text x="398" y="146">puce ; il n'en sort</text><text x="398" y="165">jamais.</text>
+      <text x="580" y="108">La puce calcule</text><text x="580" y="127">un code unique</text><text x="580" y="146">pour ce paiement</text><text x="580" y="165">(cryptogramme).</text>
+      <text x="762" y="108">Elle vérifie</text><text x="762" y="127">ce code et</text><text x="762" y="146">accepte ou</text><text x="762" y="165">refuse.</text>
+    </g>
+  </svg>
+  <p class="cap">Recopier la carte ne suffit pas : sans la clé secrète enfermée dans la puce, impossible de produire un cryptogramme valable.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1967-1968</b><span>En Allemagne, Helmut Gröttrup puis Jürgen Dethloff déposent des brevets sur un circuit électronique d'identification inviolable, glissé dans une carte.</span></li>
+    <li><b>25 mars 1974</b><span>Roland Moreno brevète une mémoire sécurisée portable. En 1975, il ajoute la comparaison du code à l'intérieur de la puce et le compteur d'erreurs.</span></li>
+    <li><b>1977-1978</b><span>Michel Ugon (Bull) crée une carte à microprocesseur à deux puces, puis brevète en 1978 le SPOM, processeur et mémoire réunis sur une seule puce.</span></li>
+    <li><b>1981</b><span>Premiers essais grandeur nature en France, à Blois, Caen et Lyon.</span></li>
+    <li><b>1983</b><span>La Télécarte des cabines téléphoniques françaises : première diffusion de masse.</span></li>
+    <li><b>1992</b><span>Toutes les cartes bancaires françaises reçoivent une puce et le paiement avec code se généralise.</span></li>
+    <li><b>Années 1990</b><span>La carte SIM des téléphones GSM, la carte Vitale ; en 1994, première version de la norme internationale de paiement EMV.</span></li>
+    <li><b>2006</b><span>Premiers passeports électroniques en France. En 2024, le Centre Pompidou acquiert le premier prototype de Moreno pour les 50 ans de l'invention.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le micromodule</h3><p>La pastille dorée : 8 contacts qui relient la puce, cachée dessous, au lecteur.</p></div>
+    <div><h3>Le microprocesseur</h3><p>Il exécute un petit système d'exploitation et les calculs de chiffrement.</p></div>
+    <div><h3>La mémoire protégée</h3><p>Des zones que l'on ne peut ni lire ni réécrire de l'extérieur : codes, clés secrètes.</p></div>
+    <div><h3>Le code confidentiel</h3><p>Comparé dans la puce ; trop d'essais faux bloquent la carte.</p></div>
+    <div><h3>L'antenne</h3><p>Pour le sans-contact : elle récolte l'énergie et transporte les données.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une forteresse miniature.</b> L'idée clé de Moreno n'est pas de mettre de la mémoire dans une carte, mais de l'y enfermer. Ses brevets de 1974-1975 décrivent des « moyens inhibiteurs » : le code secret est comparé à l'intérieur de la carte, un compteur bloque la puce après plusieurs codes faux, et certaines zones de mémoire deviennent impossibles à lire ou à modifier. La carte ne répond donc jamais « voici mon code », seulement « oui » ou « non ».</p>
+  <p><b>De la mémoire au micro-ordinateur.</b> En 1977, Dethloff et Ugon proposent de confier ce contrôle à un microprocesseur. La carte peut alors être reprogrammée pour d'autres usages et faire des calculs de cryptographie. Le format SPOM d'Ugon, avec processeur et mémoire sur une seule puce, supprime une faiblesse : sur une carte à deux puces, on pouvait espionner les échanges entre elles. Aujourd'hui, une fois insérée dans un lecteur, la carte se comporte comme un petit ordinateur.</p>
+  <p><b>Une sécurité toujours attaquée.</b> Les pirates peuvent mesurer le temps de calcul ou la consommation électrique de la puce pour deviner ses secrets, provoquer des erreurs en perturbant son alimentation, ou la mettre à nu à l'acide pour y poser des sondes. Les fabricants répondent par des protections matérielles et logicielles : c'est une course permanente.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La carte à puce est l'un des objets électroniques les plus répandus au monde. Elle a rendu le paiement par carte assez sûr pour détrôner le chèque : en France, les paiements par carte ont dépassé ceux par chèque dès 2001.</p>
+  <p>Son principe, un coffre-fort électronique qui calcule sans livrer ses clés, se retrouve aujourd'hui dans les téléphones (eSIM, paiement mobile), les badges d'entreprise, les cartes d'identité et les passeports.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le premier brevet de Moreno portait sur une bague. Il aurait pu s'inspirer de <i>La Nuit des temps</i> de Barjavel (1968), où l'on paie avec une bague reliée à un ordinateur central.</li>
+    <li>En 2000, Moreno a promis un million de francs à qui parviendrait à lire ou écrire un bit dans les zones protégées par ses brevets. Personne n'a touché la prime.</li>
+    <li>Avant la généralisation de 1992, plusieurs millions de cartes bancaires ont été détruites sur ordre des banques : leur code secret pouvait être lu avec un simple jouet du commerce.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« La pastille dorée, c'est la puce. »</b> Non : ce sont les contacts du micromodule. La puce, minuscule, est cachée dessous.</li>
+    <li><b>« Le code est écrit sur la piste ou envoyé à la banque. »</b> Avec la puce, il est vérifié à l'intérieur de la carte elle-même.</li>
+    <li><b>« Moreno a tout inventé seul. »</b> Des Allemands, un Japonais et des Américains ont eu des idées voisines dès la fin des années 1960 ; Moreno a apporté la mémoire sécurisée, Ugon le microprocesseur sur une seule puce.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Micromodule</b></dt><dd style="margin:0 0 8px">Circuit doré très mince qui porte les contacts et protège la puce.</dd>
+    <dt><b>EEPROM</b></dt><dd style="margin:0 0 8px">Mémoire qui garde ses données sans courant et peut être réécrite électriquement.</dd>
+    <dt><b>Cryptogramme</b></dt><dd style="margin:0 0 8px">Code chiffré calculé par la puce pour prouver qu'elle est authentique.</dd>
+    <dt><b>Carte SIM</b></dt><dd style="margin:0 0 8px">Module d'identité d'abonné : la carte à puce des téléphones mobiles.</dd>
+    <dt><b>NFC</b></dt><dd style="margin:0">Communication en champ proche : une liaison radio de quelques centimètres.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Votre carte bancaire ne donne jamais votre code au terminal : elle le vérifie elle-même et répond juste oui ou non. C'est toute l'idée de Roland Moreno, un autodidacte qui avait été balayeur et journaliste avant de déposer son brevet en 1974. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelle carte a fait découvrir la puce au grand public français, et quand ?</summary><p>La Télécarte des cabines téléphoniques, à partir de 1983.</p></details>
+  <details><summary>2. Que fait le contact C7 d'une carte à puce ?</summary><p>Il transporte les données, dans les deux sens, entre la carte et le lecteur.</p></details>
+  <details><summary>3. D'où une carte sans contact tire-t-elle son énergie ?</summary><p>Du champ radio du terminal, capté par son antenne et converti en courant.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Roland Moreno, <i>Carte à puce : l'histoire secrète</i>, L'Archipel, 2002 ; et, pour l'inspiration, <i>La Nuit des temps</i> de René Barjavel.</li>
+    <li><b>Voir :</b> le premier prototype de Moreno, entré en 2024 dans les collections du Musée national d'art moderne (Centre Pompidou).</li>
+    <li><b>Fiches liées :</b> <a href="transistor.html">Le transistor</a>, la brique de base de toute puce · <a href="machine-enigma.html">La machine Enigma</a>, pour l'histoire du chiffrement.</li>
+    <li><b>Fiches liées à faire :</b> la cryptographie à clé publique · le téléphone portable</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Carte_%C3%A0_puce">Wikipédia – Carte à puce</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Roland_Moreno">Wikipédia – Roland Moreno</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Smart_card">Wikipedia – Smart card</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/ISO/IEC_7816">Wikipedia – ISO/IEC 7816</a> et <a href="https://en.wikipedia.org/wiki/ISO/IEC_7810">ISO/IEC 7810</a></li>
+    <li><a href="https://www.analog.com/en/resources/technical-articles/the-ds8007-and-smart-card-interface-fundamentals.html">Analog Devices – Smart Card Interface Fundamentals</a></li>
+    <li><a href="https://cloudsecurityalliance.org/articles/what-is-a-cryptogram-on-a-credit-card">Cloud Security Alliance – What is a cryptogram on a credit card?</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
