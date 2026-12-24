@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'espéranto</title>
+<meta name="description" content="Fiche de culture générale : l'espéranto, la langue internationale construite publiée par Zamenhof en 1887, sa grammaire sans exception, son histoire et ses locuteurs aujourd'hui.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#137a7f;--c2:light-dark(#e3f3f3,#132628);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#eef8f8,#17302f);--cl:light-dark(#137a7f,#5cc8cc);--hot:light-dark(#b8561a,#f0a066);--grn:light-dark(#2e8b3e,#6fd07f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:var(--ink);font:600 17px Inter,sans-serif}
+.fig .e{fill:var(--hot)}
+.fig .r{fill:var(--cl)}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .root{fill:var(--c2);stroke:var(--cl);stroke-width:2.5}
+.fig .bar{fill:var(--c);opacity:.85}
+.fig .ln{stroke:var(--cl);stroke-width:2;fill:none;opacity:.7}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.eo{font-style:italic;color:var(--cl);font-weight:600}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Société · Langues</span>
+  <h1>L'espéranto</h1>
+  <p><b>En une phrase :</b> une langue inventée en 1887 par un médecin de Varsovie pour que les peuples se parlent d'égal à égal ; sa grammaire n'a aucune exception et elle compte aujourd'hui des dizaines de milliers de locuteurs, jusqu'à 2 millions selon certaines estimations.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une langue construite, pensée pour être la deuxième langue de tous.</b> Louis-Lazare Zamenhof la publie le 26 juillet 1887 sous le pseudonyme de « Doktoro Esperanto », « le docteur qui espère ». Le pseudonyme est devenu le nom de la langue.</li>
+    <li><b>Une grammaire régulière, des mots en Lego.</b> Chaque catégorie de mot a sa terminaison (-o pour les noms, -a pour les adjectifs, -as pour le présent…) et l'on fabrique des milliers de mots en ajoutant préfixes et suffixes à un petit stock de racines.</li>
+    <li><b>La seule langue construite qui a vraiment pris.</b> Elle a ses congrès mondiaux depuis 1905, sa littérature, sa Wikipédia (environ 394 000 articles) et même environ un millier de locuteurs de naissance. Elle n'est pourtant la langue officielle d'aucun État.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧱</span>Comment se construit un mot</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Schéma : à gauche, la racine lern (apprendre) combinée à des terminaisons et suffixes donne lerni (apprendre), lernas (apprend), lernis (apprenait), lernos (apprendra), lernejo (école) et lernanto (élève). À droite, la racine bon donne bona (bon), bone (bien), bono (le bien), malbona (mauvais) et bonaj (bons). En bas, la phrase La hundo vidas la katon signifie le chien voit le chat ; la terminaison -n marque le complément d'objet, si bien qu'on peut changer l'ordre des mots sans changer le sens.">
+    <text class="t" x="20" y="26">Une racine + des pièces fixes = une famille de mots</text>
+    <!-- Racine lern -->
+    <rect class="root" x="30" y="150" width="140" height="64" rx="12"/>
+    <text class="w" x="100" y="180" text-anchor="middle"><tspan class="r">lern-</tspan></text>
+    <text class="s" x="100" y="202" text-anchor="middle">« apprendre »</text>
+    <g class="ln">
+      <path d="M170 182 C200 182 200 70 236 70"/>
+      <path d="M170 182 C205 182 205 120 236 120"/>
+      <path d="M170 182 C210 182 210 170 236 170"/>
+      <path d="M170 182 C210 182 210 220 236 220"/>
+      <path d="M170 182 C205 182 205 270 236 270"/>
+      <path d="M170 182 C200 182 200 320 236 320"/>
+    </g>
+    <g>
+      <rect class="chip" x="240" y="50" width="200" height="40" rx="8"/>
+      <text class="w" x="254" y="76"><tspan class="r">lern</tspan><tspan class="e">i</tspan></text><text class="s" x="430" y="75" text-anchor="end">apprendre</text>
+      <rect class="chip" x="240" y="100" width="200" height="40" rx="8"/>
+      <text class="w" x="254" y="126"><tspan class="r">lern</tspan><tspan class="e">as</tspan></text><text class="s" x="430" y="125" text-anchor="end">apprend (présent)</text>
+      <rect class="chip" x="240" y="150" width="200" height="40" rx="8"/>
+      <text class="w" x="254" y="176"><tspan class="r">lern</tspan><tspan class="e">is</tspan></text><text class="s" x="430" y="175" text-anchor="end">apprenait (passé)</text>
+      <rect class="chip" x="240" y="200" width="200" height="40" rx="8"/>
+      <text class="w" x="254" y="226"><tspan class="r">lern</tspan><tspan class="e">os</tspan></text><text class="s" x="430" y="225" text-anchor="end">apprendra (futur)</text>
+      <rect class="chip" x="240" y="250" width="200" height="40" rx="8"/>
+      <text class="w" x="254" y="276"><tspan class="r">lern</tspan><tspan class="e">ejo</tspan></text><text class="s" x="430" y="275" text-anchor="end">école (-ej- = lieu)</text>
+      <rect class="chip" x="240" y="300" width="200" height="40" rx="8"/>
+      <text class="w" x="254" y="326"><tspan class="r">lern</tspan><tspan class="e">anto</tspan></text><text class="s" x="430" y="325" text-anchor="end">élève</text>
+    </g>
+    <!-- Racine bon -->
+    <rect class="root" x="500" y="150" width="140" height="64" rx="12"/>
+    <text class="w" x="570" y="180" text-anchor="middle"><tspan class="r">bon-</tspan></text>
+    <text class="s" x="570" y="202" text-anchor="middle">« bon »</text>
+    <g class="ln">
+      <path d="M640 182 C668 182 668 70 696 70"/>
+      <path d="M640 182 C672 182 672 120 696 120"/>
+      <path d="M640 182 C676 182 676 170 696 170"/>
+      <path d="M640 182 C676 182 676 220 696 220"/>
+      <path d="M640 182 C672 182 672 270 696 270"/>
+    </g>
+    <g>
+      <rect class="chip" x="700" y="50" width="180" height="40" rx="8"/>
+      <text class="w" x="714" y="76"><tspan class="r">bon</tspan><tspan class="e">a</tspan></text><text class="s" x="870" y="75" text-anchor="end">bon (adjectif)</text>
+      <rect class="chip" x="700" y="100" width="180" height="40" rx="8"/>
+      <text class="w" x="714" y="126"><tspan class="r">bon</tspan><tspan class="e">e</tspan></text><text class="s" x="870" y="125" text-anchor="end">bien (adverbe)</text>
+      <rect class="chip" x="700" y="150" width="180" height="40" rx="8"/>
+      <text class="w" x="714" y="176"><tspan class="r">bon</tspan><tspan class="e">o</tspan></text><text class="s" x="870" y="175" text-anchor="end">le bien (nom)</text>
+      <rect class="chip" x="700" y="200" width="180" height="40" rx="8"/>
+      <text class="w" x="714" y="226"><tspan class="e">mal</tspan><tspan class="r">bon</tspan><tspan class="e">a</tspan></text><text class="s" x="870" y="225" text-anchor="end">mauvais</text>
+      <rect class="chip" x="700" y="250" width="180" height="40" rx="8"/>
+      <text class="w" x="714" y="276"><tspan class="r">bon</tspan><tspan class="e">aj</tspan></text><text class="s" x="870" y="275" text-anchor="end">bons (pluriel)</text>
+    </g>
+    <text class="s" x="500" y="326">mal- = le contraire · -j = le pluriel</text>
+    <!-- phrase -->
+    <line x1="20" y1="362" x2="880" y2="362" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="h" x="20" y="392">Le -n du complément libère l'ordre des mots</text>
+    <text class="w" x="20" y="424">La hundo vidas la kato<tspan class="e">n</tspan>.</text>
+    <text class="s" x="250" y="424">= Le chien voit le chat.</text>
+    <text class="w" x="480" y="424">La kato<tspan class="e">n</tspan> vidas la hundo.</text>
+    <text class="s" x="710" y="424">= même sens !</text>
+    <text class="s" x="20" y="454">En couleur : la racine (vert-bleu) et les pièces grammaticales (orange), toujours les mêmes, sans exception.</text>
+  </svg>
+  <p class="cap">Exemples réels de la langue. Les verbes ne changent pas selon la personne : <span class="eo">mi lernas</span> (j'apprends), <span class="eo">ili lernas</span> (ils apprennent).</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom</dt><dd>Esperanto, d'abord appelé « Langue internationale » (<span class="eo">Lingvo Internacia</span>)</dd>
+    <dt>Créateur</dt><dd>Louis-Lazare Zamenhof, ophtalmologiste juif né à Białystok (Empire russe, aujourd'hui Pologne)</dd>
+    <dt>Naissance</dt><dd>26 juillet 1887, à Varsovie, avec un premier manuel en russe</dd>
+    <dt>Alphabet</dt><dd>28 lettres latines, dont 6 accentuées (ĉ, ĝ, ĥ, ĵ, ŝ, ŭ) ; ni q, ni w, ni x, ni y</dd>
+    <dt>Prononciation</dt><dd>Une lettre = un son ; accent toujours sur l'avant-dernière syllabe</dd>
+    <dt>Vocabulaire</dt><dd>Environ 80 % de racines d'origine romane (latin, français, italien…), le reste germanique, grec et slave</dd>
+    <dt>Symboles</dt><dd>L'étoile verte à cinq branches, le drapeau vert et blanc (adopté en 1905)</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">👥</span>Combien de locuteurs ?</h2>
+  <p>Personne ne tient de registre. Le linguiste finlandais Jouko Lindstedt a proposé en 1996 cette pyramide d'ordres de grandeur :</p>
+  <svg viewBox="0 0 440 250" role="img" aria-label="Estimation de Jouko Lindstedt sur une échelle logarithmique : environ 1 000 locuteurs natifs, 10 000 avec un niveau proche de la langue maternelle, 100 000 qui parlent couramment, 1 million qui comprennent et parlent parfois, 10 millions qui l'ont étudiée un jour.">
+    <g>
+      <rect class="bar" x="10" y="12" width="50" height="34" rx="5"/>
+      <text class="b" x="72" y="35">1 000 · natifs</text>
+      <rect class="bar" x="10" y="58" width="100" height="34" rx="5"/>
+      <text class="b" x="122" y="81">10 000 · quasi natifs</text>
+      <rect class="bar" x="10" y="104" width="150" height="34" rx="5"/>
+      <text class="b" x="172" y="127">100 000 · courants</text>
+      <rect class="bar" x="10" y="150" width="200" height="34" rx="5"/>
+      <text class="b" x="222" y="166">1 million</text><text class="s" x="222" y="182">usage occasionnel</text>
+      <rect class="bar" x="10" y="196" width="250" height="34" rx="5"/>
+      <text class="b" x="272" y="212">10 millions</text><text class="s" x="272" y="228">l'ont étudié</text>
+    </g>
+  </svg>
+  <p class="cap">Échelle logarithmique : chaque barre vaut dix fois la précédente.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Vers 1878</b><span>À 19 ans, le lycéen Zamenhof présente un premier projet de langue à ses camarades. Dans sa ville natale, Russes, Polonais, Allemands et Juifs vivent côte à côte sans se comprendre.</span></li>
+    <li><b>26 juillet 1887</b><span>Parution à Varsovie du premier manuel, l'<i>Unua Libro</i> (« premier livre ») : la grammaire et 917 racines, de quoi former des dizaines de milliers de mots.</span></li>
+    <li><b>1905</b><span>Publication du <i>Fundamento de Esperanto</i>, socle intangible de la langue. Premier congrès mondial à Boulogne-sur-Mer : l'espéranto devient une langue parlée.</span></li>
+    <li><b>1907-1908</b><span>Schisme de l'ido, version réformée défendue notamment par Louis Couturat et Louis de Beaufront. Fondation de l'Association universelle d'espéranto (UEA) en 1908.</span></li>
+    <li><b>1922</b><span>La Société des Nations recommande d'enseigner l'espéranto à l'école ; la France, qui défend le français comme langue diplomatique, l'interdit dans ses écoles (jusqu'en 1924).</span></li>
+    <li><b>Années 1930</b><span>Persécutions : l'Allemagne nazie y voit une langue « juive » et internationaliste ; en URSS, de 1937 à 1956, des espérantistes sont arrêtés et exécutés.</span></li>
+    <li><b>1954</b><span>À Montevideo, l'UNESCO adopte une première résolution favorable à l'espéranto (une autre suit en 1985).</span></li>
+    <li><b>28 mai 2015</b><span>Lancement d'un cours gratuit sur l'application Duolingo : des centaines de milliers d'inscrits en quelques années.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Zamenhof</h3><p>Ophtalmologiste polyglotte : il connaissait plus ou moins 13 langues, du yiddish au latin.</p></div>
+    <div><h3>Le <i>Fundamento</i></h3><p>Texte de 1905 que nul ne peut modifier : la langue évolue en ajoutant, jamais en abrogeant.</p></div>
+    <div><h3>L'Akademio</h3><p>L'Académie d'espéranto, inspirée de l'Académie française, veille sur l'évolution de la langue.</p></div>
+    <div><h3>L'UEA</h3><p>L'Association universelle d'espéranto (1908), en relation consultative avec l'ONU et l'UNESCO.</p></div>
+    <div><h3>Le congrès mondial</h3><p>Chaque été depuis 1905, sauf pendant les guerres : 2 000 participants en moyenne, jusqu'à 6 000.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une idée d'égalité.</b> Zamenhof ne voulait pas remplacer les langues nationales. Il voulait une langue « pont », que chacun apprend en plus de la sienne, pour qu'aucun interlocuteur n'ait l'avantage de parler dans sa langue maternelle. D'où son nom de « langue auxiliaire internationale ». Juste avant lui, le volapük de Johann Martin Schleyer avait connu un bref succès ; beaucoup de ses partisans passent à l'espéranto, plus simple.</p>
+  <p><b>Une langue facile… pour qui ?</b> L'espéranto mêle des racines surtout européennes et une mécanique originale : des morceaux invariables qui s'emboîtent, un peu comme en turc ou en chinois. Apprendre une racine et une dizaine d'affixes donne accès à toute une famille de mots, et il n'y a ni verbes irréguliers ni genres arbitraires. Les critiques notent que le vocabulaire reste plus familier aux Européens ; un statisticien a toutefois montré que la proximité de la langue maternelle n'explique pas où l'espéranto est le plus parlé.</p>
+  <p><b>Une communauté plutôt qu'un pays.</b> Faute d'État, l'espéranto vit par ses associations, ses congrès, ses livres (plus de 25 000 titres), ses chansons et un réseau d'hébergement chez l'habitant, le <span class="eo">Pasporta Servo</span>. Il est aussi devenu langue de famille : des couples qui n'ont pas d'autre langue commune l'ont transmise à leurs enfants.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'espéranto pose une question toujours actuelle : faut-il une langue commune mondiale, et laquelle ? Aujourd'hui, c'est l'anglais qui joue ce rôle, avec un avantage pour ceux dont c'est la langue maternelle. Les espérantistes défendent une solution neutre ; leurs contradicteurs jugent la partie perdue face à l'anglais.</p>
+  <p>Internet lui a donné un second souffle : cours en ligne gratuits, Duolingo, applications pour trouver des locuteurs près de chez soi, et une Wikipédia, <span class="eo">Vikipedio</span>, qui est la plus grande en langue construite.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Il existe un film d'horreur tourné entièrement en espéranto : <i>Incubus</i> (1965), avec William Shatner peu avant <i>Star Trek</i>.</li>
+    <li>Dans <i>Le Dictateur</i> (1940) de Chaplin, les enseignes du ghetto sont écrites en espéranto.</li>
+    <li>Deux astéroïdes portent les noms 1421 Esperanto et 1462 Zamenhof ; une île de l'Antarctique s'appelle Esperanto.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est une langue morte, personne ne la parle. »</b> Non : elle n'a jamais été très répandue, mais elle est vivante, avec des congrès annuels, des médias et des locuteurs natifs.</li>
+    <li><b>« Elle devait remplacer toutes les langues. »</b> Non : le projet est celui d'une deuxième langue commune, à côté de la langue maternelle.</li>
+    <li><b>« C'est une langue officielle de l'ONU ou de l'Europe. »</b> Non : elle n'est officielle nulle part, malgré le soutien de l'UNESCO.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Langue construite</b></dt><dd style="margin:0 0 8px">Langue créée volontairement par une ou plusieurs personnes, et non issue d'une évolution naturelle.</dd>
+    <dt><b>Langue auxiliaire</b></dt><dd style="margin:0 0 8px">Langue destinée à servir d'intermédiaire entre des personnes de langues maternelles différentes.</dd>
+    <dt><b>Agglutinante</b></dt><dd style="margin:0 0 8px">Qui forme ses mots en collant des éléments invariables les uns aux autres.</dd>
+    <dt><b>Accusatif</b></dt><dd style="margin:0 0 8px">Cas grammatical du complément d'objet direct ; en espéranto, la terminaison -n.</dd>
+    <dt><b>Espérantiste / <span class="eo">denaskulo</span></b></dt><dd style="margin:0">Personne qui parle l'espéranto / locuteur qui l'a appris dès la naissance.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le mot espéranto vient d'un pseudonyme : Zamenhof signait "Doktoro Esperanto", le docteur qui espère. Et en 1922, c'est la France qui a fait barrage à la Société des Nations, pour protéger le français. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. En quelle année et dans quelle ville paraît le premier manuel d'espéranto ?</summary><p>En 1887 (le 26 juillet), à Varsovie, alors dans l'Empire russe.</p></details>
+  <details><summary>2. Que signifient les terminaisons -o, -a et -as ?</summary><p>-o marque un nom, -a un adjectif, -as un verbe au présent.</p></details>
+  <details><summary>3. Où s'est tenu le premier congrès mondial d'espéranto ?</summary><p>À Boulogne-sur-Mer, en 1905.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Apprendre :</b> les cours gratuits lernu! ou Duolingo (cours depuis le français).</li>
+    <li><b>Lire :</b> <i>Gerda malaperis!</i> de Claude Piron, court roman policier conçu pour les débutants.</li>
+    <li><b>Visiter :</b> le musée de l'espéranto de Vienne, rattaché à la Bibliothèque nationale d'Autriche.</li>
+    <li><b>Fiches liées à faire :</b> les langues construites (volapük, ido, klingon) · la Société des Nations · l'anglais, langue mondiale</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Esp%C3%A9ranto">Wikipédia – Espéranto</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Esperanto">Wikipedia – Esperanto</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
