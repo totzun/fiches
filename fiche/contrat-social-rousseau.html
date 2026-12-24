@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le Contrat social de Rousseau</title>
+<meta name="description" content="Fiche de culture générale : Du contrat social (1762) de Jean-Jacques Rousseau, le traité qui fonde le pouvoir légitime sur la souveraineté du peuple et la volonté générale.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eceef2,#1f222b);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f3f4f7,#232733);--cl:light-dark(#4a5568,#b4bfd0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:13.5px Inter,sans-serif}
+.fig .wh{fill:#fff;font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:#4a5568}
+.fig .ar{stroke:var(--cl);stroke-width:3;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:8px 10px;text-align:left;vertical-align:top}
+.cmp th{color:var(--cl);font-weight:600}
+.cmp tr:last-child td{border-bottom:0}
+.tw{overflow-x:auto}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie & Religions · Philosophie politique</span>
+  <h1>Le Contrat social de Rousseau</h1>
+  <p><b>En une phrase :</b> publié en 1762, ce traité de Jean-Jacques Rousseau soutient qu'un pouvoir n'est légitime que s'il vient du peuple lui-même, qui fait la loi selon la volonté générale.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une question : qu'est-ce qui rend un pouvoir légitime ?</b> Ni la force, ni la tradition, répond Rousseau. Seul un pacte passé entre tous, à égalité, peut fonder l'autorité.</li>
+    <li><b>Le peuple est souverain.</b> C'est lui qui fait la loi, et la loi doit exprimer la volonté générale, c'est-à-dire l'intérêt commun. Cette souveraineté ne se donne pas et ne se délègue pas.</li>
+    <li><b>Un texte qui a pesé sur l'histoire.</b> Condamné à sa parution, il devient une référence majeure de la Révolution française : en 1789, la Déclaration des droits de l'homme définit la loi comme « l'expression de la volonté générale ».</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🤝</span>Du pacte au corps politique</h2>
+  <svg viewBox="0 0 900 400" role="img" aria-label="Schéma en deux rangées. En haut : l'état de nature, où chacun vit pour soi, mène par le pacte social, où chacun se donne tout entier à la communauté, à l'état civil, où la liberté et l'égalité sont garanties par la loi. En bas, ce que le pacte met en place : le Souverain, c'est-à-dire le peuple assemblé, vote la loi ; le gouvernement l'exécute ; les sujets y obéissent. Une flèche relie les sujets au Souverain : ce sont les mêmes personnes, citoyens quand ils font la loi, sujets quand ils lui obéissent.">
+    <defs>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le raisonnement de Rousseau (schéma de principe)</text>
+    <!-- rangée 1 -->
+    <rect class="chip" x="20" y="44" width="250" height="104" rx="12"/>
+    <rect class="acc" x="325" y="44" width="250" height="104" rx="12"/>
+    <rect class="chip" x="630" y="44" width="250" height="104" rx="12"/>
+    <text class="h" x="38" y="72">État de nature</text>
+    <text class="s" x="38" y="96">Chacun vit pour soi : une</text>
+    <text class="s" x="38" y="116">liberté naturelle, mais sans</text>
+    <text class="s" x="38" y="136">autre garantie que sa force.</text>
+    <text class="wh" x="343" y="72">Le pacte social</text>
+    <text class="w" x="343" y="96">Chacun se donne tout entier</text>
+    <text class="w" x="343" y="116">à la communauté : la condition</text>
+    <text class="w" x="343" y="136">est donc égale pour tous.</text>
+    <text class="h" x="648" y="72">État civil</text>
+    <text class="s" x="648" y="96">Liberté civile et égalité,</text>
+    <text class="s" x="648" y="116">garanties par une loi</text>
+    <text class="s" x="648" y="136">commune à tous.</text>
+    <path d="M273 96H320" stroke="#7a8399" stroke-width="3" marker-end="url(#ag)"/>
+    <path d="M578 96H625" stroke="#7a8399" stroke-width="3" marker-end="url(#ag)"/>
+    <text class="b" x="450" y="182" text-anchor="middle">Ce que le pacte met en place</text>
+    <!-- rangée 2 -->
+    <rect class="chip" x="20" y="198" width="250" height="104" rx="12"/>
+    <rect class="chip" x="325" y="198" width="250" height="104" rx="12"/>
+    <rect class="chip" x="630" y="198" width="250" height="104" rx="12"/>
+    <text class="h" x="38" y="226">Le Souverain</text>
+    <text class="s" x="38" y="250">Le peuple assemblé. Il vote</text>
+    <text class="s" x="38" y="270">la loi, qui doit exprimer</text>
+    <text class="s" x="38" y="290">la volonté générale.</text>
+    <text class="h" x="343" y="226">Le gouvernement</text>
+    <text class="s" x="343" y="250">Un « corps intermédiaire »</text>
+    <text class="s" x="343" y="270">qui exécute les lois. Il ne</text>
+    <text class="s" x="343" y="290">les fait pas.</text>
+    <text class="h" x="648" y="226">Les sujets</text>
+    <text class="s" x="648" y="250">Chacun obéit à la loi,</text>
+    <text class="s" x="648" y="270">qui s'applique à tous</text>
+    <text class="s" x="648" y="290">de la même façon.</text>
+    <path d="M273 250H320" stroke="#7a8399" stroke-width="3" marker-end="url(#ag)"/>
+    <path d="M578 250H625" stroke="#7a8399" stroke-width="3" marker-end="url(#ag)"/>
+    <path class="ar" d="M755 304V328H145V308" marker-end="url(#ag)"/>
+    <text class="b" x="450" y="358" text-anchor="middle">Les mêmes personnes : citoyens quand ils font la loi, sujets quand ils lui obéissent.</text>
+    <text class="s" x="450" y="384" text-anchor="middle">« L'obéissance à la loi qu'on s'est prescrite est liberté » (livre I, chapitre 8)</text>
+  </svg>
+  <p class="cap">Puisque chacun obéit à une loi qu'il a contribué à faire, il n'obéit au fond qu'à lui-même : c'est ainsi que Rousseau concilie autorité et liberté.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Titre complet</dt><dd><i>Du contrat social ou Principes du droit politique</i></dd>
+    <dt>Auteur</dt><dd>Jean-Jacques Rousseau (1712-1778), « citoyen de Genève »</dd>
+    <dt>Parution</dt><dd>1762, à Amsterdam, chez Marc-Michel Rey</dd>
+    <dt>Genre</dt><dd>Traité de philosophie politique, en quatre livres</dd>
+    <dt>Notions clés</dt><dd>Pacte social, souveraineté du peuple, volonté générale</dd>
+    <dt>Première phrase</dt><dd>« L'homme est né libre, et partout il est dans les fers. »</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📜</span>La page de titre de 1762</h2>
+  <figure style="max-width:318px;margin:0 auto">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/db/Social_contract_rousseau_page.jpg" alt="Page de titre ancienne : « Du contract social ; ou, Principes du droit politique. Par J. J. Rousseau, citoyen de Genève », une petite gravure d'une figure féminine tenant une balance, puis « À Amsterdam, chez Marc Michel Rey, MDCCLXII »." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Page de titre de l'édition originale, Amsterdam, Marc-Michel Rey, 1762. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Social_contract_rousseau_page.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1712</b><span>Naissance de Rousseau à Genève, le 28 juin.</span></li>
+    <li><b>1743-1744</b><span>Secrétaire de l'ambassadeur de France à Venise, il découvre de près le fonctionnement d'un État et conçoit un grand ouvrage, les <i>Institutions politiques</i>.</span></li>
+    <li><b>1755</b><span><i>Discours sur l'origine et les fondements de l'inégalité parmi les hommes</i> : les bases du futur <i>Contrat social</i>.</span></li>
+    <li><b>1759-1760</b><span>Il renonce aux <i>Institutions politiques</i>, n'en garde qu'une partie et montre une première version, le « manuscrit de Genève », à son éditeur Rey.</span></li>
+    <li><b>1762</b><span>Parution du <i>Contrat social</i> à Amsterdam, la même année que l'<i>Émile</i>.</span></li>
+    <li><b>Juin 1762</b><span>L'<i>Émile</i> est condamné à Paris ; Genève condamne surtout le <i>Contrat social</i>, qui y est brûlé. Rousseau doit fuir.</span></li>
+    <li><b>1778</b><span>Mort de Rousseau à Ermenonville, le 2 juillet.</span></li>
+    <li><b>1789-1794</b><span>La Déclaration des droits de l'homme reprend la « volonté générale » ; en 1794, le corps de Rousseau est transféré au Panthéon.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini">
+    <div><h3>Le pacte social</h3><p>Chacun s'unit à tous en se donnant entièrement, avec ses droits, à la communauté. Personne n'y gagne de pouvoir sur les autres.</p></div>
+    <div><h3>Le Souverain</h3><p>Le peuple réuni en corps, qui fait les lois. Il ne peut ni se diviser, ni se donner un maître.</p></div>
+    <div><h3>La volonté générale</h3><p>Ce que veut le peuple en tant que corps, en visant l'intérêt commun. Elle « est toujours droite ».</p></div>
+    <div><h3>Le législateur</h3><p>Un guide exceptionnel qui propose les lois sans détenir aucun pouvoir ; seul le peuple les adopte.</p></div>
+    <div><h3>La religion civile</h3><p>Un petit nombre de croyances communes jugées utiles à la cité. Ce chapitre a fait scandale en 1762.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le point de départ.</b> Rousseau ne raconte pas l'histoire réelle des sociétés. Il cherche ce qui pourrait rendre un ordre politique juste, « en prenant les hommes tels qu'ils sont, et les lois telles qu'elles peuvent être ». Il écarte d'abord les fausses réponses : le « droit du plus fort » n'est pas un droit, et nul ne peut se vendre comme esclave, ni un peuple se donner à un roi.</p>
+  <p><b>Le pacte.</b> La solution est une association où chacun, en s'unissant à tous, « n'obéisse pourtant qu'à lui-même et reste aussi libre qu'auparavant ». Chacun se donne entièrement à la communauté : la condition étant la même pour tous, personne n'a intérêt à la rendre lourde pour les autres. On perd la liberté naturelle, illimitée mais fragile ; on gagne la liberté civile, garantie par la loi.</p>
+  <p><b>La loi et le gouvernement.</b> La loi, faite par tout le peuple pour tout le peuple, porte toujours sur des questions générales. Le gouvernement, lui, se contente de l'appliquer à des cas particuliers. Rousseau en tire une thèse radicale : la souveraineté ne peut pas être représentée. Les députés ne peuvent être que des auxiliaires du peuple, et une loi que le peuple n'a pas ratifiée lui-même « est nulle ».</p>
+  <div class="tw" style="margin-top:14px">
+    <table class="cmp">
+      <caption class="cap" style="caption-side:bottom;text-align:left">Trois théories du contrat social, résumées à grands traits.</caption>
+      <tr><th>Auteur</th><th>Pourquoi un contrat ?</th><th>Qui détient le pouvoir ?</th></tr>
+      <tr><td><b>Hobbes</b><br><i>Léviathan</i>, 1651</td><td>Sortir de la « guerre de tous contre tous » et garantir la sécurité.</td><td>Un souverain à qui chacun cède son droit, de préférence un monarque absolu.</td></tr>
+      <tr><td><b>Locke</b><br><i>Traités du gouvernement civil</i>, 1689</td><td>Protéger les droits naturels : la vie, la liberté, les biens.</td><td>Un gouvernement limité, que le peuple peut renverser s'il trahit sa mission.</td></tr>
+      <tr><td><b>Rousseau</b><br><i>Du contrat social</i>, 1762</td><td>Concilier l'autorité et la liberté de chacun.</td><td>Le peuple lui-même, souverain, et rien ne peut le remplacer.</td></tr>
+    </table>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📚</span>Le plan des quatre livres</h2>
+  <ul class="list">
+    <li><b>Livre I</b> : pourquoi la force ne fonde aucun droit ; le pacte social.</li>
+    <li><b>Livre II</b> : la souveraineté, la volonté générale, la loi et le législateur.</li>
+    <li><b>Livre III</b> : le gouvernement et ses formes (démocratie, aristocratie, monarchie).</li>
+    <li><b>Livre IV</b> : la pratique des votes et des élections, l'exemple de Rome, la religion civile.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'idée que le pouvoir vient du peuple est au cœur des démocraties modernes. La Constitution française l'affirme encore : « la souveraineté nationale appartient au peuple ».</p>
+  <p>Le livre nourrit aussi un débat toujours vivant : faut-il laisser décider des représentants élus, ou faire voter directement les citoyens, par exemple par référendum ? Rousseau penche nettement pour la seconde voie.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Sur la page de titre de 1762, Rousseau signe « citoyen de Genève » : sa ville natale, une petite république, lui sert de modèle.</li>
+    <li>Pour lui, le peuple anglais se croit libre mais ne l'est « que durant l'élection des membres du Parlement » ; ensuite, « il est esclave, il n'est rien ».</li>
+    <li>Voltaire, qui se moquait volontiers de Rousseau, a pourtant critiqué l'autodafé de Genève : brûler un livre, c'est avouer qu'on ne sait pas y répondre.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le contrat social a eu lieu un jour. »</b> Non : c'est un raisonnement sur ce qui rend un pouvoir légitime, pas le récit d'un événement historique.</li>
+    <li><b>« La volonté générale, c'est l'avis de la majorité. »</b> Pas exactement : Rousseau la distingue de la « volonté de tous », simple somme d'intérêts privés. Elle vise l'intérêt commun.</li>
+    <li><b>« Rousseau défend la démocratie représentative. »</b> Non : pour lui, la souveraineté ne se représente pas. Paradoxe : il juge la démocratie pure, où tout le peuple gouverne, réservée à « un peuple de dieux ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>État de nature</b></dt><dd style="margin:0 0 8px">Situation imaginée des hommes avant toute société organisée.</dd>
+    <dt><b>Souveraineté</b></dt><dd style="margin:0 0 8px">Pouvoir suprême de faire la loi ; chez Rousseau, il appartient au peuple.</dd>
+    <dt><b>Volonté générale</b></dt><dd style="margin:0 0 8px">Volonté du peuple en tant que corps, tournée vers l'intérêt commun.</dd>
+    <dt><b>Volonté de tous</b></dt><dd style="margin:0 0 8px">Simple addition des volontés particulières.</dd>
+    <dt><b>Aliénation</b></dt><dd style="margin:0 0 8px">Fait de se donner ou de céder ses droits à autrui.</dd>
+    <dt><b>Prince</b></dt><dd style="margin:0">Chez Rousseau, le gouvernement chargé d'exécuter les lois, quelle que soit sa forme.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La phrase la plus célèbre du <i>Contrat social</i> en est la toute première : “L'homme est né libre, et partout il est dans les fers.” »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. En quelle année et où paraît <i>Du contrat social</i> ?</summary><p>En 1762, à Amsterdam, chez l'éditeur Marc-Michel Rey.</p></details>
+  <details><summary>2. Qui est le « Souverain » selon Rousseau ?</summary><p>Le peuple lui-même, réuni en corps, qui fait les lois. Le gouvernement ne fait que les exécuter.</p></details>
+  <details><summary>3. Quel texte de 1789 reprend la notion de « volonté générale » ?</summary><p>La Déclaration des droits de l'homme et du citoyen : « La loi est l'expression de la volonté générale » (article 6).</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Du contrat social</i> lui-même, court et disponible en poche ; le livre I se lit en une heure. Puis le <i>Discours sur l'origine et les fondements de l'inégalité</i>.</li>
+    <li><b>Visiter :</b> le parc Jean-Jacques Rousseau à Ermenonville (Oise), où il a fini sa vie, et sa tombe au Panthéon, à Paris.</li>
+    <li><b>Fiches liées à faire :</b> Jean-Jacques Rousseau · le Léviathan de Hobbes · Montesquieu et la séparation des pouvoirs</li>
+    <li><b>Voir aussi :</b> <a href="declaration-des-droits-de-l-homme-1789.html">La Déclaration des droits de l'homme et du citoyen</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Du_contrat_social">Wikipédia – Du contrat social</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Jean-Jacques_Rousseau">Wikipédia – Jean-Jacques Rousseau</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/The_Social_Contract">Wikipedia – The Social Contract</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
