@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La tragédie grecque</title>
+<meta name="description" content="Fiche de culture générale : la tragédie grecque, théâtre né à Athènes au Ve siècle av. J.-C. lors des fêtes de Dionysos ; Eschyle, Sophocle, Euripide, le chœur, les masques et la catharsis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#231a33);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f0fb,#2a2040);--cl:light-dark(#6b3fa0,#c4a6ec);--stone:light-dark(#e9e2d4,#3a3428);--gold:#c98a1b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .seat{fill:var(--stone);stroke:var(--cl);stroke-width:2}
+.fig .orch{fill:var(--chip);stroke:var(--cl);stroke-width:2.5}
+.fig .bld{fill:var(--card);stroke:var(--cl);stroke-width:2.5}
+.fig .lead{stroke:var(--mute);stroke-width:1.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Théâtre antique</span>
+  <h1>La tragédie grecque</h1>
+  <p><b>En une phrase :</b> un théâtre chanté et masqué, né à Athènes lors des fêtes de Dionysos, où trois grands auteurs, Eschyle, Sophocle et Euripide, ont mis en scène les mythes pour faire ressentir au public la pitié et la crainte.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un concours religieux et civique.</b> Les tragédies sont jouées à Athènes pendant les Grandes Dionysies, au printemps. Trois poètes s'affrontent ; chacun présente en une journée trois tragédies et un drame satyrique.</li>
+    <li><b>Un âge d'or très bref.</b> Le premier concours tragique date d'environ 534 av. J.-C. ; la plus ancienne pièce conservée, <i>Les Perses</i> d'Eschyle, de 472. Aucune pièce complète ne nous est parvenue après 404 : l'essentiel tient en à peu près 80 ans.</li>
+    <li><b>Seulement 32 pièces conservées.</b> Sept d'Eschyle, sept de Sophocle et dix-huit attribuées à Euripide, sur plusieurs centaines écrites. Elles nourrissent encore le théâtre, l'opéra et la psychanalyse.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🏛️</span>Le théâtre où l'on jouait</h2>
+  <svg viewBox="0 0 900 460" role="img" aria-label="Plan stylisé d'un théâtre grec vu de dessus. Les gradins, ou théâtron, forment un grand arc de cercle autour d'une piste ronde, l'orchestra, où le chœur chante et danse autour de l'autel de Dionysos, la thymélé. Devant le bâtiment de scène, la skènè, une estrade, le proskénion, accueille les acteurs. Le chœur entre par deux passages latéraux, les parodoi.">
+    <defs>
+      <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Plan d'un théâtre grec (vue de dessus, schéma stylisé)</text>
+    <!-- gradins -->
+    <path class="seat" d="M262 338 A200 200 0 1 1 638 338 L553 308 A110 110 0 1 0 347 308 Z"/>
+    <g stroke="var(--cl)" stroke-width="1.5" opacity=".55">
+      <path d="M534 199 L603 141"/><path d="M450 160 L450 70"/><path d="M366 199 L297 141"/>
+      <path d="M555 232 L638 202"/><path d="M345 232 L262 202"/>
+    </g>
+    <path d="M286 326 A174 174 0 1 1 614 326" fill="none" stroke="var(--cl)" stroke-width="1.5" stroke-dasharray="5 5" opacity=".6"/>
+    <!-- orchestra -->
+    <circle class="orch" cx="450" cy="270" r="90"/>
+    <text class="h" x="450" y="236" text-anchor="middle">Orchestra</text>
+    <text class="s" x="450" y="256" text-anchor="middle">le chœur chante et danse</text>
+    <circle cx="450" cy="282" r="8" fill="var(--gold)"/>
+    <text class="s" x="450" y="310" text-anchor="middle">thymélé (autel)</text>
+    <!-- scène -->
+    <rect class="bld" x="320" y="368" width="260" height="16" rx="2"/>
+    <rect class="bld" x="290" y="384" width="320" height="56" rx="3"/>
+    <text class="b" x="450" y="408" text-anchor="middle">Skènè</text>
+    <text class="s" x="450" y="428" text-anchor="middle">bâtiment-décor et coulisses</text>
+    <!-- parodoi -->
+    <path d="M150 366 L360 344" stroke="#6b3fa0" stroke-width="3" marker-end="url(#ap)"/>
+    <path d="M750 366 L540 344" stroke="#6b3fa0" stroke-width="3" marker-end="url(#ap)"/>
+    <text class="b" x="20" y="362">Parodos</text>
+    <text class="s" x="20" y="381">entrée du chœur</text>
+    <text class="b" x="885" y="362" text-anchor="end">Parodos</text>
+    <text class="s" x="885" y="381" text-anchor="end">entrée latérale</text>
+    <!-- théâtron -->
+    <text class="b" x="20" y="96">Théâtron</text>
+    <text class="s" x="20" y="115">les gradins, adossés</text>
+    <text class="s" x="20" y="134">à une colline</text>
+    <path class="lead" d="M168 120 L318 160"/>
+    <text class="b" x="885" y="96" text-anchor="end">Public nombreux</text>
+    <text class="s" x="885" y="115" text-anchor="end">au moins 17 000 places</text>
+    <text class="s" x="885" y="134" text-anchor="end">estimées à Athènes</text>
+    <!-- proskénion -->
+    <text class="b" x="20" y="420">Proskénion</text>
+    <text class="s" x="20" y="439">estrade des acteurs</text>
+    <path class="lead" d="M160 425 L316 378"/>
+    <text class="b" x="885" y="420" text-anchor="end">3 acteurs au plus</text>
+    <text class="s" x="885" y="439" text-anchor="end">masqués, tous des hommes</text>
+  </svg>
+  <p class="cap">Plan simplifié d'après le théâtre de Dionysos à Athènes ; proportions approximatives. Le chœur évolue en contrebas, dans l'orchestra ; les acteurs jouent devant la skènè.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Lieu</dt><dd>Athènes, théâtre de Dionysos, au pied de l'Acropole</dd>
+    <dt>Occasion</dt><dd>Grandes Dionysies (printemps) et Lénéennes (hiver)</dd>
+    <dt>Apogée</dt><dd>V<sup>e</sup> siècle av. J.-C.</dd>
+    <dt>Sur scène</dt><dd>Un chœur de 15 (14 choreutes et un coryphée) et 1 à 3 acteurs</dd>
+    <dt>Financement</dt><dd>Un riche citoyen, le chorège, paie le chœur et le spectacle</dd>
+    <dt>Sujets</dt><dd>Les mythes : guerre de Troie, Atrides, Œdipe et Thèbes, Héraclès</dd>
+    <dt>Pièces conservées</dt><dd>32, d'Eschyle, Sophocle et Euripide</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🐐</span>« Le chant du bouc »</h2>
+  <p>Le mot grec <i>tragôidia</i> associe d'ordinaire <i>tragos</i>, « le bouc », et <i>aidô</i>, « chanter ». Pourquoi un bouc ? Les Anciens eux-mêmes hésitaient :</p>
+  <ul class="list">
+    <li>des choristes déguisés en satyres, vêtus de peaux de bouc ;</li>
+    <li>un bouc offert en prix au vainqueur ;</li>
+    <li>ou l'animal sacrifié pendant la fête.</li>
+  </ul>
+  <p>Aucune explication n'est prouvée.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>v. 534 av. J.-C.</b><span>Premier concours tragique aux Dionysies, sous le tyran Pisistrate. Thespis passe pour le premier auteur tragique.</span></li>
+    <li><b>484</b><span>Première victoire d'Eschyle, vétéran des batailles de Marathon et de Salamine.</span></li>
+    <li><b>472</b><span><i>Les Perses</i> d'Eschyle : la plus ancienne tragédie conservée, et la seule sur un sujet historique récent.</span></li>
+    <li><b>468</b><span>Le jeune Sophocle l'emporte sur Eschyle.</span></li>
+    <li><b>458</b><span><i>L'Orestie</i> d'Eschyle (<i>Agamemnon</i>, <i>Les Choéphores</i>, <i>Les Euménides</i>), la seule trilogie complète parvenue jusqu'à nous.</span></li>
+    <li><b>442</b><span><i>Antigone</i> de Sophocle.</span></li>
+    <li><b>406-405</b><span>Mort d'Euripide puis de Sophocle. <i>Les Bacchantes</i> d'Euripide sont jouées après sa mort.</span></li>
+    <li><b>IV<sup>e</sup> s.</b><span>Dans sa <i>Poétique</i>, Aristote donne la première définition théorique du genre.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🎭</span>Les trois grands… et les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Eschyle (v. 525-456)</h3><p>Le fondateur : ajoute un 2<sup>e</sup> acteur selon Aristote, aime les grands tableaux et la justice des dieux. Environ 90 pièces, 7 conservées.</p></div>
+    <div><h3>Sophocle (v. 495-406)</h3><p>Le classique : 3<sup>e</sup> acteur, héros obstinés et solitaires, ironie tragique. 18 victoires, un record ; 7 pièces conservées.</p></div>
+    <div><h3>Euripide (v. 485-406)</h3><p>Le moderne : passions, femmes fortes, dieux cruels. Peu primé de son vivant : 4 victoires seulement ; 18 pièces conservées.</p></div>
+    <div><h3>Le chœur</h3><p>Quinze hommes qui chantent et dansent entre les scènes, commentent l'action et parlent pour la cité.</p></div>
+    <div><h3>Le masque</h3><p>En tissu, écorce ou bois : il permet à un acteur de jouer plusieurs rôles et d'être reconnu de loin.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un spectacle de toute la cité.</b> À Athènes, le théâtre n'est pas un loisir privé. Un magistrat, l'archonte, choisit chaque année les trois poètes admis à concourir ; de riches citoyens, les chorèges, financent les chœurs. Le public est immense, au moins 17 000 spectateurs, et la cité aide les plus pauvres à payer leur place. Les pièces parlent de mythes connus de tous, mais posent des questions très actuelles : justice, pouvoir, loi des dieux contre loi des hommes. <i>Les Euménides</i> d'Eschyle mettent ainsi en scène l'Aréopage, le vieux tribunal athénien, juste après une réforme qui avait réduit ses pouvoirs.</p>
+  <p><b>Une forme très codée.</b> Une tragédie alterne parties parlées, jouées par les acteurs, et chants du chœur. Le sang ne coule jamais sur scène : les meurtres ont lieu « dans le palais », et un messager vient les raconter. Pour Aristote, deux ressorts dominent : la <i>péripétie</i>, retournement brutal de la situation, et la <i>reconnaissance</i>, quand un personnage découvre la vérité. Dans <i>Œdipe roi</i>, les deux se confondent : le messager venu rassurer Œdipe lui révèle qui il est.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 200" role="img" aria-label="Déroulé type d'une tragédie selon Aristote : prologue parlé, parodos chantée par le chœur à son entrée, puis une alternance d'épisodes parlés et de stasima chantés, répétée trois à cinq fois, et enfin l'exodos, la sortie.">
+      <defs><marker id="at" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker></defs>
+      <text class="t" x="20" y="26">Le déroulé type d'une tragédie, d'après Aristote</text>
+      <g>
+        <rect class="chip" x="20" y="52" width="118" height="48" rx="8"/><text class="b" x="79" y="81" text-anchor="middle">Prologue</text>
+        <rect x="146" y="52" width="110" height="48" rx="8" fill="#6b3fa0"/><text class="w" x="201" y="81" text-anchor="middle">Parodos</text>
+        <rect class="chip" x="264" y="52" width="110" height="48" rx="8"/><text class="b" x="319" y="81" text-anchor="middle">Épisode</text>
+        <rect x="382" y="52" width="110" height="48" rx="8" fill="#6b3fa0"/><text class="w" x="437" y="81" text-anchor="middle">Stasimon</text>
+        <rect class="chip" x="500" y="52" width="110" height="48" rx="8"/><text class="b" x="555" y="81" text-anchor="middle">Épisode</text>
+        <rect x="618" y="52" width="110" height="48" rx="8" fill="#6b3fa0"/><text class="w" x="673" y="81" text-anchor="middle">Stasimon</text>
+        <text class="b" x="750" y="81" text-anchor="middle">…</text>
+        <rect class="chip" x="772" y="52" width="108" height="48" rx="8"/><text class="b" x="826" y="81" text-anchor="middle">Exodos</text>
+      </g>
+      <text class="s" x="79" y="122" text-anchor="middle">parlé</text>
+      <text class="s" x="201" y="122" text-anchor="middle">entrée du chœur</text>
+      <text class="s" x="319" y="122" text-anchor="middle">parlé</text>
+      <text class="s" x="437" y="122" text-anchor="middle">chant du chœur</text>
+      <text class="s" x="555" y="122" text-anchor="middle">parlé</text>
+      <text class="s" x="673" y="122" text-anchor="middle">chant du chœur</text>
+      <text class="s" x="826" y="122" text-anchor="middle">sortie</text>
+      <path d="M264 150 H720" stroke="#6b3fa0" stroke-width="2" marker-end="url(#at)"/>
+      <path d="M264 142 V158" stroke="#6b3fa0" stroke-width="2"/>
+      <text class="s" x="492" y="182" text-anchor="middle">le couple épisode + stasimon revient 3 à 5 fois</text>
+    </svg>
+  </div>
+  <p><b>De la justice divine aux passions humaines.</b> Les trois grands marquent une évolution. Chez Eschyle, les dieux pèsent sur tout et punissent la démesure, l'<i>hybris</i>. Sophocle réduit le chœur et place au centre un héros seul face à des oracles trompeurs : le public sait ce que le personnage ignore. Euripide, nourri de la pensée rationaliste de son temps, montre des êtres en proie à leurs passions ; on lui attribue l'invention du meurtre des enfants par Médée. Aristote résume l'effet recherché : par la pitié et la crainte, la tragédie opère une <i>catharsis</i>, une « purgation » de ces émotions.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La tragédie grecque est l'une des sources du théâtre occidental. Sénèque la réécrit à Rome ; Racine, fin helléniste, en tire <i>Andromaque</i>, <i>Iphigénie</i> et <i>Phèdre</i>. Au XX<sup>e</sup> siècle, Cocteau, Giraudoux, Sartre ou Anouilh la transposent à leur époque.</p>
+  <p>Ses personnages sont devenus des noms communs de la pensée : Freud lit Sophocle pour forger le « complexe d'Œdipe », et Antigone reste la figure de la conscience qui désobéit à une loi injuste.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Phrynichos fit pleurer tout le théâtre avec <i>La Prise de Milet</i>, sur la chute récente de cette ville alliée. Selon Hérodote, les Athéniens lui infligèrent 1 000 drachmes d'amende et interdirent la pièce.</li>
+    <li>À 16 ans, Sophocle conduisait le chœur qui célébrait la victoire de Salamine.</li>
+    <li><i>Le Cyclope</i> d'Euripide est le seul drame satyrique antique conservé en entier.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Une tragédie finit forcément mal. »</b> Non : certaines s'achèvent bien, comme <i>Les Euménides</i>, où Oreste est acquitté, ou <i>Iphigénie en Tauride</i>.</li>
+    <li><b>« On y voyait des meurtres sanglants. »</b> Non : la violence se passe hors scène et elle est racontée.</li>
+    <li><b>« Les femmes jouaient les rôles féminins. »</b> Non : tous les rôles, Médée ou Antigone comprises, étaient tenus par des hommes masqués.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Catharsis</b></dt><dd style="margin:0 0 8px">Pour Aristote, « purgation » de la pitié et de la crainte que le spectacle fait naître.</dd>
+    <dt><b>Coryphée</b></dt><dd style="margin:0 0 8px">Chef du chœur, qui peut dialoguer seul avec les personnages.</dd>
+    <dt><b>Hybris</b></dt><dd style="margin:0 0 8px">Démesure, orgueil qui défie l'ordre des dieux et appelle le châtiment.</dd>
+    <dt><b>Tétralogie</b></dt><dd style="margin:0 0 8px">Trois tragédies et un drame satyrique présentés par un même poète au concours.</dd>
+    <dt><b>Ironie tragique</b></dt><dd style="margin:0">Décalage entre ce que croit le héros et ce que le spectateur sait déjà.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Sophocle a écrit plus de 120 pièces, et il ne nous en reste que sept. Tout ce qu'on sait de la tragédie grecque tient en 32 textes : l'équivalent d'une seule étagère. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelle est la plus ancienne tragédie conservée ?</summary><p><i>Les Perses</i> d'Eschyle, jouée en 472 av. J.-C.</p></details>
+  <details><summary>2. Que présente chaque poète lors du concours des Grandes Dionysies ?</summary><p>Une tétralogie : trois tragédies suivies d'un drame satyrique.</p></details>
+  <details><summary>3. Quels sont, selon Aristote, les deux grands ressorts de l'intrigue tragique ?</summary><p>La péripétie (retournement de situation) et la reconnaissance (découverte de la vérité).</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Antigone</i> ou <i>Œdipe roi</i> de Sophocle, puis <i>Antigone</i> d'Anouilh pour comparer ; et <i>La Tragédie grecque</i> de Jacqueline de Romilly (PUF), la meilleure introduction.</li>
+    <li><b>Voir :</b> le théâtre antique d'Épidaure, dans le Péloponnèse, remarquablement conservé, ou les vestiges du théâtre de Dionysos au pied de l'Acropole.</li>
+    <li><b>Fiches liées à faire :</b> Œdipe et le mythe thébain · la Poétique d'Aristote · la tragédie classique française (Racine, Corneille)</li>
+    <li><b>Voir aussi :</b> <a href="opera.html">L'opéra</a>, né à Florence de la volonté de faire revivre une tragédie grecque qu'on imaginait chantée.</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Trag%C3%A9die_grecque">Wikipédia – Tragédie grecque</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
