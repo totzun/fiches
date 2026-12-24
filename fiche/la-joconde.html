@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La Joconde</title>
+<meta name="description" content="Fiche de culture générale : La Joconde de Léonard de Vinci, petit portrait sur bois peint à partir de 1503, devenu le tableau le plus célèbre du monde après son vol au Louvre en 1911.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#221a30);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f1fa,#2a2140);--cl:light-dark(#6b3fa0,#c4a6ee);--sky:light-dark(#c9d6dc,#4a5a66);--far:light-dark(#9fb6c4,#5f7889);--near:light-dark(#b89a6e,#7a6446);--fig:light-dark(#5b4a3a,#8c7660);--skin:light-dark(#e8c9a0,#c9a77c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .ld{stroke:var(--cl);stroke-width:1.5;fill:none}
+.fig .pt{fill:var(--card);stroke:var(--cl);stroke-width:2.5}
+.fig .num{fill:var(--cl);font:600 14px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.duo{display:grid;grid-template-columns:minmax(0,2fr) minmax(0,3fr);gap:18px;align-items:start}
+@media(max-width:700px){.duo{grid-template-columns:minmax(0,1fr)}}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Peinture</span>
+  <h1>La Joconde</h1>
+  <p><b>En une phrase :</b> un petit portrait sur bois (79 × 53 cm) que Léonard de Vinci commence à Florence vers 1503 et garde jusqu'à sa mort ; entré dans les collections du roi de France, il devient le tableau le plus célèbre du monde après son vol au Louvre en 1911.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le portrait d'une Florentine, Lisa Gherardini.</b> C'est l'identification admise depuis Vasari : l'épouse du marchand de soie Francesco del Giocondo, d'où le nom « Joconde » (en italien <i>Gioconda</i>). Une note manuscrite de 1503 confirme que Léonard peignait alors son portrait.</li>
+    <li><b>Une révolution du portrait.</b> Le modèle est vu de trois quarts, à mi-corps, mains comprises, et regarde le spectateur. Le <i>sfumato</i> fond les contours, et un paysage imaginaire s'efface dans une brume bleue.</li>
+    <li><b>Une gloire tardive.</b> Admirée des artistes dès la Renaissance, elle n'est connue du grand public qu'à partir de son vol, le 21 août 1911. Elle attire aujourd'hui des millions de visiteurs par an au Louvre et ne quitte plus le musée.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🎨</span>Comment le tableau est construit</h2>
+  <svg viewBox="0 0 900 520" role="img" aria-label="Schéma de la composition de La Joconde. À gauche, le panneau stylisé de 79 sur 53 centimètres : une silhouette en forme de pyramide surmontée d'un visage ovale, dont la poitrine se trouve au croisement des diagonales ; derrière, un parapet avec des bases de colonnes, puis un paysage dont l'horizon est plus bas à gauche qu'à droite. À droite, sept légendes numérotées : sfumato, composition pyramidale, centre du tableau, deux horizons décalés, perspective atmosphérique, parapet et colonnes, mains croisées.">
+    <defs>
+      <linearGradient id="air" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--sky)"/><stop offset=".45" stop-color="var(--far)"/><stop offset="1" stop-color="var(--near)"/></linearGradient>
+      <clipPath id="pan"><rect x="60" y="56" width="266" height="397"/></clipPath>
+    </defs>
+    <text class="t" x="20" y="28">La Joconde, schéma de composition (formes simplifiées)</text>
+    <!-- panneau -->
+    <g clip-path="url(#pan)">
+      <rect x="60" y="56" width="266" height="397" fill="url(#air)"/>
+      <!-- montagnes lointaines -->
+      <path d="M60 205 L95 175 L125 192 L150 170 L170 200 L60 210Z" fill="var(--far)" opacity=".8"/>
+      <path d="M215 165 L245 128 L270 150 L300 118 L326 140 L326 172 L215 172Z" fill="var(--far)" opacity=".8"/>
+      <!-- horizons -->
+      <line x1="60" y1="208" x2="168" y2="208" stroke="#fff" stroke-width="3" stroke-dasharray="7 5" opacity=".9"/>
+      <line x1="216" y1="168" x2="326" y2="168" stroke="#fff" stroke-width="3" stroke-dasharray="7 5" opacity=".9"/>
+      <!-- chemin sinueux (gauche) -->
+      <path d="M70 300 C110 285 80 262 120 250 C140 244 125 232 150 226" fill="none" stroke="var(--skin)" stroke-width="4" opacity=".9"/>
+      <!-- pont (droite) -->
+      <path d="M262 262 H322 M268 262 a8 8 0 0 1 16 0 M286 262 a8 8 0 0 1 16 0 M304 262 a8 8 0 0 1 16 0" fill="none" stroke="var(--skin)" stroke-width="3.5"/>
+      <!-- parapet -->
+      <rect x="60" y="322" width="266" height="12" fill="var(--near)" stroke="var(--fig)" stroke-width="1"/>
+      <rect x="62" y="300" width="16" height="22" rx="4" fill="var(--near)" stroke="var(--fig)"/>
+      <rect x="308" y="300" width="16" height="22" rx="4" fill="var(--near)" stroke="var(--fig)"/>
+      <!-- silhouette pyramidale -->
+      <path d="M193 98 C150 110 140 170 150 205 C110 240 88 330 76 453 L310 453 C298 330 276 240 236 205 C246 170 236 110 193 98Z" fill="var(--fig)"/>
+      <ellipse cx="193" cy="150" rx="30" ry="40" fill="var(--skin)"/>
+      <path d="M168 205 Q193 236 218 205 L226 228 Q193 255 160 228Z" fill="var(--skin)" opacity=".9"/>
+      <!-- mains -->
+      <ellipse cx="180" cy="398" rx="34" ry="13" fill="var(--skin)"/>
+      <ellipse cx="214" cy="410" rx="30" ry="12" fill="var(--skin)"/>
+      <!-- pyramide et diagonales -->
+      <path d="M193 92 L72 453 M193 92 L314 453" stroke="var(--cl)" stroke-width="2.5" fill="none"/>
+      <path d="M60 56 L326 453 M326 56 L60 453" stroke="#fff" stroke-width="1.5" stroke-dasharray="4 4" opacity=".85"/>
+    </g>
+    <rect x="60" y="56" width="266" height="397" fill="none" stroke="var(--ink)" stroke-width="2"/>
+    <!-- dimensions -->
+    <path d="M60 470 H326" stroke="var(--mute)" stroke-width="1.5"/><path d="M60 464 V476 M326 464 V476" stroke="var(--mute)" stroke-width="1.5"/>
+    <text class="s" x="193" y="492" text-anchor="middle">53 cm</text>
+    <path d="M42 56 V453" stroke="var(--mute)" stroke-width="1.5"/><path d="M36 56 H48 M36 453 H48" stroke="var(--mute)" stroke-width="1.5"/>
+    <text class="s" x="32" y="260" text-anchor="middle" transform="rotate(-90 32 260)">79 cm</text>
+    <!-- repères numérotés sur le panneau -->
+    <g>
+      <circle class="pt" cx="193" cy="150" r="11"/><text class="num" x="193" y="155" text-anchor="middle">1</text>
+      <circle class="pt" cx="193" cy="80" r="11"/><text class="num" x="193" y="85" text-anchor="middle">2</text>
+      <circle class="pt" cx="193" cy="255" r="11"/><text class="num" x="193" y="260" text-anchor="middle">3</text>
+      <circle class="pt" cx="100" cy="226" r="11"/><text class="num" x="100" y="231" text-anchor="middle">4</text>
+      <circle class="pt" cx="280" cy="186" r="11"/><text class="num" x="280" y="191" text-anchor="middle">4</text>
+      <circle class="pt" cx="292" cy="96" r="11"/><text class="num" x="292" y="101" text-anchor="middle">5</text>
+      <circle class="pt" cx="316" cy="285" r="11"/><text class="num" x="316" y="290" text-anchor="middle">6</text>
+      <circle class="pt" cx="250" cy="400" r="11"/><text class="num" x="250" y="405" text-anchor="middle">7</text>
+    </g>
+    <!-- légendes -->
+    <g>
+      <circle class="pt" cx="382" cy="76" r="11"/><text class="num" x="382" y="81" text-anchor="middle">1</text>
+      <text class="b" x="402" y="81">Sfumato : contours fondus</text>
+      <text class="s" x="402" y="100">coins de la bouche et des yeux noyés dans l'ombre</text>
+
+      <circle class="pt" cx="382" cy="136" r="11"/><text class="num" x="382" y="141" text-anchor="middle">2</text>
+      <text class="b" x="402" y="141">Composition en pyramide</text>
+      <text class="s" x="402" y="160">la figure, stable, occupe presque tout le panneau</text>
+
+      <circle class="pt" cx="382" cy="196" r="11"/><text class="num" x="382" y="201" text-anchor="middle">3</text>
+      <text class="b" x="402" y="201">Le centre exact</text>
+      <text class="s" x="402" y="220">les diagonales se croisent à la poitrine, région du cœur</text>
+
+      <circle class="pt" cx="382" cy="256" r="11"/><text class="num" x="382" y="261" text-anchor="middle">4</text>
+      <text class="b" x="402" y="261">Deux horizons décalés</text>
+      <text class="s" x="402" y="280">plus bas à gauche qu'à droite du visage</text>
+
+      <circle class="pt" cx="382" cy="316" r="11"/><text class="num" x="382" y="321" text-anchor="middle">5</text>
+      <text class="b" x="402" y="321">Perspective atmosphérique</text>
+      <text class="s" x="402" y="340">brun au premier plan, bleu de plus en plus pâle au loin</text>
+
+      <circle class="pt" cx="382" cy="376" r="11"/><text class="num" x="382" y="381" text-anchor="middle">6</text>
+      <text class="b" x="402" y="381">Parapet et bases de colonnes</text>
+      <text class="s" x="402" y="400">une loggia ; le modèle se tient devant, du côté du spectateur</text>
+
+      <circle class="pt" cx="382" cy="436" r="11"/><text class="num" x="382" y="441" text-anchor="middle">7</text>
+      <text class="b" x="402" y="441">Mi-corps, de trois quarts, mains comprises</text>
+      <text class="s" x="402" y="460">mains croisées sur l'accoudoir d'un fauteuil</text>
+    </g>
+    <text class="s" x="402" y="500">Pointillés blancs : diagonales et lignes d'horizon. Trait violet : la pyramide.</text>
+  </svg>
+  <p class="cap">Schéma original et simplifié : formes et proportions approximatives, à comparer avec la reproduction plus bas. Le chemin sinueux est à gauche, le pont à arches à droite.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Titre</dt><dd><i>Portrait de Lisa Gherardini</i>, dit <i>La Joconde</i> ou <i>Mona Lisa</i></dd>
+    <dt>Auteur</dt><dd>Léonard de Vinci (1452-1519)</dd>
+    <dt>Date</dt><dd>Commencé vers 1503 à Florence ; retouché peut-être jusque vers 1517-1519</dd>
+    <dt>Technique</dt><dd>Peinture à l'huile sur panneau de bois de peuplier</dd>
+    <dt>Format</dt><dd>79 × 53 cm : plus petit qu'on ne l'imagine</dd>
+    <dt>Lieu</dt><dd>Musée du Louvre, salle des États, sous une vitrine climatisée</dd>
+    <dt>Propriétaire</dt><dd>L'État français ; dans la collection royale depuis 1518</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🗣️</span>Pourquoi « Joconde » ?</h2>
+  <p>Le nom vient du mari du modèle, Francesco <b>del Giocondo</b> : Lisa est donc « la Gioconda », francisé en « la Joconde ». Le mot <i>giocondo</i> signifie aussi « joyeux » en italien, un jeu de mots souvent relevé.</p>
+  <p>En Italie et dans le monde anglophone, on dit <b>« Monna Lisa »</b> ou <b>« Mona Lisa »</b> : <i>monna</i> est la contraction de <i>ma donna</i>, « madame ». Mona n'est donc pas un prénom.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Oct. 1503</b><span>À Florence, le fonctionnaire Agostino Vespucci note dans la marge d'un livre de Cicéron que Léonard peint le portrait de Lisa del Giocondo (note retrouvée à Heidelberg en 2005).</span></li>
+    <li><b>1516-1519</b><span>Léonard s'installe en France, au Clos Lucé près d'Amboise, à l'invitation de François I<sup>er</sup>. Il a emporté le tableau, qu'il n'a jamais livré au mari.</span></li>
+    <li><b>1518</b><span>Le tableau entre dans la collection royale, après un paiement de François I<sup>er</sup> à Salaì, l'assistant de Léonard. Il est conservé à Fontainebleau, puis à Versailles sous Louis XIV.</span></li>
+    <li><b>1797</b><span>Il rejoint les collections du musée du Louvre, issu de la Révolution ; Bonaparte le fait brièvement accrocher aux Tuileries.</span></li>
+    <li><b>21 août 1911</b><span>Vol au Louvre par Vincenzo Peruggia, un vitrier italien. Retrouvé à Florence en décembre 1913, le tableau revient au Louvre le 4 janvier 1914.</span></li>
+    <li><b>1939-1945</b><span>Évacué avec les chefs-d'œuvre du Louvre, il passe de château en château (Chambord, Amboise, Montal…) avant de retrouver le musée en 1945.</span></li>
+    <li><b>1962-1963 et 1974</b><span>Derniers voyages : États-Unis (1,7 million de visiteurs), puis Tokyo et Moscou. Il ne quitte plus le Louvre depuis.</span></li>
+    <li><b>2005 → 2025</b><span>Installé dans la salle des États rénovée en avril 2005. En janvier 2025, un projet de rénovation du Louvre annonce un espace qui lui sera dédié.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Le tableau</h2>
+  <div class="duo">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f9/Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_natural_color.jpg/1280px-Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_natural_color.jpg" alt="La Joconde : une jeune femme aux longs cheveux bruns couverts d'un voile fin, vêtue d'une robe sombre, assise de trois quarts, les mains croisées, souriant légèrement ; derrière elle, un paysage de rochers, de chemins et d'eau qui se perd dans une brume bleu-vert." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Léonard de Vinci, <i>La Joconde</i>, vers 1503-1519, huile sur bois, musée du Louvre. Photographie du C2RMF (couleurs naturelles, sans retouche). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Mona_Lisa,_by_Leonardo_da_Vinci,_from_C2RMF_natural_color.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <div>
+      <p><b>Ce qu'on voit.</b> Une jeune femme assise dans un fauteuil, sur une loggia dont on devine le parapet et la base de deux colonnes. Le corps est tourné de trois quarts, le visage presque de face. La lumière vient de la gauche.</p>
+      <p><b>Ce qu'on ne voit plus.</b> Les vernis successifs ont jauni et assombri la surface : la robe paraît vert-brun et le ciel verdâtre. Les analyses scientifiques de 2004 suggèrent des couleurs d'origine plus vives. Il n'y a ni sourcils ni cils visibles, alors que Vasari les décrivait en 1550 : ils ont pu disparaître avec le temps ou lors de nettoyages.</p>
+      <p><b>Ce que révèlent les laboratoires.</b> Des repentirs (le peintre a modifié la position de certains doigts), un voile de gaze très fin sur la robe, et des couches de peinture parfois bien plus fines qu'un cheveu.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Léonard de Vinci</h3><p>Peintre, ingénieur et savant florentin ; il garde le tableau près de lui jusqu'à sa mort à Amboise en 1519.</p></div>
+    <div><h3>Lisa Gherardini</h3><p>Florentine née en 1479, épouse de Francesco del Giocondo ; morte en 1542. Le modèle selon l'hypothèse admise.</p></div>
+    <div><h3>François I<sup>er</sup></h3><p>Roi de France qui accueille Léonard et fait entrer le tableau dans la collection royale.</p></div>
+    <div><h3>Giorgio Vasari</h3><p>Peintre et biographe toscan ; sa <i>Vie</i> de Léonard (1550) identifie le modèle et loue le sourire.</p></div>
+    <div><h3>Vincenzo Peruggia</h3><p>Vitrier italien qui avait travaillé au Louvre ; il vole le tableau en 1911 et le cache deux ans à Paris.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un portrait qui n'a jamais été livré.</b> Vers 1503, le riche marchand Francesco del Giocondo commande à Léonard le portrait de sa femme. Le peintre y travaille longtemps, ne le remet jamais et l'emporte à Milan, à Rome puis en France. Il le retouche sans doute pendant des années : c'est pourquoi les historiens hésitent entre une réalisation vers 1503-1506 et un achèvement bien plus tardif. Après sa mort, le tableau reste en France.</p>
+  <p><b>Un art de l'imprécision.</b> Les portraits de l'époque montrent souvent un buste de profil, coupé aux épaules, détaché sur un fond neutre. Léonard montre une figure entière jusqu'à la taille, qui regarde le spectateur, devant un paysage imaginaire. Le <i>sfumato</i> (« enfumé ») consiste à superposer de très fines couches translucides pour que les contours se dissolvent. Aux coins de la bouche et des yeux, l'ombre laisse l'expression indécise : le sourire semble apparaître ou disparaître selon l'endroit où l'on pose le regard. La neuroscientifique Margaret Livingstone l'explique par la différence entre vision centrale, sensible aux détails, et vision périphérique, sensible aux ombres.</p>
+  <p><b>Comment un chef-d'œuvre devient une icône.</b> Jusqu'au XIX<sup>e</sup> siècle, la Joconde est un tableau admiré des connaisseurs parmi d'autres. Les écrivains romantiques en font une figure de femme mystérieuse. Puis le vol de 1911 fait la une de la presse du monde entier, avec enquêtes, fausses pistes et récompenses promises : en deux ans, le tableau acquiert une renommée mondiale. Au XX<sup>e</sup> siècle, l'image est reproduite, parodiée (Marcel Duchamp lui dessine une moustache en 1919) et vendue sur d'innombrables objets. Sa célébrité nourrit sa célébrité.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La Joconde est devenue un cas d'école pour réfléchir à la célébrité en art : une œuvre peut être un chef-d'œuvre technique et devoir une large part de sa gloire à des hasards de l'histoire.</p>
+  <p>Elle pose aussi des questions très concrètes aux musées : comment accueillir des foules qui viennent surtout pour un seul tableau, souvent pour quelques secondes et un téléphone à la main ? C'est l'un des enjeux du projet de rénovation du Louvre annoncé en 2025.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Pendant l'enquête de 1911, le poète Guillaume Apollinaire est emprisonné quelques jours et Pablo Picasso interrogé. Ils sont innocents.</li>
+    <li>Avant sa tournée américaine de 1962-1963, la Joconde est estimée à 100 millions de dollars pour l'assurance, un record mondial. L'assurance n'a finalement pas été souscrite : la somme a servi à renforcer la sécurité.</li>
+    <li>Pendant la Seconde Guerre mondiale, sa caisse porte le matricule « MNLP n° 0 » et trois points rouges, signe de sa très grande valeur.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est une toile. »</b> Non : elle est peinte sur un panneau de bois de peuplier, ce qui la rend sensible à l'humidité.</li>
+    <li><b>« Napoléon l'a rapportée d'Italie. »</b> Non : elle est en France depuis le XVI<sup>e</sup> siècle, achetée par François I<sup>er</sup>. Peruggia, lui, croyait à tort qu'il la « rendait » à l'Italie.</li>
+    <li><b>« Elle porte le deuil. »</b> Légende tenace : la robe sombre s'explique surtout par le vernis jauni, et le voile noir est une coiffure courante à l'époque.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Sfumato</b></dt><dd style="margin:0 0 8px">Technique de modelé par couches très fines qui estompe les contours, « comme une fumée ».</dd>
+    <dt><b>Perspective atmosphérique</b></dt><dd style="margin:0 0 8px">Suggérer la distance en rendant les lointains plus pâles et plus bleus.</dd>
+    <dt><b>Repentir</b></dt><dd style="margin:0 0 8px">Modification faite par le peintre en cours de travail, parfois visible sous les couches finales.</dd>
+    <dt><b>Portrait de trois quarts</b></dt><dd style="margin:0 0 8px">Pose intermédiaire entre la face et le profil.</dd>
+    <dt><b>Loggia</b></dt><dd style="margin:0">Galerie ouverte, couverte et bordée de colonnes ou d'un parapet.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le tableau le plus célèbre du monde a passé plus de deux ans caché à Paris, dans la valise à double fond d'un vitrier, sous son lit. Et c'est ce vol qui l'a rendu célèbre auprès du grand public. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. D'où vient le nom « Joconde » ?</summary><p>Du nom de famille du mari du modèle, Francesco del Giocondo : Lisa est « la Gioconda ».</p></details>
+  <details><summary>2. Sur quel support la Joconde est-elle peinte ?</summary><p>Sur un panneau de bois de peuplier de 79 × 53 cm, et non sur une toile.</p></details>
+  <details><summary>3. Qui a volé le tableau en 1911, et où a-t-il été retrouvé ?</summary><p>Vincenzo Peruggia, un vitrier italien ; le tableau est retrouvé à Florence en décembre 1913 et revient au Louvre le 4 janvier 1914.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Daniel Arasse, <i>Histoires de peintures</i> (Folio), dont un chapitre lumineux sur la Joconde ; Jérôme Coignard, <i>Une femme disparaît</i> (2010), sur le vol de 1911.</li>
+    <li><b>Voir :</b> le tableau au Louvre, puis la copie d'atelier du musée du Prado à Madrid, restaurée en 2012, aux couleurs bien plus claires.</li>
+    <li><b>Visiter :</b> le château du Clos Lucé à Amboise, dernière demeure de Léonard.</li>
+    <li><b>Fiche liée :</b> <a href="perspective-lineaire.html">La perspective linéaire</a>, l'autre grande méthode de la Renaissance pour peindre la profondeur.</li>
+    <li><b>Fiches à faire :</b> Léonard de Vinci · La Renaissance italienne · Le musée du Louvre</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/La_Joconde">Wikipédia – La Joconde</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Mona_Lisa">Wikipedia – Mona Lisa</a></li>
+    <li><a href="https://npr.org/2025/01/28/nx-s1-5276917/louvre-renovation-mona-lisa-paris">NPR – The Louvre will be renovated and the Mona Lisa will have her own room (28 janvier 2025)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
