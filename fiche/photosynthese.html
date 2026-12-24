@@ -1,0 +1,303 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La photosynthèse</title>
+<meta name="description" content="Fiche de culture générale : la photosynthèse, le processus par lequel plantes, algues et cyanobactéries fabriquent des sucres avec la lumière, l'eau et le CO₂, en rejetant de l'oxygène.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8fb5f0);--leaf:light-dark(#2f8a3e,#6fcf7f);--leafbg:light-dark(#eef7ef,#16261a);--sun:#e0a21b;--hot:light-dark(#b9551a,#f0a060)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .g{fill:var(--leaf);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .chl{fill:var(--leafbg);stroke:var(--leaf);stroke-width:3}
+.fig .thy{fill:var(--leaf);opacity:.8}
+.fig .bar{fill:var(--c);opacity:.85}
+.fig .bar2{fill:var(--leaf)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Biologie végétale</span>
+  <h1>La photosynthèse</h1>
+  <p><b>En une phrase :</b> grâce à la lumière, les plantes, les algues et les cyanobactéries transforment de l'eau et du dioxyde de carbone en sucres, et rejettent de l'oxygène : c'est la base de presque toute la vie sur Terre.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une recette simple en apparence.</b> Gaz carbonique + eau + lumière donnent du sucre et de l'oxygène. Le sucre sert de carburant et de matériau de construction à la plante ; l'oxygène est un sous-produit, issu de l'eau.</li>
+    <li><b>Deux temps, dans le chloroplaste.</b> D'abord, la chlorophylle capte la lumière et casse l'eau : c'est la phase lumineuse. Ensuite, l'énergie récupérée sert à fixer le CO₂ et à fabriquer des sucres : c'est le cycle de Calvin.</li>
+    <li><b>Un moteur planétaire.</b> La photosynthèse a rempli l'atmosphère d'oxygène il y a environ 2,4 milliards d'années. Elle capte aujourd'hui une puissance d'environ 130 térawatts, plusieurs fois la consommation énergétique de l'humanité.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌿</span>Ce qui se passe dans un chloroplaste</h2>
+  <svg viewBox="0 0 900 560" role="img" aria-label="Schéma simplifié d'un chloroplaste. À gauche, la phase lumineuse dans les thylakoïdes : la lumière du Soleil et l'eau entrent, l'oxygène sort, et elle produit de l'ATP et du NADPH. Ces molécules passent à droite, au cycle de Calvin dans le stroma, qui fixe le CO2 de l'air grâce à la Rubisco et produit des sucres. L'ADP et le NADP+ retournent à la phase lumineuse. En bas, l'équation globale : 6 CO2 + 6 H2O + lumière donnent C6H12O6 + 6 O2.">
+    <defs>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0a21b"/></marker>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+      <marker id="av" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#3f9a4e"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">La photosynthèse en deux phases (schéma simplifié)</text>
+    <!-- Soleil et lumière -->
+    <circle cx="74" cy="118" r="28" fill="var(--sun)"/>
+    <text class="b" x="74" y="172" text-anchor="middle">Soleil</text>
+    <!-- eau -->
+    <text class="b" x="20" y="300">Eau (H₂O)</text>
+    <text class="s" x="20" y="319">venue des racines</text>
+    <!-- chloroplaste -->
+    <rect class="chl" x="195" y="95" width="530" height="290" rx="60"/>
+    <text class="s" x="200" y="412">Un chloroplaste (une cellule de feuille en contient 10 à 100)</text>
+    <path d="M108 106 L218 140" stroke="#e0a21b" stroke-width="3" marker-end="url(#ay)"/>
+    <path d="M108 132 L218 196" stroke="#e0a21b" stroke-width="3" marker-end="url(#ay)"/>
+    <text class="s" x="112" y="202">lumière</text>
+    <path d="M140 330 L216 330" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <!-- phase lumineuse -->
+    <rect class="box" x="225" y="120" width="185" height="240" rx="12"/>
+    <text class="g" x="317" y="146" text-anchor="middle">Phase lumineuse</text>
+    <text class="s" x="317" y="165" text-anchor="middle">dans les thylakoïdes</text>
+    <rect class="thy" x="268" y="186" width="98" height="15" rx="7"/>
+    <rect class="thy" x="268" y="205" width="98" height="15" rx="7"/>
+    <rect class="thy" x="268" y="224" width="98" height="15" rx="7"/>
+    <rect class="thy" x="268" y="243" width="98" height="15" rx="7"/>
+    <rect class="thy" x="268" y="262" width="98" height="15" rx="7"/>
+    <text class="s" x="317" y="304" text-anchor="middle">la chlorophylle capte</text>
+    <text class="s" x="317" y="323" text-anchor="middle">la lumière, casse l'eau</text>
+    <text class="s" x="317" y="342" text-anchor="middle">et charge ATP + NADPH</text>
+    <!-- O2 -->
+    <path d="M300 118 L300 54" stroke="#3f9a4e" stroke-width="3" marker-end="url(#av)"/>
+    <text class="b" x="312" y="62">O₂ libéré dans l'air</text>
+    <!-- cycle de Calvin -->
+    <rect class="box" x="520" y="120" width="180" height="240" rx="12"/>
+    <text class="g" x="610" y="146" text-anchor="middle">Cycle de Calvin</text>
+    <text class="s" x="610" y="165" text-anchor="middle">dans le stroma</text>
+    <path d="M610 189 A44 44 0 1 1 566 233" fill="none" stroke="var(--leaf)" stroke-width="3" marker-end="url(#av)"/>
+    <text class="b" x="610" y="238" text-anchor="middle">Rubisco</text>
+    <text class="s" x="610" y="304" text-anchor="middle">fixe le CO₂ et</text>
+    <text class="s" x="610" y="323" text-anchor="middle">l'assemble en</text>
+    <text class="s" x="610" y="342" text-anchor="middle">sucres à 3 carbones</text>
+    <!-- CO2 -->
+    <path d="M660 44 L660 116" stroke="#7a8399" stroke-width="3" marker-end="url(#ag)"/>
+    <text class="b" x="672" y="62">CO₂ de l'air</text>
+    <text class="s" x="672" y="81">entré par les stomates</text>
+    <!-- navette ATP -->
+    <path d="M412 212 L514 212" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <text class="b" x="465" y="200" text-anchor="middle">ATP</text>
+    <text class="b" x="465" y="232" text-anchor="middle">NADPH</text>
+    <path d="M518 282 L416 282" stroke="#7a8399" stroke-width="2" stroke-dasharray="5 4" marker-end="url(#ag)"/>
+    <text class="s" x="465" y="270" text-anchor="middle">ADP</text>
+    <text class="s" x="465" y="302" text-anchor="middle">NADP⁺</text>
+    <!-- sucres -->
+    <path d="M610 362 L610 444" stroke="var(--hot)" stroke-width="3"/>
+    <path d="M603 438 L610 452 L617 438 Z" fill="var(--hot)"/>
+    <text class="b" x="610" y="474" text-anchor="middle" style="fill:var(--hot)">Sucres</text>
+    <text class="s" x="610" y="493" text-anchor="middle">glucose → saccharose, amidon, cellulose</text>
+    <!-- équation -->
+    <rect class="chip" x="120" y="512" width="660" height="38" rx="10"/>
+    <text class="h" x="450" y="537" text-anchor="middle">6 CO₂ + 6 H₂O + lumière → C₆H₁₂O₆ (glucose) + 6 O₂</text>
+  </svg>
+  <p class="cap">La phase lumineuse fournit l'énergie (ATP) et le « pouvoir réducteur » (NADPH) ; le cycle de Calvin s'en sert pour fixer le carbone. L'oxygène rejeté provient de l'eau, pas du CO₂.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Qui la pratique</dt><dd>Plantes, algues, cyanobactéries (et d'autres bactéries, sans rejet d'oxygène)</dd>
+    <dt>Où</dt><dd>Dans les chloroplastes, surtout ceux des feuilles</dd>
+    <dt>Pigment clé</dt><dd>La chlorophylle, qui absorbe le bleu et le rouge et renvoie le vert</dd>
+    <dt>Enzyme clé</dt><dd>La Rubisco, qui accroche le CO₂ dans le cycle de Calvin</dd>
+    <dt>Bilan mondial</dt><dd>100 à 115 milliards de tonnes de carbone fixées par an</dd>
+    <dt>Rendement</dt><dd>De 1 % (plantes cultivées) à 6 % (microalgues en bioréacteur) de l'énergie lumineuse</dd>
+    <dt>Ancienneté</dt><dd>Production d'oxygène attestée il y a au moins 2,87 milliards d'années</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌵</span>Trois façons de fixer le CO₂</h2>
+  <ul class="list">
+    <li><b>C3</b> (blé, riz, arbres…) : la voie « classique », environ 95 % de la biomasse végétale. Elle souffre de la chaleur.</li>
+    <li><b>C4</b> (maïs, canne à sucre, sorgho) : le CO₂ est d'abord concentré par une autre enzyme. Seulement 3 % des espèces, mais environ 30 % du carbone fixé sur Terre.</li>
+    <li><b>CAM</b> (cactus, plantes grasses) : les stomates s'ouvrent la nuit pour stocker le CO₂, et restent fermés le jour pour économiser l'eau.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>≈ 2,4 Ga</b><span>La « Grande Oxydation » : l'oxygène produit par les cyanobactéries s'accumule dans l'atmosphère (Ga = milliard d'années).</span></li>
+    <li><b>XVII<sup>e</sup> s.</b><span>Van Helmont fait pousser un saule en bac : l'arbre gagne 77 kg en cinq ans, la terre ne perd que 57 g. Il en conclut, à tort, que tout vient de l'eau.</span></li>
+    <li><b>1771</b><span>Joseph Priestley montre qu'une plante « restaure » l'air vicié par une bougie ou une souris.</span></li>
+    <li><b>1779</b><span>Jan Ingenhousz établit que ce phénomène n'a lieu qu'à la lumière.</span></li>
+    <li><b>1796</b><span>Jean Senebier, pasteur genevois, montre que les plantes consomment du CO₂ et rejettent de l'oxygène sous l'effet de la lumière.</span></li>
+    <li><b>1817</b><span>Les chimistes français Pelletier et Caventou isolent la chlorophylle.</span></li>
+    <li><b>1893</b><span>Le botaniste américain Charles Reid Barnes propose le mot « photosynthèse ».</span></li>
+    <li><b>1961</b><span>Prix Nobel de chimie pour Melvin Calvin, qui a décrit avec Andrew Benson et James Bassham le cycle de fixation du carbone, suivi grâce au carbone 14.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔬</span>Des chloroplastes au microscope</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Plagiomnium_affine_laminazellen.jpeg" alt="Vue au microscope de cellules végétales polygonales aux parois fines et claires, sur fond bleuté ; chaque cellule est remplie de dizaines de petits grains ronds vert vif : les chloroplastes." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Cellules d'une feuille de mousse (<i>Plagiomnium affine</i>) au microscope optique : les grains verts sont les chloroplastes. Photo prise en 2006 par Kristian Peters (Fabelfroh), licence CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Plagiomnium_affine_laminazellen.jpeg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Le chloroplaste</h3><p>L'organite de la photosynthèse, ancienne cyanobactérie adoptée par une cellule il y a très longtemps.</p></div>
+    <div><h3>Les thylakoïdes</h3><p>Des sacs aplatis empilés en « piles d'assiettes », dont la membrane porte les pigments.</p></div>
+    <div><h3>La chlorophylle</h3><p>Le pigment vert qui capte la lumière, avec l'aide des caroténoïdes (orange, jaunes).</p></div>
+    <div><h3>La Rubisco</h3><p>L'enzyme qui fixe le CO₂ ; elle se trompe parfois et prend de l'O₂ à la place.</p></div>
+    <div><h3>Les stomates</h3><p>De minuscules pores de la feuille par où entre le CO₂ et s'échappe la vapeur d'eau.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Casser l'eau pour récupérer des électrons.</b> Fabriquer du sucre à partir du CO₂, c'est lui ajouter des électrons : une réaction qui demande de l'énergie. Dans la membrane des thylakoïdes, la lumière excite des électrons de la chlorophylle. Pour les remplacer, la plante arrache des électrons à l'eau, qui se décompose : l'oxygène part dans l'air. Les électrons, eux, servent à charger deux molécules « batteries », l'ATP et le NADPH.</p>
+  <p><b>Fixer le carbone.</b> Dans le stroma, liquide qui baigne les thylakoïdes, le cycle de Calvin utilise ces batteries. La Rubisco accroche le CO₂ à une molécule à cinq carbones ; les produits sont transformés en sucres à trois carbones. Cinq sur six servent à relancer le cycle ; le sixième part fabriquer du glucose, puis du saccharose (la sève), de l'amidon (les réserves) ou de la cellulose (les parois, le bois).</p>
+  <p><b>Un rendement modeste.</b> Seule une petite part de la lumière finit en sucre. Une partie du spectre n'est pas absorbée, une autre se perd en chemin, et la Rubisco gaspille une partie du travail quand elle fixe de l'oxygène au lieu du CO₂ : c'est la photorespiration.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 300" role="img" aria-label="Diagramme en barres de la part de l'énergie solaire qui subsiste à chaque étape chez une plante terrestre : 100 % de la lumière reçue, 53 % dans le domaine utile de 400 à 700 nanomètres, 37 % atteignant les centres réactionnels, 28 % réellement utilisée par les photosystèmes, 9 % stockée dans le glucose et seulement 5 à 6 % au mieux après la photorespiration.">
+      <text class="t" x="20" y="26">De la lumière au sucre : ce qui reste à chaque étape</text>
+      <text class="s" x="20" y="66">Lumière solaire reçue</text>
+      <rect class="bar" x="340" y="50" width="470" height="24" rx="4"/><text class="b" x="818" y="67">100 %</text>
+      <text class="s" x="20" y="104">Dans les couleurs utiles (400-700 nm)</text>
+      <rect class="bar" x="340" y="88" width="249" height="24" rx="4"/><text class="b" x="597" y="105">53 %</text>
+      <text class="s" x="20" y="142">Arrive aux centres réactionnels</text>
+      <rect class="bar" x="340" y="126" width="174" height="24" rx="4"/><text class="b" x="522" y="143">37 %</text>
+      <text class="s" x="20" y="180">Réellement utilisée par les photosystèmes</text>
+      <rect class="bar" x="340" y="164" width="132" height="24" rx="4"/><text class="b" x="480" y="181">28 %</text>
+      <text class="s" x="20" y="218">Stockée dans le glucose</text>
+      <rect class="bar" x="340" y="202" width="42" height="24" rx="4"/><text class="b" x="390" y="219">9 %</text>
+      <text class="s" x="20" y="256">Après la photorespiration</text>
+      <rect class="bar2" x="340" y="240" width="26" height="24" rx="4"/><text class="b" x="374" y="257">5 à 6 % au mieux</text>
+      <text class="s" x="20" y="290">Décomposition théorique pour une plante terrestre ; dans les champs, le rendement réel tourne autour de 1 %.</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Toute notre nourriture en dépend, directement (céréales, légumes) ou indirectement (animaux nourris de plantes). Le pétrole, le charbon et le gaz sont eux-mêmes de la photosynthèse très ancienne, fossilisée.</p>
+  <p>C'est aussi un régulateur du climat : les végétaux et le phytoplancton retirent chaque année d'énormes quantités de CO₂ de l'air. Enfin, les chercheurs tentent de l'imiter avec des « feuilles artificielles » capables de casser l'eau grâce au soleil pour produire de l'hydrogène.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Une limace de mer, <i>Elysia chlorotica</i>, vole les chloroplastes des algues qu'elle mange et les fait fonctionner dans son propre corps.</li>
+    <li>En 1882, Engelmann éclaire une algue avec un arc-en-ciel de lumière : des bactéries friandes d'oxygène se massent dans le rouge et le bleu, révélant les couleurs actives.</li>
+    <li>Les feuilles sont vertes parce que la chlorophylle utilise mal le vert : elle le renvoie vers nos yeux.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Une plante tire sa matière du sol. »</b> Non : l'essentiel de sa masse sèche vient du carbone de l'air. Le sol fournit l'eau et des sels minéraux.</li>
+    <li><b>« La phase sombre a lieu la nuit. »</b> Non : le cycle de Calvin a besoin de l'ATP et du NADPH produits à la lumière ; il tourne le jour. « Sombre » veut seulement dire qu'il n'utilise pas directement la lumière.</li>
+    <li><b>« Les forêts fabriquent l'essentiel de notre oxygène. »</b> À l'échelle du globe, ce sont les algues et le phytoplancton marin qui en produisent le plus, devant les forêts.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Autotrophe</b></dt><dd style="margin:0 0 8px">Être vivant qui fabrique sa matière organique à partir de matière minérale.</dd>
+    <dt><b>Chloroplaste</b></dt><dd style="margin:0 0 8px">Petit compartiment de la cellule végétale où a lieu la photosynthèse.</dd>
+    <dt><b>Stroma</b></dt><dd style="margin:0 0 8px">Liquide intérieur du chloroplaste, siège du cycle de Calvin.</dd>
+    <dt><b>ATP / NADPH</b></dt><dd style="margin:0 0 8px">Molécules qui transportent l'énergie et les électrons d'une phase à l'autre.</dd>
+    <dt><b>Photorespiration</b></dt><dd style="margin:0">Réaction parasite où la Rubisco fixe de l'O₂ au lieu du CO₂, avec une perte de carbone.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le bois d'un chêne vient surtout de l'air : son carbone a été pris, molécule après molécule, au CO₂ de l'atmosphère. Et l'oxygène que nous respirons sort de l'eau, pas du gaz carbonique. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. D'où vient l'oxygène rejeté par une plante ?</summary><p>De l'eau, cassée pendant la phase lumineuse. Samuel Ruben et Martin Kamen l'ont prouvé à l'aide d'isotopes.</p></details>
+  <details><summary>2. Comment s'appelle l'enzyme qui fixe le CO₂ dans le cycle de Calvin ?</summary><p>La Rubisco.</p></details>
+  <details><summary>3. Pourquoi un cactus ouvre-t-il ses stomates la nuit ?</summary><p>Pour absorber le CO₂ quand il fait frais et limiter les pertes d'eau : c'est le métabolisme CAM.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Expérimenter :</b> placer un brin d'élodée (plante d'aquarium) dans l'eau, au soleil puis à l'ombre, et comparer les bulles d'oxygène qui s'en échappent.</li>
+    <li><b>Observer :</b> en automne, la chlorophylle se dégrade et laisse apparaître les pigments jaunes et orangés des feuilles.</li>
+    <li><b>Fiche liée :</b> <a href="carbone-14.html">Le carbone 14</a>, l'isotope radioactif qui a permis de suivre le carbone dans le cycle de Calvin.</li>
+    <li><b>Fiches liées à faire :</b> la respiration cellulaire · la Grande Oxydation · le cycle du carbone</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Photosynth%C3%A8se">Wikipédia – Photosynthèse</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Photosynthesis">Wikipedia – Photosynthesis</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
