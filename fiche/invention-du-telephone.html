@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'invention du téléphone</title>
+<meta name="description" content="Fiche de culture générale : l'invention du téléphone, du principe de Bourseul (1854) au brevet de Graham Bell (1876), la course avec Elisha Gray, le cas Meucci et l'arrivée des centraux.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#ecebfb,#1c1b3a);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f0fd,#232147);--cl:light-dark(#4338ca,#a5a8f5);--wire:light-dark(#8a6a2a,#d9b26a);--hot:light-dark(#c2410c,#f59e5b);--metal:light-dark(#7b8194,#8f95a8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 15px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .wire{stroke:var(--wire);stroke-width:3;fill:none}
+.fig .sig{stroke:var(--cl);stroke-width:2.5;fill:none;stroke-linejoin:round}
+.fig .snd{stroke:var(--hot);stroke-width:2.5;fill:none;stroke-linecap:round}
+.fig .met{fill:var(--metal)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · XIX<sup>e</sup> siècle</span>
+  <h1>L'invention du téléphone</h1>
+  <p><b>En une phrase :</b> en 1876, Alexander Graham Bell fait breveter un appareil qui transforme la voix en courant électrique et l'inverse ; mais l'idée était dans l'air, et sa paternité reste disputée entre Bell, Elisha Gray, Antonio Meucci et quelques autres.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une idée qui sort du télégraphe.</b> Dès 1854, le Français Charles Bourseul imagine de « transmettre électriquement la parole ». Le télégraphe envoyait des impulsions ; le téléphone doit faire varier le courant aussi finement que la voix.</li>
+    <li><b>Une course aux brevets.</b> Le 14 février 1876, Bell dépose sa demande de brevet à Washington le même jour qu'Elisha Gray dépose un avis d'invention très proche. Bell obtient le brevet n° 174 465 et gagne ensuite tous les procès.</li>
+    <li><b>Une diffusion éclair.</b> La Bell Telephone Company naît en 1877, le premier central ouvre dans le Connecticut moins d'un an plus tard, et le téléphone arrive en France dès 1879. En 1912, le monde compte 12 millions de postes.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📞</span>Comment la voix passe dans un fil</h2>
+  <svg viewBox="0 0 900 360" role="img" aria-label="Schéma du principe du téléphone. À gauche, l'émetteur : les ondes sonores de la voix font vibrer une membrane reliée à un morceau de fer, devant un électroaimant. Cette vibration fait varier le courant électrique, qui prend la forme de l'onde sonore et circule dans la ligne. À droite, le récepteur : le courant variable fait varier l'attraction d'un électroaimant, qui fait vibrer une seconde membrane et recrée le son.">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker></defs>
+    <text class="t" x="20" y="26">Le principe du téléphone : du son au courant, puis du courant au son</text>
+    <text class="h" x="130" y="66" text-anchor="middle">ÉMETTEUR</text>
+    <text class="h" x="770" y="66" text-anchor="middle">RÉCEPTEUR</text>
+    <text class="s" x="450" y="66" text-anchor="middle">un courant qui épouse la forme de l'onde sonore</text>
+    <!-- onde de la voix vers la membrane -->
+    <path class="snd" d="M78 166 Q90 190 78 214M60 152 Q80 190 60 228M42 138 Q70 190 42 242"/>
+    <text class="s" x="30" y="120">voix</text>
+    <!-- membrane émettrice + armature -->
+    <rect class="met" x="106" y="135" width="8" height="110" rx="3"/>
+    <rect x="114" y="181" width="16" height="18" fill="var(--ink)" opacity=".55"/>
+    <!-- électroaimant émetteur -->
+    <rect x="140" y="168" width="80" height="44" rx="6" fill="var(--chip)" stroke="var(--metal)" stroke-width="2"/>
+    <path class="wire" d="M150 168V212M162 168V212M174 168V212M186 168V212M198 168V212M210 168V212" style="stroke-width:2.5"/>
+    <!-- ligne -->
+    <path class="wire" d="M220 180H680M220 200H680"/>
+    <path d="M420 236H480" stroke="var(--cl)" stroke-width="2.5" marker-end="url(#ar)"/>
+    <text class="s" x="450" y="262" text-anchor="middle">la ligne : deux fils de cuivre</text>
+    <!-- signal -->
+    <path class="sig" d="M300 110.0 L303 109.3 L306 109.1 L309 108.8 L312 106.8 L315 109.9 L318 113.0 L321 115.9 L324 111.0 L327 113.3 L330 110.9 L333 109.1 L336 99.3 L339 104.3 L342 107.7 L345 112.7 L348 109.7 L351 117.9 L354 121.4 L357 116.2 L360 105.3 L363 102.9 L366 106.4 L369 99.8 L372 100.9 L375 107.8 L378 124.8 L381 118.1 L384 118.1 L387 113.0 L390 118.7 L393 98.9 L396 95.4 L399 95.7 L402 112.3 L405 107.6 L408 113.8 L411 122.0 L414 129.8 L417 115.5 L420 102.3 L423 103.6 L426 102.0 L429 97.5 L432 93.6 L435 116.0 L438 122.3 L441 125.0 L444 112.5 L447 123.8 L450 111.3 L453 102.0 L456 86.3 L459 103.6 L462 106.1 L465 110.6 L468 111.0 L471 128.3 L474 127.4 L477 113.5 L480 103.3 L483 104.0 L486 103.9 L489 92.2 L492 100.9 L495 112.6 L498 126.4 L501 114.8 L504 120.0 L507 116.6 L510 116.2 L513 94.8 L516 97.9 L519 101.4 L522 110.7 L525 105.4 L528 115.3 L531 122.8 L534 122.3 L537 110.5 L540 105.9 L543 108.2 L546 102.9 L549 100.5 L552 102.9 L555 116.0 L558 114.8 L561 115.4 L564 112.5 L567 117.1 L570 108.7 L573 105.5 L576 103.4 L579 109.2 L582 108.2 L585 109.6 L588 111.1 L591 113.3 L594 111.5 L597 110.0 L600 110.0"/>
+    <!-- électroaimant récepteur -->
+    <rect x="680" y="168" width="80" height="44" rx="6" fill="var(--chip)" stroke="var(--metal)" stroke-width="2"/>
+    <path class="wire" d="M690 168V212M702 168V212M714 168V212M726 168V212M738 168V212M750 168V212" style="stroke-width:2.5"/>
+    <rect x="770" y="181" width="16" height="18" fill="var(--ink)" opacity=".55"/>
+    <rect class="met" x="786" y="135" width="8" height="110" rx="3"/>
+    <path class="snd" d="M822 166 Q810 190 822 214M840 152 Q820 190 840 228M858 138 Q830 190 858 242"/>
+    <text class="s" x="870" y="120" text-anchor="end">son</text>
+    <!-- étiquettes composants -->
+    <text class="b" x="110" y="270" text-anchor="middle">membrane</text>
+    <text class="b" x="180" y="292" text-anchor="middle">électroaimant</text>
+    <text class="b" x="720" y="292" text-anchor="middle">électroaimant</text>
+    <text class="b" x="790" y="270" text-anchor="middle">membrane</text>
+    <!-- étapes -->
+    <path d="M20 306H880" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="b" x="20" y="330">1. La voix</text><text class="s" x="20" y="349">fait vibrer une membrane</text>
+    <text class="b" x="245" y="330">2. Le courant varie</text><text class="s" x="245" y="349">au rythme de la vibration</text>
+    <text class="b" x="470" y="330">3. Le signal circule</text><text class="s" x="470" y="349">le long de la ligne</text>
+    <text class="b" x="690" y="330">4. Le récepteur</text><text class="s" x="690" y="349">vibre à son tour : le son</text>
+  </svg>
+  <p class="cap">Schéma simplifié. Le même type d'appareil servait d'abord à parler et à écouter. Pour l'émetteur, Bell a utilisé l'induction (aimant et bobine) ou un liquide conducteur ; le micro à grains de carbone, plus puissant, s'impose à partir de 1878.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Brevet</dt><dd>US n° 174 465, demandé le 14 février 1876 par Alexander Graham Bell</dd>
+    <dt>Premiers mots</dt><dd>« Mr. Watson, come here, I want to see you », le 10 mars 1876, à Boston</dd>
+    <dt>Principe</dt><dd>Un courant électrique qui varie comme l'onde sonore</dd>
+    <dt>Lieu</dt><dd>Boston (États-Unis) et Brantford (Ontario, Canada)</dd>
+    <dt>Rivaux</dt><dd>Elisha Gray, Antonio Meucci, Philipp Reis, Charles Bourseul</dd>
+    <dt>Améliorations</dt><dd>Micro à carbone (vers 1878), central manuel, commutateur automatique (1891)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧑‍🔬</span>Pourquoi Bell ?</h2>
+  <p>Écossais installé en Amérique, Bell est d'abord un spécialiste de la voix : son père a créé une méthode, le « Visible Speech », pour apprendre à parler aux sourds, et Bell fonde en 1872 à Boston une école pour former leurs enseignants.</p>
+  <p>Il cherche au départ un <b>télégraphe harmonique</b>, capable d'envoyer plusieurs messages à la fois sur un même fil grâce à des lames vibrant à des fréquences différentes. C'est en étudiant ces vibrations qu'il comprend qu'un courant peut reproduire un son complexe.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1854</b><span>Charles Bourseul, employé des télégraphes, publie dans <i>L'Illustration</i> le principe de la « transmission électrique de la parole ».</span></li>
+    <li><b>1861</b><span>L'Allemand Philipp Reis présente son appareil à Francfort et emploie le mot « téléphone ».</span></li>
+    <li><b>1871</b><span>Antonio Meucci dépose aux États-Unis un avis d'invention (<i>caveat</i>), qu'il ne pourra pas renouveler faute d'argent.</span></li>
+    <li><b>14 fév. 1876</b><span>Bell dépose sa demande de brevet ; Elisha Gray dépose le même jour un <i>caveat</i> pour un émetteur à liquide.</span></li>
+    <li><b>10 mars 1876</b><span>Première phrase intelligible transmise, de Bell à son assistant Thomas Watson, d'une pièce à l'autre.</span></li>
+    <li><b>Août-oct. 1876</b><span>Appel de Brantford à Paris (Ontario), à 13 km, puis première conversation dans les deux sens entre Boston et Cambridge (9 octobre).</span></li>
+    <li><b>1877-1879</b><span>Création de la Bell Telephone Company (1877), premier central téléphonique dans le Connecticut, exploitation en France dès 1879.</span></li>
+    <li><b>1891</b><span>Almon Strowger fait breveter le commutateur automatique : plus besoin d'opératrice.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Alexander Graham Bell</h3><p>Professeur de diction, détenteur du brevet décisif et cofondateur de la Bell Telephone Company.</p></div>
+    <div><h3>Thomas Watson</h3><p>Son assistant mécanicien, qui fabrique les appareils et reçoit le premier appel.</p></div>
+    <div><h3>Elisha Gray</h3><p>Inventeur de Chicago, arrivé quelques heures après Bell au bureau des brevets ; il perd tous ses procès.</p></div>
+    <div><h3>Antonio Meucci</h3><p>Italien installé près de New York, auteur de prototypes dès 1849 environ, mort sans reconnaissance.</p></div>
+    <div><h3>Thomas Edison</h3><p>Il met au point, comme David Hughes et Emile Berliner, le micro à carbone qui rend les appels à longue distance possibles.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Du tout-ou-rien au continu.</b> Le télégraphe électrique ne connaît que deux états : le courant passe ou ne passe pas, d'où les points et les traits du morse. Pour transmettre la parole, il faut au contraire un courant qui monte et descend en continu, exactement comme la pression de l'air quand on parle. Bell parle de courant « ondulatoire ». Dans le combiné, une membrane suit les vibrations de la voix et fait varier le courant ; à l'arrivée, un électroaimant transforme ces variations en mouvements d'une autre membrane, qui recrée le son.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 220" role="img" aria-label="Comparaison des signaux : en haut, le télégraphe envoie des impulsions rectangulaires, courant ou pas de courant ; en bas, le téléphone envoie un courant qui varie en continu, comme une onde sonore.">
+      <text class="t" x="20" y="26">Deux façons d'utiliser un courant électrique</text>
+      <text class="b" x="20" y="72">Télégraphe</text><text class="s" x="20" y="91">tout ou rien</text>
+      <path d="M240 95H880" stroke="var(--line)" stroke-width="1.5"/>
+      <path class="sig" style="stroke:var(--hot)" d="M240 95 L240.0 55 L262.1 55 L262.1 95 L284.1 95 L284.1 55 L350.3 55 L350.3 95 L372.4 95 L372.4 55 L394.5 55 L394.5 95 L460.7 95 L460.7 55 L526.9 55 L526.9 95 L549.0 95 L549.0 55 L615.2 55 L615.2 95 L681.4 95 L681.4 55 L703.4 55 L703.4 95 L725.5 95 L725.5 55 L747.6 55 L747.6 95 L769.7 95 L769.7 55 L835.9 55 L835.9 95 L880.0 95 L880 95"/>
+      <text class="b" x="20" y="160">Téléphone</text><text class="s" x="20" y="179">variation continue</text>
+      <path d="M240 165H880" stroke="var(--line)" stroke-width="1.5"/>
+      <path class="sig" d="M240 160.5 L244 153.0 L248 158.1 L252 158.9 L256 155.7 L260 158.7 L264 154.7 L268 147.7 L272 156.7 L276 168.2 L280 172.6 L284 182.7 L288 186.0 L292 173.9 L296 170.9 L300 175.2 L304 170.6 L308 171.7 L312 174.1 L316 157.9 L320 143.9 L324 144.7 L328 142.1 L332 146.4 L336 164.1 L340 167.0 L344 160.9 L348 167.2 L352 169.5 L356 170.3 L360 187.0 L364 194.9 L368 183.4 L372 177.0 L376 168.4 L380 151.8 L384 153.1 L388 161.8 L392 155.0 L396 151.3 L400 152.0 L404 141.9 L408 143.8 L412 163.1 L416 172.1 L420 177.2 L424 186.2 L428 179.4 L432 169.3 L436 175.5 L440 178.0 L444 173.5 L448 175.8 L452 168.2 L456 150.2 L460 146.6 L464 149.6 L468 148.7 L472 157.6 L476 165.9 L480 160.3 L484 159.6 L488 166.2 L492 167.5 L496 173.6 L500 183.5 L504 180.0 L508 172.2 L512 169.9 L516 163.6 L520 159.4 L524 164.3 L528 164.2 L532 158.6 L536 158.0 L540 156.3 L544 153.8 L548 160.0 L552 167.0 L556 167.8 L560 169.9 L564 170.8 L568 167.0 L572 167.2 L576 170.6 L580 169.7 L584 168.6 L588 168.0 L592 163.1 L596 159.5 L600 160.7 L604 161.1 L608 161.5 L612 164.2 L616 163.9 L620 161.9 L624 163.6 L628 165.6 L632 166.5 L636 169.8 L640 171.2 L644 168.3 L648 166.8 L652 166.3 L656 164.1 L660 164.5 L664 166.2 L668 163.4 L672 160.5 L676 160.1 L680 158.1 L684 158.7 L688 164.5 L692 167.0 L696 166.8 L700 169.1 L704 168.2 L708 166.2 L712 171.0 L716 174.3 L720 171.8 L724 170.9 L728 166.8 L732 157.2 L736 155.5 L740 158.9 L744 157.3 L748 159.2 L752 162.1 L756 156.0 L760 154.7 L764 163.7 L768 168.5 L772 174.4 L776 184.2 L780 180.5 L784 171.0 L788 171.4 L792 169.0 L796 164.8 L800 170.4 L804 167.6 L808 152.5 L812 147.4 L816 146.0 L820 142.3 L824 154.4 L828 169.1 L832 167.2 L836 168.0 L840 173.1 L844 168.5 L848 173.9 L852 189.8 L856 188.2 L860 179.6 L864 175.6 L868 159.2 L872 145.9 L876 153.6 L880 156.2"/>
+    </svg>
+  </div>
+  <p><b>Une invention collective, un brevet unique.</b> Bourseul, Reis, Meucci, Gray et Bell explorent la même piste à quelques années d'écart. L'avis d'invention de Gray, déposé le même jour que la demande de Bell, décrivait un émetteur à liquide très proche de celui que Bell essaie le 10 mars. Les tribunaux ont pourtant donné raison à Bell, notamment parce que Gray n'avait pas mené son idée jusqu'à un appareil abouti. En 2002, la Chambre des représentants des États-Unis a voté une résolution symbolique saluant le rôle de Meucci.</p>
+  <p><b>Du gadget au réseau.</b> Un téléphone seul ne sert à rien : il faut relier les abonnés. D'où les centraux, où des opératrices branchent les lignes à la main, puis les commutateurs automatiques à cadran. En 1912, on compte un abonné pour 12 habitants aux États-Unis, mais un pour 183 en France.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le téléphone est la première machine qui transporte la voix humaine elle-même, et pas un code. Son réseau de fils, de centraux et de numéros a servi de squelette aux télécommunications du XX<sup>e</sup> siècle : les premiers accès à Internet passaient par la ligne téléphonique.</p>
+  <p>Le smartphone en est l'héritier lointain : la voix y est numérisée et transite par ondes radio, mais le principe de départ reste le même, transformer un son en signal électrique puis l'inverse.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Almon Strowger, inventeur du commutateur automatique, était entrepreneur de pompes funèbres : il soupçonnait les opératrices de renvoyer ses clients vers un concurrent.</li>
+    <li>Pour un essai à Brantford en 1876, Bell rachète tout le fil de tuyau de poêle de la ville et le fait courir sur environ 400 m de piquets de clôture.</li>
+    <li>À Paris, les cadrans portaient des lettres : on disait « DANTON » plutôt que les trois chiffres du central.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Bell a tout inventé seul. »</b> Non : il s'appuie sur des décennies de recherches sur le télégraphe et la voix, et d'autres touchaient au but en même temps que lui.</li>
+    <li><b>« Le Congrès américain a fait de Meucci l'inventeur officiel. »</b> Non : la Chambre des représentants a voté en 2002 une résolution symbolique, sans valeur juridique, saluant sa contribution.</li>
+    <li><b>« Le premier téléphone ressemblait à un combiné. »</b> Non : c'était un appareil de laboratoire, qui servait à la fois à parler et à écouter.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Membrane (diaphragme)</b></dt><dd style="margin:0 0 8px">Fine paroi qui vibre sous l'effet du son, ou qui le produit en vibrant.</dd>
+    <dt><b>Électroaimant</b></dt><dd style="margin:0 0 8px">Bobine de fil qui devient un aimant quand un courant la traverse.</dd>
+    <dt><b>Caveat</b></dt><dd style="margin:0 0 8px">Aux États-Unis, avis provisoire décrivant une invention en cours, avant un vrai brevet.</dd>
+    <dt><b>Central téléphonique</b></dt><dd style="margin:0 0 8px">Lieu où l'on relie les lignes des abonnés entre elles, à la main puis automatiquement.</dd>
+    <dt><b>Microphone à carbone</b></dt><dd style="margin:0">Émetteur où des grains de carbone pressés par la membrane font varier le courant.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le 14 février 1876, Bell et Elisha Gray ont déposé leurs papiers sur le téléphone le même jour, à quelques heures d'écart. Le brevet est allé à Bell, et il a gagné tous les procès. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel Français a décrit le principe du téléphone dès 1854 ?</summary><p>Charles Bourseul, employé de l'administration des télégraphes, dans <i>L'Illustration</i>.</p></details>
+  <details><summary>2. Quelle est la différence entre le signal du télégraphe et celui du téléphone ?</summary><p>Le télégraphe envoie des impulsions tout ou rien ; le téléphone, un courant qui varie en continu comme l'onde sonore.</p></details>
+  <details><summary>3. Pourquoi Almon Strowger a-t-il inventé le commutateur automatique ?</summary><p>Il soupçonnait les opératrices de favoriser un concurrent : il voulait se passer d'elles.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le musée des Arts et Métiers à Paris, section Communication, pour ses téléphones anciens.</li>
+    <li><b>Lieu :</b> le Bell Homestead à Brantford (Ontario), maison familiale de Bell, aujourd'hui musée.</li>
+    <li><b>Fiches liées à faire :</b> Alexander Graham Bell · Thomas Edison · le téléphone portable</li>
+    <li><b>Voir aussi :</b> <a href="code-morse-telegraphe.html">Le code Morse et le télégraphe</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Invention_of_the_telephone">Wikipedia – Invention of the telephone</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/T%C3%A9l%C3%A9phone">Wikipédia – Téléphone</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
