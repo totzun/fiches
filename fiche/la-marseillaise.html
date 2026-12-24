@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La Marseillaise</title>
+<meta name="description" content="Fiche de culture générale : La Marseillaise, chant de guerre écrit à Strasbourg en avril 1792 par Rouget de Lisle, popularisé par les fédérés marseillais et devenu l'hymne national français.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#137a7f;--c2:light-dark(#e6f3f3,#132628);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#eef6f6,#182b2d);--cl:light-dark(#137a7f,#7fd0d4);--land:light-dark(#eef4f1,#1d2a2b);--coast:light-dark(#9db5b3,#3f5b5c);--hot:light-dark(#b5452b,#f08a6e)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 15px Inter,sans-serif}
+.fig .n{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .land{fill:var(--land);stroke:var(--coast);stroke-width:2}
+.fig .route{stroke:var(--hot);stroke-width:3;fill:none}
+.fig .pin{fill:var(--c)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.verse{font-family:"DM Serif Display",Georgia,serif;font-size:19px;line-height:1.45;border-left:4px solid var(--c);padding:2px 0 2px 16px;margin:6px 0 12px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Société · Symboles de la République</span>
+  <h1>La Marseillaise</h1>
+  <p><b>En une phrase :</b> un chant de guerre écrit en une nuit à Strasbourg en avril 1792, rendu célèbre par des volontaires venus de Marseille, et devenu l'hymne national de la France, inscrit dans la Constitution.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Écrite à Strasbourg, pas à Marseille.</b> Le capitaine Rouget de Lisle compose paroles et musique dans la nuit du 25 au 26 avril 1792, cinq jours après la déclaration de guerre à l'Autriche. Titre d'origine : <i>Chant de guerre pour l'armée du Rhin</i>.</li>
+    <li><b>Baptisée par les Marseillais.</b> Des volontaires partis de Marseille la chantent tout au long de leur marche vers Paris, où ils entrent le 30 juillet 1792. Les Parisiens l'appellent alors « l'hymne des Marseillais ».</li>
+    <li><b>Un hymne à éclipses.</b> Chant national en 1795, mise de côté sous l'Empire et la Restauration, interdite dans les lieux publics sous le Second Empire, elle redevient l'hymne national en 1879. L'article 2 de la Constitution de 1958 la consacre.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🗺️</span>De Strasbourg à Paris, via le Midi</h2>
+  <svg viewBox="0 0 900 500" role="img" aria-label="Carte stylisée de la France montrant le trajet du chant en 1792 : composé à Strasbourg les 25 et 26 avril, il est entendu à Montpellier le 17 juin par François Mireur, qui le chante à Marseille le 22 juin ; les volontaires marseillais le portent jusqu'à Paris, où ils entrent le 30 juillet.">
+    <defs><marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker></defs>
+    <text class="t" x="20" y="26">Le voyage du chant en 1792 (carte stylisée et approximative)</text>
+    <path class="land" d="M373 62 L480 100 L634 160 L607 227 L580 300 L620 380 L602 410 L520 445 L480 440 L404 477 L320 470 L179 429 L200 330 L160 250 L49 189 L120 170 L193 129 L270 120 Z"/>
+    <!-- trajets -->
+    <path d="M606 194 C 590 280, 520 350, 452 408" stroke="#d0661b" stroke-width="2.5" stroke-dasharray="6 6" fill="none" marker-end="url(#ah)"/>
+    <path d="M454 424 L494 432" stroke="#d0661b" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+    <path d="M500 420 C 470 330, 400 250, 378 182" stroke="#d0661b" stroke-width="3" fill="none" marker-end="url(#ah)"/>
+    <!-- villes -->
+    <circle class="pin" cx="371" cy="167" r="7"/><text class="b" x="356" y="160" text-anchor="end">Paris</text>
+    <circle class="pin" cx="614" cy="180" r="7"/><text class="b" x="600" y="168" text-anchor="end">Strasbourg</text>
+    <circle class="pin" cx="440" cy="419" r="7"/><text class="b" x="432" y="404" text-anchor="end">Montpellier</text>
+    <circle class="pin" cx="507" cy="434" r="7"/><text class="b" x="514" y="464">Marseille</text>
+    <!-- numéros -->
+    <circle cx="652" cy="182" r="13" fill="#137a7f"/><text class="n" x="652" y="187" text-anchor="middle">1</text>
+    <circle cx="414" cy="436" r="13" fill="#137a7f"/><text class="n" x="414" y="441" text-anchor="middle">2</text>
+    <circle cx="540" cy="420" r="13" fill="#137a7f"/><text class="n" x="540" y="425" text-anchor="middle">3</text>
+    <circle cx="346" cy="186" r="13" fill="#137a7f"/><text class="n" x="346" y="191" text-anchor="middle">4</text>
+    <text class="s" x="566" y="234" text-anchor="end">le chant circule</text>
+    <text class="s" x="306" y="300">marche des</text>
+    <text class="s" x="306" y="318">fédérés</text>
+    <!-- légende -->
+    <g>
+      <text class="h" x="672" y="72">1 · Strasbourg</text>
+      <text class="s" x="672" y="92">25-26 avril 1792 : Rouget</text>
+      <text class="s" x="672" y="110">de Lisle compose le « Chant</text>
+      <text class="s" x="672" y="128">de guerre pour l'armée du Rhin »</text>
+      <text class="h" x="672" y="170">2 · Montpellier</text>
+      <text class="s" x="672" y="190">17 juin 1792 : le Dr François</text>
+      <text class="s" x="672" y="208">Mireur l'entend lors d'une</text>
+      <text class="s" x="672" y="226">cérémonie</text>
+      <text class="h" x="672" y="268">3 · Marseille</text>
+      <text class="s" x="672" y="288">22 juin 1792 : Mireur le chante</text>
+      <text class="s" x="672" y="306">à un banquet ; un journal local</text>
+      <text class="s" x="672" y="324">l'imprime aussitôt</text>
+      <text class="h" x="672" y="366">4 · Paris</text>
+      <text class="s" x="672" y="386">30 juillet 1792 : les volontaires</text>
+      <text class="s" x="672" y="404">marseillais y entrent en</text>
+      <text class="s" x="672" y="422">le chantant</text>
+    </g>
+  </svg>
+  <p class="cap">Contours de la France très simplifiés. Le chemin exact du chant entre Strasbourg et Montpellier n'est pas connu : il a circulé par copies et imprimés.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🎶</span>Les premiers vers</h2>
+  <p class="verse">Allons enfants de la Patrie,<br>Le jour de gloire est arrivé !<br>Contre nous de la tyrannie<br>L'étendard sanglant est levé…</p>
+  <p class="verse">Aux armes, citoyens,<br>Formez vos bataillons,<br>Marchons, marchons !<br>Qu'un sang impur<br>Abreuve nos sillons !</p>
+  <p class="cap">Premier couplet (début) et refrain, dans la version officielle. Texte du domaine public.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Auteur</dt><dd>Claude Joseph Rouget de Lisle (1760-1836), officier du génie né à Lons-le-Saunier (Jura)</dd>
+    <dt>Écriture</dt><dd>Nuit du 25 au 26 avril 1792, à Strasbourg</dd>
+    <dt>Titre d'origine</dt><dd><i>Chant de guerre pour l'armée du Rhin</i>, dédié au maréchal Luckner</dd>
+    <dt>Couplets</dt><dd>6 de Rouget de Lisle, plus un 7<sup>e</sup>, le « couplet des enfants », ajouté en 1792 par un autre auteur</dd>
+    <dt>Hymne national</dt><dd>Décret du 14 juillet 1795, puis loi du 14 février 1879</dd>
+    <dt>Statut actuel</dt><dd>Article 2 de la Constitution de 1958</dd>
+  </dl>
+</section>
+
+<section class="card full" id="img-slot">
+  <h2><span class="ico">🗿</span>« La Marseillaise » de pierre</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Le_D%C3%A9part_des_volontaires_de_1792_by_Fran%C3%A7ois_Rude%2C_Paris_14_June_2015.jpg/1280px-Le_D%C3%A9part_des_volontaires_de_1792_by_Fran%C3%A7ois_Rude%2C_Paris_14_June_2015.jpg" alt="Haut-relief sculpté sur un pilier de l'Arc de triomphe : en haut, une figure ailée et casquée, un bras levé et une épée pointée vers l'avant, crie en entraînant vers l'avant un groupe de guerriers aux allures antiques, armés et en partie nus, qui avancent en dessous." loading="lazy" style="width:100%;max-width:420px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('section').remove()">
+    <figcaption><i>Le Départ des volontaires de 1792</i>, haut-relief de François Rude sur l'Arc de triomphe de l'Étoile à Paris, surnommé « La Marseillaise » : une allégorie ailée de la Liberté entraîne les volontaires. Photo : Douglas O'Brien, 14 juin 2015, CC BY-SA 2.0, <a href="https://commons.wikimedia.org/wiki/File:Le_D%C3%A9part_des_volontaires_de_1792_by_Fran%C3%A7ois_Rude,_Paris_14_June_2015.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>20 avril 1792</b><span>La France déclare la guerre au roi de Bohême et de Hongrie (l'Autriche).</span></li>
+    <li><b>25-26 avril 1792</b><span>Chez le maire de Strasbourg, Philippe Frédéric de Dietrich, on souhaite un chant pour les soldats. Rouget de Lisle l'écrit dans la nuit ; Dietrich le chante dès le lendemain soir.</span></li>
+    <li><b>30 juillet 1792</b><span>Les fédérés marseillais entrent à Paris en le chantant. Le nom de « Marseillaise » s'impose.</span></li>
+    <li><b>14 juillet 1795</b><span>La Convention le décrète chant national.</span></li>
+    <li><b>1804-1870</b><span>Napoléon lui préfère le <i>Chant du départ</i> ; la Restauration l'abandonne ; reprise en 1830, elle est interdite dans les lieux publics sous le Second Empire.</span></li>
+    <li><b>14 février 1879</b><span>La III<sup>e</sup> République en refait l'hymne national ; une version officielle est fixée en 1887.</span></li>
+    <li><b>1940-1944</b><span>Le régime de Vichy lui fait concurrence avec <i>Maréchal, nous voilà !</i> ; en zone occupée, l'occupant interdit de la jouer à partir de juillet 1941.</span></li>
+    <li><b>1946 et 1958</b><span>Les Constitutions des IV<sup>e</sup> et V<sup>e</sup> Républiques l'inscrivent comme hymne national (article 2).</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Acteurs et éléments clés</h2>
+  <div class="mini">
+    <div><h3>Rouget de Lisle</h3><p>Capitaine du génie et poète amateur ; auteur des paroles et de la musique. Ses cendres sont aux Invalides depuis le 14 juillet 1915.</p></div>
+    <div><h3>Philippe Frédéric de Dietrich</h3><p>Maire de Strasbourg, chez qui naît l'idée du chant et qui l'interprète le premier.</p></div>
+    <div><h3>François Mireur</h3><p>Médecin et volontaire, il fait connaître le chant à Marseille en juin 1792.</p></div>
+    <div><h3>Les fédérés marseillais</h3><p>Volontaires venus du Midi, qui en font leur chant de marche jusqu'à Paris.</p></div>
+    <div><h3>Hector Berlioz</h3><p>Il en signe en 1830 une orchestration grandiose pour chœurs et orchestre, dédiée à Rouget de Lisle.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un chant de circonstance.</b> Au printemps 1792, la France révolutionnaire entre en guerre contre l'Autriche, et les armées étrangères menacent les frontières. À Strasbourg, ville de garnison proche du front, on veut un chant qui donne du courage aux troupes. Rouget de Lisle mêle appel aux armes, défense de la patrie et dénonciation de la « tyrannie ». Le refrain martelé, simple à retenir, explique sa diffusion fulgurante : en trois mois, il traverse le pays.</p>
+  <p><b>D'un chant révolutionnaire à un symbole national.</b> Parce qu'elle est liée à la Révolution, La Marseillaise suit les changements de régime : écartée par les monarchies et les empires, elle revient avec les républiques. La III<sup>e</sup> République en fait un pilier de son identité, avec le drapeau tricolore et le 14 Juillet ; son apprentissage devient obligatoire à l'école en 1911, puis de nouveau dans le primaire par une loi de 2005. Depuis 2003, l'outrage public à l'hymne national est un délit, puni d'une amende pouvant aller jusqu'à 7 500 euros.</p>
+  <p><b>Un hymne qui a voyagé.</b> Elle a été chantée bien au-delà de la France, comme chant de liberté : en Russie en 1917 avant que <i>L'Internationale</i> ne la remplace chez les révolutionnaires, ou encore en Chine pendant la Longue Marche. Ses paroles guerrières font aussi débat : le vers « qu'un sang impur abreuve nos sillons » est jugé violent, voire xénophobe, par certains ; la plupart des historiens rappellent qu'en 1792 le « sang impur » désignait les ennemis de la Révolution, sans référence à une origine.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La Marseillaise est jouée lors des cérémonies officielles, des commémorations comme le 14 Juillet ou le 11 Novembre, et avant les matchs des équipes de France. L'article 2 de la Constitution la cite aux côtés de la langue française, du drapeau tricolore et de la devise « Liberté, Égalité, Fraternité ».</p>
+  <p>Les débats réguliers sur ses paroles montrent qu'un hymne reste vivant : chacun le relit avec les questions de son époque.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les Beatles reprennent ses premières notes en ouverture de <i>All You Need Is Love</i> (1967).</li>
+    <li>Dans le film <i>Casablanca</i> (1942), une scène célèbre la fait chanter par les clients d'un café pour couvrir un chant allemand.</li>
+    <li>En 1839, Schumann glisse son thème dans son <i>Carnaval de Vienne</i>, par défi envers Metternich, qui en avait interdit l'exécution à Vienne.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Elle a été écrite à Marseille. »</b> Non : à Strasbourg. Son nom vient des volontaires marseillais qui l'ont popularisée à Paris.</li>
+    <li><b>« Rouget de Lisle a écrit tous les couplets. »</b> Non : le 7<sup>e</sup> couplet, dit « des enfants » (« Nous entrerons dans la carrière / Quand nos aînés n'y seront plus »), est d'un autre auteur, dont l'identité reste discutée.</li>
+    <li><b>« L'origine de la mélodie est certaine. »</b> Elle est attribuée à Rouget de Lisle, mais des musicologues ont relevé des ressemblances avec des œuvres antérieures, dont un oratorio de Jean-Baptiste Grisons ; le débat n'est pas clos.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Hymne national</b></dt><dd style="margin:0 0 8px">Chant officiel qui représente un pays lors des cérémonies.</dd>
+    <dt><b>Fédérés</b></dt><dd style="margin:0 0 8px">Volontaires venus des départements à Paris en 1792 pour défendre la Révolution.</dd>
+    <dt><b>Couplet / refrain</b></dt><dd style="margin:0 0 8px">Strophe qui change à chaque fois / partie répétée entre les couplets.</dd>
+    <dt><b>Orchestration</b></dt><dd style="margin:0 0 8px">Répartition d'une musique entre les instruments d'un orchestre.</dd>
+    <dt><b>Outrage</b></dt><dd style="margin:0">Atteinte publique à l'honneur d'une personne ou d'un symbole, punie par la loi.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La Marseillaise n'a rien de marseillais à l'origine : elle est née à Strasbourg, sous le titre de <i>Chant de guerre pour l'armée du Rhin</i>. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Dans quelle ville et en quelle année La Marseillaise a-t-elle été composée ?</summary><p>À Strasbourg, dans la nuit du 25 au 26 avril 1792.</p></details>
+  <details><summary>2. Pourquoi l'appelle-t-on « Marseillaise » ?</summary><p>Parce que les volontaires (fédérés) marseillais l'ont chantée en marchant vers Paris, où ils sont entrés le 30 juillet 1792.</p></details>
+  <details><summary>3. Quel article de la Constitution de 1958 fait d'elle l'hymne national ?</summary><p>L'article 2, qui mentionne aussi le drapeau tricolore et la devise « Liberté, Égalité, Fraternité ».</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Écouter :</b> l'orchestration de Berlioz pour chœurs et orchestre (1830), puis la version reggae de Serge Gainsbourg, <i>Aux armes et cætera</i> (1979), qui fit scandale.</li>
+    <li><b>Voir :</b> le haut-relief de Rude sur l'Arc de triomphe, et le tombeau de Rouget de Lisle aux Invalides à Paris.</li>
+    <li><b>Lire :</b> le texte complet des sept couplets, sur le site de l'Assemblée nationale ou de l'Élysée.</li>
+    <li><b>Fiches liées :</b> <a href="fuite-a-varennes.html">La fuite à Varennes</a> (1791, la crise qui précède la guerre)</li>
+    <li><b>Fiches à faire :</b> le drapeau tricolore · Marianne · le 14 Juillet</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/La_Marseillaise">Wikipédia – La Marseillaise</a></li>
+    <li><a href="https://www.cheminsdememoire.gouv.fr/en/rouget-de-lisle">Chemins de mémoire (ministère des Armées) – Rouget de Lisle</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
