@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les croisades</title>
+<meta name="description" content="Fiche de culture générale : les croisades, expéditions armées lancées de 1095 à 1291 depuis l'Europe latine pour prendre puis défendre Jérusalem ; causes, déroulement, acteurs et regards croisés.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#8c2335;--c2:light-dark(#f6e9eb,#2a181d);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f9f0f2,#2c1c22);--cl:light-dark(#8c2335,#ee99a7);--band:light-dark(#d9a3ad,#6b3a45);--axis:light-dark(#9aa3b8,#56607a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Histoire · Moyen Âge</span>
+  <h1>Les croisades</h1>
+  <p><b>En une phrase :</b> de 1095 à 1291, des expéditions armées parties de l'Europe latine, avec la bénédiction des papes, pour prendre puis défendre Jérusalem et les lieux saints, au prix de guerres et de violences qui marquent durablement chrétiens et musulmans.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un « pèlerinage armé ».</b> En 1095, le pape Urbain II appelle les chevaliers d'Occident à secourir les chrétiens d'Orient et à délivrer Jérusalem. Ceux qui partent « prennent la croix » et reçoivent en échange une indulgence, une remise des peines dues pour leurs péchés.</li>
+    <li><b>Une conquête, puis deux siècles de reculs.</b> Jérusalem est prise en 1099 et quatre États latins sont fondés en Orient. Unifié par Zengi, Nur al-Din puis Saladin, le monde musulman reprend Jérusalem en 1187. La dernière place franque, Saint-Jean-d'Acre, tombe en 1291.</li>
+    <li><b>Un phénomène plus large que la Terre sainte.</b> L'idée de croisade est aussi appliquée à l'Espagne, aux hérétiques du Languedoc et même à Constantinople, ville chrétienne pillée en 1204. Les historiens discutent encore de la part de la foi, de l'ambition et du commerce.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🗺️</span>Deux siècles de croisades en Orient</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="Frise chronologique de 1095 à 1291. Une bande montre les États latins d'Orient de 1098 à 1291, une autre Jérusalem aux mains des Francs de 1099 à 1187 puis de 1229 à 1244. Huit croisades numérotées : 1095-1099, 1145-1149, 1189-1192, 1202-1204, 1217-1221, 1228-1229, 1248-1254 et 1270. Événements : prise de Jérusalem en 1099, chute d'Édesse en 1144, Saladin reprend Jérusalem en 1187, sac de Constantinople en 1204, Jérusalem rendue par traité en 1229, perdue en 1244, mort de Louis IX en 1270, chute d'Acre en 1291.">
+    <text class="t" x="20" y="26">Les huit croisades « numérotées » vers l'Orient (durées à l'échelle)</text>
+    <!-- bandes : x = 60 + (année - 1090) × 3,9 -->
+    <text class="s" x="20" y="58">Jérusalem aux mains des Francs</text>
+    <rect x="95.1" y="66" width="343.2" height="22" rx="4" fill="var(--c)"/>
+    <text class="w" x="266" y="82" text-anchor="middle">1099-1187</text>
+    <rect x="602.1" y="66" width="58.5" height="22" rx="4" fill="var(--c)"/>
+    <text class="s" x="670" y="82">1229-1244</text>
+    <text class="s" x="20" y="112">États latins d'Orient</text>
+    <rect x="91.2" y="120" width="752.7" height="22" rx="4" fill="var(--band)"/>
+    <text class="b" x="467" y="136" text-anchor="middle">1098 → 1291 : de quatre États à une frange côtière</text>
+    <!-- croisades -->
+    <g fill="var(--c)">
+      <rect x="79.5" y="186" width="15.6" height="14" rx="3"/>
+      <rect x="274.5" y="186" width="15.6" height="14" rx="3"/>
+      <rect x="446.1" y="186" width="11.7" height="14" rx="3"/>
+      <rect x="496.8" y="186" width="7.8" height="14" rx="3"/>
+      <rect x="555.3" y="186" width="15.6" height="14" rx="3"/>
+      <rect x="598.2" y="186" width="6" height="14" rx="3"/>
+      <rect x="676.2" y="186" width="23.4" height="14" rx="3"/>
+      <rect x="759" y="186" width="6" height="14" rx="3"/>
+    </g>
+    <g>
+      <circle class="dot" cx="87.3" cy="166" r="12"/><text class="b" x="87.3" y="171" text-anchor="middle">1</text>
+      <circle class="dot" cx="282.3" cy="166" r="12"/><text class="b" x="282.3" y="171" text-anchor="middle">2</text>
+      <circle class="dot" cx="452" cy="166" r="12"/><text class="b" x="452" y="171" text-anchor="middle">3</text>
+      <circle class="dot" cx="500.7" cy="166" r="12"/><text class="b" x="500.7" y="171" text-anchor="middle">4</text>
+      <circle class="dot" cx="563.1" cy="166" r="12"/><text class="b" x="563.1" y="171" text-anchor="middle">5</text>
+      <circle class="dot" cx="601.2" cy="166" r="12"/><text class="b" x="601.2" y="171" text-anchor="middle">6</text>
+      <circle class="dot" cx="687.9" cy="166" r="12"/><text class="b" x="687.9" y="171" text-anchor="middle">7</text>
+      <circle class="dot" cx="762" cy="166" r="12"/><text class="b" x="762" y="171" text-anchor="middle">8</text>
+    </g>
+    <!-- axe -->
+    <line x1="60" y1="214" x2="870" y2="214" stroke="var(--axis)" stroke-width="2"/>
+    <!-- événements : rangée A -->
+    <g stroke="var(--cl)" stroke-width="1.5" stroke-dasharray="3 3">
+      <line x1="95.1" y1="214" x2="95.1" y2="266"/><line x1="438.3" y1="214" x2="438.3" y2="266"/><line x1="602.1" y1="214" x2="602.1" y2="266"/><line x1="762" y1="214" x2="762" y2="266"/>
+      <line x1="270.6" y1="214" x2="270.6" y2="336"/><line x1="504.6" y1="214" x2="504.6" y2="336"/><line x1="660.6" y1="214" x2="660.6" y2="336"/><line x1="843.9" y1="214" x2="843.9" y2="336"/>
+    </g>
+    <g fill="var(--cl)"><circle cx="95.1" cy="214" r="4"/><circle cx="270.6" cy="214" r="4"/><circle cx="438.3" cy="214" r="4"/><circle cx="504.6" cy="214" r="4"/><circle cx="602.1" cy="214" r="4"/><circle cx="660.6" cy="214" r="4"/><circle cx="762" cy="214" r="4"/><circle cx="843.9" cy="214" r="4"/></g>
+    <text class="b" x="95" y="284" text-anchor="middle">1099</text><text class="s" x="95" y="302" text-anchor="middle">prise de Jérusalem</text>
+    <text class="b" x="438" y="284" text-anchor="middle">1187</text><text class="s" x="438" y="302" text-anchor="middle">Jérusalem reprise</text>
+    <text class="b" x="602" y="284" text-anchor="middle">1229</text><text class="s" x="602" y="302" text-anchor="middle">rendue par traité</text>
+    <text class="b" x="762" y="284" text-anchor="middle">1270</text><text class="s" x="762" y="302" text-anchor="middle">mort de Louis IX</text>
+    <text class="b" x="270" y="354" text-anchor="middle">1144</text><text class="s" x="270" y="372" text-anchor="middle">chute d'Édesse</text>
+    <text class="b" x="504" y="354" text-anchor="middle">1204</text><text class="s" x="504" y="372" text-anchor="middle">sac de Constantinople</text>
+    <text class="b" x="660" y="354" text-anchor="middle">1244</text><text class="s" x="660" y="372" text-anchor="middle">Jérusalem perdue</text>
+    <text class="b" x="885" y="354" text-anchor="end">1291</text><text class="s" x="885" y="372" text-anchor="end">chute d'Acre</text>
+    <!-- légende -->
+    <rect x="20" y="404" width="16" height="12" rx="2" fill="var(--c)"/><text class="s" x="44" y="415">durée d'une croisade (numéro dans le cercle)</text>
+    <rect x="400" y="404" width="16" height="12" rx="2" fill="var(--band)"/><text class="s" x="424" y="415">présence franque en Orient</text>
+    <circle cx="660" cy="410" r="4" fill="var(--cl)"/><text class="s" x="672" y="415">événement clé</text>
+  </svg>
+  <p class="cap">La numérotation de 1 à 8 est une convention des historiens modernes ; d'autres expéditions, plus petites, ont eu lieu entre les grandes.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Période</dt><dd>1095 (concile de Clermont) – 1291 (chute d'Acre), au sens classique</dd>
+    <dt>Lancées par</dt><dd>Les papes, parfois à l'initiative d'un roi</dd>
+    <dt>Participants</dt><dd>Chevaliers, pèlerins et pauvres de toute l'Europe latine : Français, Allemands, Anglais, Italiens, Normands…</dd>
+    <dt>Adversaires</dt><dd>Turcs seldjoukides, Fatimides d'Égypte, puis Ayyoubides (Saladin) et Mamelouks</dd>
+    <dt>États fondés</dt><dd>Comté d'Édesse, principauté d'Antioche, royaume de Jérusalem, comté de Tripoli</dd>
+    <dt>Mot d'époque</dt><dd>« Voyage à Jérusalem », « pèlerinage » : le mot « croisade » n'apparaît en français qu'au XV<sup>e</sup> siècle</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧭</span>Les déviations</h2>
+  <p>L'idée de croisade, avec ses indulgences, sert vite d'autres causes que Jérusalem :</p>
+  <ul class="list">
+    <li><b>1204 :</b> la quatrième croisade, endettée envers Venise, s'empare de Constantinople, capitale chrétienne de l'Empire byzantin.</li>
+    <li><b>1209 :</b> croisade contre les « albigeois » (cathares) du Languedoc.</li>
+    <li><b>Péninsule Ibérique :</b> la Reconquista reçoit elle aussi le statut de croisade.</li>
+  </ul>
+  <p>Le pape Innocent III parle lui-même de « détournement » à propos de 1204.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1071</b><span>Victoire seldjoukide de Mantzikert contre Byzance ; les Turcs s'installent en Anatolie. La même année, ils ont pris Jérusalem aux Fatimides.</span></li>
+    <li><b>27 nov. 1095</b><span>Au concile de Clermont, Urbain II appelle à partir pour l'Orient. La foule répond « Dieu le veut ! ».</span></li>
+    <li><b>1096</b><span>Croisade populaire de Pierre l'Ermite ; des bandes massacrent des communautés juives de Rhénanie.</span></li>
+    <li><b>15 juil. 1099</b><span>Prise de Jérusalem, suivie d'un massacre dont les bilans varient fortement selon les chroniqueurs chrétiens et musulmans.</span></li>
+    <li><b>2 oct. 1187</b><span>Après sa victoire de Hattin (4 juillet), Saladin obtient la reddition de Jérusalem ; une partie des habitants se rachète contre rançon.</span></li>
+    <li><b>1189-1192</b><span>Troisième croisade : Richard Cœur de Lion et Philippe Auguste reprennent Acre, mais pas Jérusalem.</span></li>
+    <li><b>1229</b><span>L'empereur Frédéric II obtient Jérusalem par un traité avec le sultan al-Kâmil, sans combattre. La ville est perdue en 1244.</span></li>
+    <li><b>1270 → 1291</b><span>Louis IX meurt devant Tunis le 25 août 1270 ; en 1291, les Mamelouks prennent Acre, dernier bastion franc.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Urbain II</h3><p>Pape français qui lance la première croisade à Clermont en 1095.</p></div>
+    <div><h3>Alexis I<sup>er</sup> Comnène</h3><p>Empereur byzantin ; il demande des renforts contre les Turcs, pas une conquête de Jérusalem.</p></div>
+    <div><h3>Saladin</h3><p>Sultan kurde qui unit l'Égypte et la Syrie, puis reprend Jérusalem en 1187.</p></div>
+    <div><h3>Richard Cœur de Lion</h3><p>Roi d'Angleterre, figure de la troisième croisade ; il négocie une trêve avec Saladin en 1192.</p></div>
+    <div><h3>Louis IX (Saint Louis)</h3><p>Roi de France ; capturé en Égypte en 1250, il meurt à Tunis en 1270.</p></div>
+    <div><h3>Templiers et Hospitaliers</h3><p>Ordres de moines-soldats créés pour protéger les pèlerins et défendre les États latins.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un Orient divisé, un appel venu de Byzance.</b> À la fin du XI<sup>e</sup> siècle, le Proche-Orient est morcelé : Fatimides chiites en Égypte, Turcs seldjoukides sunnites ailleurs, eux-mêmes répartis en principautés rivales. Les Seldjoukides ont battu les Byzantins en 1071 et menacent Constantinople. En 1095, l'empereur Alexis I<sup>er</sup> demande l'aide de soldats occidentaux. Urbain II transforme cette demande en un grand appel : délivrer les chrétiens d'Orient et le tombeau du Christ à Jérusalem, lieu de pèlerinage majeur.</p>
+  <p><b>Foi, pénitence et intérêts.</b> Pour les participants, partir est d'abord un acte religieux : un pèlerinage risqué qui vaut le pardon des peines dues pour les péchés. Le voyage coûte cher, et beaucoup vendent ou mettent en gage leurs terres. Mais d'autres motifs jouent : seigneurs en quête de terres, comme Bohémond à Antioche, et cités italiennes (Venise, Gênes, Pise) qui y gagnent des comptoirs. L'historiographie actuelle met plutôt en avant la ferveur religieuse, sans nier ces autres facteurs.</p>
+  <p><b>Des deux côtés, des regards différents.</b> Les chroniqueurs musulmans parlent des « Francs » (Franj) et voient d'abord une invasion venue d'Occident. Au XII<sup>e</sup> siècle, les souverains de Mossoul et de Damas, Zengi puis Nur al-Din, remettent à l'honneur le djihad pour mobiliser contre eux ; Saladin achève cette réunification. Les Byzantins, eux, se méfient de ces armées qui ne leur rendent pas les villes promises, puis subissent le sac de 1204. Les communautés juives d'Europe et d'Orient sont aussi parmi les victimes des violences.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 330" role="img" aria-label="Schéma causes et conséquences. À gauche, pourquoi partir : un appel au secours de Byzance face aux Turcs, la foi avec le pèlerinage armé et l'indulgence, d'autres intérêts comme les terres, le prestige et le commerce. Au centre, les croisades de 1095 à 1291. À droite, ce qu'elles laissent : des États latins fondés dès 1098 et perdus en 1291, des fractures durables entre Latins, Byzantins, musulmans et juifs, l'essor commercial des cités italiennes, et de nouvelles institutions comme les ordres militaires et les impôts de croisade.">
+      <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8c2335"/></marker></defs>
+      <text class="t" x="20" y="26">Causes et conséquences, en résumé</text>
+      <text class="h" x="20" y="60">Pourquoi partir ?</text>
+      <rect class="chip" x="20" y="74" width="290" height="56" rx="10"/><text class="b" x="34" y="97">Un appel au secours</text><text class="s" x="34" y="118">Byzance face aux Turcs seldjoukides</text>
+      <rect class="chip" x="20" y="142" width="290" height="56" rx="10"/><text class="b" x="34" y="165">La foi</text><text class="s" x="34" y="186">pèlerinage armé, indulgence</text>
+      <rect class="chip" x="20" y="210" width="290" height="56" rx="10"/><text class="b" x="34" y="233">D'autres intérêts</text><text class="s" x="34" y="254">terres, prestige, commerce italien</text>
+      <rect x="370" y="130" width="160" height="80" rx="12" fill="var(--c)"/>
+      <text class="w" x="450" y="164" text-anchor="middle">Les croisades</text>
+      <text class="w" x="450" y="186" text-anchor="middle" style="font-weight:400">1095-1291</text>
+      <path d="M316 170 H362" stroke="#8c2335" stroke-width="3" marker-end="url(#ar)"/>
+      <path d="M536 170 H582" stroke="#8c2335" stroke-width="3" marker-end="url(#ar)"/>
+      <text class="h" x="590" y="60">Ce qu'elles laissent</text>
+      <rect class="chip" x="590" y="70" width="290" height="56" rx="10"/><text class="b" x="604" y="93">Des États éphémères</text><text class="s" x="604" y="114">fondés dès 1098, perdus en 1291</text>
+      <rect class="chip" x="590" y="132" width="290" height="56" rx="10"/><text class="b" x="604" y="155">Des fractures durables</text><text class="s" x="604" y="176">Latins, Byzantins, musulmans, juifs</text>
+      <rect class="chip" x="590" y="194" width="290" height="56" rx="10"/><text class="b" x="604" y="217">Commerce et échanges</text><text class="s" x="604" y="238">Venise, Gênes, Pise s'enrichissent</text>
+      <rect class="chip" x="590" y="256" width="290" height="56" rx="10"/><text class="b" x="604" y="279">De nouvelles institutions</text><text class="s" x="604" y="300">ordres militaires, impôts de croisade</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les croisades ont façonné le paysage du Proche-Orient (châteaux comme le Krak des Chevaliers, inscrit au patrimoine mondial de l'UNESCO) et l'histoire de la Méditerranée : essor des marchands italiens, contacts entre cultures, mais aussi méfiance durable entre Églises latine et orthodoxe.</p>
+  <p>Leur mémoire reste vive et souvent débattue. Le mot « croisade » est encore utilisé, au sens figuré, pour toute campagne menée avec ferveur. Comprendre ce qu'elles furent vraiment aide à se méfier des raccourcis.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La « croisade des enfants » de 1212 réunit surtout des pauvres : il y avait sans doute peu de véritables enfants. Le nom vient de traductions incertaines.</li>
+    <li>En 1219, devant Damiette, François d'Assise se rend au camp musulman ; arrêté comme espion, il a la vie sauve grâce au sultan d'Égypte.</li>
+    <li>Frédéric II, alors excommunié par le pape, obtient Jérusalem en 1229 par la seule négociation.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Les croisés parlaient de croisade. »</b> Non : ils parlaient de « voyage » ou de « pèlerinage » à Jérusalem. Le mot vient plus tard.</li>
+    <li><b>« C'étaient des expéditions françaises. »</b> Les Francs y sont nombreux, mais Allemands, Anglais, Italiens, Normands de Sicile ou Hongrois y participent aussi.</li>
+    <li><b>« Elles ne visaient que les musulmans. »</b> Non : Constantinople, chrétienne, est pillée en 1204, et les cathares sont visés à partir de 1209.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Prendre la croix</b></dt><dd style="margin:0 0 8px">Faire le vœu de partir, signalé par une croix de tissu cousue sur le vêtement.</dd>
+    <dt><b>Indulgence</b></dt><dd style="margin:0 0 8px">Remise, accordée par l'Église, des peines dues pour des péchés déjà pardonnés.</dd>
+    <dt><b>États latins d'Orient</b></dt><dd style="margin:0 0 8px">Les quatre principautés fondées par les croisés au Levant après 1098.</dd>
+    <dt><b>Ordre militaire</b></dt><dd style="margin:0 0 8px">Ordre religieux de moines-soldats : Templiers, Hospitaliers, Teutoniques.</dd>
+    <dt><b>Djihad</b></dt><dd style="margin:0">Ici, la guerre menée au nom de l'islam pour défendre ou reprendre des terres, mise en avant par Zengi, Nur al-Din et Saladin.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La “dîme saladine” de 1188, levée en France et en Angleterre pour financer la croisade contre Saladin, est considérée comme le premier impôt général sur les revenus et les biens meubles dans ces deux royaumes. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qui lance la première croisade, où et quand ?</summary><p>Le pape Urbain II, au concile de Clermont, le 27 novembre 1095.</p></details>
+  <details><summary>2. Quelle croisade se termine par la prise d'une ville chrétienne ?</summary><p>La quatrième : les croisés s'emparent de Constantinople en 1204.</p></details>
+  <details><summary>3. Quelle chute marque la fin des États latins d'Orient ?</summary><p>Celle de Saint-Jean-d'Acre, prise par les Mamelouks en 1291.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Amin Maalouf, <i>Les Croisades vues par les Arabes</i> (1983), pour le regard des chroniqueurs musulmans.</li>
+    <li><b>Visiter :</b> Aigues-Mortes, le port d'où Louis IX embarqua en 1248, ou la basilique de Vézelay, où Bernard de Clairvaux prêcha la deuxième croisade le 31 mars 1146.</li>
+    <li><b>Fiche liée :</b> <a href="chute-de-constantinople.html">La chute de Constantinople (1453)</a>, deux siècles et demi après le sac de 1204.</li>
+    <li><b>Fiches à faire :</b> Saladin · les Templiers · la Reconquista</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Croisades">Wikipédia – Croisades</a></li>
+    <li><a href="https://public.websites.umich.edu/~marcons/Crusades/timeline/detailedtimeline.html">University of Michigan – The Great Crusades (1095-1291), chronologie détaillée</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
