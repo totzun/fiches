@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le système solaire</title>
+<meta name="description" content="Fiche de culture générale : le système solaire, une étoile, huit planètes, cinq planètes naines reconnues et des milliards de petits corps, nés il y a 4,57 milliards d'années.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8fb6f0);--orb:light-dark(#9aa3b8,#56607a);--sun:#e0a21b;--hot:#d0661b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .yt{fill:#3a2a05;font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--chip);stroke:var(--cl);stroke-width:1.5}
+.fig .ax{stroke:var(--mute);stroke-width:2}
+.fig .ar{stroke:var(--cl);stroke-width:2.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Astronomie</span>
+  <h1>Le système solaire</h1>
+  <p><b>En une phrase :</b> une étoile, le Soleil, et tout ce qui tourne autour d'elle (huit planètes, des planètes naines, des centaines de lunes et des milliards de petits corps), nés ensemble d'un nuage de gaz il y a environ 4,57 milliards d'années.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le Soleil écrase tout.</b> Il concentre 99,86 % de la masse du système. Presque tout le reste appartient aux planètes géantes, Jupiter et Saturne en tête.</li>
+    <li><b>Deux familles de planètes.</b> Près du Soleil, quatre petites planètes rocheuses (Mercure, Vénus, la Terre, Mars). Plus loin, quatre géantes : deux gazeuses (Jupiter, Saturne) et deux « de glace » (Uranus, Neptune).</li>
+    <li><b>Un système immense et presque vide.</b> Neptune tourne à 30 fois la distance Terre-Soleil. Au-delà s'étendent la ceinture de Kuiper, où vit Pluton, puis le lointain nuage d'Oort, réservoir des comètes.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🪐</span>Les huit planètes, tailles et distances</h2>
+  <svg viewBox="0 0 900 476" role="img" aria-label="Schéma en deux parties. En haut, les huit planètes dessinées à la même échelle de taille à côté d'un bord du Soleil : Mercure 4 880 km, Vénus 12 100 km, la Terre 12 760 km, Mars 6 790 km, Jupiter 143 000 km, Saturne 120 500 km avec ses anneaux, Uranus 51 100 km, Neptune 49 500 km. Le Soleil est 109 fois plus large que la Terre. En bas, les distances moyennes au Soleil à la même échelle, en unités astronomiques : les quatre planètes rocheuses sont serrées entre 0,4 et 1,5 ua, la ceinture d'astéroïdes vers 2 à 3 ua, Jupiter à 5,2, Saturne à 9,5, Uranus à 19,2 et Neptune à 30 ua. Au-delà viennent la ceinture de Kuiper, de 30 à 50 ua, puis le nuage d'Oort.">
+    <defs>
+      <clipPath id="clipSun"><rect x="0" y="40" width="60" height="192"/></clipPath>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le système solaire en deux échelles (une pour les tailles, une pour les distances)</text>
+    <!-- Partie 1 : tailles -->
+    <text class="h" x="70" y="62">① Tailles à la même échelle</text>
+    <circle cx="-447" cy="135" r="487" fill="var(--sun)" clip-path="url(#clipSun)"/>
+    <text class="yt" transform="translate(22 135) rotate(-90)" text-anchor="middle">Soleil</text>
+    <circle cx="75" cy="125" r="2" fill="#9b9690"/>
+    <circle cx="150" cy="125" r="4.2" fill="#d9b779"/>
+    <circle cx="225" cy="125" r="4.5" fill="#3b7dd8"/>
+    <circle cx="300" cy="125" r="2.4" fill="#c4542c"/>
+    <circle cx="395" cy="125" r="50" fill="#c99a6b"/>
+    <path d="M349 108 H441 M346 124 H444 M349 142 H441" stroke="#a8764a" stroke-width="5" opacity=".55"/>
+    <ellipse cx="570" cy="125" rx="96" ry="15" fill="none" stroke="#c8b27f" stroke-width="7" opacity=".75"/>
+    <circle cx="570" cy="125" r="42" fill="#e2c88f"/>
+    <path d="M474 125 A96 15 0 0 0 666 125" fill="none" stroke="#c8b27f" stroke-width="7" opacity=".9"/>
+    <circle cx="740" cy="125" r="18" fill="#8fd1d6"/>
+    <circle cx="835" cy="125" r="17.3" fill="#4a6fd8"/>
+    <g class="b" text-anchor="middle">
+      <text x="75" y="200">Mercure</text><text x="150" y="200">Vénus</text><text x="225" y="200">Terre</text><text x="300" y="200">Mars</text>
+      <text x="395" y="200">Jupiter</text><text x="570" y="200">Saturne</text><text x="740" y="200">Uranus</text><text x="835" y="200">Neptune</text>
+    </g>
+    <g class="s" text-anchor="middle">
+      <text x="75" y="219">4 880 km</text><text x="150" y="219">12 100 km</text><text x="225" y="219">12 760 km</text><text x="300" y="219">6 790 km</text>
+      <text x="395" y="219">143 000 km</text><text x="570" y="219">120 500 km</text><text x="740" y="219">51 100 km</text><text x="835" y="219">49 500 km</text>
+    </g>
+    <text class="s" x="470" y="248" text-anchor="middle">Diamètres à l'équateur. Le Soleil, dont on ne voit ici qu'un bord, est 109 fois plus large que la Terre.</text>
+    <line x1="20" y1="262" x2="880" y2="262" stroke="var(--line)" stroke-width="1.5"/>
+    <!-- Partie 2 : distances -->
+    <text class="h" x="20" y="290">② Distances moyennes au Soleil à la même échelle (en ua)</text>
+    <line class="ax" x1="60" y1="345" x2="884" y2="345" marker-end="url(#ab)"/>
+    <g class="ax">
+      <line x1="192.5" y1="345" x2="192.5" y2="353"/><line x1="325" y1="345" x2="325" y2="353"/><line x1="457.5" y1="345" x2="457.5" y2="353"/>
+      <line x1="590" y1="345" x2="590" y2="353"/><line x1="722.5" y1="345" x2="722.5" y2="353"/><line x1="855" y1="345" x2="855" y2="353"/>
+    </g>
+    <g class="s" text-anchor="middle">
+      <text x="192.5" y="370">5</text><text x="325" y="370">10</text><text x="457.5" y="370">15</text><text x="590" y="370">20</text><text x="722.5" y="370">25</text><text x="855" y="370">30 ua</text>
+    </g>
+    <!-- ceinture d'astéroïdes 2,2 à 3,3 ua -->
+    <g fill="var(--mute)">
+      <circle cx="120" cy="340" r="1.5"/><circle cx="125" cy="349" r="1.5"/><circle cx="130" cy="338" r="1.5"/><circle cx="134" cy="351" r="1.5"/><circle cx="138" cy="341" r="1.5"/><circle cx="143" cy="348" r="1.5"/><circle cx="146" cy="339" r="1.5"/><circle cx="128" cy="344" r="1.5"/><circle cx="141" cy="352" r="1.5"/>
+    </g>
+    <path d="M133 356 V380" stroke="var(--mute)" stroke-width="1.2"/>
+    <text class="s" x="133" y="395" text-anchor="middle">ceinture d'astéroïdes</text>
+    <circle cx="60" cy="345" r="9" fill="var(--sun)"/>
+    <text class="s" x="40" y="372" text-anchor="middle">Soleil</text>
+    <circle cx="70.3" cy="345" r="3" fill="#9b9690"/>
+    <circle cx="79.1" cy="345" r="3.5" fill="#d9b779"/>
+    <circle cx="86.5" cy="345" r="3.5" fill="#3b7dd8"/>
+    <circle cx="100.3" cy="345" r="3" fill="#c4542c"/>
+    <circle cx="197.8" cy="345" r="7" fill="#c99a6b"/>
+    <circle cx="312.8" cy="345" r="6" fill="#e2c88f"/>
+    <circle cx="568.8" cy="345" r="5" fill="#8fd1d6"/>
+    <circle cx="856.9" cy="345" r="5" fill="#4a6fd8"/>
+    <path d="M67 326 V320 H104 V326" fill="none" stroke="var(--cl)" stroke-width="1.5"/>
+    <text class="b" x="60" y="312">Mercure → Mars : 0,4 à 1,5 ua</text>
+    <g class="b" text-anchor="middle">
+      <text x="197.8" y="331">Jupiter</text><text x="312.8" y="331">Saturne</text><text x="568.8" y="331">Uranus</text><text x="850" y="331">Neptune</text>
+    </g>
+    <text class="s" x="20" y="424">Lumière du Soleil : environ 8 minutes pour atteindre la Terre, environ 4 heures pour atteindre Neptune.</text>
+    <text class="s" x="20" y="446">Au-delà de Neptune : la ceinture de Kuiper (30 à 50 ua), puis le nuage d'Oort, au-delà de 2 000 ua.</text>
+    <text class="s" x="20" y="468">1 ua (unité astronomique) = distance moyenne Terre-Soleil ≈ 150 millions de km.</text>
+  </svg>
+  <p class="cap">Les deux échelles sont différentes : à l'échelle des distances du bas, la Terre serait un grain de poussière invisible. Couleurs indicatives.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Âge</dt><dd>Environ 4,57 milliards d'années</dd>
+    <dt>Étoile</dt><dd>Le Soleil, une étoile ordinaire (naine jaune de type G), 99,86 % de la masse totale</dd>
+    <dt>Planètes</dt><dd>8 : 4 rocheuses (telluriques), 4 géantes</dd>
+    <dt>Planètes naines</dt><dd>5 reconnues : Cérès, Pluton, Éris, Makémaké, Hauméa</dd>
+    <dt>Petits corps</dt><dd>Astéroïdes, comètes, objets de Kuiper, poussières : des milliards</dd>
+    <dt>Adresse</dt><dd>Un bras extérieur de la Voie lactée, autour de laquelle il tourne à environ 220 km/s</dd>
+    <dt>« Année galactique »</dt><dd>Environ 240 millions d'années pour faire un tour de la galaxie</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📏</span>Qu'est-ce qu'une planète ?</h2>
+  <p>Depuis le 24 août 2006, l'Union astronomique internationale exige trois conditions :</p>
+  <ul class="list">
+    <li>tourner autour du Soleil ;</li>
+    <li>être assez massive pour avoir pris une forme à peu près ronde ;</li>
+    <li>avoir « fait le ménage » le long de son orbite.</li>
+  </ul>
+  <p>Pluton remplit les deux premières mais pas la troisième : elle partage sa région avec une foule d'objets de la ceinture de Kuiper. Elle devient donc une <b>planète naine</b>, comme Cérès dans la ceinture d'astéroïdes.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>−4,57 Ga</b><span>Un fragment de nuage moléculaire s'effondre : naissance du Soleil et d'un disque de gaz et de poussières d'où sortent les planètes.</span></li>
+    <li><b>IIIe s. av. J.-C.</b><span>Aristarque de Samos imagine déjà que la Terre tourne autour du Soleil ; l'idée reste marginale pendant près de deux millénaires.</span></li>
+    <li><b>1543</b><span>Nicolas Copernic publie le premier modèle héliocentrique mathématique capable de prédire la position des planètes.</span></li>
+    <li><b>1610</b><span>Galilée, avec une lunette, découvre quatre lunes autour de Jupiter : tout ne tourne pas autour de la Terre.</span></li>
+    <li><b>1781</b><span>William Herschel découvre Uranus au télescope : première planète inconnue des Anciens.</span></li>
+    <li><b>1846</b><span>Neptune est trouvée par le calcul : Urbain Le Verrier prédit sa position d'après les écarts de l'orbite d'Uranus, Johann Galle l'observe.</span></li>
+    <li><b>1930</b><span>Découverte de Pluton, considérée comme la neuvième planète.</span></li>
+    <li><b>2006</b><span>Nouvelle définition du mot « planète » : Pluton devient une planète naine. Il reste huit planètes.</span></li>
+    <li><b>Août 2012</b><span>La sonde Voyager 1, lancée en 1977, franchit l'héliopause : premier objet humain à entrer dans l'espace interstellaire.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le Soleil</h3><p>Une boule d'hydrogène et d'hélium qui fusionne l'hydrogène en hélium en son cœur, source de toute la lumière du système.</p></div>
+    <div><h3>Les planètes telluriques</h3><p>Mercure, Vénus, la Terre, Mars : petites, denses, faites de roches et de métaux, avec peu ou pas de lunes et aucun anneau.</p></div>
+    <div><h3>Les planètes géantes</h3><p>Jupiter et Saturne (gaz), Uranus et Neptune (glaces) : toutes ont des anneaux et de nombreuses lunes.</p></div>
+    <div><h3>La ceinture d'astéroïdes</h3><p>Entre Mars et Jupiter, des débris rocheux qui n'ont jamais formé de planète ; Cérès en est le plus gros.</p></div>
+    <div><h3>La ceinture de Kuiper</h3><p>Au-delà de Neptune, un anneau d'objets glacés, dont Pluton et plus de 100 000 corps de plus de 50 km.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une naissance en quelques millions d'années.</b> Il y a environ 4,57 milliards d'années, une région d'un grand nuage de gaz et de poussières s'effondre sous son propre poids. En se contractant, elle tourne de plus en plus vite et s'aplatit en disque, comme une pâte à pizza qu'on fait tourner. Au centre, la matière s'accumule jusqu'à allumer le Soleil. Dans le disque, les grains se collent, forment des blocs, puis des embryons de planètes qui fusionnent ou sont éjectés.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 238" role="img" aria-label="Formation du système solaire en quatre étapes. Un : un nuage de gaz et de poussières s'effondre, il y a 4,57 milliards d'années. Deux : en se contractant, il tourne plus vite et s'aplatit en disque. Trois : au centre, le Soleil s'allume ; autour, les grains s'agglomèrent. Quatre : les planètes rocheuses se forment près du Soleil, les géantes au-delà de la ligne des glaces, vers 5 unités astronomiques.">
+      <defs>
+        <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+        <radialGradient id="neb"><stop offset="0" stop-color="#8cb6f0" stop-opacity=".75"/><stop offset="1" stop-color="#8cb6f0" stop-opacity="0"/></radialGradient>
+        <radialGradient id="dsk"><stop offset="0" stop-color="#f0b860" stop-opacity=".9"/><stop offset="1" stop-color="#d0661b" stop-opacity=".15"/></radialGradient>
+      </defs>
+      <text class="t" x="12" y="22">Comment le système solaire s'est formé</text>
+      <rect class="box" x="12" y="36" width="200" height="196" rx="10"/>
+      <rect class="box" x="238" y="36" width="200" height="196" rx="10"/>
+      <rect class="box" x="464" y="36" width="200" height="196" rx="10"/>
+      <rect class="box" x="690" y="36" width="200" height="196" rx="10"/>
+      <path class="ar" d="M214 90 H234" marker-end="url(#aw)"/>
+      <path class="ar" d="M440 90 H460" marker-end="url(#aw)"/>
+      <path class="ar" d="M666 90 H686" marker-end="url(#aw)"/>
+      <!-- 1 nuage -->
+      <circle cx="90" cy="82" r="34" fill="url(#neb)"/><circle cx="130" cy="74" r="28" fill="url(#neb)"/><circle cx="118" cy="100" r="22" fill="url(#neb)"/>
+      <g stroke="#1f5fbf" stroke-width="2"><path d="M70 60 L86 72" marker-end="url(#aw)"/><path d="M150 56 L136 68" marker-end="url(#aw)"/><path d="M150 112 L134 100" marker-end="url(#aw)"/></g>
+      <!-- 2 rotation -->
+      <ellipse cx="338" cy="84" rx="62" ry="22" fill="url(#neb)"/>
+      <path d="M296 104 A62 22 0 0 0 384 102" fill="none" stroke="#1f5fbf" stroke-width="2" marker-end="url(#aw)"/>
+      <!-- 3 disque + soleil -->
+      <ellipse cx="564" cy="86" rx="82" ry="16" fill="url(#dsk)"/>
+      <circle cx="564" cy="86" r="11" fill="var(--sun)"/>
+      <!-- 4 planetes -->
+      <circle cx="712" cy="86" r="11" fill="var(--sun)"/>
+      <circle cx="734" cy="86" r="2.5" fill="#c4542c"/><circle cx="746" cy="86" r="3" fill="#3b7dd8"/>
+      <line x1="772" y1="56" x2="772" y2="116" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="4 4"/>
+      <circle cx="800" cy="86" r="11" fill="#c99a6b"/><circle cx="838" cy="86" r="9" fill="#e2c88f"/><circle cx="868" cy="86" r="6" fill="#4a6fd8"/>
+      <g text-anchor="middle">
+        <text class="b" x="112" y="148">1. Effondrement</text>
+        <text class="s" x="112" y="168">un nuage de gaz et de</text>
+        <text class="s" x="112" y="186">poussières se contracte,</text>
+        <text class="s" x="112" y="204">il y a 4,57 milliards</text>
+        <text class="s" x="112" y="220">d'années</text>
+        <text class="b" x="338" y="148">2. Un disque</text>
+        <text class="s" x="338" y="168">en se contractant,</text>
+        <text class="s" x="338" y="186">il tourne plus vite</text>
+        <text class="s" x="338" y="204">et s'aplatit</text>
+        <text class="b" x="564" y="148">3. Le Soleil s'allume</text>
+        <text class="s" x="564" y="168">au centre ; autour,</text>
+        <text class="s" x="564" y="186">les grains s'agglomèrent</text>
+        <text class="s" x="564" y="204">en blocs de plus en</text>
+        <text class="s" x="564" y="220">plus gros</text>
+        <text class="b" x="790" y="148">4. Les planètes</text>
+        <text class="s" x="790" y="168">rocheuses près du Soleil,</text>
+        <text class="s" x="790" y="186">géantes au-delà de la</text>
+        <text class="s" x="790" y="204">« ligne des glaces »</text>
+        <text class="s" x="790" y="220">(vers 5 ua)</text>
+      </g>
+    </svg>
+  </div>
+  <p><b>Pourquoi deux familles de planètes ?</b> Près du jeune Soleil, il fait trop chaud pour que l'eau ou le méthane restent solides : seuls les roches et les métaux, peu abondants, peuvent s'agréger. Les planètes intérieures restent donc petites. Au-delà de la « ligne des glaces », vers 5 ua, les glaces s'ajoutent aux roches : les noyaux grossissent assez pour capter d'énormes quantités d'hydrogène et d'hélium. Ainsi naissent les géantes.</p>
+  <figure style="margin:14px 0">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9d/HL_Tau_protoplanetary_disk.jpg/1280px-HL_Tau_protoplanetary_disk.jpg" alt="Image orangée sur fond noir : un disque elliptique incliné, brillant au centre, strié de plusieurs anneaux sombres concentriques." loading="lazy" style="width:100%;max-width:560px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('figure').remove()">
+    <figcaption>Le disque de gaz et de poussières autour de la jeune étoile HL Tauri, vu par le radiotélescope ALMA le 6 novembre 2014 : un « système solaire » en train de naître, dont les sillons sombres pourraient être creusés par des planètes en formation. Image : ALMA (ESO/NAOJ/NRAO), CC BY 4.0, <a href="https://commons.wikimedia.org/wiki/File:HL_Tau_protoplanetary_disk.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <p><b>Et demain ?</b> Le Soleil brûle son hydrogène depuis 4,6 milliards d'années ; il lui en reste pour environ 5 milliards d'années. Ensuite, il gonflera en géante rouge, puis rejettera ses couches externes et finira en petite étoile très dense, une naine blanche.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le système solaire est le seul laboratoire où l'on peut aller voir sur place comment naissent et évoluent des planètes. Les sondes Juice (Europe, lancée en 2023) et Europa Clipper (États-Unis, lancée en 2024) partent vers les lunes glacées de Jupiter, qui cachent des océans sous leur croûte : des lieux candidats pour chercher la vie.</p>
+  <p>Il sert aussi de point de comparaison pour les milliers d'exoplanètes découvertes autour d'autres étoiles. Surprise : notre système semble atypique, car il lui manque les planètes de taille intermédiaire, entre la Terre et Neptune, très fréquentes ailleurs.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Deux lunes sont plus grandes que la planète Mercure : Ganymède, autour de Jupiter, et Titan, autour de Saturne.</li>
+    <li>Vénus tourne sur elle-même « à l'envers », dans le sens inverse de presque toutes les autres planètes.</li>
+    <li>Toutes les planètes portent le nom de divinités romaines… sauf la Terre, dont le nom vient tout de même de Tellus, la déesse romaine de la Terre.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Pluton a été supprimée. »</b> Non : elle existe toujours, elle a seulement changé de catégorie en 2006. C'est même la plus grande planète naine connue par son diamètre (2 370 km).</li>
+    <li><b>« Il fait chaud en été parce que la Terre est plus près du Soleil. »</b> Non : les saisons viennent de l'inclinaison de l'axe terrestre. La Terre est même au plus près du Soleil début janvier.</li>
+    <li><b>« Les planètes sont serrées les unes contre les autres. »</b> C'est l'effet des schémas. À l'échelle, si le Soleil était une balle de 10 cm, la Terre serait à environ 11 m et Neptune à plus de 300 m.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Unité astronomique (ua)</b></dt><dd style="margin:0 0 8px">Distance moyenne Terre-Soleil, environ 150 millions de km.</dd>
+    <dt><b>Tellurique</b></dt><dd style="margin:0 0 8px">Se dit d'une planète rocheuse, à surface solide, comme la Terre.</dd>
+    <dt><b>Planète naine</b></dt><dd style="margin:0 0 8px">Corps rond qui tourne autour du Soleil mais n'a pas dégagé son orbite.</dd>
+    <dt><b>Ligne des glaces</b></dt><dd style="margin:0 0 8px">Distance au-delà de laquelle l'eau et d'autres composés restent gelés (vers 5 ua lors de la formation).</dd>
+    <dt><b>Héliopause</b></dt><dd style="margin:0">Frontière où le vent du Soleil cède la place au milieu interstellaire.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Neptune est la seule planète trouvée par le calcul avant d'être vue : en 1846, Le Verrier a dit où pointer la lunette, et Galle l'a trouvée. Une découverte au bout d'une plume. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelle part de la masse du système solaire le Soleil représente-t-il ?</summary><p>99,86 %. Jupiter et Saturne se partagent l'essentiel du reste.</p></details>
+  <details><summary>2. Quelle condition Pluton ne remplit-elle pas pour être une planète ?</summary><p>Elle n'a pas « fait le ménage » sur son orbite, qu'elle partage avec d'autres objets de la ceinture de Kuiper.</p></details>
+  <details><summary>3. Pourquoi les planètes proches du Soleil sont-elles petites et rocheuses ?</summary><p>Il y faisait trop chaud pour que les glaces restent solides : seuls roches et métaux, peu abondants, ont pu s'agréger.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> un planétarium, par exemple à la Cité de l'espace de Toulouse ; ou un « sentier des planètes », ces maquettes à l'échelle installées le long d'un chemin, qui font sentir les distances.</li>
+    <li><b>Explorer :</b> l'application web « Eyes on the Solar System » de la NASA, qui montre en 3D la position des planètes et des sondes.</li>
+    <li><b>Observer :</b> Vénus, Mars, Jupiter et Saturne sont visibles à l'œil nu ; avec de simples jumelles, on devine les lunes de Jupiter vues par Galilée.</li>
+    <li><b>Fiche liée :</b> <a href="comete-de-halley.html">La comète de Halley</a>, venue des confins du système solaire.</li>
+    <li><b>Fiches à faire :</b> le Soleil · Pluton et la ceinture de Kuiper · les sondes Voyager</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Syst%C3%A8me_solaire">Wikipédia – Système solaire</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Solar_System">Wikipedia – Solar System</a></li>
+    <li><a href="https://science.nasa.gov/solar-system/solar-system-facts/">NASA – Solar System Facts</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
