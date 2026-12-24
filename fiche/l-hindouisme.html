@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'hindouisme</title>
+<meta name="description" content="Fiche de culture générale : l'hindouisme, troisième religion du monde, sans fondateur ni autorité centrale ; ses textes, ses grands courants et ses notions clés (dharma, karma, saṃsāra, moksha).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eef0f3,#1c1f27);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f3f4f6,#232633);--cl:light-dark(#4a5568,#b4bdcc);--saf:light-dark(#b7791f,#e3b45a);--lib:light-dark(#2f7a6b,#6cc3b0)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie &amp; Religions · Asie</span>
+  <h1>L'hindouisme</h1>
+  <p><b>En une phrase :</b> troisième religion du monde avec environ 1,2 milliard de fidèles, l'hindouisme est un vaste ensemble de traditions nées en Inde, sans fondateur ni autorité centrale, qui partagent des textes, les Veda, et des idées communes : dharma, karma, cycle des renaissances et libération.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une famille de traditions plutôt qu'une Église.</b> Ni fondateur, ni dogme unique, ni clergé central : l'hindouisme s'est formé par la rencontre de la religion védique et de nombreuses cultures locales de l'Inde. Beaucoup de fidèles l'appellent <i>sanātana dharma</i>, « l'ordre éternel ».</li>
+    <li><b>Une même vision de l'existence.</b> Chaque être a un Soi (<i>ātman</i>) qui renaît de vie en vie (<i>saṃsāra</i>) selon ses actes (<i>karma</i>). Le but ultime est de se libérer de ce cycle : c'est la <i>moksha</i>.</li>
+    <li><b>Un divin aux mille visages.</b> Vishnou, Shiva, la Déesse et bien d'autres dieux sont vénérés. Pour beaucoup d'hindous, ils sont des aspects d'une seule réalité suprême, le <i>Brahman</i>.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">☸️</span>Le cycle des renaissances et la libération</h2>
+  <svg viewBox="0 0 900 480" role="img" aria-label="Schéma : à gauche, le cycle des renaissances, ou saṃsāra, qui va de la naissance aux actes, à la mort, puis à une nouvelle naissance, entretenu par le karma ; l'ātman passe d'une vie à l'autre. Une flèche mène à droite vers la moksha, la libération du cycle, atteinte par trois voies : l'action désintéressée, la connaissance et la dévotion. En bas, les quatre buts de la vie : dharma, artha, kāma et moksha.">
+    <defs>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#b7791f"/></marker>
+      <marker id="al" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f7a6b"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Une vision commune à la plupart des écoles (schéma simplifié)</text>
+    <!-- cercle du samsara -->
+    <circle cx="220" cy="225" r="120" fill="none" stroke="var(--saf)" stroke-width="2" stroke-dasharray="6 6" opacity=".6"/>
+    <g fill="none" stroke="#b7791f" stroke-width="3">
+      <path d="M298 133 A120 120 0 0 1 333 180" marker-end="url(#ag)"/>
+      <path d="M333 270 A120 120 0 0 1 285 326" marker-end="url(#ag)"/>
+      <path d="M155 326 A120 120 0 0 1 107 270" marker-end="url(#ag)"/>
+      <path d="M107 180 A120 120 0 0 1 142 133" marker-end="url(#ag)"/>
+    </g>
+    <rect class="chip" x="150" y="85" width="140" height="40" rx="20"/><text class="b" x="220" y="110" text-anchor="middle">Naissance</text>
+    <rect class="chip" x="288" y="205" width="130" height="40" rx="20"/><text class="b" x="353" y="230" text-anchor="middle">Actes (karma)</text>
+    <rect class="chip" x="150" y="325" width="140" height="40" rx="20"/><text class="b" x="220" y="350" text-anchor="middle">Mort</text>
+    <rect class="chip" x="22" y="205" width="130" height="40" rx="20"/><text class="b" x="87" y="230" text-anchor="middle">Renaissance</text>
+    <text class="h" x="220" y="200" text-anchor="middle" style="fill:var(--saf)">saṃsāra</text>
+    <text class="s" x="220" y="222" text-anchor="middle">l'ātman</text>
+    <text class="s" x="220" y="240" text-anchor="middle">(le Soi) passe</text>
+    <text class="s" x="220" y="258" text-anchor="middle">de vie en vie</text>
+    <!-- sortie vers moksha -->
+    <path d="M422 225 H492" stroke="#2f7a6b" stroke-width="3.5" fill="none" marker-end="url(#al)"/>
+    <text class="s" x="457" y="214" text-anchor="middle">sortir</text>
+    <rect x="500" y="85" width="380" height="280" rx="14" fill="var(--c2)" stroke="var(--lib)" stroke-width="2"/>
+    <text class="h" x="520" y="117" style="fill:var(--lib)">Moksha : la libération</text>
+    <text class="s" x="520" y="142">Le but ultime : ne plus renaître. Son sens</text>
+    <text class="s" x="520" y="162">varie selon les écoles ; pour l'Advaita</text>
+    <text class="s" x="520" y="182">Vedānta, c'est découvrir que le Soi ne fait</text>
+    <text class="s" x="520" y="202">qu'un avec le Brahman, la réalité suprême.</text>
+    <text class="b" x="520" y="238">Trois grandes voies (mārga) :</text>
+    <circle cx="528" cy="262" r="4" fill="var(--lib)"/><text class="s" x="540" y="267"><tspan class="b" style="font-size:13.5px">karma</tspan> : l'action juste, sans attachement</text>
+    <circle cx="528" cy="292" r="4" fill="var(--lib)"/><text class="s" x="540" y="297"><tspan class="b" style="font-size:13.5px">jñāna</tspan> : la connaissance, la méditation</text>
+    <circle cx="528" cy="322" r="4" fill="var(--lib)"/><text class="s" x="540" y="327"><tspan class="b" style="font-size:13.5px">bhakti</tspan> : la dévotion aimante à un dieu</text>
+    <!-- les quatre buts -->
+    <text class="t" x="20" y="404">Les quatre buts légitimes de la vie (puruṣārtha)</text>
+    <rect class="chip" x="20" y="418" width="200" height="50" rx="10"/><text class="b" x="34" y="440">Dharma</text><text class="s" x="34" y="459">devoir, ordre juste</text>
+    <rect class="chip" x="246" y="418" width="200" height="50" rx="10"/><text class="b" x="260" y="440">Artha</text><text class="s" x="260" y="459">prospérité, moyens</text>
+    <rect class="chip" x="472" y="418" width="200" height="50" rx="10"/><text class="b" x="486" y="440">Kāma</text><text class="s" x="486" y="459">plaisir, désir, arts</text>
+    <rect x="698" y="418" width="182" height="50" rx="10" fill="var(--c2)" stroke="var(--lib)" stroke-width="1.5"/><text class="b" x="712" y="440">Moksha</text><text class="s" x="712" y="459">libération</text>
+  </svg>
+  <p class="cap">Les écoles hindoues ne s'accordent pas sur tout : ce schéma résume un cadre partagé, non une doctrine officielle.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom</dt><dd>« Hindou » vient de <i>Sindhu</i>, l'Indus ; beaucoup de fidèles disent <i>sanātana dharma</i></dd>
+    <dt>Fidèles</dt><dd>Environ 1,18 milliard en 2020, soit 15 % de l'humanité : 3<sup>e</sup> religion après le christianisme et l'islam</dd>
+    <dt>Où ?</dt><dd>95 % en Inde ; aussi au Népal (plus de 20 millions), au Bangladesh, à Maurice, à Bali et dans la diaspora</dd>
+    <dt>Fondateur</dt><dd>Aucun</dd>
+    <dt>Langue sacrée</dt><dd>Le sanskrit</dd>
+    <dt>Textes</dt><dd>Veda et Upanishad (révélés), épopées et Purāṇa (transmis)</dd>
+    <dt>Symbole</dt><dd>La syllabe sacrée <i>Om</i></dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📜</span>Deux catégories de textes</h2>
+  <p><b>La <i>śruti</i>, « ce qui a été entendu ».</b> Des vérités révélées aux sages (<i>rishi</i>), de la plus haute autorité : les quatre Veda (Rig-, Sāma-, Yajur- et Atharva-Veda) et les Upanishad, textes philosophiques qui en forment le prolongement.</p>
+  <p><b>La <i>smṛti</i>, « ce dont on se souvient ».</b> Des textes humains, d'autorité seconde mais très populaires : les épopées du <i>Mahābhārata</i>, qui contient la <i>Bhagavad-Gītā</i>, et du <i>Rāmāyaṇa</i>, ainsi que les Purāṇa, recueils de récits sur les dieux.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Av. 1750 av.</b><span>Période pré-védique : civilisation de l'Indus et religions locales, dont certains éléments ont pu se transmettre.</span></li>
+    <li><b>1500-1000 av.</b><span>Composition de l'essentiel du Rig-Veda : 1 028 hymnes en sanskrit védique, le plus ancien texte de la tradition (datation débattue).</span></li>
+    <li><b>800-200 av.</b><span>Période charnière : premières Upanishad. Dans le même bouillonnement naissent le jaïnisme et le bouddhisme.</span></li>
+    <li><b>200 av.-500</b><span>Âge des épopées et des premiers Purāṇa. Sous l'Empire gupta (vers 320-650), « âge d'or » : temples de pierre, six écoles philosophiques.</span></li>
+    <li><b>650-1100</b><span>Les Purāṇa classiques s'imposent ; Ādi Shankara donne à l'Advaita Vedānta sa forme influente.</span></li>
+    <li><b>1250-1750</b><span>Essor du mouvement de la <i>bhakti</i>, la dévotion, toujours très vivant aujourd'hui.</span></li>
+    <li><b>11 sept. 1893</b><span>Swami Vivekananda présente l'hindouisme au Parlement des religions de Chicago : un moment clé de sa diffusion en Occident.</span></li>
+    <li><b>XX<sup>e</sup> s.</b><span>La diaspora indienne implante des communautés hindoues sur tous les continents.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les grands courants</h2>
+  <div class="mini">
+    <div><h3>Vishnouisme</h3><p>Culte de Vishnou et de ses avatars, surtout Krishna et Rāma ; le courant le plus nombreux, environ 400 millions de fidèles.</p></div>
+    <div><h3>Shivaïsme</h3><p>Centré sur Shiva ; une forte tradition ascétique et yogique. Environ 385 millions de fidèles.</p></div>
+    <div><h3>Shaktisme</h3><p>Culte de la Déesse (Devī, Shakti), mère cosmique, douce comme Pārvatī ou guerrière comme Durgā et Kālī.</p></div>
+    <div><h3>Smartisme</h3><p>Vénère ensemble plusieurs grands dieux (Shiva, Vishnou, la Déesse, Ganesh, Sūrya…), lié à l'Advaita de Shankara.</p></div>
+  </div>
+  <p class="cap">Estimations de la World Religion Database (2020) ; beaucoup d'hindous ne se rattachent à aucun courant précis.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une religion difficile à définir.</b> Le mot « hindou » est d'abord un nom donné de l'extérieur : les Perses appelaient ainsi les habitants des rives de l'Indus. Il ne prend un sens religieux que bien plus tard, et la notion d'« hindouisme » comme religion unique se diffuse au XIX<sup>e</sup> siècle. Les hindous peuvent être polythéistes, monothéistes, panthéistes, voire athées : Gandhi disait qu'on peut ne pas croire en Dieu et se dire hindou. Ce qui rassemble, c'est un air de famille : le respect des Veda, l'idée de dharma et le cadre karma-renaissance-libération.</p>
+  <p><b>Le dharma, pilier de la vie.</b> Il désigne l'ordre qui rend possibles le monde et la société, et les devoirs de chacun : honnêteté, non-violence (<i>ahiṃsā</i>), générosité, maîtrise de soi. Les textes anciens décrivent aussi une société divisée en quatre <i>varṇa</i> (prêtres, guerriers, producteurs, serviteurs) ; ce système, et celui des castes qui s'y rattache, fait l'objet de nombreux débats, et la Constitution indienne de 1950 a aboli l'« intouchabilité ».</p>
+  <p><b>Une religion vécue au quotidien.</b> La plupart des rites se font à la maison, devant un petit autel : c'est la <i>pūjā</i>, offrande de fleurs, de lumière et d'encens. On va aussi au temple, en pèlerinage sur les fleuves sacrés comme le Gange, et l'on marque les étapes de la vie par des sacrements (<i>saṃskāra</i>). Le calendrier, luni-solaire, rythme les fêtes : Holi, fête des couleurs, à la pleine lune ; Diwali, fête des lumières, à la nouvelle lune. Ces rites ne sont pas obligatoires et varient beaucoup selon les régions et les familles.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Près d'un humain sur sept est hindou, et l'Inde est le pays le plus peuplé du monde : comprendre l'hindouisme, c'est comprendre une part majeure de la culture mondiale, de la musique à la cuisine végétarienne.</p>
+  <p>Ses idées ont voyagé : yoga, méditation, karma ou avatar sont entrés dans nos langues. Et son influence se lit dans le patrimoine de l'Asie du Sud-Est, où il fut longtemps religion des rois, du Cambodge à l'Indonésie.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La Kumbh Mela, pèlerinage qui tourne entre quatre villes (Prayagraj, Haridwar, Ujjain, Nashik), réunit de 40 à 100 millions de personnes : l'un des plus grands rassemblements humains.</li>
+    <li>Angkor Vat, au Cambodge, a été bâti au XII<sup>e</sup> siècle comme un temple dédié à Vishnou.</li>
+    <li>Le svastika est en Inde, depuis des millénaires, un signe de bon augure ; son nom sanskrit évoque le bien-être.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Les hindous adorent des millions de dieux sans lien entre eux. »</b> Pour beaucoup, ces divinités sont des formes d'une réalité unique, le Brahman. Les points de vue varient selon les écoles.</li>
+    <li><b>« L'hindouisme a un livre saint, comme la Bible ou le Coran. »</b> Non : il a une immense bibliothèque, des Veda aux épopées, sans texte unique ni autorité pour trancher.</li>
+    <li><b>« Le yoga, c'est de la gymnastique. »</b> Dans l'hindouisme, le Yoga est d'abord l'une des six écoles philosophiques classiques, une discipline de l'esprit ; les postures n'en sont qu'une partie.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Brahman</b></dt><dd style="margin:0 0 8px">La réalité suprême, l'absolu dont tout procède. À ne pas confondre avec <i>brahmane</i>, le prêtre.</dd>
+    <dt><b>Ātman</b></dt><dd style="margin:0 0 8px">Le Soi éternel présent en chaque être vivant. Le bouddhisme, lui, nie l'existence d'un tel Soi.</dd>
+    <dt><b>Karma</b></dt><dd style="margin:0 0 8px">L'action et ses conséquences, qui façonnent les vies futures.</dd>
+    <dt><b>Saṃsāra</b></dt><dd style="margin:0 0 8px">Le cycle sans fin des naissances, des morts et des renaissances.</dd>
+    <dt><b>Avatar</b></dt><dd style="margin:0 0 8px">« Descente » d'un dieu sur terre sous une forme incarnée, surtout Vishnou (Rāma, Krishna…).</dd>
+    <dt><b>Pūjā</b></dt><dd style="margin:0">Rite d'hommage et d'offrande à une divinité, à la maison ou au temple.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le mot “hindou” n'est pas indien : il vient du perse, qui prononçait “h” le “s” du sanskrit <i>Sindhu</i>, l'Indus. Au VI<sup>e</sup> siècle avant notre ère, une inscription de Darius I<sup>er</sup> mentionne déjà la province de “Hindush”. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quels sont les quatre buts de la vie selon la pensée hindoue classique ?</summary><p>Dharma (le devoir), artha (la prospérité), kāma (le plaisir) et moksha (la libération).</p></details>
+  <details><summary>2. Quel est le plus ancien texte de la tradition hindoue ?</summary><p>Le Rig-Veda, recueil de 1 028 hymnes en sanskrit védique, composé pour l'essentiel entre 1500 et 1000 av. J.-C. environ.</p></details>
+  <details><summary>3. Dans quelle épopée se trouve la Bhagavad-Gītā ?</summary><p>Dans le <i>Mahābhārata</i> : Krishna y conseille le guerrier Arjuna avant une bataille.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le musée Guimet, à Paris, pour ses sculptures de l'Inde et de l'Asie du Sud-Est.</li>
+    <li><b>Lire :</b> la <i>Bhagavad-Gītā</i>, court et accessible en traduction française ; Madeleine Biardeau, <i>L'Hindouisme, anthropologie d'une civilisation</i>.</li>
+    <li><b>Fiche liée :</b> <a href="bouddhisme.html">Le bouddhisme</a>, né dans le même contexte et qui partage karma et saṃsāra</li>
+    <li><b>Fiches liées à faire :</b> le yoga · Angkor · le Gange</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Hinduism">Wikipedia – Hinduism</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Rigveda">Wikipedia – Rigveda</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Swami_Vivekananda_at_the_Parliament_of_the_World%27s_Religions">Wikipedia – Swami Vivekananda at the Parliament of the World's Religions</a></li>
+    <li><a href="https://www.nationalgeographic.com/history/history-magazine/article/angkor-wat-the-worlds-biggest-religious-complex-served-two-faiths">National Geographic – Angkor Wat, a complex that served two faiths</a></li>
+    <li><a href="https://www.constitutionofindia.net/articles/article-17-abolition-of-untouchability/">Constitution of India – Article 17 : abolition de l'intouchabilité</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
