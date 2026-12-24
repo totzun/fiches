@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le laser</title>
+<meta name="description" content="Fiche de culture générale : le laser, une lumière d'une seule couleur, en phase et très directive, née de l'émission stimulée prédite par Einstein ; premier laser en 1960, aujourd'hui partout, du code-barres à la fibre optique.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#ecebfb,#1c1c38);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f0fd,#232246);--cl:light-dark(#4338ca,#a5b4fc);--el:light-dark(#d0661b,#f0a060);--beam:light-dark(#d62839,#ff5c6c);--metal:light-dark(#7a8399,#9aa0b8);--glass:light-dark(#c9d3ee,#3b4570)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .r{fill:var(--beam);font:600 14px Inter,sans-serif}
+.fig .n{fill:#fff;font:700 13px Inter,sans-serif}
+.fig .num{fill:var(--c)}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .wave{fill:none;stroke:var(--beam);stroke-width:2.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Optique</span>
+  <h1>Le laser</h1>
+  <p><b>En une phrase :</b> une lumière d'une seule couleur, aux ondes parfaitement en phase et très directive, obtenue en amplifiant la lumière entre deux miroirs grâce à l'émission stimulée prédite par Einstein ; inventé en 1960, il est aujourd'hui partout, du code-barres à la fibre optique.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un nom qui dit tout.</b> LASER est le sigle anglais de <i>Light Amplification by Stimulated Emission of Radiation</i> : amplification de la lumière par émission stimulée de rayonnement.</li>
+    <li><b>Trois ingrédients.</b> Un milieu amplificateur (cristal, gaz, liquide ou semi-conducteur), une source d'énergie qui l'excite (le pompage), et deux miroirs face à face qui renvoient la lumière pour l'amplifier à chaque passage.</li>
+    <li><b>Une lumière pas comme les autres.</b> Elle est cohérente : ses ondes vont au même pas et dans la même direction. On peut donc la concentrer sur un point minuscule, la transporter loin ou l'utiliser comme règle d'une précision extrême.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔦</span>Comment naît un faisceau laser</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="Schéma d'un laser : une source de pompage apporte de l'énergie au milieu amplificateur placé entre un miroir totalement réfléchissant à gauche et un miroir partiellement réfléchissant à droite. Les ondes lumineuses, en phase, font des allers-retours et s'amplifient ; une partie sort à droite sous forme de faisceau.">
+    <defs>
+      <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d62839"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le principe d'un laser (schéma simplifié)</text>
+    <!-- pompage -->
+    <rect class="chip" x="290" y="46" width="280" height="54" rx="10"/>
+    <text class="b" x="430" y="69" text-anchor="middle">Pompage : apport d'énergie</text>
+    <text class="s" x="430" y="88" text-anchor="middle">lampe flash, courant électrique, autre laser</text>
+    <g stroke="#d0661b" stroke-width="3" marker-end="url(#ap)"><path d="M360 102V166"/><path d="M430 102V166"/><path d="M500 102V166"/></g>
+    <!-- milieu -->
+    <rect x="160" y="172" width="540" height="96" rx="8" fill="var(--glass)" opacity=".55"/>
+    <rect x="160" y="172" width="540" height="96" rx="8" fill="none" stroke="var(--metal)" stroke-width="1.5"/>
+    <!-- atomes -->
+    <g stroke="var(--metal)" stroke-width="1.5">
+      <circle cx="200" cy="188" r="6" fill="var(--el)"/><circle cx="270" cy="188" r="6" fill="var(--card)"/><circle cx="340" cy="188" r="6" fill="var(--el)"/><circle cx="410" cy="188" r="6" fill="var(--el)"/><circle cx="480" cy="188" r="6" fill="var(--card)"/><circle cx="550" cy="188" r="6" fill="var(--el)"/><circle cx="620" cy="188" r="6" fill="var(--el)"/>
+      <circle cx="235" cy="252" r="6" fill="var(--el)"/><circle cx="305" cy="252" r="6" fill="var(--el)"/><circle cx="375" cy="252" r="6" fill="var(--card)"/><circle cx="445" cy="252" r="6" fill="var(--el)"/><circle cx="515" cy="252" r="6" fill="var(--el)"/><circle cx="585" cy="252" r="6" fill="var(--card)"/><circle cx="655" cy="252" r="6" fill="var(--el)"/>
+    </g>
+    <!-- ondes en phase -->
+    <path class="wave" d="M180 208q15 -9 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0" marker-end="url(#ar)"/>
+    <path class="wave" d="M180 232q15 -9 30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0t30 0" marker-end="url(#ar)"/>
+    <!-- miroirs -->
+    <rect x="118" y="160" width="16" height="120" rx="3" fill="var(--metal)"/>
+    <rect x="726" y="160" width="12" height="120" rx="3" fill="var(--glass)" stroke="var(--metal)" stroke-width="1.5"/>
+    <!-- retour -->
+    <path d="M700 290 H160" stroke="var(--beam)" stroke-width="1.5" stroke-dasharray="6 5" marker-end="url(#ar)" opacity=".8"/>
+    <text class="s" x="430" y="309" text-anchor="middle">la lumière fait de nombreux allers-retours et s'amplifie à chaque passage</text>
+    <!-- faisceau -->
+    <path d="M740 220 H862" stroke="var(--beam)" stroke-width="7"/><path d="M860 209L880 220L860 231Z" fill="var(--beam)"/>
+    <text class="r" x="880" y="196" text-anchor="end">Faisceau laser</text>
+    <text class="b" x="126" y="148" text-anchor="middle">Miroir total</text>
+    <text class="b" x="732" y="148" text-anchor="middle">Miroir partiel</text>
+    <!-- légende -->
+    <circle cx="30" cy="344" r="6" fill="var(--el)" stroke="var(--metal)" stroke-width="1.5"/><text class="s" x="44" y="349">atome excité, prêt à émettre</text>
+    <circle cx="280" cy="344" r="6" fill="var(--card)" stroke="var(--metal)" stroke-width="1.5"/><text class="s" x="294" y="349">atome au repos</text>
+    <path class="wave" d="M460 344q8 -7 16 0t16 0t16 0"/><text class="s" x="516" y="349">ondes lumineuses de même couleur et en phase</text>
+    <circle class="num" cx="30" cy="386" r="11"/><text class="n" x="30" y="391" text-anchor="middle">1</text>
+    <text class="b" x="50" y="391">Le pompage excite une majorité d'atomes.</text>
+    <circle class="num" cx="470" cy="386" r="11"/><text class="n" x="470" y="391" text-anchor="middle">2</text>
+    <text class="b" x="490" y="391">Chaque photon en fait naître un jumeau.</text>
+    <circle class="num" cx="30" cy="420" r="11"/><text class="n" x="30" y="425" text-anchor="middle">3</text>
+    <text class="b" x="50" y="425">Les miroirs renvoient la lumière dans le milieu.</text>
+    <circle class="num" cx="470" cy="420" r="11"/><text class="n" x="470" y="425" text-anchor="middle">4</text>
+    <text class="b" x="490" y="425">Le miroir partiel en laisse sortir une partie.</text>
+  </svg>
+  <p class="cap">Le laser fonctionne comme l'effet Larsen d'un micro placé devant son haut-parleur : la sortie de l'amplificateur est réinjectée à son entrée, ici par les miroirs.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Principe</dt><dd>L'émission stimulée, décrite par Albert Einstein en 1917</dd>
+    <dt>Sigle</dt><dd>Publié en 1959 par l'Américain Gordon Gould</dd>
+    <dt>Premier laser</dt><dd>16 mai 1960, Theodore Maiman, Hughes Research Laboratories (Californie) : un cristal de rubis, lumière rouge à 694 nm</dd>
+    <dt>Ancêtre</dt><dd>Le maser (1953), même principe avec des micro-ondes</dd>
+    <dt>Le plus répandu</dt><dd>La diode laser : minuscule, bon marché, rendement de 30 à 40 %</dd>
+    <dt>Plus puissant</dt><dd>National Ignition Facility (États-Unis) : 192 faisceaux, 700 térawatts en impulsion</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">🌈</span>Une couleur par laser</h2>
+  <svg viewBox="0 0 520 320" role="img" aria-label="Longueurs d'onde de quelques lasers courants : hélium-néon 632,8 nanomètres et rubis 694 nanomètres dans le rouge visible ; titane-saphir 800, diode à arséniure de gallium 850, Nd:YAG 1 064 et fibre à erbium 1 550 nanomètres dans l'infrarouge ; laser CO2 à 10 600 nanomètres, hors échelle.">
+    <defs><linearGradient id="vis" x1="0" x2="1"><stop offset="0" stop-color="#7b3fe4"/><stop offset=".25" stop-color="#3b6fe0"/><stop offset=".45" stop-color="#2fae5a"/><stop offset=".65" stop-color="#e6c62a"/><stop offset=".82" stop-color="#ef8a24"/><stop offset="1" stop-color="#d62839"/></linearGradient>
+    <marker id="ac" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#8a8fa3"/></marker></defs>
+    <text class="t" x="10" y="22">Longueur d'onde de quelques lasers</text>
+    <rect x="220" y="56" width="64.6" height="210" fill="url(#vis)" opacity=".22"/>
+    <text class="s" x="252" y="50" text-anchor="middle">visible</text>
+    <text class="s" x="420" y="50" text-anchor="middle">infrarouge</text>
+    <g stroke="var(--line)" stroke-width="1.5">
+      <path d="M220 74H500M220 102H500M220 130H500M220 158H500M220 186H500M220 214H500M220 242H500"/>
+    </g>
+    <g font-size="13.5">
+      <text class="s" x="10" y="79"><tspan class="b">Hélium-néon</tspan> · 632,8 nm</text>
+      <text class="s" x="10" y="107"><tspan class="b">Rubis</tspan> · 694 nm</text>
+      <text class="s" x="10" y="135"><tspan class="b">Titane-saphir</tspan> · 800 nm</text>
+      <text class="s" x="10" y="163"><tspan class="b">Diode GaAs</tspan> · 850 nm</text>
+      <text class="s" x="10" y="191"><tspan class="b">Nd:YAG</tspan> · 1 064 nm</text>
+      <text class="s" x="10" y="219"><tspan class="b">Fibre à erbium</tspan> · 1 550 nm</text>
+      <text class="s" x="10" y="247"><tspan class="b">CO₂</tspan> · 10 600 nm</text>
+    </g>
+    <g fill="var(--beam)">
+      <circle cx="270.1" cy="74" r="6"/><circle cx="283.3" cy="102" r="6"/><circle cx="306.2" cy="130" r="6"/><circle cx="316.9" cy="158" r="6"/><circle cx="363" cy="186" r="6"/><circle cx="467.7" cy="214" r="6"/>
+    </g>
+    <path d="M440 242H500" stroke="#8a8fa3" stroke-width="2.5" marker-end="url(#ac)"/>
+    <text class="s" x="436" y="238" text-anchor="end">hors échelle</text>
+    <line x1="220" y1="270" x2="500" y2="270" stroke="var(--metal)" stroke-width="1.5"/>
+    <g class="s" text-anchor="middle"><text class="s" x="220" y="290" text-anchor="middle">400</text><text class="s" x="284.6" y="290" text-anchor="middle">700</text><text class="s" x="349.2" y="290" text-anchor="middle">1 000</text><text class="s" x="413.8" y="290" text-anchor="middle">1 300</text><text class="s" x="478.5" y="290" text-anchor="middle">1 600</text></g>
+    <text class="s" x="500" y="310" text-anchor="end">longueur d'onde (nm)</text>
+  </svg>
+  <p class="cap">La couleur dépend du milieu amplificateur : rouge pour le rubis, infrarouge invisible pour la plupart des lasers industriels et des télécoms.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1917</b><span>Albert Einstein décrit l'émission stimulée : un photon peut forcer un atome excité à émettre un photon identique.</span></li>
+    <li><b>1950</b><span>Le Français Alfred Kastler propose le pompage optique, qui lui vaudra le prix Nobel de physique en 1966.</span></li>
+    <li><b>1953</b><span>Charles Townes et son équipe construisent le premier maser, à l'ammoniac, qui amplifie des micro-ondes.</span></li>
+    <li><b>1957-1959</b><span>Gordon Gould note ses idées dans un carnet (1957), puis publie le mot « LASER » (1959). Schawlow et Townes publient leur théorie du « maser optique » (1958).</span></li>
+    <li><b>16 mai 1960</b><span>Theodore Maiman fait fonctionner le premier laser, à rubis. La même année, Ali Javan et ses collègues réalisent le premier laser à gaz (hélium-néon).</span></li>
+    <li><b>1962</b><span>Robert Hall présente le premier laser à semi-conducteur, ancêtre de la diode laser.</span></li>
+    <li><b>1964</b><span>Prix Nobel de physique pour Townes, Bassov et Prokhorov. Kumar Patel invente le laser au CO₂.</span></li>
+    <li><b>1974 - 1982</b><span>Premiers lecteurs de codes-barres dans les supermarchés (1974), puis disque compact (1982).</span></li>
+    <li><b>2018</b><span>Prix Nobel pour Arthur Ashkin (pinces optiques), Gérard Mourou et Donna Strickland (impulsions ultra-brèves et ultra-intenses).</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Des lasers en vrai</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/23/Lasers.JPG/1280px-Lasers.JPG" alt="Six petits lasers alignés verticalement émettent vers la droite, dans la pénombre, des faisceaux fins et parallèles : violet, bleu, vert, vert, rouge et rouge." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Faisceaux de lasers de différentes couleurs, rendus visibles par la diffusion dans l'air, 2017. Photo : 彭嘉傑, CC BY 2.5, <a href="https://commons.wikimedia.org/wiki/File:Lasers.JPG">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4b/Laser_DSC09088.JPG/1280px-Laser_DSC09088.JPG" alt="Montage d'optique sur un banc métallique : un tube de verre luisant d'une lueur orangée, encadré de supports portant des miroirs ronds réglables ; au fond, un point rouge sur un écran blanc." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Montage de laser à gaz en salle de travaux pratiques : le tube lumineux, entre des miroirs sur supports réglables, 2004. Photo : David Monniaux, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Laser_DSC09088.JPG">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le milieu amplificateur</h3><p>Cristal dopé, gaz, colorant liquide ou semi-conducteur : c'est lui qui fixe la couleur du laser.</p></div>
+    <div><h3>Le pompage</h3><p>L'énergie extérieure qui maintient plus d'atomes excités qu'au repos : l'« inversion de population ».</p></div>
+    <div><h3>La cavité</h3><p>Deux miroirs face à face, dont un laisse passer une partie de la lumière : c'est par là que sort le faisceau.</p></div>
+    <div><h3>Theodore Maiman</h3><p>Physicien américain qui, en 1960, devance plusieurs équipes plus connues avec un simple cristal de rubis.</p></div>
+    <div><h3>Gordon Gould</h3><p>Inventeur du mot « laser », il a mené une longue bataille de brevets avant d'obtenir gain de cause.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le secret : l'émission stimulée.</b> Dans un atome, les électrons n'occupent que certains niveaux d'énergie. En absorbant un photon (un grain de lumière), l'atome monte d'un niveau. Il peut ensuite redescendre seul, en émettant un photon dans une direction au hasard : c'est l'émission spontanée, celle des ampoules et du Soleil. Mais si un photon de la bonne énergie passe près d'un atome excité, il le pousse à émettre un photon jumeau : même couleur, même direction, même phase. C'est l'émission stimulée, et c'est elle qui amplifie la lumière.</p>
+  <div style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 230" role="img" aria-label="Trois interactions entre lumière et atome, sur deux niveaux d'énergie : absorption, où un photon fait monter l'électron ; émission spontanée, où l'électron redescend seul et émet un photon dans une direction au hasard ; émission stimulée, où un photon incident provoque la descente de l'électron et ressort accompagné d'un photon identique.">
+      <defs>
+        <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+        <marker id="aw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d62839"/></marker>
+      </defs>
+      <g stroke="var(--metal)" stroke-width="2.5">
+        <path d="M120 80H240M120 160H240"/><path d="M420 80H540M420 160H540"/><path d="M720 80H840M720 160H840"/>
+      </g>
+      <g class="s"><text class="s" x="246" y="85">haut</text><text class="s" x="246" y="165">bas</text></g>
+      <text class="h" x="150" y="30" text-anchor="middle">Absorption</text>
+      <text class="h" x="450" y="30" text-anchor="middle">Émission spontanée</text>
+      <text class="h" x="750" y="30" text-anchor="middle">Émission stimulée</text>
+      <!-- absorption -->
+      <path class="wave" d="M20 120q7 -7 14 0t14 0t14 0t14 0t14 0h12" marker-end="url(#aw)"/>
+      <path d="M180 152V92" stroke="#d0661b" stroke-width="2.5" marker-end="url(#ae)"/>
+      <circle cx="180" cy="160" r="7" fill="var(--card)" stroke="var(--metal)" stroke-width="2"/>
+      <circle cx="180" cy="80" r="7" fill="var(--el)"/>
+      <!-- spontanée -->
+      <circle cx="480" cy="80" r="7" fill="var(--card)" stroke="var(--metal)" stroke-width="2"/>
+      <path d="M480 88V148" stroke="#d0661b" stroke-width="2.5" marker-end="url(#ae)"/>
+      <circle cx="480" cy="160" r="7" fill="var(--el)"/>
+      <path class="wave" d="M0 0q6 -6 12 0t12 0t12 0t12 0h12" marker-end="url(#aw)" transform="translate(498 140) rotate(-35)"/>
+      <!-- stimulée -->
+      <path class="wave" d="M620 120q7 -7 14 0t14 0t14 0t14 0t14 0h12" marker-end="url(#aw)"/>
+      <circle cx="780" cy="80" r="7" fill="var(--card)" stroke="var(--metal)" stroke-width="2"/>
+      <path d="M780 88V148" stroke="#d0661b" stroke-width="2.5" marker-end="url(#ae)"/>
+      <circle cx="780" cy="160" r="7" fill="var(--el)"/>
+      <path class="wave" d="M800 108q7 -7 14 0t14 0t14 0t14 0h12" marker-end="url(#aw)"/>
+      <path class="wave" d="M800 132q7 -7 14 0t14 0t14 0t14 0h12" marker-end="url(#aw)"/>
+      <text class="s" x="150" y="205" text-anchor="middle">un photon est absorbé, l'atome monte</text>
+      <text class="s" x="450" y="205" text-anchor="middle">l'atome redescend seul, photon au hasard</text>
+      <text class="s" x="750" y="205" text-anchor="middle">un photon en entraîne un second, identique</text>
+    </svg>
+  </div>
+  <p><b>Il faut tricher avec la nature.</b> Au repos, la plupart des atomes sont sur le niveau bas et absorbent plus de lumière qu'ils n'en émettent. Pour amplifier, il faut qu'une majorité soit excitée : c'est l'inversion de population, entretenue en permanence par le pompage. Les miroirs font ensuite repasser la lumière de nombreuses fois dans le milieu ; une seule direction et une seule couleur finissent par dominer.</p>
+  <p><b>« Une solution qui cherche un problème. »</b> C'est ainsi qu'on a qualifié le laser à sa naissance. Les applications sont pourtant venues vite : perçage de diamant dès 1965, découpe de l'acier en 1967, codes-barres en 1974, disque compact en 1982. Les diodes laser, apparues en 1962 et capables de fonctionner en continu à température ambiante dès 1970, représentent aujourd'hui l'immense majorité des lasers en service.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Internet repose sur des diodes laser qui envoient la lumière dans les fibres optiques. Les puces électroniques sont gravées grâce à des lasers ultraviolets, et l'industrie s'en sert pour découper, souder et marquer sans contact ni usure d'outil.</p>
+  <p>En médecine, les lasers excimères corrigent la myopie (opération Lasik). En science, ils mesurent la distance Terre-Lune à quelques centimètres près et servent à étudier la fusion nucléaire.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Grâce au réflecteur déposé par Apollo 11 en 1969, des lasers tirés depuis la Terre ont montré que la Lune s'éloigne d'environ 3,8 cm par an.</li>
+    <li>En 1965, un laser à rubis a percé un trou de 4,7 mm dans du diamant en 15 minutes, contre 24 heures avec les méthodes classiques.</li>
+    <li>Même très fin, un faisceau s'élargit : celui d'un laser hélium-néon ferait une tache d'environ 500 km de large sur la Lune.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Un rayon laser se voit dans l'air. »</b> Pas de lui-même : on ne le voit que si de la poussière, de la fumée ou de la brume en renvoie un peu vers nos yeux. Et beaucoup de lasers émettent dans l'infrarouge, invisible.</li>
+    <li><b>« Une LED, c'est un petit laser. »</b> Non : son principe électrique est proche de celui de la diode laser, mais sa lumière vient de l'émission spontanée. Elle n'est pas cohérente.</li>
+    <li><b>« Un pointeur, c'est inoffensif. »</b> Pas toujours : au-delà de la classe 2 (1 milliwatt dans le visible), un faisceau peut léser la rétine. En France, les lasers au-delà de cette classe sont réservés à des usages autorisés.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Photon</b></dt><dd style="margin:0 0 8px">Grain élémentaire de lumière, porteur d'une énergie liée à sa couleur.</dd>
+    <dt><b>Émission stimulée</b></dt><dd style="margin:0 0 8px">Émission d'un photon identique à celui qui la déclenche.</dd>
+    <dt><b>Inversion de population</b></dt><dd style="margin:0 0 8px">Situation où plus d'atomes sont excités qu'au repos ; condition de l'amplification.</dd>
+    <dt><b>Cohérence</b></dt><dd style="margin:0 0 8px">Propriété d'ondes qui restent en phase dans le temps et l'espace.</dd>
+    <dt><b>Maser</b></dt><dd style="margin:0">L'ancêtre du laser, qui amplifie des micro-ondes au lieu de la lumière.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Celui qui a inventé le mot "laser", Gordon Gould, s'est vu refuser son brevet en 1960. Il n'a obtenu son premier brevet qu'en 1977, et sa première grande victoire en justice qu'en 1987. Les historiens débattent encore de qui a vraiment inventé le laser. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Que signifie le « S » de LASER ?</summary><p><i>Stimulated</i> : l'émission stimulée, le phénomène qui amplifie la lumière.</p></details>
+  <details><summary>2. Avec quel matériau Theodore Maiman a-t-il fait le premier laser en 1960 ?</summary><p>Un cristal de rubis synthétique, qui émettait une lumière rouge à 694 nm.</p></details>
+  <details><summary>3. Pourquoi l'un des deux miroirs n'est-il que partiellement réfléchissant ?</summary><p>Pour laisser sortir une partie de la lumière amplifiée : c'est le faisceau laser.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Laser: The Inventor, the Nobel Laureate, and the Thirty-Year Patent War</i>, de Nick Taylor (2000, en anglais), sur la bataille entre Gould et Townes.</li>
+    <li><b>Explorer :</b> la page « Popular information » du prix Nobel de physique 2018 sur nobelprize.org.</li>
+    <li><b>Lire aussi :</b> <a href="transistor.html">Le transistor</a>, qui partage avec la diode laser la physique des semi-conducteurs.</li>
+    <li><b>Fiches liées à faire :</b> la fibre optique · le disque compact · la fusion nucléaire</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Laser">Wikipédia – Laser</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Laser">Wikipedia – Laser</a></li>
+    <li><a href="https://www.nobelprize.org/prizes/physics/2018/press-release/">Nobel Prize – communiqué du prix de physique 2018</a></li>
+    <li><a href="https://eclipse.gsfc.nasa.gov/help/ApolloLaser.html">NASA – Measuring the Moon's Distance</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
