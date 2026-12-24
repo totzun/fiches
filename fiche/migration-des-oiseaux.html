@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La migration des oiseaux</title>
+<meta name="description" content="Fiche de culture générale : la migration des oiseaux, ces voyages saisonniers entre aire de reproduction et aire d'hivernage ; pourquoi, comment ils s'orientent, records et menaces.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#262a17);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--chip:light-dark(#f4f6e8,#232817);--cl:light-dark(#5a6819,#c3d26a);--warm:light-dark(#d0661b,#f0955a);--cold:light-dark(#1f5fbf,#7fb0f0);--bar:light-dark(#8a9a2c,#9fb23a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:var(--warm);font:600 14px Inter,sans-serif}
+.fig .k{fill:var(--cold);font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .ring{stroke:var(--cl);stroke-width:4;fill:none}
+.fig .barr{fill:var(--bar)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Oiseaux</span>
+  <h1>La migration des oiseaux</h1>
+  <p><b>En une phrase :</b> chaque année, des milliers d'espèces d'oiseaux font l'aller-retour entre une région où elles se reproduisent et une région où elles passent la mauvaise saison, guidées par le Soleil, les étoiles et le champ magnétique terrestre.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un voyage pour suivre la nourriture.</b> En été, les régions tempérées et arctiques offrent des jours longs et une abondance d'insectes pour élever les petits ; en hiver, les migrateurs partent vers des régions plus douces. Dans l'hémisphère Sud, le schéma s'inverse.</li>
+    <li><b>Une horloge réglée par la durée du jour.</b> Le raccourcissement ou l'allongement des journées déclenche des changements hormonaux : l'oiseau engraisse et devient agité. Même en cage, il s'agite et s'oriente dans la bonne direction au bon moment.</li>
+    <li><b>Une navigation à plusieurs instruments.</b> Compas solaire, étoiles, champ magnétique, repères du paysage, odeurs et mémoire : les oiseaux combinent ces indices, et les adultes corrigent mieux leur route que les jeunes.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔄</span>Le cycle annuel d'un grand migrateur européen</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Cycle annuel d'un oiseau migrateur qui niche en Europe et hiverne en Afrique : reproduction au printemps et en été, migration d'automne déclenchée par des jours plus courts, hivernage en Afrique, puis migration de printemps quand les jours rallongent. Chaque trajet comporte des haltes pour se reposer et refaire ses réserves de graisse.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+    </defs>
+    <text class="t" x="20" y="28">Un an dans la vie d'un migrateur au long cours (exemple : hirondelle rustique)</text>
+    <!-- arcs du cycle (sens horaire) -->
+    <path class="ring" d="M534 131 A150 150 0 0 1 584 187" marker-end="url(#am)"/>
+    <path class="ring" d="M584 323 A150 150 0 0 1 538 376" marker-end="url(#am)"/>
+    <path class="ring" d="M362 376 A150 150 0 0 1 316 323" marker-end="url(#am)"/>
+    <path class="ring" d="M316 187 A150 150 0 0 1 362 134" marker-end="url(#am)"/>
+    <!-- haut : reproduction -->
+    <rect class="chip" x="335" y="56" width="230" height="70" rx="12"/>
+    <text class="h" x="450" y="84" text-anchor="middle">1. Reproduction</text>
+    <text class="s" x="450" y="106" text-anchor="middle">Europe · printemps-été</text>
+    <!-- droite : migration d'automne -->
+    <rect class="chip" x="545" y="220" width="210" height="70" rx="12"/>
+    <text class="h" x="650" y="248" text-anchor="middle">2. Migration d'automne</text>
+    <text class="s" x="650" y="270" text-anchor="middle">vers le sud</text>
+    <!-- bas : hivernage -->
+    <rect class="chip" x="335" y="384" width="230" height="70" rx="12"/>
+    <text class="h" x="450" y="412" text-anchor="middle">3. Hivernage</text>
+    <text class="s" x="450" y="434" text-anchor="middle">Afrique au sud du Sahara</text>
+    <!-- gauche : migration de printemps -->
+    <rect class="chip" x="145" y="220" width="210" height="70" rx="12"/>
+    <text class="h" x="250" y="248" text-anchor="middle">4. Migration de printemps</text>
+    <text class="s" x="250" y="270" text-anchor="middle">retour vers le nord</text>
+    <!-- centre -->
+    <text class="b" x="450" y="238" text-anchor="middle">Haltes migratoires</text>
+    <text class="s" x="450" y="259" text-anchor="middle">repos et repas</text>
+    <text class="s" x="450" y="279" text-anchor="middle">pour refaire le plein</text>
+    <!-- annotations -->
+    <text class="w" x="635" y="120">Les jours raccourcissent</text>
+    <text class="s" x="635" y="140">→ hormones, engraissement,</text>
+    <text class="s" x="635" y="159">agitation migratoire</text>
+    <text class="k" x="20" y="120">Les jours rallongent</text>
+    <text class="s" x="20" y="140">→ retour vers les sites</text>
+    <text class="s" x="20" y="159">de nidification</text>
+    <text class="s" x="635" y="360">Traversées : Méditerranée,</text>
+    <text class="s" x="635" y="379">Sahara (avec des haltes)</text>
+    <text class="s" x="20" y="360">Souvent les mêmes sites</text>
+    <text class="s" x="20" y="379">d'hivernage d'une année sur l'autre</text>
+  </svg>
+  <p class="cap">Schéma simplifié. Les dates varient selon les espèces ; beaucoup d'oiseaux migrent de nuit, d'autres de jour en profitant des courants chauds ascendants.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Définition</dt><dd>Déplacement régulier et saisonnier entre aire de reproduction et aire d'hivernage</dd>
+    <dt>Déclencheur</dt><dd>Surtout la durée du jour (photopériode), relayée par les hormones</dd>
+    <dt>Carburant</dt><dd>La graisse : jusqu'à 55 % du poids chez la barge rousse avant son vol</dd>
+    <dt>Altitude</dt><dd>Le plus souvent entre 150 et 600 m ; jusqu'à 6 540 m pour des oies à tête barrée au-dessus de l'Himalaya</dd>
+    <dt>Couloirs</dt><dd>Côtes, chaînes de montagnes, détroits (Gibraltar, Bosphore)</dd>
+    <dt>État</dt><dd>51 % des espèces migratrices en déclin (étude mondiale, 2026)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧭</span>La boîte à outils du navigateur</h2>
+  <ul class="list">
+    <li><b>Le Soleil</b>, corrigé selon l'heure grâce à une horloge interne.</li>
+    <li><b>Les étoiles</b>, pour les migrateurs de nuit.</li>
+    <li><b>Le champ magnétique terrestre</b>, perçu notamment par des réactions chimiques dans l'œil, sensibles à la lumière.</li>
+    <li><b>Les repères</b> : côtes, fleuves, reliefs, et même les odeurs.</li>
+    <li><b>La mémoire</b> : une carte mentale qui s'affine avec l'expérience.</li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📏</span>Les champions de la distance</h2>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Diagramme en barres des records : sterne arctique, 70 900 kilomètres par an en moyenne ; puffin fuligineux, jusqu'à 65 000 kilomètres ; puffin des Anglais, 14 000 kilomètres ; barge rousse, 13 560 kilomètres sans escale en 11 jours.">
+    <text class="t" x="20" y="28">Distances parcourues (km), quelques records documentés</text>
+    <text class="b" x="20" y="74">Sterne arctique</text>
+    <text class="s" x="20" y="93">aller-retour annuel moyen</text>
+    <rect class="barr" x="252" y="60" width="567" height="30" rx="5"/>
+    <text class="b" x="827" y="81">70 900</text>
+    <text class="b" x="20" y="134">Puffin fuligineux</text>
+    <text class="s" x="20" y="153">en 6 à 10 mois, avec pauses</text>
+    <rect class="barr" x="252" y="120" width="520" height="30" rx="5"/>
+    <text class="b" x="780" y="141">65 000</text>
+    <text class="b" x="20" y="194">Puffin des Anglais</text>
+    <text class="s" x="20" y="213">Atlantique Nord → océan Austral</text>
+    <rect class="barr" x="252" y="180" width="112" height="30" rx="5"/>
+    <text class="b" x="372" y="201">14 000</text>
+    <text class="b" x="20" y="254">Barge rousse</text>
+    <text class="s" x="20" y="273">sans escale, en 11 jours</text>
+    <rect x="252" y="240" width="108" height="30" rx="5" fill="var(--warm)"/>
+    <text class="b" x="368" y="261">13 560 · Alaska → Tasmanie (2022)</text>
+  </svg>
+  <p class="cap">Barres à l'échelle. La barge rousse détient le record du plus long vol sans pause : ni repas, ni sommeil au sol, au-dessus du Pacifique.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>IV<sup>e</sup> s. av. J.-C.</b><span>Aristote note que des grues voyagent des steppes de Scythie aux marais des sources du Nil, mais croit que les hirondelles hibernent.</span></li>
+    <li><b>XVI<sup>e</sup> siècle</b><span>Le naturaliste Pierre Belon fait partie des premiers à rejeter l'hibernation au profit de la migration.</span></li>
+    <li><b>1795</b><span>Johann Friedrich Naumann décrit la <i>Zugunruhe</i>, l'agitation des oiseaux en cage à l'époque de la migration.</span></li>
+    <li><b>1822</b><span>Une cigogne blanche est trouvée en Allemagne avec une flèche africaine plantée dans le cou : la preuve qu'elle hiverne en Afrique.</span></li>
+    <li><b>1899</b><span>Le Danois Hans Christian Cornelius Mortensen lance le baguage scientifique, sur des étourneaux.</span></li>
+    <li><b>1903</b><span>Première grande campagne de baguage, par Johannes Thienemann en Prusse-Orientale.</span></li>
+    <li><b>2022</b><span>Une jeune barge rousse équipée d'une balise vole 13 560 km sans escale, de l'Alaska à la Tasmanie.</span></li>
+    <li><b>2026</b><span>Une évaluation mondiale portant sur plus de 3 380 espèces conclut que 51 % des oiseaux migrateurs déclinent.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>La preuve par la flèche, et le vol en V</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/7/72/Rostocker_Pfeilstorch.jpg/1280px-Rostocker_Pfeilstorch.jpg" alt="Cigogne blanche naturalisée sur un socle, sur fond gris : une longue flèche de bois à pointe sombre traverse son cou de bas en haut." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>La « cigogne à la flèche » (<i>Pfeilstorch</i>) de Rostock, abattue en 1822 dans le Mecklembourg avec une flèche d'Afrique centrale dans le cou. Photo de 2008 : Zoologische Sammlung der Universität Rostock, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Rostocker_Pfeilstorch.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a3/BrantaLeucopsisMigration.jpg/1280px-BrantaLeucopsisMigration.jpg" alt="Une dizaine d'oies au ventre clair et au cou noir volant en ligne oblique dans un ciel gris." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Bernaches nonnettes en migration, octobre 2006. Photo : Thermos, CC BY-SA 2.5, <a href="https://commons.wikimedia.org/wiki/File:BrantaLeucopsisMigration.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Les voies de migration</h3><p>Grands couloirs (côtes, montagnes, détroits) où les migrateurs se concentrent, partis d'un « front large ».</p></div>
+    <div><h3>Les haltes</h3><p>Zones humides, baies, oasis où l'on se repose et mange : leur destruction peut faire échouer tout le voyage.</p></div>
+    <div><h3>Les planeurs</h3><p>Cigognes et rapaces volent grâce aux courants chauds ascendants, qui n'existent pas au-dessus de la mer : ils contournent la Méditerranée.</p></div>
+    <div><h3>Les rameurs</h3><p>Hirondelles ou passereaux battent des ailes et traversent mers et déserts, souvent de nuit.</p></div>
+    <div><h3>Les migrations partielles</h3><p>Dans une même espèce, certaines populations partent et d'autres restent ; parfois seuls les jeunes migrent.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi partir ?</b> Migrer coûte cher : le voyage épuise, expose aux tempêtes et aux prédateurs. Le faucon d'Éléonore, par exemple, élève ses petits à l'automne pour les nourrir de passereaux en migration. Mais le bénéfice l'emporte : en été, le Grand Nord et les régions tempérées offrent des jours très longs et une profusion de nourriture, avec moins de concurrence. Quand l'hiver approche, insectes et graines se font rares, et l'oiseau part vers des régions plus clémentes.</p>
+  <p><b>Une préparation minutieuse.</b> Avant le départ, l'oiseau mange énormément et stocke de la graisse, un carburant très dense. Chez la barge rousse, qui survole le Pacifique sans s'arrêter, la graisse représente plus de la moitié du poids au départ. La plupart des espèces, au contraire, avancent par étapes : quelques heures de vol, puis une halte pour se reposer et se nourrir. Les petits passereaux qui franchissent le Sahara, longtemps crus capables de le traverser d'une traite, font en réalité des pauses le jour.</p>
+  <p><b>Un sens de l'orientation encore mystérieux.</b> Un jeune oiseau qui part pour la première fois connaît d'instinct la direction à prendre grâce au champ magnétique, mais pas la distance. Avec l'âge, il apprend les repères et se constitue une carte mentale : chez les balbuzards suivis par satellite, les adultes compensent bien mieux le vent que les jeunes. Chez certaines espèces, les jeunes apprennent même la route en suivant les anciens : on a ainsi pu guider des grues réintroduites derrière un ULM pour leur enseigner un nouvel itinéraire.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Un oiseau migrateur dépend de plusieurs pays à la fois : il suffit qu'un maillon de la chaîne disparaisse (zone humide asséchée, site de halte transformé en champs) pour que l'espèce décline. D'où des traités internationaux, comme le <i>Migratory Bird Treaty Act</i> américain de 1918 ou l'accord sur les oiseaux d'eau migrateurs d'Afrique-Eurasie (AEWA).</p>
+  <p>Chasse illégale, pesticides, collisions avec les bâtiments éclairés et les lignes électriques s'ajoutent au réchauffement climatique, qui décale les dates de départ : certains oiseaux arrivent trop tard pour le pic de nourriture.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>En 1878, un ornithologue américain recensait encore 182 publications consacrées à… l'hibernation des hirondelles.</li>
+    <li>Une sterne arctique baguée poussin aux îles Farne (Angleterre) a atteint Melbourne, en Australie, trois mois seulement après son envol : plus de 22 000 km.</li>
+    <li>Des squelettes de canards pilets et de barges ont été retrouvés à 5 000 m d'altitude, sur un glacier de l'Everest.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est le froid qui les fait partir. »</b> Pas d'abord : le signal principal est la durée du jour, et la vraie raison, le manque de nourriture.</li>
+    <li><b>« Tous les migrateurs vont du nord au sud. »</b> Non : il existe des migrations en altitude (on descend de la montagne l'hiver), et des oiseaux nomades qui suivent la pluie, comme dans l'intérieur de l'Australie.</li>
+    <li><b>« Ils volent à des milliers de mètres. »</b> Rarement : l'essentiel de la migration se fait entre 150 et 600 m.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Sédentaire</b></dt><dd style="margin:0 0 8px">Se dit d'un oiseau qui reste toute l'année dans la même région.</dd>
+    <dt><b>Hivernage</b></dt><dd style="margin:0 0 8px">Séjour de la mauvaise saison, loin de l'aire de reproduction.</dd>
+    <dt><b>Halte migratoire</b></dt><dd style="margin:0 0 8px">Étape de repos et d'alimentation pendant le voyage.</dd>
+    <dt><b>Zugunruhe</b></dt><dd style="margin:0 0 8px">« Agitation migratoire » : nervosité d'un oiseau à l'époque de la migration, même en cage.</dd>
+    <dt><b>Baguage</b></dt><dd style="margin:0 0 8px">Pose d'une bague numérotée à la patte pour suivre un individu.</dd>
+    <dt><b>Magnétoréception</b></dt><dd style="margin:0">Capacité à percevoir le champ magnétique terrestre.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La preuve que les cigognes passent l'hiver en Afrique ? Une cigogne revenue en Allemagne en 1822 avec une flèche africaine dans le cou. On l'appelle la <i>Pfeilstorch</i>, et elle est toujours exposée à Rostock. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel est le principal signal qui déclenche la migration ?</summary><p>Le changement de la durée du jour, qui entraîne des modifications hormonales.</p></details>
+  <details><summary>2. Quel oiseau détient le record du vol sans escale ?</summary><p>La barge rousse : 13 560 km de l'Alaska à la Tasmanie en 11 jours, en 2022.</p></details>
+  <details><summary>3. Pourquoi les cigognes passent-elles par Gibraltar ou le Bosphore ?</summary><p>Elles planent grâce aux courants chauds ascendants, absents au-dessus de la mer : elles évitent donc la traversée de la Méditerranée.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> <i>Le Peuple migrateur</i>, documentaire de Jacques Perrin (2001), filmé au plus près des oiseaux en vol.</li>
+    <li><b>Observer :</b> un site de suivi de la migration, comme le col d'Organbidexka (Pyrénées-Atlantiques) ou la pointe de Grave (Gironde), à l'automne.</li>
+    <li><b>Explorer :</b> le portail Trektellen, qui publie les comptages de migrateurs en direct partout en Europe.</li>
+    <li><b>Fiches liées à faire :</b> la cigogne blanche · le champ magnétique terrestre · les zones humides</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Migration_des_oiseaux">Wikipédia – Migration des oiseaux</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Bird_migration">Wikipedia – Bird migration</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Bar-tailed_godwit">Wikipedia – Bar-tailed godwit</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Arctic_tern">Wikipedia – Arctic tern</a></li>
+    <li><a href="https://earthcommons.georgetown.edu/announcements/more-than-half-of-the-worlds-migratory-bird-species-are-declining-new-global-study-finds/">Georgetown Earth Commons – More than half of the world's migratory bird species are declining (2026)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
