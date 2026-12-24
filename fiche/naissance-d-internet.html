@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La naissance d'Internet</title>
+<meta name="description" content="Fiche de culture générale : la naissance d'Internet, du réseau ARPANET de 1969 au protocole TCP/IP (1983) puis au Web inventé au CERN (1989-1991).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#ecebfb,#1c1d3a);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f2f1fd,#23244a);--cl:light-dark(#4338ca,#a9abf7);--hot:light-dark(#c2410c,#f59e6b);--orb:light-dark(#9aa3b8,#56607a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .node{fill:light-dark(#4338ca,#8b8ef0)}
+.fig .lnk{stroke:var(--cl);stroke-width:3;fill:none}
+.fig .net{fill:var(--chip);stroke:var(--cl);stroke-width:1.5}
+.fig .gw{fill:var(--hot)}
+.fig .pg{fill:var(--card);stroke:var(--cl);stroke-width:2}
+.fig .ln{stroke:var(--mute);stroke-width:2}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Réseaux</span>
+  <h1>La naissance d'Internet</h1>
+  <p><b>En une phrase :</b> né en 1969 avec ARPANET, un réseau américain de quatre ordinateurs, Internet devient un « réseau de réseaux » grâce au protocole TCP/IP en 1983, puis s'ouvre au grand public avec le Web, inventé au CERN entre 1989 et 1991.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>ARPANET, l'ancêtre (1969).</b> Financé par l'agence de recherche du ministère américain de la Défense, il relie des ordinateurs universitaires pour partager leurs ressources. Premier échange le 29 octobre 1969, entre UCLA et le Stanford Research Institute.</li>
+    <li><b>TCP/IP, la langue commune (1974-1983).</b> Vint Cerf et Bob Kahn conçoivent un protocole qui permet à des réseaux différents de se parler. ARPANET l'adopte le 1<sup>er</sup> janvier 1983 : c'est l'acte de naissance technique d'Internet.</li>
+    <li><b>Le Web n'est pas Internet.</b> Inventé par Tim Berners-Lee au CERN (1989-1991), c'est un service parmi d'autres sur Internet : des pages reliées par des liens. Mis à disposition librement en 1993, il fait exploser l'usage du réseau.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧭</span>Trois étapes : relier des machines, des réseaux, des documents</h2>
+  <svg viewBox="0 0 900 420" role="img" aria-label="Schéma en trois panneaux. 1969, ARPANET : quatre ordinateurs reliés, à UCLA, au SRI, à UCSB et à l'université de l'Utah ; premier message entre UCLA et le SRI. 1974-1983, TCP/IP : trois réseaux différents (ARPANET, un réseau satellite, un réseau local) reliés entre eux par des passerelles, formant un réseau de réseaux. 1989-1991, le Web : des pages reliées par des liens hypertextes, grâce aux URL, au protocole HTTP et au langage HTML.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+      <marker id="ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c2410c"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Du réseau de 4 ordinateurs à la toile mondiale (schéma simplifié)</text>
+    <!-- panneaux -->
+    <rect class="chip" x="15" y="44" width="270" height="300" rx="12"/>
+    <rect class="chip" x="315" y="44" width="270" height="300" rx="12"/>
+    <rect class="chip" x="615" y="44" width="270" height="300" rx="12"/>
+    <path d="M288 194 H310" stroke="#7a8399" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M588 194 H610" stroke="#7a8399" stroke-width="2.5" marker-end="url(#ar)"/>
+    <!-- panneau 1 : ARPANET -->
+    <text class="h" x="150" y="72" text-anchor="middle">1969 · ARPANET</text>
+    <path class="lnk" d="M80 130 L215 160 M80 130 L72 230 M80 130 L150 290 M72 230 L150 290"/>
+    <circle class="node" cx="80" cy="130" r="11"/><text class="b" x="80" y="110" text-anchor="middle">SRI</text>
+    <circle class="node" cx="215" cy="160" r="11"/><text class="b" x="215" y="140" text-anchor="middle">Utah</text>
+    <circle class="node" cx="72" cy="230" r="11"/><text class="b" x="56" y="257" text-anchor="end">UCSB</text>
+    <circle class="node" cx="150" cy="290" r="11"/><text class="b" x="170" y="296">UCLA</text>
+    <path d="M158 262 L128 196" stroke="var(--hot)" stroke-width="2" marker-end="url(#ai)"/>
+    <text class="b" x="150" y="214" style="fill:var(--hot)">« lo »</text>
+    <text class="s" x="150" y="232" style="fill:var(--hot)">29 oct. 1969</text>
+    <!-- panneau 2 : TCP/IP -->
+    <text class="h" x="450" y="72" text-anchor="middle">1974-1983 · TCP/IP</text>
+    <ellipse class="net" cx="390" cy="140" rx="58" ry="36"/><text class="b" x="390" y="145" text-anchor="middle">ARPANET</text>
+    <ellipse class="net" cx="515" cy="160" rx="56" ry="34"/><text class="b" x="515" y="157" text-anchor="middle">réseau</text><text class="b" x="515" y="174" text-anchor="middle">satellite</text>
+    <ellipse class="net" cx="440" cy="270" rx="70" ry="36"/><text class="b" x="440" y="275" text-anchor="middle">réseau local</text>
+    <path d="M446 151 H462 M402 174 L418 236 M506 192 L482 238" stroke="var(--cl)" stroke-width="2"/>
+    <rect class="gw" x="444" y="143" width="16" height="16" rx="3"/>
+    <rect class="gw" x="400" y="190" width="16" height="16" rx="3"/>
+    <rect class="gw" x="490" y="208" width="16" height="16" rx="3"/>
+    <rect class="gw" x="336" y="314" width="14" height="14" rx="3"/><text class="s" x="356" y="326">passerelle (routeur)</text>
+    <!-- panneau 3 : Web -->
+    <text class="h" x="750" y="72" text-anchor="middle">1989-1991 · le Web</text>
+    <rect class="pg" x="640" y="100" width="90" height="62" rx="5"/><path class="ln" d="M652 118 H716 M652 132 H704 M652 146 H712"/>
+    <rect class="pg" x="772" y="118" width="90" height="62" rx="5"/><path class="ln" d="M784 136 H848 M784 150 H836 M784 164 H844"/>
+    <rect class="pg" x="700" y="210" width="90" height="62" rx="5"/><path class="ln" d="M712 228 H776 M712 242 H764 M712 256 H772"/>
+    <path d="M732 132 L768 142" stroke="var(--hot)" stroke-width="2" marker-end="url(#ai)"/>
+    <path d="M806 182 L778 206" stroke="var(--hot)" stroke-width="2" marker-end="url(#ai)"/>
+    <path d="M690 164 L716 206" stroke="var(--hot)" stroke-width="2" marker-end="url(#ai)"/>
+    <text class="s" x="750" y="300" text-anchor="middle">liens hypertextes</text>
+    <text class="b" x="750" y="324" text-anchor="middle">URL · HTTP · HTML</text>
+    <!-- légendes -->
+    <text class="b" x="150" y="372" text-anchor="middle">Relier des ordinateurs</text>
+    <text class="s" x="150" y="392" text-anchor="middle">4 sites en décembre 1969</text>
+    <text class="b" x="450" y="372" text-anchor="middle">Relier des réseaux</text>
+    <text class="s" x="450" y="392" text-anchor="middle">un « réseau de réseaux »</text>
+    <text class="b" x="750" y="372" text-anchor="middle">Relier des documents</text>
+    <text class="s" x="750" y="392" text-anchor="middle">un service qui roule sur Internet</text>
+  </svg>
+  <p class="cap">Positions des sites non géographiques. Les passerelles traduisent et transmettent les paquets d'un réseau à l'autre ; le Web, lui, n'est qu'une des applications d'Internet, comme le courrier électronique.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Ancêtre</dt><dd>ARPANET, lancé en 1966, premiers ordinateurs reliés en 1969, fermé en 1990</dd>
+    <dt>Financement</dt><dd>ARPA (aujourd'hui DARPA), agence de recherche du ministère américain de la Défense</dd>
+    <dt>Technique clé</dt><dd>La commutation de paquets</dd>
+    <dt>Protocole</dt><dd>TCP/IP, en service sur ARPANET depuis le 1<sup>er</sup> janvier 1983</dd>
+    <dt>Le Web</dt><dd>Proposé par Tim Berners-Lee au CERN en mars 1989, ouvert à tout Internet le 23 août 1991</dd>
+    <dt>Aujourd'hui</dt><dd>Près des trois quarts de l'humanité en ligne (UIT, 2025)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">✉️</span>Le premier usage populaire : le courriel</h2>
+  <p>Avant le Web, le réseau sert surtout à se connecter à distance et à échanger des fichiers. Très vite, on s'en sert pour s'écrire.</p>
+  <p>En 1971, Ray Tomlinson choisit l'arobase <b>@</b> pour séparer le nom de la personne de celui de l'ordinateur. Vers 1973, le courrier électronique est installé sur la plupart des sites et fait grimper le trafic.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1963</b><span>J. C. R. Licklider imagine un « réseau informatique intergalactique » reliant tous les utilisateurs.</span></li>
+    <li><b>1960-1965</b><span>Paul Baran (États-Unis) puis Donald Davies (Royaume-Uni) conçoivent, chacun de son côté, l'envoi de données découpées en petits blocs : les paquets.</span></li>
+    <li><b>1966</b><span>Bob Taylor obtient de l'ARPA un million de dollars pour lancer un réseau.</span></li>
+    <li><b>29 oct. 1969</b><span>Premier échange entre UCLA et le SRI ; le 5 décembre, quatre sites sont reliés.</span></li>
+    <li><b>1974</b><span>Vint Cerf et Bob Kahn publient leur protocole d'interconnexion ; le mot « internet » apparaît dans sa spécification.</span></li>
+    <li><b>1<sup>er</sup> janv. 1983</b><span>ARPANET passe à TCP/IP : naissance technique d'Internet.</span></li>
+    <li><b>1989-1991</b><span>Tim Berners-Lee invente le Web au CERN : premier navigateur et premier serveur fin 1990, ouverture à tout Internet en août 1991.</span></li>
+    <li><b>1993-1995</b><span>Le CERN rend le Web libre de droits (30 avril 1993) ; le navigateur Mosaic le popularise ; l'Internet devient commercial.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Le cahier de bord du 29 octobre 1969</h2>
+  <figure style="max-width:560px">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/e/e4/First-arpanet-imp-log.jpg" alt="Page de cahier quadrillé remplie à la main à l'encre bleue. En face de « 29 OCT 69 », à 21 h, une ligne indique le chargement d'un programme ; en face de 22 h 30, on lit en anglais « Talked to SRI host to host », suivi d'initiales." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Le cahier de l'interface réseau (IMP) de l'UCLA : à 22 h 30, « Talked to SRI host to host », soit « parlé au SRI d'ordinateur à ordinateur ». 29 octobre 1969, Charles S. Kline, domaine public, <a href="https://commons.wikimedia.org/wiki/File:First-arpanet-imp-log.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>J. C. R. Licklider</h3><p>Chercheur de BBN puis responsable à l'ARPA, il porte à l'ARPA la vision d'un réseau universel d'ordinateurs.</p></div>
+    <div><h3>Paul Baran et Donald Davies</h3><p>Pères, chacun de leur côté, de la commutation de paquets ; Davies lui donne son nom.</p></div>
+    <div><h3>Louis Pouzin</h3><p>Ingénieur français, il dirige le réseau CYCLADES, dont les idées inspirent TCP/IP.</p></div>
+    <div><h3>Vint Cerf et Bob Kahn</h3><p>Auteurs du protocole TCP/IP, qui permet de relier des réseaux différents.</p></div>
+    <div><h3>Tim Berners-Lee</h3><p>Informaticien britannique au CERN, inventeur du Web, de HTTP, des URL et de HTML.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Partager des ordinateurs rares.</b> Dans les années 1960, les ordinateurs sont énormes, chers et dispersés. Bob Taylor, à l'ARPA, a dans son bureau trois terminaux reliés chacun à une machine différente, avec des commandes différentes. D'où l'idée d'un réseau unique qui permettrait aux chercheurs d'utiliser à distance les ordinateurs financés par l'agence. L'entreprise BBN construit les « IMP », des mini-ordinateurs chargés d'aiguiller les données, ancêtres de nos routeurs.</p>
+  <p><b>Découper pour mieux transmettre.</b> Le téléphone réserve une ligne pendant toute la conversation. ARPANET fait autrement : chaque message est découpé en paquets, qui portent l'adresse du destinataire et voyagent chacun de leur côté, de nœud en nœud. À l'arrivée, l'ordinateur les remet dans l'ordre. Le réseau est mieux utilisé, et un lien en panne peut être contourné.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 250" role="img" aria-label="La commutation de paquets : un message est découpé en trois paquets numérotés, qui partent de l'ordinateur A, empruntent des chemins différents à travers quatre nœuds du réseau, puis sont remis dans l'ordre par l'ordinateur B.">
+      <defs><marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker></defs>
+      <text class="t" x="20" y="26">La commutation de paquets</text>
+      <rect class="chip" x="20" y="95" width="110" height="60" rx="8"/><text class="b" x="75" y="122" text-anchor="middle">Ordinateur A</text><text class="s" x="75" y="142" text-anchor="middle">découpe</text>
+      <rect class="chip" x="770" y="95" width="110" height="60" rx="8"/><text class="b" x="825" y="122" text-anchor="middle">Ordinateur B</text><text class="s" x="825" y="142" text-anchor="middle">réassemble</text>
+      <path d="M130 125 L260 70 M130 125 L260 185 M260 70 L470 70 M260 185 L470 185 M260 70 L470 185 M470 70 L640 125 M470 185 L640 125 M640 125 L770 125" stroke="var(--orb)" stroke-width="2.5" fill="none"/>
+      <circle class="node" cx="260" cy="70" r="10"/><circle class="node" cx="260" cy="185" r="10"/><circle class="node" cx="470" cy="70" r="10"/><circle class="node" cx="470" cy="185" r="10"/><circle class="node" cx="640" cy="125" r="10"/>
+      <rect x="350" y="55" width="30" height="30" rx="5" fill="var(--hot)"/><text class="w" x="365" y="75" text-anchor="middle">1</text>
+      <rect x="330" y="112" width="30" height="30" rx="5" fill="var(--hot)"/><text class="w" x="345" y="132" text-anchor="middle">3</text>
+      <rect x="350" y="170" width="30" height="30" rx="5" fill="var(--hot)"/><text class="w" x="365" y="190" text-anchor="middle">2</text>
+      <path d="M200 225 H700" stroke="#7a8399" stroke-width="2" marker-end="url(#ap)"/>
+      <text class="s" x="450" y="244" text-anchor="middle">chaque paquet porte l'adresse du destinataire et peut prendre un chemin différent</text>
+    </svg>
+  </div>
+  <p><b>Du réseau au réseau de réseaux, puis au Web.</b> Dans les années 1970 apparaissent d'autres réseaux : par satellite, réseaux locaux de type Ethernet, en France CYCLADES. Pour les relier, Cerf et Kahn conçoivent TCP/IP : chaque réseau garde sa technique, des passerelles font le lien, et ce sont les ordinateurs aux extrémités qui vérifient que tout est bien arrivé. Dans les années 1980, la fondation américaine pour la science (NSF) relie les universités avec NSFNET ; ARPANET ferme en 1990. Reste un problème : trouver l'information. Au CERN, Tim Berners-Lee propose en 1989 un système de documents reliés par des liens, consultables depuis n'importe quel ordinateur, sans contrôle central. Libre de droits dès 1993, le Web emporte tout.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Internet est devenu l'infrastructure de presque tout : travail, commerce, information, loisirs. Ses principes d'origine expliquent ce qu'il est encore : un réseau décentralisé, ouvert à qui suit le protocole, où l'intelligence se trouve aux extrémités.</p>
+  <p>Le choix du CERN de rendre le Web libre de droits a permis à chacun de créer un site sans demander d'autorisation ni payer de licence.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le premier message d'ARPANET devait être « login ». L'ordinateur du SRI a planté après deux lettres : le premier mot transmis fut donc « lo ». Une heure plus tard, la connexion réussissait.</li>
+    <li>Le million de dollars qui a lancé ARPANET en 1966 a été pris sur le budget d'un programme de défense antimissile.</li>
+    <li>Le premier serveur web s'appelait nxoc01.cern.ch. Le préfixe « www » s'est imposé presque par hasard.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Internet et le Web, c'est pareil. »</b> Non : Internet est le réseau (les « routes ») ; le Web est un service qui l'utilise, comme le courriel.</li>
+    <li><b>« ARPANET devait résister à une guerre nucléaire. »</b> Non, selon ses propres responsables : il visait à partager des ordinateurs. L'idée de survie vient d'études antérieures de Paul Baran à la RAND.</li>
+    <li><b>« Un seul inventeur. »</b> Non : Internet est le fruit de nombreux chercheurs, américains, britanniques et français.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Paquet</b></dt><dd style="margin:0 0 8px">Petit bloc de données muni d'une adresse, envoyé indépendamment des autres.</dd>
+    <dt><b>Protocole</b></dt><dd style="margin:0 0 8px">Ensemble de règles qui permet à des machines de communiquer.</dd>
+    <dt><b>TCP/IP</b></dt><dd style="margin:0 0 8px">IP achemine les paquets ; TCP vérifie qu'ils arrivent tous et dans l'ordre.</dd>
+    <dt><b>Routeur</b></dt><dd style="margin:0 0 8px">Machine qui aiguille les paquets entre réseaux (les IMP en étaient les ancêtres).</dd>
+    <dt><b>Hypertexte</b></dt><dd style="margin:0 0 8px">Texte contenant des liens vers d'autres documents.</dd>
+    <dt><b>URL, HTTP, HTML</b></dt><dd style="margin:0">L'adresse d'une page, le protocole qui la transporte, le langage qui la décrit.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le tout premier mot échangé sur l'ancêtre d'Internet, le 29 octobre 1969, n'était pas un mot : c'était “lo”, parce que l'ordinateur a planté en plein milieu de “login”. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quels sites ont échangé le premier message d'ARPANET ?</summary><p>L'université de Californie à Los Angeles (UCLA) et le Stanford Research Institute (SRI), le 29 octobre 1969.</p></details>
+  <details><summary>2. Quelle date marque le passage d'ARPANET à TCP/IP ?</summary><p>Le 1<sup>er</sup> janvier 1983.</p></details>
+  <details><summary>3. Où et par qui le Web a-t-il été inventé ?</summary><p>Au CERN, près de Genève, par Tim Berners-Lee, qui le propose en mars 1989.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> la proposition de Tim Berners-Lee de mars 1989, consultable en ligne sur le site du CERN.</li>
+    <li><b>Fiches liées :</b> <a href="code-morse-telegraphe.html">Le code Morse et le télégraphe</a> · <a href="transistor.html">Le transistor</a></li>
+    <li><b>Fiches à faire :</b> le Minitel · la cryptographie · l'intelligence artificielle</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/ARPANET">Wikipedia – ARPANET</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/History_of_the_Internet">Wikipedia – History of the Internet</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/World_Wide_Web">Wikipedia – World Wide Web</a></li>
+    <li><a href="https://www.itu.int/itu-d/reports/statistics/2025/10/15/ff25-internet-use">UIT – Facts and Figures 2025 : Internet use</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
