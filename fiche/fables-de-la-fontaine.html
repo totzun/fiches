@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les Fables de La Fontaine</title>
+<meta name="description" content="Fiche de culture générale : les Fables de La Fontaine, 243 courts poèmes publiés entre 1668 et 1694, où des animaux parlent pour peindre les hommes du Grand Siècle.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#221a31);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f0fb,#2a2140);--cl:light-dark(#6b3fa0,#c4a5ec);--gold:#b7852a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .q{fill:var(--ink);font:italic 14px Georgia,serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .main{fill:var(--c);stroke:none}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .ws{fill:#fff;font:13.5px Inter,sans-serif;opacity:.92}
+.fig .arr{stroke:var(--cl);stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.verse{margin:0 0 10px;padding:8px 0 8px 14px;border-left:3px solid var(--c);font-family:Georgia,serif;font-style:italic}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Littérature</span>
+  <h1>Les Fables de La Fontaine</h1>
+  <p><b>En une phrase :</b> 243 courts récits en vers, publiés entre 1668 et 1694, où Jean de La Fontaine fait parler des animaux pour peindre avec ironie les hommes et la société du Grand Siècle.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>De vieilles histoires, une écriture neuve.</b> La Fontaine invente peu d'intrigues : il reprend Ésope, Phèdre, des contes indiens et médiévaux. Son apport, c'est le style : des vers de longueur variable, vifs comme une conversation de salon.</li>
+    <li><b>Trois recueils, douze livres.</b> Livres I à VI en 1668 (dédiés au Dauphin, né en 1661), livres VII à XI en 1678-1679 (dédiés à Madame de Montespan), livre XII en 1694 (dédié au duc de Bourgogne).</li>
+    <li><b>Un monde de force et de ruse.</b> Derrière le lion, le loup ou le renard, on reconnaît le roi, les puissants et les courtisans. Le plus faible ou le plus naïf perd presque toujours : la leçon est moins morale que lucide.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌳</span>D'où viennent les Fables, et où elles vont</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Schéma de filiation. À gauche, les sources : Ésope (VIe siècle avant J.-C.), Phèdre (Ier siècle), le Pañchatantra indien transmis par le persan sous le nom de Pilpay, et la tradition française médiévale (Marie de France, Roman de Renart). Au centre, La Fontaine et ses trois recueils de 1668, 1678-1679 et 1694. À droite, la postérité : l'école, les illustrateurs (Chauveau, Oudry, Grandville, Doré), les continuateurs comme Florian et Krylov, la chanson.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f68c4"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Sources anciennes → La Fontaine → postérité</text>
+    <text class="h" x="20" y="62">Sources</text>
+    <text class="h" x="350" y="62">L'œuvre</text>
+    <text class="h" x="660" y="62">Postérité</text>
+    <!-- sources -->
+    <rect class="chip" x="20" y="78" width="250" height="68" rx="10"/>
+    <text class="b" x="34" y="104">Ésope (Grèce, VIe s. av. J.-C.)</text>
+    <text class="s" x="34" y="126">Le Corbeau, la Cigale…</text>
+    <rect class="chip" x="20" y="158" width="250" height="68" rx="10"/>
+    <text class="b" x="34" y="184">Phèdre (Rome, Ier s.)</text>
+    <text class="s" x="34" y="206">fables latines en vers</text>
+    <rect class="chip" x="20" y="238" width="250" height="68" rx="10"/>
+    <text class="b" x="34" y="264">« Pilpay, sage Indien »</text>
+    <text class="s" x="34" y="286">contes indiens (Pañchatantra)</text>
+    <rect class="chip" x="20" y="318" width="250" height="68" rx="10"/>
+    <text class="b" x="34" y="344">Moyen Âge français</text>
+    <text class="s" x="34" y="366">Marie de France, Roman de Renart</text>
+    <!-- flèches vers centre -->
+    <path class="arr" d="M272 112 L336 200" marker-end="url(#am)"/>
+    <path class="arr" d="M272 192 L336 218" marker-end="url(#am)"/>
+    <path class="arr" d="M272 272 L336 250" marker-end="url(#am)"/>
+    <path class="arr" d="M272 352 L336 268" marker-end="url(#am)"/>
+    <!-- centre -->
+    <rect class="main" x="342" y="78" width="256" height="308" rx="14"/>
+    <text class="w" x="470" y="108" text-anchor="middle">Jean de La Fontaine</text>
+    <text class="ws" x="470" y="128" text-anchor="middle">1621-1695</text>
+    <rect x="360" y="146" width="220" height="64" rx="8" fill="rgba(255,255,255,.16)"/>
+    <text class="w" x="374" y="171">1668 · livres I à VI</text>
+    <text class="ws" x="374" y="193">dédié au Dauphin</text>
+    <rect x="360" y="220" width="220" height="64" rx="8" fill="rgba(255,255,255,.16)"/>
+    <text class="w" x="374" y="245">1678-1679 · VII à XI</text>
+    <text class="ws" x="374" y="267">sources orientales</text>
+    <rect x="360" y="294" width="220" height="64" rx="8" fill="rgba(255,255,255,.16)"/>
+    <text class="w" x="374" y="319">1694 · livre XII</text>
+    <text class="ws" x="374" y="341">dédié au duc de Bourgogne</text>
+    <text class="ws" x="470" y="376" text-anchor="middle">243 fables au total</text>
+    <!-- flèches vers postérité -->
+    <path class="arr" d="M600 200 L650 112" marker-end="url(#am)"/>
+    <path class="arr" d="M600 218 L650 192" marker-end="url(#am)"/>
+    <path class="arr" d="M600 250 L650 272" marker-end="url(#am)"/>
+    <path class="arr" d="M600 268 L650 352" marker-end="url(#am)"/>
+    <!-- postérité -->
+    <rect class="chip" x="656" y="78" width="226" height="68" rx="10"/>
+    <text class="b" x="670" y="104">L'école</text>
+    <text class="s" x="670" y="126">jésuites, puis IIIe République</text>
+    <rect class="chip" x="656" y="158" width="226" height="68" rx="10"/>
+    <text class="b" x="670" y="184">Les illustrateurs</text>
+    <text class="s" x="670" y="206">Oudry, Grandville, Doré…</text>
+    <rect class="chip" x="656" y="238" width="226" height="68" rx="10"/>
+    <text class="b" x="670" y="264">Les continuateurs</text>
+    <text class="s" x="670" y="286">Florian, Krylov (Russie)…</text>
+    <rect class="chip" x="656" y="318" width="226" height="68" rx="10"/>
+    <text class="b" x="670" y="344">La langue et la chanson</text>
+    <text class="s" x="670" y="366">proverbes, Brassens, Sardou</text>
+    <!-- légende -->
+    <text class="s" x="20" y="424">La numérotation en douze livres a été fixée après la mort de l'auteur :</text>
+    <text class="s" x="20" y="446">en 1678-1679 les nouveaux livres étaient numérotés I à V, et le livre XII parut en 1694 comme « livre VII ».</text>
+  </svg>
+  <p class="cap">Schéma simplifié : La Fontaine puise aussi chez Horace, Tite-Live, Abstémius ou les humanistes de la Renaissance.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Titre exact</dt><dd><i>Fables choisies, mises en vers par M. de La Fontaine</i></dd>
+    <dt>Auteur</dt><dd>Jean de La Fontaine, né à Château-Thierry (baptisé le 8 juillet 1621), mort à Paris le 13 avril 1695</dd>
+    <dt>Publication</dt><dd>1668, 1678-1679, 1694</dd>
+    <dt>Ampleur</dt><dd>243 fables en 12 livres</dd>
+    <dt>Forme</dt><dd>Vers surtout irréguliers (« vers mêlés »), quelques fables en alexandrins</dd>
+    <dt>Genre</dt><dd>Apologue : récit court + morale</dd>
+    <dt>Mouvement</dt><dd>Classicisme</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🦊</span>La mécanique d'une fable</h2>
+  <p>Un récit bref, des animaux qui parlent, une chute rapide… et une morale, placée à la fin ou dès le début :</p>
+  <p class="verse">Maître Corbeau, sur un arbre perché,<br>Tenait en son bec un fromage.</p>
+  <p>Le Renard flatte sa voix, le Corbeau ouvre le bec, le fromage tombe. Morale :</p>
+  <p class="verse">Apprenez que tout flatteur<br>Vit aux dépens de celui qui l'écoute.</p>
+  <p style="margin:0">Dans <i>Le Loup et l'Agneau</i>, au contraire, la morale ouvre le poème : « La raison du plus fort est toujours la meilleure ».</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1621</b><span>Naissance à Château-Thierry, en Champagne. Son père est maître des Eaux et Forêts, charge dont il héritera.</span></li>
+    <li><b>1658-1661</b><span>Au service du surintendant des Finances Nicolas Fouquet, pour qui il écrit des vers. Fouquet est arrêté en 1661 sur ordre de Louis XIV ; La Fontaine prend sa défense.</span></li>
+    <li><b>1668</b><span>Premier recueil (livres I à VI), dédié au Dauphin. Gravures de François Chauveau.</span></li>
+    <li><b>1673</b><span>Madame de La Sablière l'accueille chez elle ; il y fréquente des savants et des voyageurs, dont François Bernier, qui lui fait connaître les fables indiennes.</span></li>
+    <li><b>1678-1679</b><span>Deuxième recueil (livres VII à XI), dédié à Madame de Montespan.</span></li>
+    <li><b>1684</b><span>Reçu à l'Académie française le 2 mai, après une élection agitée.</span></li>
+    <li><b>1694</b><span>Dernier recueil (livre XII), dédié au duc de Bourgogne, petit-fils du roi.</span></li>
+    <li><b>1695</b><span>Mort à Paris le 13 avril.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Le Loup et l'Agneau, vu par Oudry</h2>
+  <figure style="max-width:720px;margin:0 auto">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/6/6f/Oudry_wolf_%26_lamb.JPG" alt="Peinture : au bord d'un ruisseau, dans un paysage boisé, un loup brun au poil hérissé, gueule entrouverte, s'avance vers un agneau blanc immobile sur la rive droite, sous un grand arbre ; au loin, un château dans la lumière du soir." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Jean-Baptiste Oudry, <i>Le Loup et l'Agneau</i>, peinture du XVIII<sup>e</sup> siècle. Oudry, peintre animalier, dessina entre 1729 et 1734 une série d'illustrations des Fables. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Oudry_wolf_%26_lamb.JPG">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les personnages clés</h2>
+  <div class="mini">
+    <div><h3>Le Lion</h3><p>Le roi : puissant, souvent injuste, entouré de courtisans qui le flattent.</p></div>
+    <div><h3>Le Loup</h3><p>La force brutale, qui se trouve toujours un prétexte.</p></div>
+    <div><h3>Le Renard</h3><p>La ruse et la flatterie : le courtisan habile qui tire son épingle du jeu.</p></div>
+    <div><h3>Les petits</h3><p>Agneau, Rat, Grenouille, Cigale : les faibles et les naïfs, rarement épargnés.</p></div>
+    <div><h3>Ésope</h3><p>Le fabuliste grec, presque légendaire, à qui La Fontaine emprunte une grande partie de ses sujets.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Élever un genre « bas ».</b> Avant La Fontaine, la fable est un exercice scolaire : on la traduit du latin, on la récite pour sa morale. Lui en fait de la poésie. Il varie la longueur des vers d'un vers à l'autre, glisse des dialogues, des apartés au lecteur, des pointes d'humour, et mêle parfois les tons pastoral et épique. C'est ce travail de style qui a fait dire à Joseph Joubert qu'il était « l'Homère des Français ».</p>
+  <p><b>« Je me sers d'animaux pour instruire les hommes. »</b> Dans une monarchie absolue où la censure veille, l'animal permet de dire beaucoup sans nommer personne. La cour du Lion, les jugements partiaux des <i>Animaux malades de la peste</i> (« Selon que vous serez puissant ou misérable, / Les jugements de cour vous rendront blanc ou noir ») visent la société du temps. Mais La Fontaine ne propose pas de programme : il observe, avec un pessimisme souriant proche des <i>Maximes</i> de La Rochefoucauld.</p>
+  <p><b>Un pilier de l'école.</b> Les jésuites s'en servent dès le début du XVIII<sup>e</sup> siècle pour enseigner. Sous la III<sup>e</sup> République, les fables deviennent un passage obligé de l'école primaire et un ciment de la langue commune, dans un pays où beaucoup d'enfants parlent encore une langue régionale à la maison. Rousseau, lui, jugeait leur morale trop cynique pour des enfants.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les Fables font partie du français courant : « rien ne sert de courir », « on a souvent besoin d'un plus petit que soi », « vendre la peau de l'ours » viennent de là ou y ont pris leur forme connue.</p>
+  <p>Elles restent un premier contact avec la poésie pour des générations d'élèves : de 2017 à 2022, une sélection illustrée a été offerte chaque année aux enfants quittant le CM2.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>En 1673, Louis XIV fait aménager à Versailles un labyrinthe orné de plus de 300 sculptures d'animaux illustrant les fables d'Ésope. Il est détruit en 1778.</li>
+    <li><i>Le Renard et l'Écureuil</i>, écrit pour défendre Fouquet emprisonné, a circulé sous le manteau ; il n'a été ajouté aux éditions des Fables qu'en 1861.</li>
+    <li>Le jeune duc de Bourgogne a lui-même donné au vieux poète le sujet d'une fable : <i>Le Vieux Chat et la Jeune Souris</i>.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« La Fontaine a inventé ces histoires. »</b> Non : la plupart viennent d'Ésope, de Phèdre ou de recueils indiens. Il les a réécrites.</li>
+    <li><b>« Ce sont des textes pour enfants. »</b> Seul le premier recueil est dédié à un enfant. Les fables visent aussi les adultes et leur morale est souvent amère.</li>
+    <li><b>« Il faut partir à l'heure. »</b> Dans « Rien ne sert de courir ; il faut partir à point », <i>à point</i> veut dire « au bon moment », pas « en avance ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Apologue</b></dt><dd style="margin:0 0 8px">Court récit qui illustre une leçon morale.</dd>
+    <dt><b>Morale (moralité)</b></dt><dd style="margin:0 0 8px">La leçon de la fable, explicite ou à deviner.</dd>
+    <dt><b>Allégorie</b></dt><dd style="margin:0 0 8px">Personnage ou image concrète qui représente une idée.</dd>
+    <dt><b>Vers mêlés</b></dt><dd style="margin:0 0 8px">Vers de longueurs différentes dans un même poème, mais rimés.</dd>
+    <dt><b>Anthropomorphisme</b></dt><dd style="margin:0 0 8px">Prêter aux animaux des traits humains : parole, raisonnement, vices.</dd>
+    <dt><b>Classicisme</b></dt><dd style="margin:0">Esthétique du XVII<sup>e</sup> siècle français : clarté, mesure, imitation des Anciens.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La Fontaine a pris la plupart de ses histoires à Ésope, un Grec du VI<sup>e</sup> siècle avant notre ère, et il remercie même “Pilpay, sage Indien” : <i>La Cigale et la Fourmi</i> a plus de deux mille ans. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. À qui est dédié le premier recueil de 1668 ?</summary><p>Au Dauphin, le fils aîné de Louis XIV, né en 1661.</p></details>
+  <details><summary>2. Dans quelle fable lit-on « La raison du plus fort est toujours la meilleure » ?</summary><p><i>Le Loup et l'Agneau</i> (livre I) ; la morale y est placée au début.</p></details>
+  <details><summary>3. Quel protecteur de La Fontaine est arrêté en 1661 ?</summary><p>Nicolas Fouquet, surintendant des Finances, propriétaire de Vaux-le-Vicomte.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> les Fables dans une édition illustrée par Gustave Doré (1867) ou Grandville (1838), toutes deux dans le domaine public.</li>
+    <li><b>Visiter :</b> le musée Jean-de-La-Fontaine, dans sa maison natale de Château-Thierry.</li>
+    <li><b>Écouter :</b> les mises en musique de Charles Gounod, Jacques Offenbach ou Francis Poulenc (<i>Les Animaux modèles</i>).</li>
+    <li><b>Fiches liées à faire :</b> Ésope · le Roman de Renart · la querelle des Anciens et des Modernes</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Fables_de_La_Fontaine">Wikipédia – Fables de La Fontaine</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Jean_de_La_Fontaine">Wikipédia – Jean de La Fontaine</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
