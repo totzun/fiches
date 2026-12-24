@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les abeilles et la pollinisation</title>
+<meta name="description" content="Fiche de culture générale : les abeilles et la pollinisation. Plus de 20 000 espèces d'abeilles transportent le pollen de fleur en fleur ; plus des trois quarts des cultures vivrières en profitent.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#23271a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#a2a9bb);--line:light-dark(#e3e3dc,#2c313d);--card:light-dark(#fff,#1a1e28);--chip:light-dark(#f4f6ea,#232819);--cl:light-dark(#5a6819,#c3d26a);--honey:light-dark(#d99a00,#f2c14b);--pet:light-dark(#e88aa8,#c76a8a);--pet2:light-dark(#f6c7d6,#7a3f55);--stem:light-dark(#4f8a3a,#6fae58);--poll:light-dark(#e3a008,#f5c400);--sun:#e0a21b;--hot:light-dark(#c2410c,#f08a4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .n{fill:#fff;font:700 15px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .path{stroke:var(--cl);stroke-width:2.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Biodiversité</span>
+  <h1>Les abeilles et la pollinisation</h1>
+  <p><b>En une phrase :</b> en butinant pour se nourrir, plus de 20 000 espèces d'abeilles transportent le pollen de fleur en fleur et permettent aux plantes de faire des fruits et des graines, un service dont profitent plus des trois quarts des cultures vivrières du monde.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Polliniser, c'est transporter le pollen</b> (l'élément mâle) jusqu'au pistil d'une fleur de la même espèce. Sans cela, la plupart des plantes à fleurs ne forment ni fruit ni graine. Environ 90 % d'entre elles comptent sur des animaux, surtout des insectes.</li>
+    <li><b>L'abeille à miel n'est qu'une abeille parmi d'autres.</b> On compte au moins 20 000 espèces dans le monde, dont près de 1 000 en France métropolitaine. La grande majorité vit seule, sans ruche ni miel.</li>
+    <li><b>Un service menacé.</b> Selon l'IPBES (2016), plus des trois quarts des cultures alimentaires dépendent au moins en partie des pollinisateurs, pour une valeur de 235 à 577 milliards de dollars par an. Or beaucoup d'abeilles sauvages déclinent.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌸</span>Comment une abeille pollinise</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Schéma en quatre étapes. 1 : sur une première fleur, l'abeille boit le nectar et se couvre du pollen des étamines. 2 : elle vole vers une autre fleur de la même espèce. 3 : en butinant, elle dépose des grains de pollen sur le stigmate. 4 : un tube pollinique descend jusqu'à l'ovule, qui est fécondé ; la fleur devient un fruit qui contient des graines.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7a1f"/></marker>
+      <g id="bee">
+        <ellipse cx="-7" cy="-13" rx="9" ry="6" fill="#cfe3f2" opacity=".85" transform="rotate(-25 -7 -13)"/>
+        <ellipse cx="5" cy="-13" rx="9" ry="6" fill="#cfe3f2" opacity=".85" transform="rotate(25 5 -13)"/>
+        <ellipse cx="0" cy="0" rx="17" ry="10" fill="#e0a21b"/>
+        <path d="M-6 -9.5 v19 M3 -9.8 v19.6" stroke="#2a2418" stroke-width="4"/>
+        <circle cx="19" cy="-1" r="7" fill="#2a2418" stroke="#e0a21b" stroke-width="1.2"/>
+      </g>
+    </defs>
+    <text class="t" x="20" y="26">De l'étamine au stigmate : le voyage d'un grain de pollen (schéma simplifié)</text>
+
+    <!-- fleur A -->
+    <g>
+      <path d="M150 322 V300" stroke="var(--stem)" stroke-width="5"/>
+      <path d="M150 300 C100 290 82 220 100 170 C125 210 135 250 150 300 Z" fill="var(--pet2)"/>
+      <path d="M150 300 C200 290 218 220 200 170 C175 210 165 250 150 300 Z" fill="var(--pet2)"/>
+      <ellipse cx="150" cy="292" rx="20" ry="8" fill="var(--honey)" opacity=".7"/>
+      <path d="M150 288 L120 196 M150 288 L180 196" stroke="var(--mute)" stroke-width="2.5"/>
+      <ellipse cx="119" cy="192" rx="8" ry="5" fill="var(--poll)"/>
+      <ellipse cx="181" cy="192" rx="8" ry="5" fill="var(--poll)"/>
+      <use href="#bee" x="150" y="162"/>
+      <circle cx="140" cy="174" r="3" fill="var(--poll)"/><circle cx="152" cy="176" r="3" fill="var(--poll)"/><circle cx="162" cy="172" r="2.6" fill="var(--poll)"/>
+    </g>
+    <text class="s" x="45" y="186" text-anchor="middle">étamines</text>
+    <text class="s" x="45" y="204" text-anchor="middle">(pollen)</text>
+    <path d="M74 194 L108 192" class="path" stroke-width="1.5"/>
+    <text class="s" x="45" y="280" text-anchor="middle">nectar</text>
+    <path d="M66 285 L128 292" class="path" stroke-width="1.5"/>
+    <circle cx="150" cy="340" r="16" fill="var(--c)"/><text class="n" x="150" y="345" text-anchor="middle">1</text>
+    <text class="b" x="150" y="380" text-anchor="middle">Elle boit le nectar</text>
+    <text class="s" x="150" y="399" text-anchor="middle">et se couvre de pollen</text>
+    <text class="s" x="150" y="417" text-anchor="middle">grâce à ses poils</text>
+
+    <!-- vol -->
+    <path d="M220 120 C 300 60, 380 60, 440 110" class="path" stroke-dasharray="6 6" marker-end="url(#ar)"/>
+    <circle cx="330" cy="120" r="16" fill="var(--c)"/><text class="n" x="330" y="125" text-anchor="middle">2</text>
+    <text class="b" x="330" y="158" text-anchor="middle">Elle vole vers une autre</text>
+    <text class="b" x="330" y="177" text-anchor="middle">fleur de la même espèce</text>
+    <text class="s" x="330" y="196" text-anchor="middle">(pollinisation croisée)</text>
+
+    <!-- fleur B (coupe) -->
+    <g>
+      <path d="M520 322 V300" stroke="var(--stem)" stroke-width="5"/>
+      <path d="M520 300 C470 290 452 220 470 170 C495 210 505 250 520 300 Z" fill="var(--pet2)"/>
+      <path d="M520 300 C570 290 588 220 570 170 C545 210 535 250 520 300 Z" fill="var(--pet2)"/>
+      <!-- pistil -->
+      <ellipse cx="520" cy="285" rx="17" ry="20" fill="var(--chip)" stroke="#3f7a2c" stroke-width="2.5"/>
+      <path d="M520 265 V190" stroke="#3f7a2c" stroke-width="4"/>
+      <ellipse cx="520" cy="186" rx="11" ry="5" fill="#3f7a2c"/>
+      <circle cx="514" cy="181" r="3" fill="var(--poll)"/><circle cx="525" cy="180" r="3" fill="var(--poll)"/>
+      <path d="M525 183 C 527 220, 524 250, 523 280" stroke="var(--poll)" stroke-width="2" fill="none" stroke-dasharray="4 3"/>
+      <circle cx="520" cy="288" r="5" fill="var(--hot)"/>
+      <use href="#bee" x="560" y="150"/>
+    </g>
+    <text class="s" x="605" y="190">stigmate</text>
+    <path d="M601 186 L536 186" class="path" stroke-width="1.5"/>
+    <text class="s" x="605" y="240">tube pollinique</text>
+    <path d="M601 236 L530 236" class="path" stroke-width="1.5"/>
+    <text class="s" x="605" y="292">ovule</text>
+    <path d="M601 288 L530 288" class="path" stroke-width="1.5"/>
+    <circle cx="520" cy="340" r="16" fill="var(--c)"/><text class="n" x="520" y="345" text-anchor="middle">3</text>
+    <text class="b" x="520" y="380" text-anchor="middle">Le pollen se dépose</text>
+    <text class="s" x="520" y="399" text-anchor="middle">sur le stigmate, puis un tube</text>
+    <text class="s" x="520" y="417" text-anchor="middle">pousse jusqu'à l'ovule</text>
+
+    <!-- fruit -->
+    <path d="M640 300 H715" class="path" marker-end="url(#ar)"/>
+    <g>
+      <path d="M780 250 C 750 230, 790 220, 790 240" stroke="var(--stem)" stroke-width="4" fill="none"/>
+      <circle cx="790" cy="300" r="52" fill="#d9534f"/>
+      <ellipse cx="770" cy="282" rx="10" ry="16" fill="#fff" opacity=".25"/>
+      <ellipse cx="778" cy="305" rx="5" ry="8" fill="#5a3a1a"/>
+      <ellipse cx="800" cy="305" rx="5" ry="8" fill="#5a3a1a"/>
+      <ellipse cx="789" cy="322" rx="5" ry="8" fill="#5a3a1a"/>
+    </g>
+    <circle cx="790" cy="370" r="16" fill="var(--c)"/><text class="n" x="790" y="375" text-anchor="middle">4</text>
+    <text class="b" x="790" y="405" text-anchor="middle">Fécondation : la fleur</text>
+    <text class="s" x="790" y="423" text-anchor="middle">devient un fruit à graines</text>
+
+    <text class="s" x="20" y="458">L'abeille ne cherche pas à polliniser : elle se nourrit. Le transport du pollen est un « effet secondaire » utile aux deux.</text>
+  </svg>
+  <p class="cap">Fleurs stylisées. Le pollen doit venir d'une fleur de la même espèce ; beaucoup de plantes refusent même leur propre pollen.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Qui ?</dt><dd>Les abeilles (Anthophila), insectes hyménoptères, cousins des guêpes et des fourmis</dd>
+    <dt>Espèces</dt><dd>Au moins 20 000 dans le monde, environ 2 000 en Europe, près de 1 000 en France</dd>
+    <dt>Apparition</dt><dd>Il y a plus de 100 millions d'années, en même temps que les premières plantes à fleurs</dd>
+    <dt>Nourriture</dt><dd>Nectar (sucres, énergie) et pollen (protéines, pour les larves)</dd>
+    <dt>La plus connue</dt><dd><i>Apis mellifera</i>, l'abeille à miel, élevée en ruche</dd>
+    <dt>Autres pollinisateurs</dt><dd>Bourdons (qui sont des abeilles), mouches, papillons, coléoptères, oiseaux, chauves-souris</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌾</span>Qui dépend d'elles ?</h2>
+  <ul class="list">
+    <li><b>Fortement :</b> la plupart des fruits (pomme, cerise, fraise, amande…), de nombreux légumes, le colza, le tournesol, le café, le cacao.</li>
+    <li><b>Peu ou pas :</b> le blé, le maïs et le riz, pollinisés par le vent. C'est pourquoi les pollinisateurs comptent davantage pour la <i>diversité</i> et les vitamines de notre alimentation que pour les calories.</li>
+    <li><b>Environ 10 %</b> des plantes à fleurs se contentent du vent ; les graminées en font partie, d'où le rhume des foins.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>&gt; 100 Ma</b><span>Les premières abeilles apparaissent avec les plantes à fleurs, au Crétacé. Le genre fossile <i>Electrapis</i>, il y a environ 70 millions d'années, ressemble déjà à l'abeille à miel.</span></li>
+    <li><b>1758</b><span>Le naturaliste suédois Carl von Linné classe les abeilles dans le genre <i>Apis</i> (« abeille » en latin).</span></li>
+    <li><b>1841</b><span>À La Réunion, Edmond Albius, un esclave de 12 ans, met au point la pollinisation manuelle de la vanille, une orchidée dont le pollinisateur naturel vit au Mexique. La technique est toujours utilisée.</span></li>
+    <li><b>1973</b><span>L'Autrichien Karl von Frisch reçoit le prix Nobel de médecine pour ses travaux sur le comportement, dont le décodage de la « danse » des abeilles.</span></li>
+    <li><b>2004</b><span>Arrivée du frelon asiatique en Europe, par la France ; ce prédateur chasse les abeilles devant les ruches.</span></li>
+    <li><b>2016</b><span>Premier grand rapport de l'IPBES, le « GIEC de la biodiversité », consacré aux pollinisateurs et à l'alimentation.</span></li>
+    <li><b>20 mai 2018</b><span>Première Journée mondiale des abeilles, proclamée par l'ONU en 2017 à l'initiative de la Slovénie.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>La reine</h3><p>Seule femelle fertile de la ruche ; fécondée une fois par une quinzaine de mâles, elle passe sa vie à pondre.</p></div>
+    <div><h3>Les ouvrières</h3><p>Femelles stériles : nettoyage, soins aux larves, puis butinage. Elles vivent quelques semaines l'été, jusqu'à six mois l'hiver.</p></div>
+    <div><h3>Les faux bourdons</h3><p>Les mâles de l'abeille à miel. Leur rôle principal : féconder les jeunes reines. Ils meurent après l'accouplement.</p></div>
+    <div><h3>Les abeilles solitaires</h3><p>Osmies, andrènes, halictes… Chaque femelle fait seule son nid dans le sol, une tige ou un trou de bois. Pas de miel.</p></div>
+    <div><h3>Les bourdons</h3><p>De grosses abeilles velues, actives par temps frais ; on les élève pour polliniser les tomates sous serre.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un échange de bons procédés.</b> Une plante ne peut pas se déplacer pour trouver un partenaire. Elle « paie » donc un transporteur : la fleur offre du nectar sucré et une partie de son pollen ; en échange, l'insecte emporte des grains collés à ses poils, jusqu'à 100 000 à la fois. Couleurs, parfums et formes des fleurs sont des signaux pour attirer ces visiteurs. Les biologistes parlent de <i>mutualisme</i> : les deux partenaires y gagnent. Le transport vers une autre plante, la pollinisation croisée, mélange les gènes et rend les espèces plus robustes.</p>
+  <p><b>La danse qui indique le chemin.</b> Chez l'abeille à miel, une butineuse qui a trouvé de bonnes fleurs revient à la ruche et danse sur les rayons verticaux, dans le noir. Elle trace un huit dont la partie centrale, où elle frétille de l'abdomen, donne deux informations. L'angle de cette ligne par rapport à la verticale reproduit l'angle entre le Soleil et les fleurs. Sa durée code la distance : plus la source est loin, plus le frétillement dure. Les autres ouvrières suivent la danseuse et partent dans la bonne direction.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 260" role="img" aria-label="La danse frétillante. À gauche, sur le rayon vertical de la ruche, l'abeille trace un huit ; la ligne frétillante fait un angle de 40 degrés à droite de la verticale. À droite, dehors : les fleurs sont situées à 40 degrés à droite de la direction du Soleil, vu depuis la ruche.">
+      <defs><marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b7a1f"/></marker>
+      <marker id="ar3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker></defs>
+      <text class="t" x="20" y="26">La danse frétillante : l'angle sur le rayon = l'angle par rapport au Soleil</text>
+      <!-- rayon -->
+      <rect x="40" y="50" width="330" height="190" rx="10" fill="var(--honey)" opacity=".18"/>
+      <text class="s" x="56" y="72">Dans la ruche (rayon vertical)</text>
+      <path d="M205 225 V85" stroke="#7a8399" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ar3)"/>
+      <text class="s" x="215" y="98">verticale</text>
+      <!-- huit incliné de 40° -->
+      <g transform="rotate(40 205 160)">
+        <path d="M205 205 V115" stroke="var(--cl)" stroke-width="3" fill="none" stroke-dasharray="2 0"/>
+        <path d="M205 115 C 150 100, 150 215, 205 205" stroke="var(--cl)" stroke-width="2" fill="none" opacity=".7"/>
+        <path d="M205 115 C 260 100, 260 215, 205 205" stroke="var(--cl)" stroke-width="2" fill="none" opacity=".7"/>
+        <path d="M205 190 l-6 -6 l12 -6 l-12 -6 l12 -6 l-12 -6 l12 -6 l-12 -6 l12 -6 l-6 -6" stroke="var(--honey)" stroke-width="3" fill="none"/>
+        <path d="M205 120 V108" stroke="var(--cl)" stroke-width="3" marker-end="url(#ar2)"/>
+      </g>
+      <path d="M205 130 A30 30 0 0 1 224 137" stroke="var(--ink)" stroke-width="1.5" fill="none"/>
+      <text class="b" x="250" y="152">40°</text>
+      <!-- dehors -->
+      <text class="s" x="470" y="72">Dehors, vu de dessus</text>
+      <circle cx="640" cy="80" r="16" fill="var(--sun)"/><text class="s" x="665" y="85">Soleil</text>
+      <rect x="610" y="205" width="60" height="30" rx="5" fill="var(--honey)" opacity=".6"/><text class="s" x="640" y="254" text-anchor="middle">ruche</text>
+      <path d="M640 205 V104" stroke="#7a8399" stroke-width="2" stroke-dasharray="5 5" marker-end="url(#ar3)"/>
+      <path d="M640 205 L 740 86" stroke="var(--cl)" stroke-width="3" marker-end="url(#ar2)"/>
+      <path d="M640 165 A40 40 0 0 1 666 175" stroke="var(--ink)" stroke-width="1.5" fill="none"/>
+      <text class="b" x="646" y="152">40°</text>
+      <circle cx="760" cy="70" r="9" fill="var(--pet)"/><circle cx="776" cy="78" r="8" fill="var(--pet)"/><circle cx="764" cy="86" r="7" fill="var(--pet)"/>
+      <text class="b" x="792" y="76">fleurs</text>
+      <text class="s" x="740" y="140">durée du frétillement</text>
+      <text class="s" x="740" y="158">= distance</text>
+    </svg>
+  </div>
+  <p><b>Pourquoi tant d'inquiétude ?</b> Les pollinisateurs reculent dans de nombreuses régions, surtout dans les zones d'agriculture intensive. Les causes s'additionnent : disparition des haies, prairies et fleurs sauvages, pesticides (en particulier les néonicotinoïdes, très toxiques pour les insectes), parasites et maladies comme l'acarien varroa, espèces invasives comme le frelon asiatique, et réchauffement climatique qui décale floraisons et sorties d'insectes. En Europe, l'UICN estimait en 2015 qu'environ 9 % des espèces d'abeilles sauvages évaluées étaient menacées d'extinction, et les données manquaient pour plus de la moitié d'entre elles.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Une butineuse au travail</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d5/Image-Pollination_Bee_Dandelion_Zoom2.JPG/1280px-Image-Pollination_Bee_Dandelion_Zoom2.JPG" alt="Gros plan d'une abeille à miel posée sur une fleur jaune de pissenlit : son corps velu et ses pattes sont couverts de grains de pollen jaunes." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Abeille à miel couverte de pollen sur un pissenlit, 13 avril 2007. Photo : Guérin Nicolas, licence CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Image-Pollination_Bee_Dandelion_Zoom2.JPG">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Selon l'IPBES, la production agricole qui dépend des pollinisateurs a été multipliée par quatre en cinquante ans (+300 %) : nous mangeons de plus en plus de fruits, de noix et d'oléagineux. Dans le même temps, plus de 40 % des espèces de pollinisateurs invertébrés, surtout abeilles et papillons, sont menacées localement selon les évaluations régionales.</p>
+  <p>Les solutions connues sont simples à énoncer : garder des fleurs sauvages et des haies, réduire les pesticides les plus toxiques, laisser des coins de jardin non tondus et du sol nu pour les abeilles qui nichent dans la terre.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les abeilles voient l'ultraviolet mais pas le rouge. Beaucoup de fleurs portent des motifs UV, invisibles pour nous, qui guident l'insecte vers le nectar.</li>
+    <li>Les bourdons pratiquent la « pollinisation vibratile » : ils font vibrer leurs muscles de vol pour secouer le pollen des fleurs de tomate, ce que l'abeille à miel ne sait pas faire.</li>
+    <li>Le 20 mai, Journée mondiale des abeilles, est la date de naissance d'Anton Janša (1734), apiculteur slovène pionnier de l'apiculture moderne.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Les abeilles, ce sont celles des ruches. »</b> Non : l'abeille à miel n'est qu'une espèce sur plus de 20 000, et la plupart ne vivent pas en colonie.</li>
+    <li><b>« Installer des ruches sauve les abeilles. »</b> Pas forcément : le nombre de ruches a augmenté dans l'Union européenne (11,6 millions en 2004, 17,5 millions en 2017). Ce sont surtout les abeilles sauvages qui déclinent, et trop de ruches peut les priver de fleurs.</li>
+    <li><b>« Einstein a dit que l'humanité disparaîtrait quatre ans après les abeilles. »</b> Aucune source ne l'atteste : la citation est apocryphe.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Pollen</b></dt><dd style="margin:0 0 8px">Poudre de grains produite par les étamines ; elle contient les cellules reproductrices mâles.</dd>
+    <dt><b>Étamine / pistil</b></dt><dd style="margin:0 0 8px">Organe mâle / organe femelle de la fleur ; le stigmate est le sommet du pistil.</dd>
+    <dt><b>Butiner</b></dt><dd style="margin:0 0 8px">Visiter les fleurs pour y récolter nectar et pollen.</dd>
+    <dt><b>Entomogamie</b></dt><dd style="margin:0 0 8px">Pollinisation par les insectes (anémogamie : par le vent).</dd>
+    <dt><b>Mutualisme</b></dt><dd style="margin:0">Relation entre deux espèces qui en tirent toutes deux un bénéfice.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La vanille qu'on cultive à Madagascar ou à La Réunion est pollinisée à la main, fleur par fleur, avec une technique inventée en 1841 par un garçon de 12 ans, Edmond Albius. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien d'espèces d'abeilles connaît-on dans le monde ?</summary><p>Au moins 20 000, dont près de 1 000 en France métropolitaine.</p></details>
+  <details><summary>2. Que code la durée du frétillement dans la danse de l'abeille à miel ?</summary><p>La distance entre la ruche et les fleurs : plus c'est loin, plus le frétillement dure. L'angle, lui, indique la direction par rapport au Soleil.</p></details>
+  <details><summary>3. Le blé, le maïs et le riz ont-ils besoin des abeilles ?</summary><p>Non, ils sont pollinisés par le vent. Ce sont surtout les fruits, légumes, oléagineux, le café et le cacao qui dépendent des pollinisateurs.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Karl von Frisch, <i>Vie et mœurs des abeilles</i>, le classique du découvreur de la danse.</li>
+    <li><b>Observer :</b> un massif de lavande ou de phacélie en été : on y distingue vite abeilles à miel, bourdons et petites abeilles solitaires.</li>
+    <li><b>Participer :</b> les programmes de science participative de comptage des insectes pollinisateurs, comme le Spipoll en France.</li>
+    <li><b>Fiches liées à faire :</b> les fourmis et les sociétés d'insectes · l'apiculture et le miel · les pesticides</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Abeille">Wikipédia – Abeille</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Pollinisation">Wikipédia – Pollinisation</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Waggle_dance">Wikipedia – Waggle dance</a></li>
+    <li><a href="https://www.fao.org/newsroom/detail/Pollinators-vital-to-our-food-supply-under-threat/en">FAO – Pollinators vital to our food supply under threat (rapport IPBES, 2016)</a></li>
+    <li><a href="https://linnean.org/news/2019/10/16/edmond-albius">Linnean Society – Edmond Albius</a></li>
+    <li><a href="https://www.fao.org/world-bee-day/home/fr">FAO – Journée mondiale des abeilles</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
