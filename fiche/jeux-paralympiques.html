@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les Jeux paralympiques</title>
+<meta name="description" content="Fiche de culture générale : les Jeux paralympiques, nés en 1948 dans un hôpital anglais, devenus l'un des plus grands événements sportifs du monde ; classification, histoire et résultats de Paris 2024 et Milan-Cortina 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#e0503d;--c2:light-dark(#fde6e2,#3a1d18);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf1ee,#2a1c19);--cl:light-dark(#b8341f,#ff8a78);--blue:light-dark(#1f5fbf,#6fa3f0);--green:light-dark(#2e7d4f,#6cc08e);--bar2:light-dark(#f3b3a8,#7a3328)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .big{fill:var(--cl);font:700 44px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+table.res{width:100%;border-collapse:collapse;font-size:15px}
+table.res th,table.res td{padding:6px 8px;border-bottom:1px solid var(--line);text-align:left}
+table.res td.n,table.res th.n{text-align:right;font-variant-numeric:tabular-nums}
+table.res th{color:var(--mute);font-weight:600;font-size:14px}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sport &amp; Loisirs · Handisport</span>
+  <h1>Les Jeux paralympiques</h1>
+  <p><b>En une phrase :</b> nés en 1948 dans un hôpital anglais pour d'anciens soldats blessés, les Jeux paralympiques réunissent aujourd'hui plus de 4 000 athlètes en situation de handicap, dans la même ville que les Jeux olympiques et juste après eux.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une idée de médecin.</b> En 1948, le neurologue Ludwig Guttmann organise à l'hôpital de Stoke Mandeville, au nord-ouest de Londres, une compétition sportive pour des vétérans blessés à la moelle épinière. Les premiers Jeux paralympiques officiels suivent à Rome en 1960 : 400 athlètes, 23 pays.</li>
+    <li><b>« À côté » des Jeux olympiques.</b> Le préfixe vient du grec <i>para</i>, « à côté de ». Depuis Séoul en 1988, les Jeux paralympiques se tiennent dans la ville olympique, sur les mêmes sites, quelques semaines après les JO.</li>
+    <li><b>Des catégories pour une compétition équitable.</b> Dix types de déficiences donnent accès aux Jeux. Les athlètes sont regroupés en classes selon l'effet de leur handicap sur la performance, pas selon sa cause.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧭</span>Qui peut concourir, et contre qui ?</h2>
+  <svg viewBox="0 0 900 516" role="img" aria-label="Schéma de la classification paralympique. Dix types de déficiences sont admis : huit physiques (puissance musculaire réduite, amplitude articulaire réduite, déficience d'un membre, différence de longueur des jambes, petite taille, hypertonie, ataxie, athétose), une visuelle et une intellectuelle. Une classification fonctionnelle répartit ensuite les athlètes en classes selon l'effet sur la performance. Exemple : en natation, la classe S11 désigne la déficience visuelle la plus sévère, la S13 la moins sévère.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">De la déficience à la classe sportive</text>
+    <text class="h" x="20" y="60">① 10 types de déficiences admissibles</text>
+    <!-- physique -->
+    <rect class="chip" x="20" y="74" width="560" height="160" rx="10"/>
+    <text class="b" x="36" y="98">8 déficiences physiques</text>
+    <g class="s">
+      <text x="36" y="124">• puissance musculaire réduite</text>
+      <text x="36" y="148">• amplitude articulaire réduite</text>
+      <text x="36" y="172">• déficience d'un membre</text>
+      <text x="36" y="196">• différence de longueur des jambes</text>
+      <text x="310" y="124">• petite taille</text>
+      <text x="310" y="148">• hypertonie (muscles trop tendus)</text>
+      <text x="310" y="172">• ataxie (manque de coordination)</text>
+      <text x="310" y="196">• athétose (mouvements involontaires)</text>
+    </g>
+    <text class="s" x="36" y="222" style="font-style:italic">ex. : lésion de la moelle épinière, amputation, paralysie cérébrale</text>
+    <!-- visuelle -->
+    <rect class="chip" x="596" y="74" width="136" height="160" rx="10"/>
+    <text class="b" x="664" y="98" text-anchor="middle">1 déficience</text>
+    <text class="b" x="664" y="118" text-anchor="middle">visuelle</text>
+    <text class="s" x="664" y="150" text-anchor="middle">de la vision</text>
+    <text class="s" x="664" y="170" text-anchor="middle">très réduite</text>
+    <text class="s" x="664" y="190" text-anchor="middle">à la cécité</text>
+    <!-- intellectuelle -->
+    <rect class="chip" x="746" y="74" width="134" height="160" rx="10"/>
+    <text class="b" x="813" y="98" text-anchor="middle">1 déficience</text>
+    <text class="b" x="813" y="118" text-anchor="middle">intellectuelle</text>
+    <text class="s" x="813" y="150" text-anchor="middle">diagnostiquée</text>
+    <text class="s" x="813" y="170" text-anchor="middle">avant 18 ans,</text>
+    <text class="s" x="813" y="190" text-anchor="middle">(sportifs d'élite)</text>
+    <!-- flèche -->
+    <path d="M450 238 L450 270" stroke="var(--cl)" stroke-width="3" marker-end="url(#ar)"/>
+    <text class="h" x="20" y="298">② Classification fonctionnelle</text>
+    <text class="s" x="20" y="320">Des experts évaluent ce que l'athlète peut faire dans SON sport. Deux athlètes aux jambes paralysées,</text>
+    <text class="s" x="20" y="340">l'un après un accident, l'autre de naissance, courent dans la même classe : seul compte l'effet du handicap.</text>
+    <path d="M450 352 L450 380" stroke="var(--cl)" stroke-width="3" marker-end="url(#ar)"/>
+    <text class="h" x="20" y="404">③ Exemple : la natation</text>
+    <!-- code S11 -->
+    <text class="big" x="40" y="466">S</text>
+    <text class="big" x="78" y="466">11</text>
+    <path d="M52 474 L52 488" stroke="var(--ink)" stroke-width="1.2"/>
+    <text class="s" x="40" y="500">sport</text>
+    <path d="M102 474 L102 488" stroke="var(--ink)" stroke-width="1.2"/>
+    <text class="s" x="92" y="500">classe</text>
+    <!-- échelle -->
+    <rect x="250" y="424" width="200" height="40" rx="6" fill="var(--c)"/>
+    <rect x="450" y="424" width="200" height="40" fill="var(--bar2)"/>
+    <rect x="650" y="424" width="230" height="40" rx="6" fill="var(--c2)" stroke="var(--line)"/>
+    <text class="b" x="350" y="449" text-anchor="middle" style="fill:#fff">S11</text>
+    <text class="b" x="550" y="449" text-anchor="middle">S12</text>
+    <text class="b" x="765" y="449" text-anchor="middle">S13</text>
+    <text class="s" x="250" y="486">déficience visuelle la plus sévère :</text>
+    <text class="s" x="250" y="500">lunettes noircies obligatoires</text>
+    <text class="s" x="880" y="486" text-anchor="end">la moins sévère</text>
+  </svg>
+  <p class="cap">Lettres utilisées en athlétisme et en natation : T = courses et sauts, F = lancers et concours, S = nage libre, dos, papillon. Dans chaque famille, un numéro plus petit indique en général une limitation plus importante.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Organisateur</dt><dd>Le Comité international paralympique (IPC), fondé en 1989, siège à Bonn (Allemagne)</dd>
+    <dt>Été</dt><dd>22 sports ; à Paris 2024 : 549 épreuves, environ 4 400 athlètes de 168 délégations</dd>
+    <dt>Hiver</dt><dd>6 sports ; à Milan-Cortina 2026 : 79 épreuves</dd>
+    <dt>Devise</dt><dd>« Spirit in Motion » (l'esprit en mouvement)</dd>
+    <dt>Couleurs</dt><dd>Rouge, bleu, vert, les plus présentes sur les drapeaux du monde</dd>
+    <dt>Prochains</dt><dd>Los Angeles 2028 (été), Alpes françaises 2030 (hiver)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🏅</span>Des sports propres aux Jeux</h2>
+  <ul class="list">
+    <li><b>Le goalball</b> : deux équipes de trois joueurs malvoyants ou aveugles, yeux masqués, lancent un ballon sonore vers le but adverse.</li>
+    <li><b>La boccia</b> : cousine de la pétanque, pour des athlètes au handicap moteur sévère ; on peut lancer à la main, au pied ou avec une rampe.</li>
+    <li><b>Le para-hockey sur glace</b> : les joueurs sont assis sur des luges et se propulsent avec deux crosses courtes.</li>
+    <li>Et des disciplines adaptées : basket et rugby fauteuil, cécifoot, para-ski alpin…</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1904</b><span>Le gymnaste américain George Eyser, qui a une jambe artificielle, concourt aux Jeux olympiques de Saint-Louis.</span></li>
+    <li><b>29 juil. 1948</b><span>Le jour de l'ouverture des JO de Londres, Ludwig Guttmann lance les Jeux en fauteuil roulant de Stoke Mandeville.</span></li>
+    <li><b>1960</b><span>Rome accueille les premiers Jeux paralympiques officiels, à l'initiative du médecin italien Antonio Maglio.</span></li>
+    <li><b>1976</b><span>Premiers Jeux paralympiques d'hiver, à Örnsköldsvik (Suède).</span></li>
+    <li><b>1988</b><span>Séoul : mêmes ville et sites que les JO, et premier emploi officiel du mot « paralympique ».</span></li>
+    <li><b>1989</b><span>Création du Comité international paralympique. En 2001, un accord avec le CIO lie l'organisation des deux Jeux.</span></li>
+    <li><b>2024</b><span>Paris : première cérémonie d'ouverture hors d'un stade, des Champs-Élysées à la place de la Concorde.</span></li>
+    <li><b>Mars 2026</b><span>Jeux d'hiver de Milan-Cortina, du 6 au 15 mars.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📊</span>Les derniers résultats</h2>
+  <div class="grid" style="margin-top:0">
+    <div>
+      <h3>Paris 2024 (28 août - 8 septembre)</h3>
+      <table class="res">
+        <tr><th>Délégation</th><th class="n">Or</th><th class="n">Total</th></tr>
+        <tr><td>Chine</td><td class="n">94</td><td class="n">221</td></tr>
+        <tr><td>Grande-Bretagne</td><td class="n">49</td><td class="n">124</td></tr>
+        <tr><td>États-Unis</td><td class="n">36</td><td class="n">105</td></tr>
+        <tr><td>France (pays hôte)</td><td class="n">19</td><td class="n">75</td></tr>
+      </table>
+    </div>
+    <div>
+      <h3>Milan-Cortina 2026 (6-15 mars)</h3>
+      <table class="res">
+        <tr><th>Délégation</th><th class="n">Or</th><th class="n">Total</th></tr>
+        <tr><td>Chine</td><td class="n">15</td><td class="n">44</td></tr>
+        <tr><td>États-Unis</td><td class="n">13</td><td class="n">24</td></tr>
+        <tr><td>Italie (pays hôte)</td><td class="n">7</td><td class="n">16</td></tr>
+      </table>
+    </div>
+  </div>
+  <p class="cap">Classements officiels de l'IPC (rang selon le nombre de médailles d'or). À Milan-Cortina, 27 délégations ont remporté au moins une médaille, dont le Brésil pour la première fois aux Jeux d'hiver. La France y a gagné 12 médailles.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Ludwig Guttmann</h3><p>Neurologue allemand réfugié en Angleterre en 1939 ; il voit le sport comme une thérapie pour les blessés de la moelle épinière.</p></div>
+    <div><h3>Antonio Maglio</h3><p>Médecin italien, disciple de Guttmann, à l'origine des Jeux de Rome en 1960.</p></div>
+    <div><h3>L'IPC</h3><p>Le Comité international paralympique : il organise les Jeux d'été et d'hiver et réunit plus de 180 comités nationaux.</p></div>
+    <div><h3>Les guides</h3><p>Coureurs ou skieurs voyants qui accompagnent les athlètes déficients visuels ; ils reçoivent eux aussi une médaille depuis 2012.</p></div>
+    <div><h3>Trischa Zorn</h3><p>Nageuse américaine malvoyante, athlète paralympique la plus titrée : 55 médailles dont 41 en or, de 1980 à 2004.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Du soin à la compétition.</b> À l'hôpital de Stoke Mandeville, Guttmann soigne des soldats de la Seconde Guerre mondiale atteints à la moelle épinière. Le sport doit leur redonner force, confiance et place dans la société. Les jeux de 1948, réservés à des patients britanniques en fauteuil roulant, reviennent chaque année au même endroit ; ils deviennent internationaux en 1952 avec la venue de vétérans néerlandais et israéliens. À Rome, en 1960, la compétition s'ouvre aux civils et prend le statut de premiers Jeux paralympiques.</p>
+  <p><b>Rapprocher les deux Jeux.</b> D'abord organisés dans des villes différentes des JO, les Jeux paralympiques reviennent dans la ville olympique à partir de 1988. L'accord signé en 2001 entre le CIO et l'IPC rend la règle automatique : une ville candidate aux JO s'engage aussi pour les Jeux paralympiques. L'accord a été prolongé jusqu'en 2032.</p>
+  <p><b>Le casse-tête de l'équité.</b> Le système de classes doit éviter que la victoire revienne simplement à l'athlète le moins handicapé. Mais trop de classes multiplient les médailles et diluent l'intérêt ; trop peu créent des injustices. Les règles évoluent sans cesse, avec des contrôles réguliers, car des tricheries ont existé : aux Jeux de Sydney en 2000, une équipe espagnole de basket pour sportifs déficients intellectuels comptait des joueurs qui ne l'étaient pas.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les Jeux paralympiques sont devenus l'un des plus grands événements sportifs du monde : 400 athlètes en 1960, plus de 4 500 à Tokyo en 2021. Ils changent le regard sur le handicap en montrant d'abord des performances.</p>
+  <p>Ils servent aussi de vitrine : l'organisation des Jeux pousse les villes hôtes à rendre transports et équipements plus accessibles, et les techniques mises au point pour le sport (prothèses, fauteuils) profitent au quotidien.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Depuis 2024, le relais de la flamme paralympique part officiellement de Stoke Mandeville, comme la flamme olympique part d'Olympie.</li>
+    <li>En 1984, l'archère néo-zélandaise Neroli Fairhall, paraplégique, a concouru aux Jeux olympiques de Los Angeles, en fauteuil.</li>
+    <li>Jusqu'en 2024, les athlètes paralympiques devaient cacher pendant les épreuves un éventuel tatouage des anneaux olympiques ; la règle a été abandonnée après des protestations.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Paralympique = paraplégique + olympique. »</b> C'était l'origine du mot, mais l'explication officielle est aujourd'hui le grec <i>para</i>, « à côté », puisque les Jeux s'adressent à bien d'autres handicaps.</li>
+    <li><b>« Jeux paralympiques et Special Olympics, c'est pareil. »</b> Non : les Special Olympics sont ouverts à toutes les personnes déficientes intellectuelles, sans sélection d'élite. Les sourds ont aussi leurs propres jeux, les Deaflympics, depuis 1924.</li>
+    <li><b>« Les premiers Jeux paralympiques datent de 1948. »</b> 1948 marque les jeux de Stoke Mandeville, leurs ancêtres ; les premiers Jeux officiels sont ceux de Rome, en 1960.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Classification</b></dt><dd style="margin:0 0 8px">Évaluation qui range chaque athlète dans une classe sportive selon ses capacités dans son sport.</dd>
+    <dt><b>Classe sportive</b></dt><dd style="margin:0 0 8px">Groupe d'athlètes au niveau de limitation comparable (ex. T11, S11).</dd>
+    <dt><b>Guide</b></dt><dd style="margin:0 0 8px">Partenaire voyant d'un athlète déficient visuel, membre à part entière de l'équipe.</dd>
+    <dt><b>Agitos</b></dt><dd style="margin:0 0 8px">Nom des trois croissants du symbole paralympique, du latin <i>agito</i>, « je bouge ».</dd>
+    <dt><b>Handisport</b></dt><dd style="margin:0">Terme français désignant le sport pratiqué par des personnes en situation de handicap physique ou sensoriel.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Les Jeux paralympiques sont nés le même jour que les JO de Londres 1948 : le 29 juillet, non pas dans un stade mais dans un hôpital. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Dans quelle ville se sont tenus les premiers Jeux paralympiques officiels ?</summary><p>À Rome, en 1960, avec 400 athlètes de 23 pays.</p></details>
+  <details><summary>2. Que signifie le préfixe « para » selon l'explication officielle ?</summary><p>« À côté de » (grec <i>para</i>) : des Jeux organisés en parallèle des Jeux olympiques.</p></details>
+  <details><summary>3. En natation, qui est le plus touché : un nageur S11 ou S13 ?</summary><p>Le nageur S11 : c'est la déficience visuelle la plus sévère, et il nage avec des lunettes noircies.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> le documentaire <i>Rising Phoenix</i> (2020), sur l'histoire du mouvement paralympique.</li>
+    <li><b>Explorer :</b> le site de l'IPC (paralympic.org) et ses archives de résultats depuis 1960.</li>
+    <li><b>Fiches liées à faire :</b> les Jeux olympiques modernes · Pierre de Coubertin · le goalball</li>
+    <li><b>Voir aussi :</b> <a href="jeux-olympiques-antiques.html">Les Jeux olympiques antiques</a> · <a href="ski-alpin.html">Le ski alpin</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Paralympic_Games">Wikipedia – Paralympic Games</a></li>
+    <li><a href="https://www.paralympic.org/paris-2024-paralympic-games/results/medalstandings">IPC – tableau des médailles de Paris 2024</a> · <a href="https://www.npr.org/2024/08/28/nx-s1-5090818/paralympics-2024-paris-schedule-guide">NPR – guide des Jeux de Paris 2024</a></li>
+    <li><a href="https://www.paralympic.org/milano-cortina-2026-paralympic-winter-games/results/medalstandings">IPC – tableau des médailles de Milan-Cortina 2026</a> · <a href="https://www.outlookindia.com/sports/others/winter-paralympics-2026-milano-cortina-final-medal-tally">Outlook India – bilan final</a> · <a href="https://www.francsjeux.com/en/short/Milan-Cortina-2026%3A-China-at-the-top-of-the-Paralympic-medal-table--France-6th/">Francs Jeux</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
