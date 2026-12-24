@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le transistor</title>
+<meta name="description" content="Fiche de culture générale : le transistor, minuscule interrupteur et amplificateur électronique inventé en 1947, brique de base de toute l'électronique moderne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#ecebfb,#1c1c38);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f0fd,#232246);--cl:light-dark(#4338ca,#a5b4fc);--si:light-dark(#d9dbe6,#3a3d52);--ox:light-dark(#f4d58a,#7a6526);--met:light-dark(#8a8fa3,#9aa0b8);--el:light-dark(#d0661b,#f0a060)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .e{fill:var(--el);font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none;opacity:.55}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Électronique</span>
+  <h1>Le transistor</h1>
+  <p><b>En une phrase :</b> un minuscule interrupteur sans pièce mobile, inventé en 1947, qui laisse passer ou bloque le courant sur commande ; assemblé par milliards dans les puces, il est la brique de base de toute l'électronique et de l'informatique.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Deux talents : amplifier et commuter.</b> Un petit signal sur une électrode commande un courant bien plus fort entre deux autres. Il sert d'amplificateur (radio, son) ou d'interrupteur ouvert/fermé, donc de 0 et de 1 pour le calcul.</li>
+    <li><b>Né en 1947 aux laboratoires Bell.</b> John Bardeen et Walter Brattain, dans l'équipe de William Shockley, font fonctionner un premier transistor en germanium. Les trois hommes reçoivent le prix Nobel de physique en 1956.</li>
+    <li><b>L'objet le plus fabriqué de l'histoire.</b> Plus de 13 000 milliards de milliards (13 sextillions) de transistors MOS avaient été produits en 2018. Une puce récente en contient des dizaines de milliards.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔌</span>Comment marche un transistor MOS</h2>
+  <svg viewBox="0 0 900 430" role="img" aria-label="Coupe simplifiée d'un transistor MOS à canal N, en deux états. À gauche, bloqué : grille à 0 volt, pas de canal entre la source et le drain, aucun courant ne passe, ce qui code un 0. À droite, passant : une tension positive sur la grille attire des électrons sous la couche d'oxyde isolante et crée un canal conducteur ; le courant circule de la source au drain, ce qui code un 1.">
+    <defs>
+      <marker id="ae" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--el)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Coupe d'un transistor MOS (schéma simplifié, hors échelle)</text>
+    <!-- état bloqué -->
+    <g>
+      <text class="h" x="225" y="62" text-anchor="middle">Bloqué : grille à 0 V</text>
+      <rect x="40" y="170" width="370" height="150" rx="6" fill="var(--si)"/>
+      <rect x="60" y="170" width="90" height="46" rx="4" fill="var(--c)" opacity=".35"/>
+      <rect x="300" y="170" width="90" height="46" rx="4" fill="var(--c)" opacity=".35"/>
+      <rect x="160" y="158" width="130" height="12" fill="var(--ox)"/>
+      <rect x="160" y="128" width="130" height="30" rx="3" fill="var(--met)"/>
+      <rect x="80" y="128" width="50" height="42" rx="3" fill="var(--met)"/>
+      <rect x="320" y="128" width="50" height="42" rx="3" fill="var(--met)"/>
+      <text class="b" x="105" y="116" text-anchor="middle">Source</text>
+      <text class="b" x="225" y="116" text-anchor="middle">Grille</text>
+      <text class="b" x="345" y="116" text-anchor="middle">Drain</text>
+      <text class="s" x="225" y="270" text-anchor="middle">silicium (substrat)</text>
+      <text class="s" x="225" y="196" text-anchor="middle">pas de canal</text>
+      <text class="b" x="225" y="350" text-anchor="middle">Aucun courant ne passe</text>
+      <rect class="chip" x="165" y="366" width="120" height="34" rx="8"/>
+      <text class="h" x="225" y="389" text-anchor="middle">= 0</text>
+    </g>
+    <!-- état passant -->
+    <g>
+      <text class="h" x="675" y="62" text-anchor="middle">Passant : grille sous tension</text>
+      <rect x="490" y="170" width="370" height="150" rx="6" fill="var(--si)"/>
+      <rect x="510" y="170" width="90" height="46" rx="4" fill="var(--c)" opacity=".35"/>
+      <rect x="750" y="170" width="90" height="46" rx="4" fill="var(--c)" opacity=".35"/>
+      <rect x="600" y="172" width="150" height="14" fill="var(--el)" opacity=".55"/>
+      <rect x="610" y="158" width="130" height="12" fill="var(--ox)"/>
+      <rect x="610" y="128" width="130" height="30" rx="3" fill="var(--met)"/>
+      <rect x="530" y="128" width="50" height="42" rx="3" fill="var(--met)"/>
+      <rect x="770" y="128" width="50" height="42" rx="3" fill="var(--met)"/>
+      <text class="b" x="555" y="116" text-anchor="middle">Source</text>
+      <text class="b" x="675" y="96" text-anchor="middle">Grille : + V</text>
+      <text class="b" x="795" y="116" text-anchor="middle">Drain</text>
+      <path d="M612 202 H738" stroke="var(--el)" stroke-width="3" marker-end="url(#ae)"/>
+      <text class="e" x="675" y="226" text-anchor="middle">canal d'électrons</text>
+      <text class="s" x="675" y="270" text-anchor="middle">silicium (substrat)</text>
+      <text class="b" x="675" y="350" text-anchor="middle">Le courant circule</text>
+      <rect class="chip" x="615" y="366" width="120" height="34" rx="8"/>
+      <text class="h" x="675" y="389" text-anchor="middle">= 1</text>
+    </g>
+    <!-- légende oxyde -->
+    <rect x="20" y="410" width="14" height="10" fill="var(--ox)"/><text class="s" x="40" y="420">oxyde isolant</text>
+    <rect x="160" y="410" width="14" height="10" fill="var(--met)"/><text class="s" x="180" y="420">contacts métalliques</text>
+    <rect x="345" y="410" width="14" height="10" fill="var(--c)" opacity=".35"/><text class="s" x="365" y="420">zones dopées</text>
+  </svg>
+  <p class="cap">La grille ne touche pas le silicium : séparée par une fine couche d'oxyde, elle agit à distance, par son champ électrique (d'où le nom de « transistor à effet de champ »).</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Fonction</dt><dd>Amplifier un signal ou commuter un courant (interrupteur)</dd>
+    <dt>Inventé</dt><dd>Décembre 1947, laboratoires Bell (Murray Hill, New Jersey, États-Unis)</dd>
+    <dt>Matériaux</dt><dd>Germanium au départ (1947), silicium depuis 1954, surtout</dd>
+    <dt>Bornes</dt><dd>Trois en général : source, grille, drain (MOS) ; émetteur, base, collecteur (bipolaire)</dd>
+    <dt>Type dominant</dt><dd>Le MOSFET : 99,9 % des transistors en service</dd>
+    <dt>Nom</dt><dd>Proposé en 1948 par l'ingénieur John R. Pierce, des laboratoires Bell</dd>
+    <dt>Remplace</dt><dd>Le tube à vide (triode, 1907), fragile et gourmand en énergie</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🚰</span>L'image du robinet</h2>
+  <p>On compare souvent le transistor à un robinet : la grille est la poignée, le courant entre source et drain est l'eau. Un effort minime sur la poignée contrôle un gros débit.</p>
+  <p>Ouvert à moitié, il <b>amplifie</b> : le débit suit fidèlement les petits mouvements de la poignée, comme le son d'une radio. Tout ouvert ou tout fermé, il <b>commute</b> : c'est un 1 ou un 0. Une porte logique compte jusqu'à une vingtaine de transistors ; un processeur, des milliards.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1925</b><span>Julius Edgar Lilienfeld dépose un brevet sur le principe du transistor à effet de champ, impossible à fabriquer à l'époque.</span></li>
+    <li><b>Déc. 1947</b><span>Bardeen et Brattain observent qu'un cristal de germanium muni de deux pointes d'or amplifie un signal : c'est le transistor à pointes.</span></li>
+    <li><b>1948</b><span>Shockley dépose le brevet du transistor bipolaire à jonction. À Paris, Herbert Mataré et Heinrich Welker inventent indépendamment le « transistron ».</span></li>
+    <li><b>1954</b><span>Premier transistor en silicium. En octobre, la Regency TR-1, premier poste de radio de poche commercialisé, fonctionne avec quatre transistors.</span></li>
+    <li><b>1956</b><span>Prix Nobel de physique pour Bardeen, Brattain et Shockley.</span></li>
+    <li><b>1959-1960</b><span>Mohamed Atalla et Dawon Kahng, aux laboratoires Bell, conçoivent puis réalisent le transistor MOS en silicium.</span></li>
+    <li><b>1971</b><span>Intel lance le 4004, premier microprocesseur : 2 300 transistors sur une seule puce.</span></li>
+    <li><b>2023</b><span>Un microprocesseur avancé peut réunir 92 milliards de transistors sur une puce.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📈</span>De 1 à 92 milliards</h2>
+  <svg viewBox="0 0 900 260" role="img" aria-label="Nombre de transistors par appareil ou par puce, sur une échelle logarithmique : 1 en 1947, 4 dans la radio Regency TR-1 en 1954, 2 300 dans le microprocesseur Intel 4004 en 1971, 92 milliards dans un processeur avancé en 2023.">
+    <text class="t" x="20" y="26">Nombre de transistors (échelle logarithmique : chaque graduation = × 1 000)</text>
+    <g stroke="var(--line)" stroke-width="1.5">
+      <path d="M200 50 V215"/><path d="M335 50 V215"/><path d="M470 50 V215"/><path d="M605 50 V215"/><path d="M740 50 V215"/>
+    </g>
+    <text class="s" x="200" y="238" text-anchor="middle">1</text>
+    <text class="s" x="335" y="238" text-anchor="middle">1 000</text>
+    <text class="s" x="470" y="238" text-anchor="middle">1 million</text>
+    <text class="s" x="605" y="238" text-anchor="middle">1 milliard</text>
+    <text class="s" x="740" y="238" text-anchor="middle">1 000 milliards</text>
+    <!-- barres : x = 200 + 45*log10(n) -->
+    <text class="b" x="20" y="74">1947 · premier</text>
+    <rect x="200" y="62" width="6" height="22" rx="3" fill="var(--c)"/>
+    <text class="s" x="214" y="79">1</text>
+    <text class="b" x="20" y="114">1954 · TR-1</text>
+    <rect x="200" y="102" width="27" height="22" rx="3" fill="var(--c)"/>
+    <text class="s" x="235" y="119">4</text>
+    <text class="b" x="20" y="154">1971 · Intel 4004</text>
+    <rect x="200" y="142" width="151" height="22" rx="3" fill="var(--c)"/>
+    <text class="s" x="359" y="159">2 300</text>
+    <text class="b" x="20" y="194">2023 · processeur</text>
+    <rect x="200" y="182" width="490" height="22" rx="3" fill="var(--c)"/>
+    <text class="s" x="698" y="199">92 milliards</text>
+  </svg>
+  <p class="cap">Sur une échelle ordinaire, la barre de 2023 serait 40 millions de fois plus longue que celle de 1971.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>John Bardeen et Walter Brattain</h3><p>Physiciens des laboratoires Bell, auteurs du premier transistor en décembre 1947.</p></div>
+    <div><h3>William Shockley</h3><p>Chef de leur groupe ; il conçoit le transistor à jonction, plus robuste, en 1948.</p></div>
+    <div><h3>Herbert Mataré et Heinrich Welker</h3><p>Physiciens allemands qui, à Paris, mettent au point le « transistron » en 1948 pour le réseau téléphonique français.</p></div>
+    <div><h3>Mohamed Atalla et Dawon Kahng</h3><p>Ingénieurs des laboratoires Bell, inventeurs du transistor MOS (1959-1960).</p></div>
+    <div><h3>Le MOSFET</h3><p>Transistor à effet de champ métal-oxyde-semiconducteur, base de l'électronique numérique.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Remplacer la lampe.</b> Au début du XX<sup>e</sup> siècle, l'électronique repose sur le tube à vide, ou triode, inventé en 1907 : il amplifie le téléphone et la radio, mais il est fragile, encombrant et consomme beaucoup d'énergie. Dès 1925, Lilienfeld imagine un équivalent « à l'état solide », sans vide ni filament chauffé, mais personne ne sait encore le fabriquer. Après la guerre, les laboratoires Bell, centre de recherche du géant du téléphone AT&amp;T, reprennent la quête.</p>
+  <p><b>Le secret : les semi-conducteurs.</b> Le silicium et le germanium conduisent mal l'électricité, mais on peut régler finement leur conductivité en y ajoutant des traces d'autres éléments (le dopage) ou en appliquant un champ électrique. L'équipe de Shockley vise d'abord un transistor à effet de champ, échoue, et découvre en cherchant pourquoi le transistor à pointes, puis le transistor à jonction. Le MOS, inventé en 1959, réalise enfin l'idée de départ.</p>
+  <p><b>La miniaturisation.</b> Le transistor MOS a un atout décisif : on peut le graver par procédés automatisés et le rapetisser presque sans limite, avec des milliers puis des milliards d'exemplaires sur une même puce de silicium. Son coût unitaire est devenu dérisoire, ce qui a rendu possibles l'ordinateur personnel, le téléphone portable et Internet.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Ordinateurs, téléphones, voitures, appareils ménagers, satellites : tout ce qui calcule ou communique repose sur des transistors. Il est souvent plus simple et moins cher de piloter une machine avec un petit microcontrôleur et un programme qu'avec un mécanisme.</p>
+  <p>Fabriquer les puces les plus avancées, aux transistors toujours plus petits, est devenu un enjeu industriel et stratégique majeur.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le nom « transistor » est né d'une conversation de couloir, en mai 1948 : John Pierce s'inspire de la « transrésistance » et des noms d'autres composants comme la varistance et la thermistance.</li>
+    <li>La Regency TR-1 de 1954 existait en six couleurs, dont le rouge mandarine et le vert olive.</li>
+    <li>Le premier transistor de Bell a été classé « IEEE Milestone » (jalon historique de l'ingénierie électrique) en 2009.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Un transistor, c'est une radio. »</b> Les postes de radio portatifs ont été surnommés « transistors » parce qu'ils en contenaient quelques-uns ; le mot désigne d'abord le composant.</li>
+    <li><b>« Le transistor et la puce, c'est pareil. »</b> Non : la puce (circuit intégré) réunit des milliers à des milliards de transistors, avec d'autres composants.</li>
+    <li><b>« Les Américains seuls l'ont inventé. »</b> Ils ont été les premiers, mais Mataré et Welker y sont parvenus de façon indépendante à Paris en 1948.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Semi-conducteur</b></dt><dd style="margin:0 0 8px">Matériau (silicium, germanium) dont on peut régler la conductivité électrique.</dd>
+    <dt><b>Dopage</b></dt><dd style="margin:0 0 8px">Ajout volontaire d'impuretés pour modifier la conduction d'un semi-conducteur.</dd>
+    <dt><b>Grille</b></dt><dd style="margin:0 0 8px">Électrode de commande d'un transistor MOS, isolée par une couche d'oxyde.</dd>
+    <dt><b>Circuit intégré</b></dt><dd style="margin:0 0 8px">Puce qui regroupe de nombreux composants gravés sur un même morceau de silicium.</dd>
+    <dt><b>Porte logique</b></dt><dd style="margin:0">Petit assemblage de transistors qui réalise une opération sur des 0 et des 1 (ET, OU, NON).</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le transistor est l'objet le plus fabriqué de toute l'histoire humaine : plus de 13 sextillions, soit un 13 suivi de 21 zéros, rien que pour les transistors MOS en 2018. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Dans quel matériau le premier transistor de 1947 était-il fabriqué ?</summary><p>Dans un cristal de germanium, avec deux contacts en or ; le silicium s'impose à partir de 1954.</p></details>
+  <details><summary>2. Quel composant le transistor a-t-il remplacé ?</summary><p>Le tube à vide (la triode), fragile, encombrant et gourmand en énergie.</p></details>
+  <details><summary>3. Combien de transistors comptait le premier microprocesseur, l'Intel 4004 (1971) ?</summary><p>2 300.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Explorer :</b> le site <i>Transistorized!</i> de la télévision publique américaine PBS, avec témoignages et archives des inventeurs.</li>
+    <li><b>Voir aussi :</b> la page de l'histoire du 4004 sur le site d'Intel.</li>
+    <li><b>Fiches à faire :</b> le circuit intégré · la loi de Moore · les semi-conducteurs</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Transistor">Wikipedia – Transistor</a></li>
+    <li><a href="https://www.pbs.org/transistor/album1/pierce/naming.html">PBS – Transistorized! : John Pierce, on naming the transistor</a></li>
+    <li><a href="https://www.intel.com/content/www/us/en/history/museum-story-of-intel-4004.html">Intel – The story of the Intel 4004</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
