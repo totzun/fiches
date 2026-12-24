@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le boson de Higgs</title>
+<meta name="description" content="Fiche de culture générale : le boson de Higgs, particule prédite en 1964 et découverte au CERN en 2012, signe du champ qui donne leur masse aux particules élémentaires.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8fb6f2);--fd:light-dark(#c9d6ee,#33415e);--hot:light-dark(#c2571a,#f0a060);--gold:light-dark(#b07d10,#e7bd4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hh{fill:var(--hot);font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--chip);stroke:var(--cl);stroke-width:2}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Physique des particules</span>
+  <h1>Le boson de Higgs</h1>
+  <p><b>En une phrase :</b> une particule prédite en 1964 et découverte au CERN le 4 juillet 2012, qui prouve l'existence d'un champ invisible emplissant tout l'espace et donnant leur masse aux particules élémentaires.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le boson est la trace d'un champ.</b> Le « champ de Higgs » est présent partout, même dans le vide. Les particules élémentaires qui interagissent avec lui acquièrent une masse ; le boson de Higgs est une petite « vibration » de ce champ.</li>
+    <li><b>Une prédiction vieille de 48 ans.</b> En 1964, trois équipes (Englert et Brout, Higgs, puis Guralnik, Hagen et Kibble) proposent le mécanisme. Il faut attendre le Grand collisionneur de hadrons (LHC) du CERN pour le voir.</li>
+    <li><b>La pièce manquante du Modèle standard.</b> Découvert par les expériences ATLAS et CMS, d'une masse d'environ 125 GeV, il complète la théorie qui décrit les particules connues. Higgs et Englert reçoivent le prix Nobel de physique en 2013.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌊</span>Comment le champ de Higgs donne une masse</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="Schéma conceptuel : le champ de Higgs remplit tout l'espace. Le photon le traverse sans interagir et reste sans masse. L'électron interagit un peu et a une petite masse. Le quark top interagit fortement et c'est la particule élémentaire la plus lourde connue. En bas, le boson de Higgs est représenté comme une ondulation du champ lui-même, qu'il faut une énorme énergie pour créer.">
+    <defs>
+      <pattern id="field" width="22" height="22" patternUnits="userSpaceOnUse"><circle cx="11" cy="11" r="2.2" fill="var(--fd)"/></pattern>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="16" markerHeight="16" markerUnits="userSpaceOnUse" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+      <marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--gold)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le champ de Higgs (pointillés) emplit tout l'espace, même le vide</text>
+    <rect x="150" y="48" width="400" height="232" rx="12" fill="url(#field)" stroke="var(--line)"/>
+    <!-- photon -->
+    <text class="b" x="20" y="92">Photon</text>
+    <text class="s" x="20" y="110">(lumière)</text>
+    <path d="M160 95 q12 -12 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t16 0" fill="none" stroke="var(--gold)" stroke-width="2.5"/>
+    <path d="M536 95 L546 95" stroke="var(--gold)" stroke-width="2.5" marker-end="url(#ay)"/>
+    <text class="b" x="575" y="92">N'interagit pas</text>
+    <text class="s" x="575" y="110">masse nulle, file à la vitesse de la lumière</text>
+    <!-- electron -->
+    <text class="b" x="20" y="167">Électron</text>
+    <path d="M160 170 L544 170" class="path" marker-end="url(#ab)"/>
+    <g fill="#1f5fbf"><circle cx="260" cy="170" r="6"/><circle cx="420" cy="170" r="6"/></g>
+    <g fill="none" stroke="#1f5fbf" stroke-width="1.5" opacity=".6"><circle cx="260" cy="170" r="12"/><circle cx="420" cy="170" r="12"/></g>
+    <text class="b" x="575" y="167">Interagit un peu</text>
+    <text class="s" x="575" y="185">particule légère</text>
+    <!-- top -->
+    <text class="b" x="20" y="242">Quark top</text>
+    <path d="M160 245 L542 245" stroke="#d0661b" stroke-width="5" fill="none" marker-end="url(#ao)"/>
+    <g fill="#d0661b"><circle cx="190" cy="245" r="7"/><circle cx="235" cy="245" r="7"/><circle cx="280" cy="245" r="7"/><circle cx="325" cy="245" r="7"/><circle cx="370" cy="245" r="7"/><circle cx="415" cy="245" r="7"/><circle cx="460" cy="245" r="7"/><circle cx="505" cy="245" r="7"/></g>
+    <g fill="none" stroke="#d0661b" stroke-width="1.5" opacity=".6"><circle cx="190" cy="245" r="14"/><circle cx="280" cy="245" r="14"/><circle cx="370" cy="245" r="14"/><circle cx="460" cy="245" r="14"/></g>
+    <text class="hh" x="575" y="242">Interagit très fortement</text>
+    <text class="s" x="575" y="260">la plus lourde des particules élémentaires</text>
+    <!-- boson -->
+    <line x1="20" y1="306" x2="880" y2="306" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="h" x="20" y="336">Et le boson ?</text>
+    <rect x="150" y="350" width="400" height="74" rx="12" fill="url(#field)" stroke="var(--line)"/>
+    <path d="M160 400 C240 400 270 400 300 392 C330 384 335 360 350 360 C365 360 370 384 400 392 C430 400 460 400 540 400" fill="none" stroke="var(--cl)" stroke-width="3"/>
+    <text class="b" x="350" y="352" text-anchor="middle" fill="var(--cl)" style="fill:var(--cl)">H</text>
+    <text class="b" x="575" y="366">Une ondulation du champ lui-même</text>
+    <text class="s" x="575" y="385">il faut une énorme énergie pour la créer :</text>
+    <text class="s" x="575" y="404">d'où le LHC, et 48 ans d'attente</text>
+  </svg>
+  <p class="cap">Schéma conceptuel, sans échelle : la masse traduit la force du « couplage » de chaque particule au champ. Ce n'est pas un frottement.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Famille</dt><dd>Boson « scalaire » : le seul de spin 0 parmi les particules élémentaires connues</dd>
+    <dt>Masse</dt><dd>Environ 125 GeV/c² (125,11 ± 0,11 selon ATLAS, 2023), soit environ 133 fois un proton</dd>
+    <dt>Charge</dt><dd>Aucune charge électrique ni « couleur »</dd>
+    <dt>Durée de vie</dt><dd>Infime : il se désintègre presque aussitôt créé, on ne voit que ses produits</dd>
+    <dt>Désintégration</dt><dd>Surtout en paires de quarks b (environ 60 %) ; plus rarement en 2 photons ou en 4 leptons</dd>
+    <dt>Découverte</dt><dd>Annoncée le 4 juillet 2012 au CERN (Genève), confirmée le 14 mars 2013</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🎯</span>Une aiguille dans une botte de foin</h2>
+  <p>Au LHC, environ <b>une collision sur 10 milliards</b> produit un boson de Higgs. Il a fallu trier des centaines de milliers de milliards de collisions.</p>
+  <p>Pour parler de découverte, les physiciens exigent « 5 sigma » : moins d'une chance sur trois millions que le signal soit un simple hasard. ATLAS et CMS l'ont atteint chacun de leur côté.</p>
+  <p>En 2012, les collisions produisaient environ <b>25 pétaoctets</b> de données par an.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1960</b><span>Yoichiro Nambu introduit en physique des particules l'idée de « brisure spontanée de symétrie », socle du futur mécanisme.</span></li>
+    <li><b>Août-nov. 1964</b><span>Trois articles indépendants : Englert et Brout (août), Higgs (octobre), Guralnik, Hagen et Kibble (novembre). Seul Higgs insiste sur l'existence d'un nouveau boson massif.</span></li>
+    <li><b>Années 1990</b><span>Première grande recherche au collisionneur LEP du CERN ; arrêté en 2000 sans preuve concluante. Le Tevatron (Fermilab, États-Unis) prend le relais.</span></li>
+    <li><b>Mars 2010</b><span>Le LHC, installé dans le tunnel de 27 km du LEP sous la frontière franco-suisse, commence à collecter des données.</span></li>
+    <li><b>4 juillet 2012</b><span>ATLAS et CMS annoncent chacun une nouvelle particule vers 125-126 GeV, en présence de Peter Higgs.</span></li>
+    <li><b>14 mars 2013</b><span>Le CERN confirme : spin nul, parité paire, comportement conforme. C'est bien un boson de Higgs.</span></li>
+    <li><b>2013</b><span>Prix Nobel de physique pour François Englert et Peter Higgs.</span></li>
+    <li><b>2018</b><span>Observation de sa désintégration en quarks b, la plus fréquente, et de son lien avec les quarks.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le champ de Higgs</h3><p>Présent partout, il garde une valeur non nulle même dans le vide : c'est sa particularité unique.</p></div>
+    <div><h3>Le Modèle standard</h3><p>La théorie qui décrit les particules élémentaires et trois des quatre forces ; le Higgs en était la dernière pièce manquante.</p></div>
+    <div><h3>Les bosons W et Z</h3><p>Porteurs de la force nucléaire faible ; c'est surtout pour expliquer leur masse que le mécanisme a été inventé.</p></div>
+    <div><h3>Le LHC</h3><p>Anneau de 27 km du CERN qui fait se percuter des protons à des énergies record.</p></div>
+    <div><h3>ATLAS et CMS</h3><p>Deux détecteurs géants et indépendants : leur double résultat a écarté l'erreur d'un seul instrument.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un casse-tête de symétries.</b> Au début des années 1960, les théories qui décrivent les forces fondamentales reposent sur des symétries mathématiques très efficaces. Problème : appliquées à la force faible, elles prédisent des particules W et Z sans masse, alors qu'elles sont lourdes. L'idée de 1964 est d'ajouter un champ dont l'état le plus stable n'est pas zéro. En se « posant » sur cette valeur, le champ brise la symétrie sans abîmer la théorie, et les W et Z deviennent massifs. Les quarks et les électrons, eux, tirent leur masse d'un couplage direct avec le même champ.</p>
+  <p><b>Un champ, donc une particule.</b> En physique quantique, tout champ a sa particule : une excitation minimale. Pour prouver le champ, il fallait faire apparaître ce boson. Or il est lourd, rare et éphémère. On ne le voit jamais directement : les détecteurs repèrent ses produits de désintégration, et l'on cherche un léger excès d'événements à une masse précise. Dès 2011, ATLAS et CMS voyaient pointer un surplus de paires de photons et de groupes de 4 leptons autour de 125 GeV.</p>
+  <p><b>Ce qu'il reste à mesurer.</b> Depuis 2013, toutes les mesures collent au Modèle standard. Mais l'interaction du Higgs avec lui-même (l'« autocouplage ») n'est pas encore mesurée. Elle dirait si notre vide est parfaitement stable ou seulement très durable : une question ouverte, que les futures phases du LHC doivent éclairer.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 230" role="img" aria-label="Chaîne de détection : des protons se percutent dans le LHC ; dans environ une collision sur 10 milliards, un boson de Higgs est créé ; il se désintègre aussitôt, par exemple en deux photons ou en quatre leptons ; les détecteurs ATLAS et CMS mesurent ces produits et constatent un excès d'événements autour de 125 GeV.">
+      <defs><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker></defs>
+      <text class="t" x="20" y="26">Comment on « voit » un boson qui disparaît aussitôt</text>
+      <rect class="box" x="20" y="60" width="190" height="110" rx="10"/>
+      <text class="b" x="115" y="96" text-anchor="middle">1. Collision</text>
+      <text class="s" x="115" y="118" text-anchor="middle">deux protons</text>
+      <text class="s" x="115" y="137" text-anchor="middle">se percutent au LHC</text>
+      <path d="M214 115 H250" class="path" marker-end="url(#a2)"/>
+      <rect class="box" x="256" y="60" width="190" height="110" rx="10"/>
+      <text class="b" x="351" y="96" text-anchor="middle">2. Création</text>
+      <text class="s" x="351" y="118" text-anchor="middle">un boson de Higgs</text>
+      <text class="s" x="351" y="137" text-anchor="middle">1 fois sur 10 milliards</text>
+      <path d="M450 115 H486" class="path" marker-end="url(#a2)"/>
+      <rect class="box" x="492" y="60" width="190" height="110" rx="10"/>
+      <text class="b" x="587" y="96" text-anchor="middle">3. Désintégration</text>
+      <text class="s" x="587" y="118" text-anchor="middle">par ex. 2 photons</text>
+      <text class="s" x="587" y="137" text-anchor="middle">ou 4 leptons</text>
+      <path d="M686 115 H722" class="path" marker-end="url(#a2)"/>
+      <rect class="box" x="728" y="60" width="152" height="110" rx="10"/>
+      <text class="b" x="804" y="96" text-anchor="middle">4. Détection</text>
+      <text class="s" x="804" y="118" text-anchor="middle">ATLAS et CMS</text>
+      <text class="s" x="804" y="137" text-anchor="middle">mesurent l'énergie</text>
+      <text class="hh" x="450" y="206" text-anchor="middle">Signal : un petit excès d'événements autour de 125 GeV</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Sans champ de Higgs, électrons et quarks n'auraient pas de masse : pas d'atomes stables, pas de chimie, pas de vie. Sa découverte valide un demi-siècle de physique théorique.</p>
+  <p>Elle ouvre aussi des questions : pourquoi cette masse précise de 125 GeV, bien plus faible que ne le suggèrent les calculs ? Existe-t-il plusieurs bosons de Higgs, comme le prévoient certaines théories au-delà du Modèle standard ? Le boson est devenu un outil pour chercher une « nouvelle physique ».</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le surnom de « particule de Dieu » vient du titre d'un livre de vulgarisation de Leon Lederman (1993). Peter Higgs, entre autres, n'aimait pas ce surnom.</li>
+    <li>Les six auteurs des articles de 1964 ont reçu ensemble le prix Sakurai en 2010, mais un Nobel ne peut récompenser que trois personnes au plus.</li>
+    <li>Peter Higgs a assisté à l'annonce du 4 juillet 2012, 48 ans après son article. Il est mort en avril 2024, à 94 ans.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le Higgs donne sa masse à tout. »</b> Non : environ 99 % de la masse d'un proton ou d'un neutron vient de l'énergie de liaison de la force forte entre quarks et gluons. Le Higgs explique la masse des particules élémentaires.</li>
+    <li><b>« Le champ freine les particules comme du miel. »</b> Image fréquente mais trompeuse : le champ n'exerce aucun frottement.</li>
+    <li><b>« C'est le boson qui donne la masse. »</b> C'est le champ. Le boson n'est que la preuve de son existence.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Boson</b></dt><dd style="margin:0 0 8px">Particule de spin entier ; les bosons connus transmettent les forces, sauf le Higgs.</dd>
+    <dt><b>Champ</b></dt><dd style="margin:0 0 8px">Grandeur définie en chaque point de l'espace ; ses vibrations minimales sont des particules.</dd>
+    <dt><b>Électronvolt (eV)</b></dt><dd style="margin:0 0 8px">Unité d'énergie, et donc de masse (E = mc²). 1 GeV = 1 milliard d'eV.</dd>
+    <dt><b>Brisure spontanée de symétrie</b></dt><dd style="margin:0 0 8px">Un système régi par des lois symétriques adopte un état qui ne l'est pas.</dd>
+    <dt><b>Sigma (σ)</b></dt><dd style="margin:0">Mesure de la certitude statistique ; 5 σ est le seuil d'une « découverte ».</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Vous ne devez presque rien au boson de Higgs pour votre poids : 99 % de la masse de vos protons vient de la force qui colle les quarks entre eux. Mais sans lui, vos électrons n'auraient aucune masse, et les atomes n'existeraient pas. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. En quelle année le mécanisme de Higgs a-t-il été proposé, et par combien d'équipes ?</summary><p>En 1964, par trois équipes indépendantes (six physiciens au total).</p></details>
+  <details><summary>2. Quelles expériences du LHC ont annoncé la découverte le 4 juillet 2012 ?</summary><p>ATLAS et CMS, chacune de leur côté, avec une masse d'environ 125 GeV.</p></details>
+  <details><summary>3. Qu'est-ce qui donne la masse : le boson ou le champ ?</summary><p>Le champ de Higgs. Le boson est une excitation de ce champ et la preuve qu'il existe.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le CERN, près de Genève, et ses espaces d'exposition ouverts au public.</li>
+    <li><b>Lire :</b> Leon Lederman, <i>The God Particle</i> (1993), pour le contexte de la chasse au Higgs avant le LHC.</li>
+    <li><b>Fiche liée :</b> <a href="theorie-des-cordes.html">La théorie des cordes</a>, l'une des pistes pour dépasser le Modèle standard.</li>
+    <li><b>Fiches liées à faire :</b> le Modèle standard · le CERN et le LHC · la matière noire</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Higgs_boson">Wikipedia – Higgs boson</a></li>
+    <li><a href="https://www.scientificamerican.com/article/peter-higgs-a-giant-of-particle-physics-dies-at-94/">Scientific American – Peter Higgs, a Giant of Particle Physics, Dies at 94</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
