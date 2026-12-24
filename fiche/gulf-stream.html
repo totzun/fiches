@@ -1,0 +1,285 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le Gulf Stream</title>
+<meta name="description" content="Fiche de culture générale : le Gulf Stream, courant océanique chaud qui longe la côte est des États-Unis puis traverse l'Atlantique Nord ; son trajet, sa puissance, son rôle réel dans la douceur du climat européen et son avenir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#23271a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#a2a9bb);--line:light-dark(#e3e3dc,#2c313d);--card:light-dark(#fff,#1a1e28);--chip:light-dark(#f4f6ea,#232819);--cl:light-dark(#5e6b17,#bccd6e);--sea:light-dark(#e6eff7,#152131);--land:light-dark(#e6dfcc,#2e2e25);--hot:light-dark(#d2452b,#ff7a5c);--cold:light-dark(#1f5fbf,#76a6f0);--deep:light-dark(#3a4f8c,#9fb1e6)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hw{fill:var(--hot);font:600 15px Inter,sans-serif}
+.fig .cw{fill:var(--cold);font:600 15px Inter,sans-serif}
+.fig .dw{fill:var(--deep);font:600 13.5px Inter,sans-serif}
+.fig .lt{fill:var(--mute);font:italic 600 14px Inter,sans-serif;letter-spacing:.04em}
+.fig .sea{fill:var(--sea)}
+.fig .land path{fill:var(--land);stroke:var(--mute);stroke-width:.8;stroke-linejoin:round}
+.fig .warm{fill:none;stroke:var(--hot);stroke-width:9;stroke-linecap:round;opacity:.9}
+.fig .cool{fill:none;stroke:var(--cold);stroke-width:7;stroke-linecap:round;opacity:.9}
+.fig .tep{fill:none;stroke:#e0902b;stroke-width:6;stroke-linecap:round;opacity:.9}
+.fig .dp{fill:none;stroke:var(--deep);stroke-width:3;stroke-dasharray:8 6}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .bar{fill:var(--hot)}
+.fig .bar2{fill:var(--cold)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Océans &amp; climat</span>
+  <h1>Le Gulf Stream</h1>
+  <p><b>En une phrase :</b> un « fleuve » d'eau chaude, large d'environ 100 km, qui remonte de la Floride vers le nord-est à près de 9 km/h, puis se prolonge vers l'Europe ; plus puissant que tous les fleuves de l'Atlantique réunis, il n'explique pourtant qu'en partie la douceur de nos hivers.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un courant de surface chaud et rapide.</b> Il sort du détroit de Floride, longe la côte est des États-Unis jusqu'au cap Hatteras (Caroline du Nord), puis s'écarte vers le large et traverse l'Atlantique en direction du nord-est.</li>
+    <li><b>Une pièce d'un grand manège.</b> Le Gulf Stream est la branche ouest, accélérée, du grand tourbillon (gyre) de l'Atlantique Nord, entretenu par les vents. Il fait aussi partie de la circulation de retournement atlantique (AMOC), qui ramène en profondeur, vers le sud, des eaux refroidies et alourdies.</li>
+    <li><b>Un rôle climatique réel mais discuté.</b> Son prolongement, la dérive nord-atlantique, réchauffe surtout la Norvège et les côtes de l'Europe du Nord-Ouest. Mais une grande part de la douceur européenne vient des vents d'ouest venus de l'océan.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌊</span>Le trajet du Gulf Stream dans l'Atlantique Nord</h2>
+  <svg viewBox="0 0 900 520" role="img" aria-label="Carte stylisée de l'Atlantique Nord. Le Gulf Stream, en rouge, sort du golfe du Mexique par le détroit de Floride, longe la côte américaine jusqu'au cap Hatteras puis part vers l'est. Vers 40 degrés nord et 30 degrés ouest, il se divise : la dérive nord-atlantique continue vers les îles Britanniques et la Norvège, le courant des Canaries redescend le long de l'Afrique, puis le courant nord-équatorial ramène l'eau vers les Antilles. Le courant froid du Labrador, en bleu, descend le long du Canada. En pointillés, les eaux refroidies plongent près du Groenland et repartent vers le sud en profondeur.">
+    <defs>
+      <marker id="mh" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.2" markerHeight="3.2" orient="auto"><path d="M0 0L10 5L0 10z" fill="#d2452b"/></marker>
+      <marker id="mo" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#e0902b"/></marker>
+      <marker id="mc" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="3.6" markerHeight="3.6" orient="auto"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <marker id="md" viewBox="0 0 10 10" refX="5" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M0 0L10 5L0 10z" fill="#3a4f8c"/></marker>
+    </defs>
+    <rect class="sea" x="0" y="34" width="900" height="480" rx="8"/>
+    <g class="land"><path d="M0 40 L188 40 L262 117 L292 162 L330 187 L308 213 L352 216 L352 222 L300 229 L255 238 L225 251 L195 261 L180 283 L184 295 L165 302 L142 318 L150 347 L146 360 L135 347 L128 331 L82 328 L45 331 L22 354 L22 386 L38 402 L68 398 L98 382 L90 418 L120 424 L128 456 L165 466 L172 469 L188 453 L218 443 L285 453 L300 469 L360 488 L375 514 L0 514Z"/><path d="M210 34 L615 34 L600 72 L562 85 L488 101 L428 136 L390 130 L352 98 L330 66 L262 40Z"/><path d="M570 101 L645 96 L649 104 L615 114 L581 112Z"/><path d="M900 34 L900 69 L855 85 L825 114 L788 130 L791 146 L810 149 L829 139 L840 162 L814 168 L810 178 L784 184 L765 194 L739 203 L716 210 L739 226 L739 242 L682 245 L682 270 L682 283 L705 290 L735 285 L750 274 L772 254 L772 243 L795 245 L818 236 L840 238 L870 258 L885 264 L900 267Z"/><path d="M900 315 L825 306 L825 283 L750 290 L706 291 L675 328 L652 344 L630 366 L622 386 L626 424 L619 426 L638 450 L652 462 L675 482 L698 491 L750 485 L900 494 L900 514 L620 514Z"/><path d="M709 200 L761 194 L763 182 L746 174 L735 163 L728 145 L712 145 L705 158 L712 168 L728 171 L716 179 L720 189 L709 189Z"/><path d="M705 187 L705 171 L690 166 L675 174 L675 190Z"/><path d="M112 379 L150 372 L195 392 L165 389Z"/></g>
+    <rect x="0" y="0" width="900" height="34" fill="var(--card)"/>
+    <text class="t" x="0" y="22">Les grands courants de surface de l'Atlantique Nord (carte stylisée et approximative)</text>
+    <!-- retour profond -->
+    <path class="dp" d="M480 140 Q445 200 432 250 Q420 300 424 340 L427 366" marker-end="url(#md)"/>
+    <circle cx="480" cy="140" r="9" fill="none" stroke="var(--deep)" stroke-width="2.5"/>
+    <!-- courants -->
+    <path class="cool" d="M278 91 Q308 142 330 162 Q352 181 362 198 Q371 216 351 229 Q330 240 292 246 Q262 252 240 258 L222 263" marker-end="url(#mc)"/>
+    <path class="tep" d="M518 251 Q570 277 589 296 Q608 315 604 341 Q600 366 592 386 L587 400" marker-end="url(#mo)"/>
+    <path class="tep" d="M585 405 Q525 421 469 422 Q412 424 364 419 Q315 414 285 400 Q255 386 229 374 Q202 363 180 360 L166 358" marker-end="url(#mo)"/>
+    <path class="warm" d="M142 361 Q152 347 153 338 Q154 328 161 318 Q169 309 180 300 Q191 291 208 284 Q225 277 255 271 Q285 265 330 260 Q375 254 420 253 Q465 251 491 251 L518 251"/>
+    <path class="warm" d="M518 251 Q562 219 589 203 Q615 187 638 173 Q660 158 686 144 Q712 130 739 118 Q765 107 791 96 L805 90" marker-end="url(#mh)"/>
+    <!-- étiquettes courants -->
+    <text class="hw" x="232" y="306">Gulf Stream</text>
+    <text class="s" x="232" y="324">≈ 100 km de large</text>
+    <text class="hw" x="540" y="206" transform="rotate(-29 540 206)">Dérive nord-atlantique</text>
+    <text class="b" x="612" y="300" fill="#c0741f">Courant</text>
+    <text class="b" x="612" y="317" fill="#c0741f">des Canaries</text>
+    <text class="b" x="170" y="456">Courant nord-équatorial</text>
+    <text class="cw" x="364" y="170">Courant</text>
+    <text class="cw" x="364" y="188">du Labrador</text>
+    <text class="s" x="496" y="140">eaux qui plongent</text>
+    <text class="dw" x="414" y="346" text-anchor="end">retour vers le sud</text>
+    <text class="dw" x="414" y="363" text-anchor="end">en profondeur</text>
+    <text class="b" x="497" y="276" text-anchor="middle">partage</text>
+    <text class="s" x="497" y="293" text-anchor="middle">40° N – 30° O</text>
+    <!-- lieux -->
+    <text class="s" x="176" y="292" text-anchor="end">cap Hatteras</text>
+    <text class="s" x="96" y="314">Floride</text>
+    <text class="s" x="38" y="358">golfe du</text>
+    <text class="s" x="38" y="374">Mexique</text>
+    <text class="lt" x="40" y="160">AMÉRIQUE DU NORD</text>
+    <text class="lt" x="380" y="66">GROENLAND</text>
+    <text class="lt" x="790" y="206">EUROPE</text>
+    <text class="lt" x="740" y="404">AFRIQUE</text>
+    <text class="s" x="810" y="110">Norvège</text>
+    <!-- légende -->
+    <rect class="chip" x="16" y="44" width="196" height="92" rx="8"/>
+    <path class="warm" d="M30 63 H60"/><text class="s" x="70" y="68">eau chaude</text>
+    <path class="tep" d="M30 85 H60"/><text class="s" x="70" y="90">eau qui se refroidit</text>
+    <path class="cool" d="M30 107 H60"/><text class="s" x="70" y="112">eau froide</text>
+    <path class="dp" d="M30 125 H60"/><text class="s" x="70" y="130">en profondeur</text>
+  </svg>
+  <p class="cap">Les courants forment une boucle dans le sens des aiguilles d'une montre : c'est le gyre subtropical. Tracés et côtes simplifiés ; la position du Gulf Stream varie au fil des saisons.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom</dt><dd>« Courant du Golfe », en référence au golfe du Mexique</dd>
+    <dt>Départ</dt><dd>Détroit de Floride, entre la Floride et les Bahamas</dd>
+    <dt>Taille</dt><dd>Environ 100 km de large et 800 à 1 200 m de profondeur</dd>
+    <dt>Vitesse</dt><dd>Jusqu'à 2,5 m/s en surface, soit environ 9 km/h</dd>
+    <dt>Température</dt><dd>Au large de la Floride, au moins 24 °C en hiver, souvent 29 °C en été</dd>
+    <dt>Débit</dt><dd>30 millions de m³/s en Floride, environ 150 millions au sud de Terre-Neuve</dd>
+    <dt>Moteurs</dt><dd>Surtout les vents (alizés et vents d'ouest) et la rotation de la Terre</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">📏</span>Une puissance hors norme</h2>
+  <svg viewBox="0 0 460 250" role="img" aria-label="Diagramme en barres des débits : Gulf Stream dans le détroit de Floride, 30 millions de mètres cubes par seconde ; au sud de Terre-Neuve, 150 millions ; tous les fleuves qui se jettent dans l'Atlantique réunis, 0,6 million, soit une barre presque invisible.">
+    <text class="t" x="0" y="20">Débit, en millions de m³ par seconde</text>
+    <text class="b" x="0" y="52">Au sud de Terre-Neuve</text>
+    <rect class="bar" x="0" y="60" width="400" height="24" rx="4"/>
+    <text class="b" x="408" y="78">150</text>
+    <text class="b" x="0" y="118">Détroit de Floride</text>
+    <rect class="bar" x="0" y="126" width="80" height="24" rx="4"/>
+    <text class="b" x="88" y="144">30</text>
+    <text class="b" x="0" y="184">Tous les fleuves de l'Atlantique</text>
+    <rect class="bar2" x="0" y="192" width="2.5" height="24"/>
+    <text class="b" x="10" y="210">0,6</text>
+    <text class="s" x="0" y="242">1 million de m³/s = 1 sverdrup (Sv)</text>
+  </svg>
+  <p class="cap">Le débit grossit en route : le courant entraîne les eaux voisines.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>22 avril 1513</b><span>L'expédition espagnole de Juan Ponce de León, avec le pilote Antón de Alaminos, note près de la Floride un courant plus fort que le vent. Les navires espagnols l'utiliseront ensuite pour rentrer des Caraïbes vers l'Espagne.</span></li>
+    <li><b>1768</b><span>À Londres, Benjamin Franklin s'étonne que les paquebots-poste anglais mettent des semaines de plus que les navires marchands américains pour traverser.</span></li>
+    <li><b>1769</b><span>Avec son cousin Timothy Folger, capitaine baleinier de Nantucket, Franklin fait imprimer à Londres une carte du Gulf Stream. Les capitaines britanniques l'ignorent largement.</span></li>
+    <li><b>1855</b><span>Le lieutenant de marine américain Matthew Fontaine Maury publie <i>The Physical Geography of the Sea</i> et y fait du Gulf Stream la cause des hivers doux de l'Europe.</span></li>
+    <li><b>1958</b><span>L'océanographe Henry Stommel souligne que très peu d'eau du golfe du Mexique se trouve en réalité dans le courant.</span></li>
+    <li><b>1992</b><span>Lancement du satellite TOPEX/Poseidon : la hauteur de la mer, mesurée en continu, permet de suivre le courant presque en temps réel.</span></li>
+    <li><b>2002</b><span>Le climatologue Richard Seager (université Columbia) publie une étude selon laquelle les vents comptent davantage que le Gulf Stream dans la douceur des hivers européens.</span></li>
+    <li><b>2021</b><span>Le 6<sup>e</sup> rapport du GIEC juge que la circulation de retournement atlantique va très probablement ralentir au XXI<sup>e</sup> siècle, mais que le Gulf Stream lui-même ne s'arrêtera pas.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🗺️</span>La carte de Franklin et Folger (1769)</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/39/Franklin-Folger_Gulf_Stream_chart%2C_London%2C_1769_version%2C_LOC.jpg/1280px-Franklin-Folger_Gulf_Stream_chart%2C_London%2C_1769_version%2C_LOC.jpg" alt="Carte marine gravée en noir et blanc de la côte est de l'Amérique du Nord, de la Floride à Terre-Neuve : une large bande ombrée, le Gulf Stream, part de la pointe de la Floride, longe la côte puis s'élargit vers l'est en pleine mer ; à droite, un encadré de texte donne des conseils de navigation." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Partie supérieure gauche de la carte du Gulf Stream de Benjamin Franklin et Timothy Folger, imprimée à Londres en 1769 (exemplaire de la Bibliothèque du Congrès). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Franklin-Folger_Gulf_Stream_chart,_London,_1769_version,_LOC.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le courant de Floride</h3><p>Premier tronçon, du détroit de Floride au cap Hatteras : proche de la côte, stable et très chaud.</p></div>
+    <div><h3>La dérive nord-atlantique</h3><p>Le prolongement vers l'Europe, plus lent et diffus ; c'est souvent elle que l'on appelle « Gulf Stream » dans les médias.</p></div>
+    <div><h3>Le courant du Labrador</h3><p>Courant froid qui descend du nord. La limite entre les deux eaux forme une frontière nette.</p></div>
+    <div><h3>Le gyre subtropical</h3><p>Grande boucle de courants tournant dans le sens horaire, entretenue par les alizés et les vents d'ouest.</p></div>
+    <div><h3>L'AMOC</h3><p>Circulation de retournement : l'eau refroidie au nord plonge et repart vers le sud en profondeur.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi un courant si fort à l'ouest ?</b> Dans l'Atlantique Nord, les alizés poussent l'eau vers l'ouest sous les tropiques, et les vents d'ouest la renvoient vers l'est aux latitudes moyennes. L'océan se met à tourner en une vaste boucle. Mais, à cause de la rotation de la Terre, cette boucle n'est pas symétrique : le retour vers le nord se concentre en un courant étroit et rapide collé au bord ouest de l'océan. Les océanographes parlent d'« intensification occidentale ». Le Kuroshio, au large du Japon, est son équivalent dans le Pacifique.</p>
+  <p><b>Méandres et anneaux.</b> Après le cap Hatteras, le courant ondule. Certains méandres se referment et se détachent en tourbillons isolés, à cœur chaud ou à cœur froid. Ces « anneaux » emportent avec eux leur eau, leur sel et leurs organismes, puis s'estompent en quelques jours ou quelques semaines.</p>
+  <p><b>La douceur européenne, une question d'air autant que d'eau.</b> Paris est un peu plus au nord que Montréal, mais ses hivers sont bien plus doux. Au XIX<sup>e</sup> siècle, Maury attribuait cet écart au Gulf Stream. En 2002, les modèles de Richard Seager ont montré que l'essentiel tient aux vents dominants : l'Europe de l'Ouest reçoit un air océanique doux venu du sud-ouest, tandis que l'est du Canada reçoit un air froid venu du nord-ouest. La chaleur transportée par l'océan compte surtout pour la Norvège, où les ports restent libres de glace au-delà du cercle polaire. Le débat n'est pas clos : de nombreux travaux soulignent l'influence du courant sur les tempêtes et sur la position du courant-jet.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le réchauffement et la fonte des glaces adoucissent et réchauffent l'eau de surface au nord : elle plonge moins bien, ce qui ralentit la circulation de retournement. Ce ralentissement pourrait faire monter la mer le long de la côte nord-américaine, modifier les pluies en Europe et renforcer les tempêtes de l'Atlantique Nord.</p>
+  <p>Le Gulf Stream, lui, est d'abord poussé par les vents : il devrait ralentir un peu, mais pas disparaître. Ses eaux chaudes nourrissent aussi les cyclones qui le longent, comme l'ouragan Sandy en 2012.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les baleiniers de Nantucket repéraient le courant à la couleur et à la température de l'eau, et même au comportement des baleines.</li>
+    <li>Grâce à la dérive nord-atlantique, Tromsø, en Norvège, est la troisième plus grande ville du monde au nord du cercle polaire arctique.</li>
+    <li>Le courant emporte vers le nord des poissons tropicaux : on en croise jusqu'au large du Massachusetts au printemps et en été.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Il vient du golfe du Mexique. »</b> Pas vraiment : malgré son nom, son eau vient surtout de l'Atlantique tropical, apportée par le courant nord-équatorial et le courant des Antilles.</li>
+    <li><b>« Sans lui, l'Europe aurait le climat du Canada. »</b> Non : les vents d'ouest venus de l'océan expliquent l'essentiel de l'écart ; l'effet du courant est fort surtout en Norvège.</li>
+    <li><b>« Le Gulf Stream va s'arrêter. »</b> C'est la circulation de retournement (AMOC) qui pourrait s'affaiblir fortement. Le Gulf Stream, mû par les vents, continuerait de couler.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Gyre</b></dt><dd style="margin:0 0 8px">Immense boucle de courants marins qui tourne autour d'un bassin océanique.</dd>
+    <dt><b>Sverdrup (Sv)</b></dt><dd style="margin:0 0 8px">Unité de débit des océanographes : un million de m³ par seconde.</dd>
+    <dt><b>Circulation thermohaline</b></dt><dd style="margin:0 0 8px">Mouvement des eaux causé par leurs différences de température et de salinité, donc de densité.</dd>
+    <dt><b>AMOC</b></dt><dd style="margin:0 0 8px">Sigle anglais de la circulation méridienne de retournement atlantique.</dd>
+    <dt><b>Courant de bord ouest</b></dt><dd style="margin:0">Courant rapide et étroit qui longe la côte ouest d'un bassin océanique, comme le Gulf Stream ou le Kuroshio.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le Gulf Stream doit sa première vraie carte à la poste : Benjamin Franklin voulait comprendre pourquoi le courrier mettait plus de temps à traverser l'Atlantique que les cargaisons des marchands. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Où le Gulf Stream quitte-t-il la côte américaine pour partir vers le large ?</summary><p>Au cap Hatteras, en Caroline du Nord, vers 36° de latitude nord.</p></details>
+  <details><summary>2. Quel est le principal moteur du Gulf Stream ?</summary><p>Les vents (alizés et vents d'ouest), combinés à la rotation de la Terre, qui concentre le courant contre le bord ouest de l'océan.</p></details>
+  <details><summary>3. Quel pays européen profite le plus de la chaleur apportée par l'océan ?</summary><p>La Norvège : ses côtes restent presque partout libres de glace toute l'année, même au-delà du cercle polaire.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Erik Orsenna, <i>Portrait du Gulf Stream : éloge des courants</i> (Seuil, 2005) ; Bruno Voituriez, <i>Le Gulf Stream</i> (UNESCO, 2006).</li>
+    <li><b>Écouter :</b> « Gulf Stream, panne de courant ? », <i>La Méthode scientifique</i>, France Culture, 24 mars 2021.</li>
+    <li><b>Fiches liées à faire :</b> El Niño · la circulation thermohaline · Benjamin Franklin</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Gulf_Stream">Wikipédia – Gulf Stream</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Gulf_Stream">Wikipedia – Gulf Stream</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
