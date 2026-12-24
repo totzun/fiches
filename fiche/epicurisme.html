@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'épicurisme</title>
+<meta name="description" content="Fiche de culture générale : l'épicurisme, la philosophie du Jardin fondée par Épicure à Athènes en 306 av. J.-C., qui cherche le bonheur dans un plaisir sobre et la paix de l'âme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eceff3,#1d212a);--bg:light-dark(#fbfaf8,#121317);--ink:light-dark(#191b22,#eceef3);--mute:light-dark(#585d6b,#a6acba);--line:light-dark(#e1e3e8,#2d313c);--card:light-dark(#fff,#1a1c23);--chip:light-dark(#f2f4f7,#232834);--cl:light-dark(#4a5568,#aab7cc)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.97}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .wt{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--card);stroke:var(--cl);stroke-width:2}
+.fig .ln{stroke:var(--cl);stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.rem{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,190px),1fr));gap:10px;margin:4px 0 14px}.rem div{background:var(--chip);border-radius:10px;padding:10px 12px}.rem b{display:block;color:var(--cl)}.rem span{font-size:15px;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie &amp; Religions · Antiquité</span>
+  <h1>L'épicurisme</h1>
+  <p><b>En une phrase :</b> la philosophie du « Jardin », fondée par Épicure à Athènes en 306 av. J.-C., qui place le bonheur dans le plaisir, mais un plaisir sobre : ne plus souffrir, ne plus avoir peur, vivre entre amis.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le plaisir est le bien suprême… compris comme absence de douleur.</b> Le but est l'<i>ataraxie</i> (une âme sans trouble) et l'<i>aponie</i> (un corps sans souffrance), pas l'accumulation des jouissances.</li>
+    <li><b>Il faut trier ses désirs.</b> Satisfaire ceux qui sont naturels et nécessaires, se méfier des autres, écarter les désirs vains (gloire, richesse), qui n'ont pas de fin.</li>
+    <li><b>Une physique qui libère de la peur.</b> Tout est fait d'atomes et de vide : l'âme se disperse à la mort, et les dieux ne s'occupent pas de nous. Il n'y a donc rien à craindre ni de la mort ni du ciel.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌿</span>Le tri des désirs</h2>
+  <svg viewBox="0 0 900 476" role="img" aria-label="Arbre des désirs selon Épicure. Les désirs se divisent en désirs naturels et désirs vains, qui ne sont ni naturels ni nécessaires. Les désirs naturels se divisent à leur tour : les nécessaires, pour le bonheur, pour la tranquillité du corps et pour la vie même, par exemple boire quand on a soif, sont à satisfaire ; les seulement naturels, qui varient le plaisir sans supprimer de douleur, comme les mets raffinés, sont à prendre avec mesure ou à laisser. Les désirs vains, sans limite, nés d'opinions creuses, comme les couronnes et les statues, sont à écarter. Le but : l'ataraxie, une âme sans trouble, et l'aponie, un corps sans douleur.">
+    <text class="t" x="20" y="26">La classification des désirs (d'après la Lettre à Ménécée et les Maximes capitales)</text>
+    <!-- liens -->
+    <path class="ln" d="M450 90 V110 H300 V130 M450 110 H740 V130"/>
+    <path class="ln" d="M300 184 V202 H155 V220 M300 202 H440 V220"/>
+    <path class="ln" d="M740 184 V220"/>
+    <!-- racine -->
+    <rect class="box" x="360" y="44" width="180" height="46" rx="10"/>
+    <text class="h" x="450" y="73" text-anchor="middle">Les désirs</text>
+    <!-- niveau 1 -->
+    <rect class="chip" x="170" y="130" width="260" height="54" rx="10"/>
+    <text class="b" x="300" y="152" text-anchor="middle">Naturels</text>
+    <text class="s" x="300" y="172" text-anchor="middle">inscrits dans notre nature</text>
+    <rect class="chip" x="600" y="130" width="280" height="54" rx="10"/>
+    <text class="b" x="740" y="152" text-anchor="middle">Vains</text>
+    <text class="s" x="740" y="172" text-anchor="middle">ni naturels ni nécessaires</text>
+    <!-- niveau 2 -->
+    <rect class="chip" x="20" y="220" width="270" height="150" rx="10"/>
+    <text class="b" x="155" y="245" text-anchor="middle">Nécessaires</text>
+    <g class="s"><text x="38" y="270">• pour le bonheur</text><text x="38" y="290">• pour la tranquillité du corps</text><text x="38" y="310">• pour la vie même</text></g>
+    <text class="s" x="155" y="345" text-anchor="middle" font-style="italic">ex. : boire quand on a soif</text>
+    <rect class="chip" x="310" y="220" width="260" height="150" rx="10"/>
+    <text class="b" x="440" y="245" text-anchor="middle">Seulement naturels</text>
+    <text class="s" x="440" y="270" text-anchor="middle">ils varient le plaisir</text>
+    <text class="s" x="440" y="290" text-anchor="middle">sans supprimer de douleur</text>
+    <text class="s" x="440" y="345" text-anchor="middle" font-style="italic">ex. : les mets raffinés</text>
+    <rect class="chip" x="600" y="220" width="280" height="150" rx="10"/>
+    <text class="b" x="740" y="245" text-anchor="middle">Sans limite</text>
+    <text class="s" x="740" y="270" text-anchor="middle">nés d'opinions creuses,</text>
+    <text class="s" x="740" y="290" text-anchor="middle">ils ne sont jamais rassasiés</text>
+    <text class="s" x="740" y="345" text-anchor="middle" font-style="italic">ex. : couronnes, statues, gloire</text>
+    <!-- verdicts -->
+    <rect x="20" y="384" width="270" height="38" rx="8" fill="#2f7a52"/>
+    <text class="wt" x="155" y="408" text-anchor="middle">✔ À satisfaire</text>
+    <rect x="310" y="384" width="260" height="38" rx="8" fill="#a8701c"/>
+    <text class="wt" x="440" y="408" text-anchor="middle">≈ Avec mesure, ou s'en passer</text>
+    <rect x="600" y="384" width="280" height="38" rx="8" fill="#a23b3b"/>
+    <text class="wt" x="740" y="408" text-anchor="middle">✘ À écarter</text>
+    <!-- but -->
+    <rect class="box" x="20" y="434" width="860" height="36" rx="8"/>
+    <text class="b" x="450" y="457" text-anchor="middle">But : l'ataraxie (une âme sans trouble) et l'aponie (un corps sans douleur)</text>
+  </svg>
+  <p class="cap">Épicure ne condamne aucun plaisir en soi : il compare, pour chacun, le plaisir qu'il apporte et les peines qu'il risque d'entraîner. C'est le « calcul des plaisirs ».</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Fondateur</dt><dd>Épicure (341-270 av. J.-C.), né à Samos</dd>
+    <dt>École</dt><dd>Le Jardin, à Athènes, à partir de 306 av. J.-C.</dd>
+    <dt>Époque</dt><dd>Période hellénistique, après la mort d'Alexandre le Grand</dd>
+    <dt>Doctrine</dt><dd>Matérialisme atomiste, morale du plaisir mesuré</dd>
+    <dt>Textes conservés</dt><dd>Trois lettres (à Hérodote, à Pythoclès, à Ménécée), les 40 <i>Maximes capitales</i>, les <i>Sentences vaticanes</i></dd>
+    <dt>Grand disciple latin</dt><dd>Lucrèce, auteur du poème <i>De la nature</i> (<i>De rerum natura</i>)</dd>
+    <dt>Rival</dt><dd>Le stoïcisme, fondé à la même époque</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🏡</span>La vie au Jardin</h2>
+  <p>Épicure enseigne hors des murs d'Athènes, dans une maison avec jardin où il vit avec ses amis et disciples. Fait rare à l'époque, des femmes et des esclaves y sont admis.</p>
+  <p>La vie y est simple et frugale. On n'y fait pas de grands discours publics : on discute, on s'entraide. L'amitié est au cœur de la doctrine. La devise prêtée à l'école, « vis caché », invite à fuir la vie politique et la course aux honneurs, sources d'inquiétude.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">💊</span>Le « quadruple remède »</h2>
+  <p>Les épicuriens résumaient leur sagesse en quatre formules, le <i>tetrapharmakos</i>, transmis notamment par l'épicurien Philodème :</p>
+  <div class="rem">
+    <div><b>1. Les dieux</b><span>ne sont pas à craindre : bienheureux, ils ne s'occupent pas de nous.</span></div>
+    <div><b>2. La mort</b><span>n'est pas à redouter : quand elle est là, nous ne sommes plus.</span></div>
+    <div><b>3. Le bien</b><span>est facile à obtenir : peu de chose suffit au bonheur.</span></div>
+    <div><b>4. La douleur</b><span>est facile à supporter : intense, elle est brève ; longue, elle est légère.</span></div>
+  </div>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/8/8f/Tetrapharmakos_PHerc_1005_col_5.png" alt="Dessin en noir et blanc d'un fragment de papyrus : sept lignes de lettres grecques majuscules, sans espaces entre les mots, aux bords irréguliers." loading="lazy" style="width:100%;max-width:467px;height:auto;border-radius:10px;display:block;margin:0 auto;background:#fff" onerror="this.closest('figure').remove()">
+    <figcaption>Le <i>tetrapharmakos</i> sur un papyrus carbonisé d'Herculanum (PHerc. 1005, colonne 5) : on y lit en grec « le dieu, sans crainte ; la mort, sans inquiétude… ». Dessin de Giuseppe (?) Casanova, 1803-1806, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Tetrapharmakos_PHerc_1005_col_5.png">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>341 av. J.-C.</b><span>Naissance d'Épicure à Samos, île de la mer Égée, dans une famille de colons athéniens.</span></li>
+    <li><b>310-306</b><span>Il enseigne à Mytilène puis à Lampsaque, où il rassemble ses premiers fidèles.</span></li>
+    <li><b>306 av. J.-C.</b><span>Installation à Athènes et fondation du Jardin.</span></li>
+    <li><b>270 av. J.-C.</b><span>Mort d'Épicure, probablement de calculs rénaux, après quatorze jours de souffrances qu'il dit supporter dans la joie du souvenir de ses conversations.</span></li>
+    <li><b>Ier s. av. J.-C.</b><span>Le poète latin Lucrèce expose la doctrine dans un long poème, <i>De la nature</i> ; en Campanie, Philodème enseigne autour d'une riche bibliothèque.</span></li>
+    <li><b>79 apr. J.-C.</b><span>L'éruption du Vésuve ensevelit Herculanum et la villa des Papyrus, dont la bibliothèque épicurienne est carbonisée mais conservée.</span></li>
+    <li><b>1417</b><span>Un manuscrit du poème de Lucrèce est retrouvé en Allemagne par l'humaniste italien Le Pogge : l'atomisme revient dans la pensée européenne.</span></li>
+    <li><b>Vers 1750</b><span>Découverte des rouleaux d'Herculanum, parmi lesquels des fragments du grand traité d'Épicure, <i>De la nature</i>.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les concepts clés</h2>
+  <div class="mini">
+    <div><h3>Ataraxie</h3><p>L'absence de trouble de l'âme : le vrai nom du bonheur pour Épicure.</p></div>
+    <div><h3>Atomes et vide</h3><p>Tout ce qui existe, l'âme et les dieux compris, est fait d'atomes qui se meuvent dans le vide.</p></div>
+    <div><h3>Clinamen</h3><p>Une légère déviation spontanée des atomes : elle permet leurs rencontres et laisse place à la liberté.</p></div>
+    <div><h3>La sensation</h3><p>Le critère de la vérité : nos sens ne mentent pas, ce sont nos jugements qui se trompent.</p></div>
+    <div><h3>L'amitié (philia)</h3><p>Le plus grand des biens que procure la sagesse pour une vie heureuse.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une philosophie pour temps troublés.</b> Épicure naît au moment où le monde grec bascule : après la mort d'Alexandre le Grand (323 av. J.-C.), les cités perdent leur indépendance et les guerres entre ses successeurs se multiplient. Comme les stoïciens, Épicure ne promet pas de changer le monde. Il propose une méthode pour être heureux malgré lui : une médecine de l'âme.</p>
+  <p><b>Un plaisir « en repos ».</b> Avant lui, le philosophe Aristippe de Cyrène faisait l'éloge des plaisirs intenses et immédiats. Épicure prend le contre-pied : le plus grand plaisir est la suppression de toute douleur. Une fois la faim calmée, manger davantage ne rend pas plus heureux, cela varie seulement le plaisir. D'où une vie frugale, où le pain et l'eau suffisent et où un pot de fromage devient un festin.</p>
+  <p><b>La physique au service de la sérénité.</b> Épicure reprend l'atomisme de Démocrite, en lui ajoutant le <i>clinamen</i> pour échapper au destin. Si tout est atomes, l'âme se défait à la mort : il n'y a ni enfer ni châtiment à craindre. « La mort n'est rien pour nous », écrit-il à Ménécée : tant que nous sommes là, elle n'est pas là ; quand elle est là, nous ne sommes plus. Les dieux existent, mais vivent heureux, loin des affaires humaines : inutile de les craindre ou de les supplier.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'épicurisme a nourri toute une lignée de penseurs matérialistes : Gassendi au XVII<sup>e</sup> siècle, Diderot et d'Holbach au siècle des Lumières, puis Marx, qui consacre sa thèse en 1841 à Démocrite et Épicure.</p>
+  <p>Son tri des désirs parle à notre époque de consommation : il invite à distinguer ce dont on a vraiment besoin de ce qu'on désire parce que les autres le désirent. On le retrouve dans les réflexions sur la sobriété et le « bien-vivre ».</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Dans la <i>Divine Comédie</i>, Dante place les philosophes grecs aux Limbes… sauf Épicure, relégué au sixième cercle de l'Enfer, celui des hérétiques.</li>
+    <li>Le poète latin Horace se décrivait lui-même, avec humour, comme un « porc du troupeau d'Épicure ».</li>
+    <li>Selon Diogène Laërce, Épicure aurait écrit quelque 300 rouleaux ; presque tous sont perdus. L'essentiel de ce qu'on a de lui tient en quelques dizaines de pages.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Un épicurien, c'est un bon vivant qui ne se refuse rien. »</b> C'est une caricature ancienne, née de la confusion avec Aristippe. Épicure prône un plaisir sobre et le renoncement aux désirs vains.</li>
+    <li><b>« Épicure était athée. »</b> Non : il admet l'existence des dieux. Il nie seulement qu'ils interviennent dans le monde.</li>
+    <li><b>« Épicurisme et stoïcisme, c'est pareil. »</b> Tous deux visent la paix de l'âme, mais pour Épicure le bien est le plaisir ; pour les stoïciens, c'est la vertu seule.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Ataraxie</b></dt><dd style="margin:0 0 8px">Tranquillité de l'âme, absence de trouble.</dd>
+    <dt><b>Aponie</b></dt><dd style="margin:0 0 8px">Absence de douleur physique.</dd>
+    <dt><b>Hédonisme</b></dt><dd style="margin:0 0 8px">Doctrine qui fait du plaisir le but de la vie (du grec <i>hêdonê</i>, plaisir).</dd>
+    <dt><b>Atomisme</b></dt><dd style="margin:0 0 8px">Théorie selon laquelle la matière est faite de particules insécables, les atomes.</dd>
+    <dt><b>Tetrapharmakos</b></dt><dd style="margin:0">« Quadruple remède » : les quatre maximes qui résument l'éthique épicurienne.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Être épicurien, au sens d'Épicure, c'est se contenter de pain, d'eau et d'amis. Son grand luxe ? Se faire envoyer un petit pot de fromage pour faire bombance. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quels sont les trois types de désirs selon Épicure ?</summary><p>Les désirs naturels et nécessaires (à satisfaire), les désirs seulement naturels (avec mesure) et les désirs vains, ni naturels ni nécessaires (à écarter).</p></details>
+  <details><summary>2. Pourquoi, selon Épicure, la mort n'est-elle « rien pour nous » ?</summary><p>Parce que tant que nous vivons, la mort n'est pas là, et quand elle est là, nous ne sommes plus : nous ne la rencontrons jamais.</p></details>
+  <details><summary>3. Quel poète latin a exposé la doctrine d'Épicure dans un long poème ?</summary><p>Lucrèce, avec son poème <i>De la nature</i> (<i>De rerum natura</i>), au I<sup>er</sup> siècle av. J.-C.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> la <i>Lettre à Ménécée</i> d'Épicure, une dizaine de pages qui résument toute sa morale ; puis le poème de Lucrèce, <i>De la nature</i>.</li>
+    <li><b>Lire :</b> Stephen Greenblatt, <i>Quattrocento</i>, récit de la redécouverte du manuscrit de Lucrèce en 1417.</li>
+    <li><b>Écouter :</b> la série de France Culture « L'épicurisme, une pensée qui nous veut du bien » (2023).</li>
+    <li><b>Fiche liée :</b> <a href="stoicisme.html">Le stoïcisme</a>, la grande école rivale.</li>
+    <li><b>Fiches à faire :</b> Démocrite et l'atomisme · Lucrèce · la villa des Papyrus d'Herculanum</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/%C3%89picurisme">Wikipédia – Épicurisme</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/%C3%89picure">Wikipédia – Épicure</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
