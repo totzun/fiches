@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La théorie de l'évolution de Darwin</title>
+<meta name="description" content="Fiche de culture générale : la théorie de l'évolution par sélection naturelle de Charles Darwin, publiée dans L'Origine des espèces le 24 novembre 1859.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8db4f0);--dk:light-dark(#1d3f7c,#3d6fc4);--lt:light-dark(#c9d9f0,#e6eefb);--no:#d0661b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dk{fill:var(--dk);stroke:var(--ink);stroke-width:1.2}
+.fig .lt{fill:var(--lt);stroke:var(--ink);stroke-width:1.2}
+.fig .x{stroke:var(--no);stroke-width:3;stroke-linecap:round}
+.fig .br{stroke:var(--cl);stroke-width:4;fill:none;stroke-linecap:round;stroke-linejoin:round}
+.fig .ext{stroke:var(--mute);stroke-width:3;fill:none;stroke-linecap:round;stroke-dasharray:6 5}
+.fig .ax{stroke:var(--mute);stroke-width:1.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.pic{background:#fff;border-radius:10px;padding:6px}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Biologie</span>
+  <h1>La théorie de l'évolution de Darwin</h1>
+  <p><b>En une phrase :</b> en 1859, Charles Darwin montre que toutes les espèces descendent d'ancêtres communs et se transforment lentement, génération après génération, par la sélection naturelle des individus les mieux adaptés à leur milieu.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Les espèces ne sont pas fixes.</b> Elles se transforment au fil des générations et descendent d'ancêtres communs, selon un schéma en arbre qui se ramifie sans cesse.</li>
+    <li><b>Le moteur : la sélection naturelle.</b> Les individus d'une espèce diffèrent tous un peu. Ceux dont les traits conviennent le mieux au milieu laissent plus de descendants, qui héritent de ces traits.</li>
+    <li><b>Un livre fondateur.</b> <i>L'Origine des espèces</i> paraît à Londres le 24 novembre 1859. Alfred Russel Wallace était arrivé de son côté à la même idée : leurs textes avaient été présentés ensemble en 1858.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔄</span>La sélection naturelle en quatre temps</h2>
+  <svg viewBox="0 0 900 410" role="img" aria-label="Schéma en quatre étapes. 1, variation : dans une population, trois individus foncés et cinq clairs. 2, lutte pour l'existence : un foncé et quatre clairs meurent avant de se reproduire. 3, hérédité : les trois survivants, deux foncés et un clair, ont des petits qui leur ressemblent. 4, au fil des générations : les foncés, avantagés dans ce milieu, deviennent majoritaires. Une flèche revient au début : le processus recommence à chaque génération.">
+    <defs>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Exemple : un caractère foncé avantageux dans un milieu donné (schéma de principe)</text>
+    <!-- panneaux -->
+    <rect class="chip" x="20" y="46" width="190" height="250" rx="12"/>
+    <rect class="chip" x="240" y="46" width="190" height="250" rx="12"/>
+    <rect class="chip" x="460" y="46" width="190" height="250" rx="12"/>
+    <rect class="chip" x="680" y="46" width="190" height="250" rx="12"/>
+    <text class="h" x="36" y="76">1. Variation</text>
+    <text class="h" x="256" y="76">2. Lutte</text>
+    <text class="h" x="476" y="76">3. Hérédité</text>
+    <text class="h" x="696" y="76">4. Générations</text>
+    <!-- 1 -->
+    <circle class="dk" cx="55" cy="125" r="13"/><circle class="lt" cx="95" cy="125" r="13"/><circle class="lt" cx="135" cy="125" r="13"/><circle class="dk" cx="175" cy="125" r="13"/>
+    <circle class="lt" cx="55" cy="170" r="13"/><circle class="lt" cx="95" cy="170" r="13"/><circle class="dk" cx="135" cy="170" r="13"/><circle class="lt" cx="175" cy="170" r="13"/>
+    <text class="s" x="36" y="226">Aucun individu n'est</text>
+    <text class="s" x="36" y="246">identique à un autre :</text>
+    <text class="s" x="36" y="266">ici, 3 foncés, 5 clairs.</text>
+    <!-- 2 -->
+    <circle class="dk" cx="275" cy="125" r="13"/><circle class="lt" cx="315" cy="125" r="13"/><circle class="lt" cx="355" cy="125" r="13"/><circle class="dk" cx="395" cy="125" r="13"/>
+    <circle class="lt" cx="275" cy="170" r="13"/><circle class="lt" cx="315" cy="170" r="13"/><circle class="dk" cx="355" cy="170" r="13"/><circle class="lt" cx="395" cy="170" r="13"/>
+    <g class="x"><path d="M305 115l20 20M325 115l-20 20"/><path d="M345 115l20 20M365 115l-20 20"/><path d="M265 160l20 20M285 160l-20 20"/><path d="M385 160l20 20M405 160l-20 20"/><path d="M345 160l20 20M365 160l-20 20"/></g>
+    <text class="s" x="256" y="226">Il naît plus de petits</text>
+    <text class="s" x="256" y="246">que le milieu ne peut</text>
+    <text class="s" x="256" y="266">en nourrir : 5 meurent.</text>
+    <!-- 3 -->
+    <circle class="dk" cx="510" cy="122" r="13"/><circle class="lt" cx="555" cy="122" r="13"/><circle class="dk" cx="600" cy="122" r="13"/>
+    <path class="ax" d="M510 137v14M555 137v14M600 137v14"/>
+    <circle class="dk" cx="492" cy="170" r="9"/><circle class="dk" cx="517" cy="170" r="9"/><circle class="lt" cx="542" cy="170" r="9"/><circle class="lt" cx="567" cy="170" r="9"/><circle class="dk" cx="592" cy="170" r="9"/><circle class="dk" cx="617" cy="170" r="9"/>
+    <text class="s" x="476" y="226">Les survivants se</text>
+    <text class="s" x="476" y="246">reproduisent ; les petits</text>
+    <text class="s" x="476" y="266">leur ressemblent.</text>
+    <!-- 4 -->
+    <circle class="dk" cx="715" cy="125" r="13"/><circle class="dk" cx="755" cy="125" r="13"/><circle class="lt" cx="795" cy="125" r="13"/><circle class="dk" cx="835" cy="125" r="13"/>
+    <circle class="dk" cx="715" cy="170" r="13"/><circle class="dk" cx="755" cy="170" r="13"/><circle class="dk" cx="795" cy="170" r="13"/><circle class="dk" cx="835" cy="170" r="13"/>
+    <text class="s" x="696" y="226">Le trait avantageux</text>
+    <text class="s" x="696" y="246">se répand : la population</text>
+    <text class="s" x="696" y="266">a changé.</text>
+    <!-- flèches -->
+    <path d="M212 148H236" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <path d="M432 148H456" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <path d="M652 148H676" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <path d="M775 298V322H115V302" stroke="#1f5fbf" stroke-width="3" fill="none" marker-end="url(#ab)"/>
+    <text class="b" x="450" y="350" text-anchor="middle">Et on recommence à chaque génération, pendant des milliers de générations.</text>
+    <!-- légende -->
+    <circle class="dk" cx="40" cy="385" r="9"/><text class="s" x="56" y="390">trait avantageux dans ce milieu</text>
+    <circle class="lt" cx="320" cy="385" r="9"/><text class="s" x="336" y="390">trait désavantageux</text>
+    <g class="x"><path d="M550 378l14 14M564 378l-14 14"/></g><text class="s" x="574" y="390">mort avant de se reproduire</text>
+  </svg>
+  <p class="cap">Trois ingrédients suffisent : des différences entre individus, la transmission de ces différences, et une survie inégale. Aucun individu ne change : c'est la population qui change.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Auteur</dt><dd>Charles Darwin (1809-1882), naturaliste anglais</dd>
+    <dt>Co-découvreur</dt><dd>Alfred Russel Wallace, naturaliste britannique</dd>
+    <dt>Livre</dt><dd><i>On the Origin of Species by Means of Natural Selection</i>, chez John Murray, Londres</dd>
+    <dt>Parution</dt><dd>24 novembre 1859, 1 250 exemplaires, 15 shillings</dd>
+    <dt>Éditions</dt><dd>Six du vivant de Darwin, la dernière en 1872</dd>
+    <dt>Idée clé</dt><dd>Ascendance commune + sélection naturelle</dd>
+    <dt>Ce qui manquait</dt><dd>Les lois de l'hérédité, alors inconnues</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🐦</span>Les preuves de Darwin</h2>
+  <ul class="list">
+    <li><b>La répartition des espèces</b> : aux Galápagos, des oiseaux proches de ceux d'Amérique du Sud, mais différents d'une île à l'autre.</li>
+    <li><b>Les fossiles</b> : en Amérique du Sud, des animaux disparus apparentés aux espèces vivant sur place.</li>
+    <li><b>La sélection par les éleveurs</b> : les éleveurs de pigeons ont créé des races très différentes. La nature peut faire de même, en beaucoup plus de temps.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1809</b><span>Lamarck publie une théorie de la transformation des espèces. Le 12 février, naissance de Charles Darwin à Shrewsbury (Angleterre).</span></li>
+    <li><b>1831-1836</b><span>Tour du monde à bord du HMS <i>Beagle</i>, du 27 décembre 1831 au 2 octobre 1836. Escale aux Galápagos en 1835.</span></li>
+    <li><b>1838</b><span>En lisant l'<i>Essai sur le principe de population</i> de Malthus, Darwin conçoit la sélection naturelle.</span></li>
+    <li><b>1844</b><span>Il rédige un « Essai » de 230 pages, qu'il garde pour lui.</span></li>
+    <li><b>1858</b><span>Le 18 juin, il reçoit de Wallace un texte décrivant le même mécanisme. Le 1<sup>er</sup> juillet, leurs deux textes sont lus à la Société linnéenne de Londres.</span></li>
+    <li><b>24 nov. 1859</b><span>Parution de <i>L'Origine des espèces</i>. Les 1 250 exemplaires sont réservés par les libraires dès l'avant-veille.</span></li>
+    <li><b>1871</b><span><i>La Filiation de l'homme</i> applique la théorie à l'espèce humaine et développe la sélection sexuelle.</span></li>
+    <li><b>1930-1940</b><span>La « synthèse moderne » unit la sélection naturelle et la génétique héritée de Mendel.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌳</span>L'arbre de la vie</h2>
+  <svg viewBox="0 0 900 340" role="img" aria-label="Arbre schématique : un ancêtre commun en bas se divise en lignées qui se ramifient au fil du temps. Cinq espèces actuelles, A à E, sont au sommet ; B et C ont un ancêtre commun récent. Trois lignées s'arrêtent en chemin : ce sont des extinctions.">
+    <text class="t" x="20" y="26">Toutes les espèces descendent d'ancêtres communs (schéma de principe)</text>
+    <path class="ax" d="M150 300V70" marker-end="url(#ab2)"/>
+    <defs><marker id="ab2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker></defs>
+    <text class="s" x="140" y="90" text-anchor="end">aujourd'hui</text>
+    <text class="s" x="140" y="300" text-anchor="end">passé lointain</text>
+    <text class="s" x="140" y="195" text-anchor="end">temps</text>
+    <!-- branches -->
+    <path class="br" d="M450 300V240L310 180L240 90"/>
+    <path class="br" d="M310 180L370 130L340 90"/>
+    <path class="br" d="M370 130L410 90"/>
+    <path class="br" d="M450 240L600 180L660 130L630 90"/>
+    <path class="br" d="M660 130L740 90"/>
+    <path class="ext" d="M450 240L495 200"/>
+    <path class="ext" d="M600 180L560 125"/>
+    <path class="ext" d="M310 180L265 150"/>
+    <g class="x"><path d="M489 192l12 12M501 192l-12 12"/><path d="M554 117l12 12M566 117l-12 12"/><path d="M259 142l12 12M271 142l-12 12"/></g>
+    <circle cx="450" cy="300" r="8" fill="#1f5fbf"/>
+    <text class="b" x="470" y="318">ancêtre commun</text>
+    <text class="b" x="240" y="74" text-anchor="middle">A</text>
+    <text class="b" x="340" y="74" text-anchor="middle">B</text>
+    <text class="b" x="410" y="74" text-anchor="middle">C</text>
+    <text class="b" x="630" y="74" text-anchor="middle">D</text>
+    <text class="b" x="740" y="74" text-anchor="middle">E</text>
+    <text class="s" x="880" y="230" text-anchor="end">chaque fourche = une espèce</text>
+    <text class="s" x="880" y="250" text-anchor="end">qui se divise en deux</text>
+    <text class="s" x="880" y="280" text-anchor="end">× pointillés = lignée éteinte</text>
+  </svg>
+  <p class="cap">B et C sont « cousines » proches : leur dernier ancêtre commun est récent. A et E ne partagent qu'un ancêtre très ancien. Darwin a placé un arbre de ce genre dans <i>L'Origine des espèces</i>.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Dans les carnets de Darwin</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img class="pic" src="https://upload.wikimedia.org/wikipedia/commons/5/58/Darwin_tree.png" alt="Page manuscrite à l'encre : en haut, les mots « I think », puis un petit arbre ramifié partant d'un point numéroté 1, avec des branches marquées A, B, C et D ; dessous, plusieurs lignes d'écriture." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Le premier croquis d'arbre de l'évolution, précédé des mots « I think » (« Je pense »), dans un carnet de Darwin, 1837. Charles Darwin, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Darwin_tree.png">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img class="pic" src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/ae/Darwin%27s_finches_by_Gould.jpg/1280px-Darwin%27s_finches_by_Gould.jpg" alt="Gravure en noir et blanc de quatre têtes d'oiseaux numérotées : du gros bec massif et conique en haut à gauche au bec fin et pointu en bas à droite." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Quatre « pinsons de Darwin » des Galápagos aux becs très différents, gravure d'après John Gould (XIX<sup>e</sup> siècle). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Darwin%27s_finches_by_Gould.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs et notions clés</h2>
+  <div class="mini">
+    <div><h3>Charles Darwin</h3><p>Naturaliste anglais qui rassemble pendant vingt ans les preuves de sa théorie avant de la publier.</p></div>
+    <div><h3>Alfred Russel Wallace</h3><p>Naturaliste qui, depuis les îles Moluques, arrive seul à la même idée en 1858.</p></div>
+    <div><h3>Jean-Baptiste Lamarck</h3><p>Naturaliste français : dès 1809, il défend la transformation des espèces, mais avec un autre mécanisme.</p></div>
+    <div><h3>Thomas Malthus</h3><p>Économiste : les populations croissent plus vite que leurs ressources. L'idée inspire Darwin.</p></div>
+    <div><h3>Thomas Henry Huxley</h3><p>Biologiste, ardent défenseur de Darwin dans les débats publics.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Avant Darwin.</b> Au début du XIX<sup>e</sup> siècle, la plupart des savants pensent que chaque espèce a été créée telle quelle et ne change pas : c'est le fixisme. Quelques-uns, comme Lamarck en France, imaginent déjà une transformation des espèces. Mais ils manquent d'un mécanisme convaincant et de preuves.</p>
+  <p><b>Le mécanisme.</b> Darwin part de faits simples. Les individus d'une même espèce diffèrent tous un peu. Une partie de ces différences se transmet aux descendants. Et il naît bien plus de petits que le milieu ne peut en nourrir : c'est la « lutte pour l'existence ». Les individus un peu mieux adaptés survivent et se reproduisent davantage. Sur des milliers de générations, ces petits écarts s'accumulent, les populations divergent et finissent par former des espèces distinctes.</p>
+  <p><b>Une théorie confirmée et complétée.</b> Darwin ignorait comment se transmettent les caractères. La génétique, née des travaux de Mendel, a fourni la réponse au XX<sup>e</sup> siècle : la « synthèse moderne » des années 1930-1940 relie sélection naturelle et gènes. Puis la découverte de la structure de l'ADN a montré la parenté de tous les êtres vivants jusque dans leurs molécules.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La théorie de l'évolution est le cadre de toute la biologie moderne, de la classification des espèces à la médecine.</p>
+  <p>La sélection naturelle s'observe en direct : quand on utilise un antibiotique, les rares bactéries qui y résistent survivent et se multiplient. C'est pourquoi les médecins demandent de ne pas en abuser.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le mot « évolution » n'apparaît pas dans la première édition : Darwin ne l'emploie qu'en 1871, puis dans la 6<sup>e</sup> édition de 1872. Le livre se termine pourtant par le mot « evolved ».</li>
+    <li>Aux Galápagos, Darwin n'avait pas noté de quelle île venait chaque « pinson ». C'est l'ornithologue John Gould qui, en 1837, lui apprend qu'il s'agit d'espèces distinctes.</li>
+    <li>Darwin est enterré à l'abbaye de Westminster, à Londres, près de Newton.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« L'homme descend du singe. »</b> Non : l'homme et les grands singes actuels descendent d'un ancêtre commun. Ce sont des cousins, pas des ancêtres.</li>
+    <li><b>« La survie du plus fort. »</b> Non : l'expression est « survival of the fittest », du philosophe Herbert Spencer, reprise par Darwin en 1869. <i>Fittest</i> veut dire « le mieux adapté », pas « le plus fort ».</li>
+    <li><b>« Darwin a inventé l'idée d'évolution. »</b> Non : Lamarck et d'autres l'avaient proposée avant lui. Son apport : le mécanisme de la sélection naturelle et une masse de preuves.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Sélection naturelle</b></dt><dd style="margin:0 0 8px">Survie et reproduction plus fréquentes des individus les mieux adaptés à leur milieu.</dd>
+    <dt><b>Sélection artificielle</b></dt><dd style="margin:0 0 8px">Choix des reproducteurs par l'éleveur ou l'agriculteur.</dd>
+    <dt><b>Fixisme</b></dt><dd style="margin:0 0 8px">Idée que les espèces ne changent pas depuis leur apparition.</dd>
+    <dt><b>Ascendance commune</b></dt><dd style="margin:0 0 8px">Fait que des espèces différentes ont un ancêtre partagé.</dd>
+    <dt><b>Spéciation</b></dt><dd style="margin:0 0 8px">Formation d'une nouvelle espèce à partir d'une population existante.</dd>
+    <dt><b>Sélection sexuelle</b></dt><dd style="margin:0">Avantage donné par les traits qui aident à séduire un partenaire, comme la queue du paon.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Darwin a attendu vingt ans avant de publier sa théorie. Il a fallu une lettre de Wallace, arrivée le 18 juin 1858 avec la même idée, pour qu'il se décide enfin. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. En quelle année paraît <i>L'Origine des espèces</i> ?</summary><p>En 1859, le 24 novembre, à Londres.</p></details>
+  <details><summary>2. Quel naturaliste est arrivé à la même idée que Darwin, au même moment ?</summary><p>Alfred Russel Wallace : leurs textes ont été lus ensemble à la Société linnéenne le 1<sup>er</sup> juillet 1858.</p></details>
+  <details><summary>3. Quelle lecture a donné à Darwin l'idée de la « lutte pour l'existence » ?</summary><p>L'<i>Essai sur le principe de population</i> de Thomas Malthus, lu en 1838.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Charles Darwin, <i>L'Origine des espèces</i> (plusieurs éditions de poche en français), et son <i>Voyage d'un naturaliste autour du monde</i>, plus facile d'accès.</li>
+    <li><b>Visiter :</b> la Grande Galerie de l'Évolution du Muséum national d'histoire naturelle, à Paris.</li>
+    <li><b>Fiches liées à faire :</b> Lamarck et le transformisme · les îles Galápagos · Gregor Mendel et les lois de l'hérédité</li>
+    <li><b>Voir aussi :</b> <a href="adn-double-helice.html">L'ADN et la double hélice</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/On_the_Origin_of_Species">Wikipedia – On the Origin of Species</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Charles_Darwin">Wikipedia – Charles Darwin</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
