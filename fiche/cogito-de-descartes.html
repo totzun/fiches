@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le cogito de Descartes</title>
+<meta name="description" content="Fiche de culture générale : le cogito de Descartes, « Je pense, donc je suis » (1637), la première certitude qui résiste au doute méthodique et le point de départ de la philosophie moderne du sujet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eceff4,#222833);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--chip:light-dark(#f2f4f7,#232a37);--cl:light-dark(#4a5568,#aab7cc);--doubt:light-dark(#fdf1e7,#33261c);--doubtl:light-dark(#b4561a,#eaa06a);--sure:light-dark(#4a5568,#5b6a82)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hd{fill:var(--doubtl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 20px "DM Serif Display",Georgia,serif;letter-spacing:.5px}
+.fig .ws{fill:#fff;font:13.5px Inter,sans-serif;opacity:.92}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dbox{fill:var(--doubt);stroke:var(--doubtl);stroke-width:1.5}
+.fig .rbox{fill:var(--chip);stroke:var(--cl);stroke-width:1.5}
+.fig .arr{stroke:var(--mute);stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie &amp; Religions · XVII<sup>e</sup> siècle</span>
+  <h1>Le cogito de Descartes</h1>
+  <p><b>En une phrase :</b> « Je pense, donc je suis » (1637) : en doutant de tout, Descartes découvre qu'une chose au moins est certaine, sa propre existence comme être qui pense, et il en fait le socle sur lequel rebâtir tout le savoir.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un doute volontaire et provisoire.</b> Pour trouver une vérité indubitable, Descartes rejette tout ce dont on peut douter si peu que ce soit : les sens, le monde extérieur, jusqu'aux mathématiques.</li>
+    <li><b>Une certitude qui résiste à tout.</b> Même si je me trompe sur tout, pour me tromper il faut que j'existe. Douter, c'est penser ; penser, c'est être. C'est le <i>cogito</i>, du latin « je pense ».</li>
+    <li><b>Un point de départ, pas un point d'arrivée.</b> De cette première vérité, Descartes tire la nature de l'esprit, l'existence de Dieu, puis celle du monde. La philosophie moderne du « sujet » part de là.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧭</span>Du doute à la certitude</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Schéma en V du raisonnement de Descartes. À gauche, on descend dans le doute en trois marches : les sens nous trompent parfois, donc je doute de ce que je perçois ; je peux rêver, donc je doute que le monde existe ; un malin génie pourrait me tromper, donc je doute même que deux et trois font cinq. En bas, le socle : je pense, donc je suis, car pour douter ou être trompé il faut exister. À droite, on remonte en trois marches : je suis une chose qui pense ; Dieu existe et ne trompe pas ; le monde matériel existe, et la science peut être rebâtie.">
+    <defs><marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker></defs>
+    <text class="t" x="20" y="26">Le chemin des Méditations métaphysiques (1641), en six étapes</text>
+    <text class="hd" x="20" y="58">Douter de tout ce qui peut l'être</text>
+    <text class="h" x="880" y="58" text-anchor="end">Reconstruire sur ce socle</text>
+    <!-- descente -->
+    <rect class="dbox" x="20" y="72" width="290" height="64" rx="10"/>
+    <text class="b" x="36" y="98">1. Les sens trompent parfois</text>
+    <text class="s" x="36" y="121">→ je doute de ce que je perçois</text>
+    <rect class="dbox" x="60" y="162" width="290" height="64" rx="10"/>
+    <text class="b" x="76" y="188">2. Et si je rêvais ?</text>
+    <text class="s" x="76" y="211">→ je doute que le monde existe</text>
+    <rect class="dbox" x="100" y="252" width="290" height="64" rx="10"/>
+    <text class="b" x="116" y="278">3. Et si un malin génie me trompait ?</text>
+    <text class="s" x="116" y="301">→ je doute même que 2 + 3 = 5</text>
+    <!-- socle -->
+    <rect x="240" y="364" width="420" height="84" rx="12" fill="var(--sure)"/>
+    <text class="w" x="450" y="397" text-anchor="middle">« Je pense, donc je suis »</text>
+    <text class="ws" x="450" y="426" text-anchor="middle">pour douter ou être trompé, il faut exister</text>
+    <!-- remontée -->
+    <rect class="rbox" x="510" y="252" width="290" height="64" rx="10"/>
+    <text class="b" x="526" y="278">4. Je suis une chose qui pense</text>
+    <text class="s" x="526" y="301">un esprit, distinct du corps</text>
+    <rect class="rbox" x="550" y="162" width="290" height="64" rx="10"/>
+    <text class="b" x="566" y="188">5. Dieu existe et ne trompe pas</text>
+    <text class="s" x="566" y="211">il garantit les idées claires et distinctes</text>
+    <rect class="rbox" x="590" y="72" width="290" height="64" rx="10"/>
+    <text class="b" x="606" y="98">6. Le monde matériel existe</text>
+    <text class="s" x="606" y="121">la science peut être rebâtie</text>
+    <!-- flèches -->
+    <path class="arr" d="M150 137 L170 160" marker-end="url(#ar)"/>
+    <path class="arr" d="M190 227 L210 250" marker-end="url(#ar)"/>
+    <path class="arr" d="M245 317 L300 361" marker-end="url(#ar)"/>
+    <path class="arr" d="M600 361 L655 319" marker-end="url(#ar)"/>
+    <path class="arr" d="M690 251 L710 228" marker-end="url(#ar)"/>
+    <path class="arr" d="M730 161 L750 138" marker-end="url(#ar)"/>
+  </svg>
+  <p class="cap">Étapes 1 à 3 : Méditation première ; 4 : Méditation seconde ; 5 : Méditations troisième et cinquième ; 6 : Méditation sixième.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Auteur</dt><dd>René Descartes (1596-1650), philosophe, mathématicien et physicien français</dd>
+    <dt>Première version</dt><dd>« Je pense, donc je suis », en français, <i>Discours de la méthode</i> (1637), 4<sup>e</sup> partie</dd>
+    <dt>Variante</dt><dd>« Je suis, j'existe » (<i>ego sum, ego existo</i>), <i>Méditations métaphysiques</i> (1641)</dd>
+    <dt>Formule latine</dt><dd><i>Ego cogito, ergo sum</i>, <i>Principes de la philosophie</i> (1644), I, 7</dd>
+    <dt>Nature</dt><dd>Une intuition immédiate plutôt qu'un raisonnement en trois temps, selon Descartes lui-même</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🤔</span>Pourquoi le doute n'atteint pas le « je »</h2>
+  <p>Imaginons, dit Descartes, un trompeur très puissant et très rusé qui m'abuse sur tout. Soit. Mais s'il me trompe, c'est que je suis là pour être trompé.</p>
+  <p>Le doute se retourne contre lui-même : plus je doute, plus je pense, et plus je suis sûr d'exister. Cette certitude vaut « toutes les fois que je la prononce ou que je la conçois en mon esprit ».</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>V<sup>e</sup> siècle</b><span>Saint Augustin, dans <i>La Cité de Dieu</i> (livre XI, 26), répond aux sceptiques : « si je me trompe, je suis » (<i>si fallor, sum</i>).</span></li>
+    <li><b>1596</b><span>Naissance de René Descartes en Touraine ; il étudie ensuite chez les jésuites, au collège de La Flèche.</span></li>
+    <li><b>1633</b><span>Apprenant la condamnation de Galilée, Descartes renonce à publier son <i>Traité du monde</i>, favorable à l'héliocentrisme.</span></li>
+    <li><b>1637</b><span><i>Discours de la méthode</i>, écrit en français pour toucher un large public : première apparition de « Je pense, donc je suis ».</span></li>
+    <li><b>1641</b><span><i>Méditations métaphysiques</i>, en latin, publiées avec les objections de plusieurs savants (dont Hobbes et Gassendi) et les réponses de Descartes.</span></li>
+    <li><b>1644</b><span><i>Principes de la philosophie</i> : la formule latine <i>ego cogito, ergo sum</i>.</span></li>
+    <li><b>1650</b><span>Mort de Descartes à Stockholm, où l'avait invité la reine Christine de Suède.</span></li>
+    <li><b>1765</b><span>Antoine Léonard Thomas, dans un éloge de Descartes, résume : « Puisque je doute, je pense ; puisque je pense, j'existe. »</span></li>
+  </ul>
+</section>
+
+<section class="card full" id="image-discours">
+  <h2><span class="ico">🖼️</span>Le livre de 1637</h2>
+  <figure id="fig-discours">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/3/3f/Descartes_Discours_de_la_Methode.jpg" alt="Page de titre imprimée sur papier jauni : « Discours de la méthode pour bien conduire sa raison, et chercher la vérité dans les sciences. Plus la Dioptrique, les Météores et la Géométrie, qui sont des essais de cette méthode », avec au centre une vignette gravée d'un homme bêchant la terre, et en bas « À Leyde, de l'imprimerie de Ian Maire, 1637 ». Aucun nom d'auteur n'y figure." loading="lazy" style="width:100%;max-width:360px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('figure').remove()">
+    <figcaption>Page de titre de l'édition originale du <i>Discours de la méthode</i>, Leyde (Pays-Bas), imprimerie de Ian Maire, 1637. Le nom de Descartes n'y apparaît pas, et le <i>Discours</i> sert de préface à trois essais scientifiques. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Descartes_Discours_de_la_Methode.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini">
+    <div><h3>Le doute méthodique</h3><p>Douter volontairement et provisoirement de tout, non pour rester dans le doute comme les sceptiques, mais pour en sortir.</p></div>
+    <div><h3>Le malin génie</h3><p>Hypothèse d'un trompeur tout-puissant, qui pousse le doute à l'extrême (doute « hyperbolique »).</p></div>
+    <div><h3>La chose pensante</h3><p><i>Res cogitans</i> : ce que je suis avec certitude, un être qui doute, comprend, veut, imagine et sent.</p></div>
+    <div><h3>Les idées claires et distinctes</h3><p>Le critère de vérité de Descartes : est vrai ce qui se présente à l'esprit avec une évidence comparable à celle du cogito.</p></div>
+    <div><h3>Le dualisme</h3><p>L'âme (substance pensante, sans étendue) et le corps (substance étendue) sont deux réalités distinctes.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un contexte d'incertitude.</b> Au début du XVII<sup>e</sup> siècle, les découvertes scientifiques ébranlent la physique d'Aristote enseignée dans les écoles, et la condamnation de Galilée (1633) montre que la question est brûlante. Descartes, qui a reçu cette formation scolastique, veut une méthode sûre, comparable aux mathématiques. Il décide de ne rien accepter qui ne soit évident, et de faire table rase pour reconstruire.</p>
+  <p><b>Un fondement, puis un édifice.</b> Le cogito est la première pierre. Il dit aussi ce que je suis : une « chose qui pense », dont je connais l'existence avant même celle de mon corps. Pour sortir de soi, Descartes passe par Dieu : j'ai en moi l'idée d'un être parfait, qui ne peut venir que de lui ; or un être parfait ne saurait me tromper. Les idées claires et distinctes sont donc vraies, et le monde matériel, que la science étudie, existe bien.</p>
+  <p><b>Une filiation et des critiques.</b> Gassendi et, plus tard, Lichtenberg et Nietzsche objectent que Descartes ne peut affirmer qu'une chose : « il y a de la pensée » ; le « je » serait déjà une supposition. Kant critique l'idée qu'on connaisse par là l'âme comme une substance. Husserl, au XX<sup>e</sup> siècle, reprend le geste du doute pour fonder la phénoménologie, dans ses <i>Méditations cartésiennes</i>.</p>
+  <svg viewBox="0 0 900 250" role="img" aria-label="L'arbre de la philosophie selon Descartes : les racines sont la métaphysique, où se trouve le cogito ; le tronc est la physique ; les trois branches principales sont la médecine, la mécanique et la morale, dont on cueille les fruits." style="margin-top:12px">
+    <text class="t" x="20" y="26">L'arbre de la philosophie (préface des Principes, 1647)</text>
+    <!-- racines -->
+    <path d="M450 200 C430 220 390 228 350 236 M450 200 C470 222 510 228 550 236 M450 200 L450 240" stroke="#8a6a45" stroke-width="5" fill="none" stroke-linecap="round"/>
+    <!-- tronc -->
+    <path d="M430 204 L440 106 L460 106 L470 204 Z" fill="#8a6a45"/>
+    <!-- branches -->
+    <path d="M448 116 C420 90 380 80 330 72 M450 112 L450 60 M452 116 C480 90 520 80 570 72" stroke="#8a6a45" stroke-width="8" fill="none" stroke-linecap="round"/>
+    <circle cx="318" cy="70" r="24" fill="#2e7d4f" opacity=".85"/><circle cx="450" cy="54" r="24" fill="#2e7d4f" opacity=".85"/><circle cx="582" cy="70" r="24" fill="#2e7d4f" opacity=".85"/>
+    <text class="b" x="285" y="75" text-anchor="end">Médecine</text>
+    <text class="b" x="484" y="50">Mécanique</text>
+    <text class="b" x="615" y="75">Morale</text>
+    <text class="s" x="615" y="94">« le dernier degré de la sagesse »</text>
+    <text class="b" x="480" y="160">Tronc : la physique</text>
+    <text class="b" x="570" y="232">Racines : la métaphysique</text>
+    <text class="s" x="330" y="232" text-anchor="end">le cogito, Dieu, l'âme</text>
+  </svg>
+  <p class="cap">Les fruits se cueillent au bout des branches : l'utilité de la philosophie vient de ses parties qu'on apprend en dernier.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le cogito fait du sujet qui pense le point de départ de la connaissance : c'est souvent là qu'on situe le début de la philosophie moderne. L'idée qu'il faut examiner ses croyances avant de les accepter reste au cœur de l'esprit critique.</p>
+  <p>La distinction de l'esprit et du corps alimente encore les débats sur la conscience, en neurosciences comme en intelligence artificielle : une machine qui « pense » peut-elle dire « je suis » ?</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Descartes a écrit le <i>Discours</i> en français, langue du grand public, et non en latin, langue des savants : un choix audacieux à l'époque.</li>
+    <li>Quand on lui signale le passage de saint Augustin, en 1640, il va le lire en bibliothèque et répond que lui s'en sert à une autre fin : montrer que ce « je » est une substance immatérielle.</li>
+    <li>Dans <i>Astérix légionnaire</i>, <i>Cogito ergo sum</i> sert de mot de passe aux troupes romaines de Scipion.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Descartes l'a d'abord écrit en latin. »</b> Non : la formule paraît d'abord en français (1637). La version latine la plus connue date de 1644.</li>
+    <li><b>« C'est un syllogisme. »</b> Descartes le conteste : on ne déduit pas son existence d'une règle générale (« tout ce qui pense existe ») ; on la saisit d'un coup, par intuition.</li>
+    <li><b>« Descartes est un sceptique. »</b> Au contraire : son doute est un outil pour atteindre la certitude, pas une fin.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Cogito</b></dt><dd style="margin:0 0 8px">« Je pense » en latin ; par extension, l'expérience de la certitude de soi.</dd>
+    <dt><b>Doute hyperbolique</b></dt><dd style="margin:0 0 8px">Doute poussé à l'extrême, jusqu'à l'hypothèse d'un trompeur tout-puissant.</dd>
+    <dt><b>Scepticisme</b></dt><dd style="margin:0 0 8px">Doctrine qui suspend le jugement faute de certitude possible.</dd>
+    <dt><b>Métaphysique</b></dt><dd style="margin:0 0 8px">Partie de la philosophie qui traite des premiers principes : l'être, l'âme, Dieu.</dd>
+    <dt><b>Substance</b></dt><dd style="margin:0 0 8px">Ce qui existe par soi ; chez Descartes, la pensée et l'étendue.</dd>
+    <dt><b>Sujet</b></dt><dd style="margin:0">L'être qui pense et connaît, opposé aux objets qu'il connaît.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La phrase la plus célèbre de la philosophie a d'abord été écrite en français, pas en latin. Et saint Augustin avait eu une idée voisine douze siècles plus tôt : “si je me trompe, je suis”. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Dans quel ouvrage, et en quelle langue, paraît d'abord « Je pense, donc je suis » ?</summary><p>Dans le <i>Discours de la méthode</i> (1637), en français.</p></details>
+  <details><summary>2. Quelle hypothèse pousse le doute jusqu'aux vérités mathématiques ?</summary><p>Celle d'un Dieu trompeur ou d'un « malin génie » tout-puissant qui m'abuserait en tout.</p></details>
+  <details><summary>3. Que reproche Gassendi au cogito ?</summary><p>De présupposer un « je » : la seule certitude serait qu'il y a de la pensée, pas qu'un sujet pense.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> la quatrième partie du <i>Discours de la méthode</i>, quelques pages, puis les deux premières <i>Méditations métaphysiques</i>.</li>
+    <li><b>Voir :</b> <i>Cartesius</i>, téléfilm de Roberto Rossellini (1974) consacré à la vie de Descartes.</li>
+    <li><b>Fiches liées à faire :</b> le dualisme corps-esprit · Galilée et l'héliocentrisme · la phénoménologie de Husserl</li>
+    <li><b>Voir aussi :</b> <a href="pari-de-pascal.html">Le pari de Pascal</a>, l'autre grand argument philosophique français du XVII<sup>e</sup> siècle, par un critique de Descartes.</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Cogito_ergo_sum">Wikipédia – Cogito ergo sum</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Cogito,_ergo_sum">Wikipedia – Cogito, ergo sum</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
