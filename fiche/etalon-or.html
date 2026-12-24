@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'étalon-or</title>
+<meta name="description" content="Fiche de culture générale : l'étalon-or, le système où chaque monnaie est définie par un poids d'or fixe, de Newton (1717) à la fin de la convertibilité du dollar (1971).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#d0661b;--c2:light-dark(#fbeee3,#2a1d14);--bg:light-dark(#fbfaf8,#141312);--ink:light-dark(#1c1a19,#f0ece9);--mute:light-dark(#5d5753,#b3aaa4);--line:light-dark(#e7dfda,#38302d);--card:light-dark(#fff,#1f1b19);--chip:light-dark(#fdf4ec,#2d221b);--cl:light-dark(#a24a0c,#f4a066);--gold:light-dark(#e3b23c,#d9a730);--gold2:light-dark(#b8861b,#f0c95a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.97}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .big{fill:var(--cl);font:600 22px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--card);stroke:var(--c);stroke-width:2}
+.fig .ar{stroke:var(--c);stroke-width:2.5;fill:none}
+.fig .ingot{fill:var(--gold);stroke:var(--gold2);stroke-width:2}
+.fig .it{fill:#3a2a05;font:600 15px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Économie · Monnaie</span>
+  <h1>L'étalon-or</h1>
+  <p><b>En une phrase :</b> un système où chaque monnaie vaut un poids d'or fixe, ce qui fige les taux de change entre pays ; né en Grande-Bretagne au XVIII<sup>e</sup> siècle, il a dominé le monde de 1870 à 1914 avant de disparaître par étapes jusqu'en 1971.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une monnaie définie par un poids d'or.</b> L'État fixe la quantité d'or que vaut son unité et la banque centrale s'engage à échanger billets et or à ce prix. Avant 1914, une livre sterling vaut environ 7,32 g d'or fin, un franc 0,29 g.</li>
+    <li><b>Des taux de change fixés d'office.</b> Si chaque monnaie vaut un poids d'or, leur rapport est figé : une livre vaut 25,22 francs, ou environ 4,86 dollars. C'est l'étalon-or « classique », des années 1870 à 1914.</li>
+    <li><b>Une discipline, puis un carcan.</b> L'État ne peut pas créer de monnaie sans or. Ce frein rassure en temps calme, mais il aggrave la Grande Dépression des années 1930. Le système s'effondre en 1931-1936, renaît en version limitée à Bretton Woods (1944) et prend fin en 1971.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⚖️</span>Le principe : l'or comme mètre-étalon des monnaies</h2>
+  <svg viewBox="0 0 900 420" role="img" aria-label="Schéma : l'or sert d'étalon commun. Avant 1914, la livre sterling vaut environ 7,32 grammes d'or fin, le dollar 1,505 gramme (soit 20,67 dollars l'once) et le franc 0,290 gramme. Il en découle des taux de change fixes : une livre vaut 25,22 francs ou environ 4,86 dollars, un dollar environ 5,18 francs.">
+    <defs>
+      <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Chaque monnaie = un poids d'or fixe (parités de la fin du XIXe siècle à 1914)</text>
+    <!-- lingot -->
+    <path class="ingot" d="M380 52 H520 L548 112 H352 Z"/>
+    <text class="it" x="450" y="90" text-anchor="middle">OR fin</text>
+    <text class="s" x="572" y="80">l'étalon commun,</text>
+    <text class="s" x="572" y="99">échangeable à prix fixe</text>
+    <!-- flèches -->
+    <path class="ar" d="M380 114 L180 182" marker-end="url(#ao)"/>
+    <path class="ar" d="M450 114 L450 180" marker-end="url(#ao)"/>
+    <path class="ar" d="M520 114 L720 182" marker-end="url(#ao)"/>
+    <!-- boîtes monnaies -->
+    <rect class="box" x="40" y="190" width="250" height="104" rx="12"/>
+    <text class="h" x="165" y="220" text-anchor="middle">1 livre sterling (£)</text>
+    <text class="big" x="165" y="254" text-anchor="middle">≈ 7,32 g</text>
+    <text class="s" x="165" y="280" text-anchor="middle">la pièce d'or « souverain »</text>
+    <rect class="box" x="325" y="190" width="250" height="104" rx="12"/>
+    <text class="h" x="450" y="220" text-anchor="middle">1 dollar ($)</text>
+    <text class="big" x="450" y="254" text-anchor="middle">≈ 1,505 g</text>
+    <text class="s" x="450" y="280" text-anchor="middle">soit 20,67 $ l'once d'or</text>
+    <rect class="box" x="610" y="190" width="250" height="104" rx="12"/>
+    <text class="h" x="735" y="220" text-anchor="middle">1 franc (F)</text>
+    <text class="big" x="735" y="254" text-anchor="middle">≈ 0,290 g</text>
+    <text class="s" x="735" y="280" text-anchor="middle">franc germinal (1803)</text>
+    <!-- taux dérivés -->
+    <rect class="chip" x="40" y="320" width="820" height="80" rx="12"/>
+    <text class="b" x="60" y="348">Conséquence : des taux de change fixes, par simple division des poids d'or</text>
+    <text class="h" x="60" y="380">1 £ = 25,22 F</text>
+    <text class="h" x="320" y="380">1 £ ≈ 4,86 $</text>
+    <text class="h" x="580" y="380">1 $ ≈ 5,18 F</text>
+  </svg>
+  <p class="cap">Poids d'or fin (pur). Les taux réels ne s'écartaient de ces parités que de l'ordre du coût d'expédition de l'or, entre deux bornes appelées « points d'or ».</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Définition</dt><dd>Système monétaire où l'unité de compte est définie par une quantité fixe d'or</dd>
+    <dt>Promesse</dt><dd>Convertir billets et dépôts en or, à prix fixe et sur demande</dd>
+    <dt>Apogée</dt><dd>L'étalon-or « classique » international, années 1870 à 1914</dd>
+    <dt>Variantes</dt><dd>Étalon-espèces (pièces d'or en circulation), étalon-lingot (barres seulement), étalon de change-or (réserves en devises convertibles)</dd>
+    <dt>Concurrents</dt><dd>Étalon-argent et bimétallisme (or + argent), plus répandus avant 1870</dd>
+    <dt>Fin</dt><dd>15 août 1971 : les États-Unis suspendent la convertibilité du dollar ; officialisé en 1976</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧭</span>Les trois âges</h2>
+  <ul class="list">
+    <li><b>1870-1914, l'étalon-or classique :</b> les grandes économies fixent leur monnaie à l'or ; Londres est le centre du système.</li>
+    <li><b>1925-1936, l'étalon de change-or :</b> rétabli après la guerre, souvent à des parités trop hautes, il ne résiste pas à la crise de 1929.</li>
+    <li><b>1944-1971, Bretton Woods :</b> les monnaies sont fixées au dollar, et seul le dollar reste convertible en or (35 $ l'once), pour les banques centrales uniquement.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1717</b><span>Isaac Newton, maître de la Monnaie, fixe la guinée d'or à 21 shillings. L'or est surévalué par rapport à l'argent : la Grande-Bretagne bascule de fait vers l'or.</span></li>
+    <li><b>1803</b><span>Loi du 17 germinal an XI (7 avril) : le franc vaut 4,5 g d'argent ou 0,290 g d'or. La France reste bimétallique, avec un rapport de 15,5.</span></li>
+    <li><b>1844</b><span>Le Bank Charter Act lie l'émission de billets de la Banque d'Angleterre à ses réserves d'or.</span></li>
+    <li><b>1871-1873</b><span>L'Empire allemand remplace ses monnaies d'argent par le mark-or. Les autres suivent : début de l'étalon-or international.</span></li>
+    <li><b>1914</b><span>La Première Guerre mondiale fait suspendre la convertibilité presque partout.</span></li>
+    <li><b>1925-1928</b><span>Retour britannique à la parité d'avant-guerre (1925), franc « Poincaré » dévalué des quatre cinquièmes (1928).</span></li>
+    <li><b>1931-1936</b><span>Le Royaume-Uni abandonne l'or le 19 septembre 1931 ; les États-Unis dévaluent le dollar de 20,67 à 35 $ l'once (31 janvier 1934) ; la France décroche en 1936.</span></li>
+    <li><b>1944 → 1971</b><span>Accords de Bretton Woods ; le 15 août 1971, Richard Nixon met fin à la convertibilité du dollar en or. Les monnaies flottent.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>La convertibilité</h3><p>La promesse d'échanger à tout moment un billet contre son poids d'or : c'est le cœur du système.</p></div>
+    <div><h3>La banque centrale</h3><p>Elle centralise l'or du pays et règle ses taux d'intérêt pour défendre la parité.</p></div>
+    <div><h3>Isaac Newton</h3><p>Le physicien, directeur de la Monnaie royale, a fait basculer l'Angleterre vers l'or presque par accident.</p></div>
+    <div><h3>David Hume</h3><p>Philosophe écossais (XVIII<sup>e</sup> s.) qui décrit comment les flux d'or rééquilibreraient le commerce entre pays.</p></div>
+    <div><h3>John Maynard Keynes</h3><p>Économiste britannique, adversaire du retour à l'or en 1925 et l'un des architectes de Bretton Woods.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un accident devenu modèle.</b> Pendant des siècles, l'argent domine. En 1717, Newton fixe un prix de l'or trop généreux par rapport à l'argent : les pièces d'argent quittent la circulation et l'Angleterre vit de fait à l'or, puis l'inscrit dans la loi au XIX<sup>e</sup> siècle. Vers 1870, la puissance commerciale britannique, les ruées vers l'or de Californie et d'Australie et le choix allemand du mark-or entraînent le reste du monde.</p>
+  <p><b>Un mécanisme censé s'équilibrer seul.</b> Hume décrit au XVIII<sup>e</sup> siècle un ajustement automatique : un pays qui importe trop paie en or, sa masse monétaire baisse, ses prix aussi, ses produits redeviennent compétitifs et l'or revient. En pratique, ces flux sont lents ; les banques centrales jouent surtout sur leurs taux d'intérêt pour attirer ou retenir l'or. Ces « règles du jeu », comme les appellera Keynes, sont souvent contournées.</p>
+  <div class="fig" style="margin:14px 0 12px">
+    <svg viewBox="0 0 900 250" role="img" aria-label="Le mécanisme de Hume, en quatre étapes formant une boucle : un pays importe plus qu'il n'exporte ; il paie en or et l'or sort ; la monnaie se raréfie et les prix baissent ; ses produits redeviennent compétitifs, il exporte davantage et l'or revient.">
+      <defs><marker id="ao2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker></defs>
+      <text class="t" x="20" y="26">Le mécanisme de Hume : l'or circule, les prix s'ajustent (modèle idéal)</text>
+      <rect class="box" x="20" y="50" width="190" height="110" rx="12"/>
+      <text class="h" x="115" y="78" text-anchor="middle">1. Déficit</text>
+      <text class="s" x="115" y="104" text-anchor="middle">le pays importe</text>
+      <text class="s" x="115" y="124" text-anchor="middle">plus qu'il</text>
+      <text class="s" x="115" y="144" text-anchor="middle">n'exporte</text>
+      <rect class="box" x="250" y="50" width="190" height="110" rx="12"/>
+      <text class="h" x="345" y="78" text-anchor="middle">2. L'or sort</text>
+      <text class="s" x="345" y="104" text-anchor="middle">il paie ses achats</text>
+      <text class="s" x="345" y="124" text-anchor="middle">en or : ses réserves</text>
+      <text class="s" x="345" y="144" text-anchor="middle">diminuent</text>
+      <rect class="box" x="480" y="50" width="190" height="110" rx="12"/>
+      <text class="h" x="575" y="78" text-anchor="middle">3. Prix en baisse</text>
+      <text class="s" x="575" y="104" text-anchor="middle">moins d'or, donc</text>
+      <text class="s" x="575" y="124" text-anchor="middle">moins de monnaie :</text>
+      <text class="s" x="575" y="144" text-anchor="middle">les prix reculent</text>
+      <rect class="box" x="710" y="50" width="170" height="110" rx="12"/>
+      <text class="h" x="795" y="78" text-anchor="middle">4. Rebond</text>
+      <text class="s" x="795" y="104" text-anchor="middle">produits moins</text>
+      <text class="s" x="795" y="124" text-anchor="middle">chers : il exporte</text>
+      <text class="s" x="795" y="144" text-anchor="middle">plus</text>
+      <path class="ar" d="M212 105 H246" marker-end="url(#ao2)"/>
+      <path class="ar" d="M442 105 H476" marker-end="url(#ao2)"/>
+      <path class="ar" d="M672 105 H706" marker-end="url(#ao2)"/>
+      <path class="ar" d="M795 164 V205 H115 V166" marker-end="url(#ao2)"/>
+      <text class="b" x="455" y="230" text-anchor="middle">l'or revient : l'équilibre est rétabli… en théorie</text>
+    </svg>
+  </div>
+  <p><b>Pourquoi il a cédé.</b> Le système suppose qu'on accepte la baisse des prix et des salaires pour défendre la parité. Après 1918, les pays revenus à l'or à des taux d'avant-guerre doivent comprimer leur économie ; en 1929-1933, la fuite vers l'or transforme la crise en déflation générale. Les pays sortis tôt de l'or, comme le Royaume-Uni et les pays scandinaves en 1931, se redressent plus vite que la France et la Belgique, restées plus longtemps. Après 1945, Bretton Woods réserve la convertibilité aux banques centrales ; mais les déficits américains, la guerre du Viêt Nam et les conversions massives de dollars en or, notamment par la France du général de Gaulle, fragilisent le système, et Nixon ferme le « guichet de l'or » en 1971.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Une pièce qui vaut son poids d'or</h2>
+  <figure style="max-width:760px;margin:0 auto">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/f/fe/FRA_100F_03R_GD_1906A.JPG" alt="Les deux faces d'une pièce d'or française de 100 francs datée de 1906 : à gauche, l'inscription « 100 francs 1906 » dans une couronne de feuilles de chêne entourée de la devise Liberté Égalité Fraternité ; à droite, un génie ailé écrivant sur une table marquée « Constitution », avec un faisceau et un coq." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Pièce de 100 francs or de 1906 (type « Génie », d'après Augustin Dupré). Elle contient environ 29 g d'or fin, soit 100 fois la définition du franc germinal. CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:FRA_100F_03R_GD_1906A.JPG">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Depuis 1971, les grandes monnaies sont « fiduciaires » : leur valeur repose sur la confiance et sur la politique des banques centrales, plus sur un métal. Comprendre l'étalon-or, c'est comprendre ce que l'on a gagné (la souplesse face aux crises) et ce que l'on a perdu (une limite automatique à la création monétaire).</p>
+  <p>Le débat ressurgit à chaque poussée d'inflation : certains plaident pour un retour à une monnaie gagée, la plupart des économistes y voient un remède pire que le mal. Les banques centrales, elles, conservent encore d'importantes réserves d'or.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Tout l'or extrait dans l'histoire, environ 174 000 tonnes selon une estimation de 2012, tiendrait dans un cube d'environ 21 m de côté.</li>
+    <li>Le « franc germinal » de 1803 a gardé la même définition en métal pendant 125 ans : convertible jusqu'en août 1914, il n'est officiellement redéfini qu'en 1928 par le franc Poincaré.</li>
+    <li>En 1933-1934, les États-Unis obligent les particuliers à remettre leur or : en détenir au-delà de 100 $ devient passible d'une lourde amende.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Chaque billet était couvert par autant d'or. »</b> Rarement : les banques centrales ne gardaient qu'une fraction des billets émis en or, complétée par d'autres actifs.</li>
+    <li><b>« L'étalon-or a pris fin d'un coup en 1971. »</b> Non : les particuliers ne pouvaient plus convertir leurs billets depuis les années 1930. En 1971 s'éteint le dernier lien, réservé aux banques centrales.</li>
+    <li><b>« Étalon-or veut dire prix stables. »</b> À très long terme, oui en partie ; mais d'une année à l'autre, les prix variaient avec les découvertes d'or et les crises, avec des phases de déflation.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Étalon</b></dt><dd style="margin:0 0 8px">Référence qui sert à définir une unité ; ici, le métal qui définit la monnaie.</dd>
+    <dt><b>Convertibilité</b></dt><dd style="margin:0 0 8px">Droit d'échanger un billet contre une quantité fixée d'or.</dd>
+    <dt><b>Parité</b></dt><dd style="margin:0 0 8px">Valeur officielle d'une monnaie, en or ou en une autre devise.</dd>
+    <dt><b>Bimétallisme</b></dt><dd style="margin:0 0 8px">Système où l'or et l'argent ont tous deux cours légal, selon un rapport fixe.</dd>
+    <dt><b>Monnaie fiduciaire</b></dt><dd style="margin:0">Monnaie sans valeur métallique, acceptée par confiance (du latin <i>fiducia</i>).</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« L'étalon-or britannique est né d'une erreur de calcul d'Isaac Newton : en 1717, en surévaluant l'or, il a fait fuir les pièces d'argent. Le génie de la gravitation a aussi fait tomber l'argent. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pourquoi l'étalon-or fixe-t-il automatiquement les taux de change ?</summary><p>Parce que chaque monnaie vaut un poids d'or : le rapport des poids donne le taux (7,32 g ÷ 0,29 g ≈ 25,22 francs pour une livre).</p></details>
+  <details><summary>2. Quel pays lance l'étalon-or international dans les années 1870 ?</summary><p>L'Empire allemand, en remplaçant ses monnaies d'argent par le mark-or (1871-1873).</p></details>
+  <details><summary>3. Que se passe-t-il le 15 août 1971 ?</summary><p>Richard Nixon suspend la convertibilité du dollar en or : fin du système de Bretton Woods et dernier lien entre les grandes monnaies et l'or.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Barry Eichengreen, <i>Globalizing Capital</i>, une histoire de référence du système monétaire international, de l'étalon-or à nos jours.</li>
+    <li><b>Voir :</b> la Cité de l'Économie (Citéco), à Paris, qui présente l'histoire de la monnaie.</li>
+    <li><b>Sur ce site :</b> <a href="loi-de-gresham.html">La loi de Gresham</a>, « la mauvaise monnaie chasse la bonne », au cœur des déboires du bimétallisme.</li>
+    <li><b>Fiches liées à faire :</b> les accords de Bretton Woods · la Grande Dépression · l'inflation</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/%C3%89talon-or">Wikipédia – Étalon-or</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Gold_standard">Wikipedia – Gold standard</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Franc_germinal">Wikipédia – Franc germinal</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
