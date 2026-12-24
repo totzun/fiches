@@ -1,0 +1,291 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La vaccination</title>
+<meta name="description" content="Fiche de culture générale : la vaccination, de la variolation et de Jenner (1796) aux vaccins à ARNm, en passant par Pasteur et l'éradication de la variole.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8fb4f0);--bug:light-dark(#8a93a6,#7d879c);--ab:light-dark(#1f5fbf,#8fb4f0);--ok:light-dark(#2e7d4f,#6cc38f);--hot:light-dark(#c0561a,#f0a066)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .axis{stroke:var(--mute);stroke-width:1.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Médecine</span>
+  <h1>La vaccination</h1>
+  <p><b>En une phrase :</b> apprendre au système immunitaire à reconnaître un microbe sans avoir à subir la maladie ; née en 1796 avec Edward Jenner, elle a permis d'éradiquer la variole et aurait sauvé au moins 154 millions de vies en cinquante ans.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un entraînement à blanc.</b> Le vaccin présente à l'organisme un « portrait » inoffensif d'un microbe. Le système immunitaire fabrique des défenses et en garde la mémoire ; au vrai contact, il riposte vite et fort.</li>
+    <li><b>De Jenner à Pasteur.</b> En 1796, l'Anglais Edward Jenner protège un enfant de la variole avec la vaccine, une maladie bénigne de la vache. En 1885, Louis Pasteur sauve un garçon mordu par un chien enragé : la vaccination devient une méthode générale.</li>
+    <li><b>Un bilan sans équivalent.</b> La variole est déclarée éradiquée en 1980, la seule maladie humaine vaincue à ce jour. Depuis 2020, les vaccins à ARNm ouvrent une nouvelle génération, saluée par le prix Nobel de médecine 2023.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🛡️</span>Comment un vaccin protège</h2>
+  <svg viewBox="0 0 900 400" role="img" aria-label="Schéma en quatre étapes. 1, le vaccin apporte un antigène inoffensif. 2, le système immunitaire l'identifie et active des lymphocytes B, qui produisent des anticorps, et des lymphocytes T. 3, des cellules mémoire persistent. 4, au contact du vrai microbe, la riposte est rapide et la maladie évitée ou atténuée.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <g id="vir"><circle r="16" fill="var(--bug)"/><g stroke="var(--bug)" stroke-width="3" stroke-linecap="round"><path d="M0-16V-24M0 16V24M-16 0H-24M16 0H24M11-11L17-17M-11-11L-17-17M11 11L17 17M-11 11L-17 17"/></g></g>
+      <g id="y"><path d="M0 12V0L-7-9M0 0L7-9" fill="none" stroke="var(--ab)" stroke-width="3" stroke-linecap="round"/></g>
+    </defs>
+    <text class="t" x="20" y="26">Le principe : apprendre sans tomber malade</text>
+    <!-- 4 cartes -->
+    <rect class="chip" x="20" y="48" width="185" height="250" rx="12"/>
+    <rect class="chip" x="245" y="48" width="185" height="250" rx="12"/>
+    <rect class="chip" x="470" y="48" width="185" height="250" rx="12"/>
+    <rect class="chip" x="695" y="48" width="185" height="250" rx="12"/>
+    <g stroke="#1f5fbf" stroke-width="3" fill="none">
+      <path d="M209 173H239" marker-end="url(#ar)"/>
+      <path d="M434 173H464" marker-end="url(#ar)"/>
+      <path d="M659 173H689" marker-end="url(#ar)"/>
+    </g>
+    <!-- numéros et titres -->
+    <circle cx="44" cy="76" r="14" fill="#1f5fbf"/><text class="w" x="44" y="81" text-anchor="middle">1</text><text class="b" x="66" y="81">Le vaccin</text>
+    <circle cx="269" cy="76" r="14" fill="#1f5fbf"/><text class="w" x="269" y="81" text-anchor="middle">2</text><text class="b" x="291" y="81">L'alerte</text>
+    <circle cx="494" cy="76" r="14" fill="#1f5fbf"/><text class="w" x="494" y="81" text-anchor="middle">3</text><text class="b" x="516" y="81">La mémoire</text>
+    <circle cx="719" cy="76" r="14" fill="#1f5fbf"/><text class="w" x="719" y="81" text-anchor="middle">4</text><text class="b" x="741" y="81">Le vrai microbe</text>
+    <!-- pictos -->
+    <use href="#vir" x="112" y="135" opacity=".55"/>
+    <path d="M94 117L130 153M130 117L94 153" stroke="var(--hot)" stroke-width="3.5" stroke-linecap="round"/>
+    <circle cx="318" cy="135" r="20" fill="none" stroke="var(--ok)" stroke-width="3"/><text class="b" x="318" y="140" text-anchor="middle" style="fill:var(--ok)">B</text>
+    <circle cx="378" cy="135" r="20" fill="none" stroke="var(--ok)" stroke-width="3"/><text class="b" x="378" y="140" text-anchor="middle" style="fill:var(--ok)">T</text>
+    <use href="#y" x="300" y="170"/><use href="#y" x="318" y="174"/><use href="#y" x="336" y="170"/>
+    <circle cx="538" cy="132" r="20" fill="var(--c2)" stroke="var(--ok)" stroke-width="3" stroke-dasharray="5 3"/><text class="b" x="538" y="137" text-anchor="middle">M</text>
+    <circle cx="588" cy="132" r="20" fill="var(--c2)" stroke="var(--ok)" stroke-width="3" stroke-dasharray="5 3"/><text class="b" x="588" y="137" text-anchor="middle">M</text>
+    <use href="#vir" x="787" y="135"/>
+    <g transform="translate(757 105) rotate(135)"><use href="#y"/></g><g transform="translate(817 105) rotate(-135)"><use href="#y"/></g>
+    <g transform="translate(757 165) rotate(45)"><use href="#y"/></g><g transform="translate(817 165) rotate(-45)"><use href="#y"/></g>
+    <!-- textes -->
+    <text class="s" x="36" y="214">Un antigène inoffensif :</text>
+    <text class="s" x="36" y="234">microbe tué ou affaibli,</text>
+    <text class="s" x="36" y="254">fragment, toxine neutre</text>
+    <text class="s" x="36" y="274">ou mode d'emploi (ARNm)</text>
+    <text class="s" x="261" y="214">Il est repéré comme</text>
+    <text class="s" x="261" y="234">étranger. Lymphocytes B</text>
+    <text class="s" x="261" y="254">(anticorps) et T activés,</text>
+    <text class="s" x="261" y="274">en une à deux semaines</text>
+    <text class="s" x="486" y="214">Une fois l'intrus éliminé,</text>
+    <text class="s" x="486" y="234">des cellules mémoire</text>
+    <text class="s" x="486" y="254">restent en veille, parfois</text>
+    <text class="s" x="486" y="274">des années (rappels)</text>
+    <text class="s" x="711" y="214">Il est reconnu aussitôt :</text>
+    <text class="s" x="711" y="234">riposte rapide et forte,</text>
+    <text class="s" x="711" y="254">la maladie est évitée</text>
+    <text class="s" x="711" y="274">ou atténuée</text>
+    <!-- comparaison -->
+    <text class="b" x="20" y="336" style="fill:var(--hot)">Sans vaccin</text><text class="s" x="130" y="336">le premier contact avec le microbe est la maladie elle-même : le corps apprend pendant qu'il est malade.</text>
+    <text class="b" x="20" y="366" style="fill:var(--ok)">Avec vaccin</text><text class="s" x="130" y="366">l'apprentissage se fait à l'avance, sans les risques de la maladie.</text>
+  </svg>
+  <p class="cap">Schéma simplifié : la réponse immunitaire mobilise bien d'autres cellules. La durée de la protection varie selon les vaccins.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>XV<sup>e</sup> s.</b><span>En Chine, première trace écrite de la variolation : on souffle dans le nez de la poudre de croûtes de variole pour provoquer une forme légère de la maladie.</span></li>
+    <li><b>1721</b><span>Lady Mary Wortley Montagu, qui l'a vue pratiquer en Turquie, fait varioler sa fille à Londres. La méthode se répand, malgré des accidents parfois mortels.</span></li>
+    <li><b>1796</b><span>Edward Jenner inocule la vaccine, prélevée sur la main d'une trayeuse, au jeune James Phipps (8 ans), puis montre qu'il résiste à la variole. Il publie ses résultats en 1798.</span></li>
+    <li><b>1885</b><span>Louis Pasteur et le docteur Grancher soignent Joseph Meister, 9 ans, mordu par un chien enragé : l'enfant survit. L'Institut Pasteur naît dans la foulée.</span></li>
+    <li><b>Années 1950</b><span>Vaccins contre la poliomyélite : injectable (Salk), puis oral (Sabin).</span></li>
+    <li><b>1974</b><span>L'Assemblée mondiale de la santé lance le Programme élargi de vaccination pour les enfants du monde entier.</span></li>
+    <li><b>1980</b><span>L'OMS déclare la variole éradiquée ; le dernier cas naturel a été observé en Somalie en 1977.</span></li>
+    <li><b>2020</b><span>Décembre : premiers vaccins à ARNm autorisés, contre la Covid-19. En 2023, Katalin Karikó et Drew Weissman reçoivent le prix Nobel pour les travaux qui les ont rendus possibles.</span></li>
+  </ul>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">📊</span>En chiffres</h2>
+  <dl>
+    <dt>Vies sauvées</dt><dd>Au moins 154 millions de 1974 à 2024, dont 101 millions de nourrissons (OMS)</dd>
+    <dt>Au quotidien</dt><dd>Environ 6 vies sauvées chaque minute</dd>
+    <dt>Rougeole</dt><dd>Près de 94 millions de ces vies ; il faut 95 % de couverture pour bloquer sa transmission</dd>
+    <dt>Mortalité infantile</dt><dd>Les vaccins expliquent 40 % de sa baisse mondiale en 50 ans</dd>
+    <dt>Maladies</dt><dd>Des vaccins homologués contre 25 infections (OMS)</dd>
+    <dt>Covid-19</dt><dd>Plus de 13 milliards de doses administrées, tous vaccins confondus</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🐄</span>D'où vient le mot</h2>
+  <p>« Vaccin » vient du latin <i>vacca</i>, la vache. Jenner appelle la vaccine <i>Variolae vaccinae</i>, « la variole de la vache », dans le titre de son livre de 1798.</p>
+  <p>En 1881, Pasteur propose d'étendre les mots « vaccin » et « vaccination » à toutes les inoculations protectrices, en hommage à Jenner. Il a déjà mis au point des vaccins contre le choléra des poules et la maladie du charbon des moutons.</p>
+  <figure style="margin-top:12px">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/4/49/Cowpox_Engraving_%28detail%29.png" alt="Gravure colorée montrant le pis d'une vache et ses trayons, parsemés d'une dizaine de pustules rondes, brunes cerclées de clair : les lésions de la vaccine." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Pustules de vaccine sur le pis d'une vache : détail d'une gravure de J. Pass, 1811. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Cowpox_Engraving_(detail).png">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les grandes familles de vaccins</h2>
+  <div class="mini">
+    <div><h3>Vivants atténués</h3><p>Le microbe, affaibli, se multiplie un peu sans rendre malade. Ex. : rougeole-oreillons-rubéole, fièvre jaune, BCG.</p></div>
+    <div><h3>Inactivés</h3><p>Le microbe est tué par la chaleur ou un produit chimique. Ex. : polio injectable, hépatite A, rage, la plupart des vaccins contre la grippe.</p></div>
+    <div><h3>Anatoxines</h3><p>On neutralise la toxine du microbe plutôt que le microbe. Ex. : tétanos, diphtérie.</p></div>
+    <div><h3>Sous-unitaires</h3><p>Seul un morceau du microbe, souvent une protéine, est injecté. Ex. : hépatite B.</p></div>
+    <div><h3>À ARNm</h3><p>On injecte le « mode d'emploi » d'une protéine du virus : nos cellules la fabriquent quelques jours, puis l'ARNm se dégrade.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>La mémoire immunitaire.</b> Au premier contact avec un microbe, le système immunitaire met une à deux semaines à produire des défenses adaptées : c'est souvent le temps de tomber malade. Mais il garde ensuite des cellules mémoire. Au second contact, la riposte est beaucoup plus rapide et puissante. Le vaccin provoque ce premier contact à moindre risque, avec un antigène qui ne peut pas causer la maladie. Il contient souvent un adjuvant, par exemple un sel d'aluminium, qui renforce la réponse et permet de réduire la dose.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 270" role="img" aria-label="Courbe du taux d'anticorps dans le temps. Après le vaccin, la réponse primaire est lente et modeste. Au contact du vrai microbe, la réponse secondaire est rapide et beaucoup plus forte grâce à la mémoire.">
+      <defs><marker id="ax" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker></defs>
+      <text class="t" x="20" y="24">Réponse primaire, réponse secondaire (allure qualitative)</text>
+      <path class="axis" d="M70 225V48" marker-end="url(#ax)"/>
+      <path class="axis" d="M70 225H880" marker-end="url(#ax)"/>
+      <text class="s" x="62" y="62" text-anchor="end">taux</text>
+      <text class="s" x="62" y="80" text-anchor="end">d'anti-</text>
+      <text class="s" x="62" y="98" text-anchor="end">corps</text>
+      <text class="s" x="876" y="250" text-anchor="end">temps</text>
+      <path d="M120 225 C170 224 200 175 245 172 C300 170 330 205 470 208" fill="none" stroke="#1f5fbf" stroke-width="3.5"/>
+      <path d="M520 208 C545 206 555 72 600 70 C660 68 720 105 860 118" fill="none" stroke="var(--ok)" stroke-width="3.5"/>
+      <path d="M470 208 H520" fill="none" stroke="#1f5fbf" stroke-width="3.5" stroke-dasharray="4 4"/>
+      <path d="M120 225V238M520 225V238" stroke="var(--mute)" stroke-width="2"/>
+      <text class="b" x="120" y="256" text-anchor="middle">Vaccin</text>
+      <text class="b" x="520" y="256" text-anchor="middle">Vrai microbe</text>
+      <text class="b" x="250" y="140" text-anchor="middle" style="fill:var(--cl)">Réponse primaire</text>
+      <text class="s" x="250" y="158" text-anchor="middle">lente, modeste</text>
+      <text class="b" x="740" y="64" style="fill:var(--ok)">Réponse secondaire</text>
+      <text class="s" x="740" y="82">rapide, forte</text>
+    </svg>
+  </div>
+  <p><b>Une méthode qui s'industrialise.</b> Après Jenner et Pasteur, le défi est de cultiver les virus. Dans les années 1930, on apprend à les faire pousser dans des œufs de poule embryonnés, ce qui donne les vaccins contre la fièvre jaune et la grippe ; à partir de 1959, les cultures de cellules prennent le relais. Avant d'être autorisé, un vaccin passe par des essais cliniques sur des volontaires de plus en plus nombreux, puis reste surveillé après sa mise sur le marché (pharmacovigilance). Comme il est donné à des millions de personnes en bonne santé, ses exigences de sécurité sont parmi les plus strictes de la pharmacie.</p>
+  <p><b>La révolution de l'ARN messager.</b> Au lieu d'injecter une protéine du virus, on injecte la recette pour la fabriquer, protégée dans de minuscules bulles de lipides. L'ARNm reste hors du noyau des cellules et ne modifie pas l'ADN. L'obstacle était l'inflammation qu'il déclenchait : en 2005, Karikó et Weissman montrent qu'en modifiant certaines de ses « lettres » (bases), on l'évite presque entièrement. Cette découverte permet, en 2020, de concevoir des vaccins contre la Covid-19 en un temps record.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Des maladies autrefois banales, comme la rougeole, reviennent dès que la couverture vaccinale baisse : en 2024, seuls 84 % des enfants du monde avaient reçu la première dose, loin des 95 % nécessaires. La poliomyélite sauvage ne circule plus qu'en Afghanistan et au Pakistan, mais l'éradication tarde.</p>
+  <p>La recherche avance : premiers vaccins contre le paludisme recommandés par l'OMS en 2021 et 2023, vaccin contre les papillomavirus qui prévient des cancers du col de l'utérus, essais de vaccins à ARNm contre d'autres maladies. En France, onze vaccinations sont obligatoires pour les enfants nés depuis le 1<sup>er</sup> janvier 2018.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>En 1804, l'expédition espagnole Balmis apporte la vaccine au Mexique et aux Philippines. Comme le vaccin ne survivait qu'une douzaine de jours hors du corps, on le transmettait de bras en bras pendant le voyage.</li>
+    <li>La deuxième maladie éradiquée de l'histoire n'est pas humaine : c'est la peste bovine, déclarée vaincue en 2011, elle aussi grâce à un vaccin.</li>
+    <li>La variolation, plus risquée que la vaccine, a été interdite en Angleterre dès 1840.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Pasteur a inventé la vaccination. »</b> Non : c'est Jenner, en 1796. Pasteur en a fait une méthode générale, applicable à d'autres maladies, et lui a donné son nom actuel.</li>
+    <li><b>« Le vaccin ROR provoque l'autisme. »</b> Non. L'article de 1998 qui l'affirmait a été retiré par <i>The Lancet</i> en 2010, et une étude danoise portant sur plus de 650 000 enfants n'a trouvé aucun lien.</li>
+    <li><b>« Un vaccin à ARNm modifie nos gènes. »</b> Non : l'ARNm n'entre pas dans le noyau, où se trouve l'ADN, et il est détruit en quelques jours.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Antigène</b></dt><dd style="margin:0 0 8px">Molécule reconnue comme étrangère, qui déclenche une réponse immunitaire.</dd>
+    <dt><b>Anticorps</b></dt><dd style="margin:0 0 8px">Protéine en forme de Y, produite par les lymphocytes B, qui se fixe sur un antigène précis.</dd>
+    <dt><b>Variolation</b></dt><dd style="margin:0 0 8px">Inoculation volontaire de variole humaine pour provoquer une forme légère ; ancêtre risqué de la vaccination.</dd>
+    <dt><b>Adjuvant</b></dt><dd style="margin:0 0 8px">Substance ajoutée au vaccin pour renforcer et prolonger la réponse.</dd>
+    <dt><b>Immunité collective</b></dt><dd style="margin:0 0 8px">Quand assez de gens sont protégés, le microbe circule mal, ce qui protège aussi les non-vaccinés.</dd>
+    <dt><b>Éradication</b></dt><dd style="margin:0">Disparition définitive d'une maladie dans le monde entier.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Quand on se fait vacciner, on parle sans le savoir de vaches : Jenner protégeait de la variole avec la vaccine, la “variole de la vache”, et c'est Pasteur qui, en 1881, a étendu le mot à tous les vaccins en son honneur. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qui a mis au point le premier vaccin, et en quelle année ?</summary><p>Edward Jenner, en 1796, contre la variole, à partir de la vaccine.</p></details>
+  <details><summary>2. Quelle est la seule maladie humaine éradiquée à ce jour ?</summary><p>La variole, déclarée éradiquée par l'OMS en 1980 (dernier cas naturel en 1977, en Somalie).</p></details>
+  <details><summary>3. Que contient un vaccin à ARNm ?</summary><p>Les instructions pour que nos cellules fabriquent temporairement une protéine du virus, enveloppées dans des nanoparticules de lipides.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le musée Pasteur, dans l'appartement du savant à l'Institut Pasteur (Paris) ; la maison-musée de Jenner à Berkeley, en Angleterre.</li>
+    <li><b>Explorer :</b> les pages « Vaccins et vaccination » de l'OMS et le site de l'Institut Pasteur, qui raconte la première vaccination contre la rage.</li>
+    <li><b>Fiche liée :</b> <a href="adn-double-helice.html">L'ADN et la double hélice</a></li>
+    <li><b>Fiches liées à faire :</b> le système immunitaire · Louis Pasteur · la variole</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Vaccine">Wikipedia – Vaccine</a></li>
+    <li><a href="https://www.who.int/news/item/24-04-2024-global-immunization-efforts-have-saved-at-least-154-million-lives-over-the-past-50-years">OMS – 154 millions de vies sauvées en 50 ans (24 avril 2024)</a></li>
+    <li><a href="https://www.who.int/health-topics/smallpox">OMS – Variole</a></li>
+    <li><a href="https://www.pasteur.fr/fr/en-ce-moment/nos-actualites/actualites/lhistoire-de-la-premiere-vaccination-contre-la-rage-en-1885">Institut Pasteur – La première vaccination contre la rage (1885)</a></li>
+    <li><a href="https://www.nobelprize.org/prizes/medicine/2023/press-release/">Prix Nobel de médecine 2023 – communiqué</a></li>
+    <li><a href="https://www.gavi.org/fr/vaccineswork/rougeole-24-ans-progres-resumes-cinq-graphiques">Gavi – Rougeole : 24 ans de progrès</a></li>
+    <li><a href="https://www.woah.org/fr/maladie/peste-bovine/">OMSA – La peste bovine</a></li>
+    <li><a href="https://www.vidal.fr/actualites/22575-calendrier_des_vaccinations_et_recommandations_vaccinales_2018_obligations_et_nouveautes.html">Vidal – Onze vaccinations obligatoires depuis 2018</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
