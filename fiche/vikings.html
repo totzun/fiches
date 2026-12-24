@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les Vikings</title>
+<meta name="description" content="Fiche de culture générale : les Vikings, marins, pillards, marchands et colons scandinaves qui, de 793 à 1066, ont sillonné l'Europe, de Terre-Neuve à la mer Caspienne.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#8c2335;--c2:light-dark(#f8ebee,#2a1820);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fbf0f2,#2e1c24);--cl:light-dark(#8c2335,#ec98a6);--hot:light-dark(#c25e12,#f0a565);--east:light-dark(#2f5fa8,#8fb3ea);--sea:light-dark(#eef3f8,#171d2a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none;opacity:.55}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.imgrow{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:20px;align-items:start}
+@media(max-width:700px){.imgrow{grid-template-columns:minmax(0,1fr)}}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Histoire · Moyen Âge</span>
+  <h1>Les Vikings</h1>
+  <p><b>En une phrase :</b> des Scandinaves qui, entre 793 et 1066, partent sur leurs bateaux piller, commercer et s'installer de Terre-Neuve à la mer Caspienne, et laissent derrière eux la Normandie, l'Islande et la Rus' de Kiev.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une activité plus qu'un peuple.</b> En vieux norrois, « partir en viking » veut dire partir en expédition de pillage. Les Vikings sont des Danois, des Norvégiens et des Suédois qui pratiquent cette activité ; les chroniques franques les appellent plutôt « Normands », les hommes du Nord.</li>
+    <li><b>Trois siècles d'expansion, de 793 à 1066.</b> Le pillage du monastère de Lindisfarne, en Angleterre, ouvre traditionnellement « l'âge des Vikings » ; la défaite du roi norvégien Harald Hardrada à Stamford Bridge le referme.</li>
+    <li><b>Pillards, mais aussi marchands et colons.</b> Grâce à des navires légers et rapides, ils fondent des villes (Dublin), des États (Normandie, Rus' de Kiev), peuplent l'Islande et le Groenland, et atteignent l'Amérique vers l'an 1000.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧭</span>Les routes des Vikings</h2>
+  <svg viewBox="0 0 900 560" role="img" aria-label="Carte stylisée des routes vikings au départ de la Scandinavie. Vers l'ouest, par l'Atlantique nord : Islande vers 870, Groenland en 985, Terre-Neuve vers l'an 1000. Vers l'ouest et le sud : îles Britanniques avec Lindisfarne en 793 et le Danelaw, Paris en 845, Normandie en 911, Séville en 844. Vers l'est par les fleuves : Novgorod vers 860, Kiev, Constantinople et la mer Caspienne.">
+    <defs>
+      <marker id="mw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+      <marker id="ms" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--hot)"/></marker>
+      <marker id="me" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--east)"/></marker>
+    </defs>
+    <rect x="0" y="40" width="900" height="455" rx="10" fill="var(--sea)"/>
+    <text class="t" x="20" y="26">Au départ de la Scandinavie, trois grandes directions (carte stylisée, non à l'échelle)</text>
+
+    <!-- routes de l'Atlantique nord -->
+    <g fill="none" stroke="var(--cl)" stroke-width="3">
+      <path d="M492 140 Q420 105 346 112" marker-end="url(#mw)"/>
+      <path d="M318 108 Q260 80 196 84" marker-end="url(#mw)"/>
+      <path d="M166 92 Q100 120 70 186" marker-end="url(#mw)"/>
+    </g>
+    <!-- routes de l'ouest et du sud -->
+    <g fill="none" stroke="var(--hot)" stroke-width="3">
+      <path d="M515 176 Q470 220 416 242" marker-end="url(#ms)"/>
+      <path d="M540 178 Q520 270 482 318" marker-end="url(#ms)"/>
+      <path d="M456 340 Q330 370 346 448" marker-end="url(#ms)"/>
+    </g>
+    <!-- routes de l'est -->
+    <g fill="none" stroke="var(--east)" stroke-width="3">
+      <path d="M630 150 Q665 146 690 150" marker-end="url(#me)"/>
+      <path d="M702 162 Q716 210 718 262" marker-end="url(#me)"/>
+      <path d="M716 296 Q712 360 702 416" marker-end="url(#me)"/>
+      <path d="M714 160 Q820 220 846 330" marker-end="url(#me)"/>
+    </g>
+
+    <!-- foyer -->
+    <rect class="chip" x="490" y="126" width="140" height="50" rx="10"/>
+    <text class="b" x="560" y="156" text-anchor="middle">Scandinavie</text>
+
+    <!-- points -->
+    <g class="dot"><circle cx="332" cy="110" r="7"/><circle cx="180" cy="84" r="7"/><circle cx="64" cy="200" r="7"/></g>
+    <g fill="var(--card)" stroke="var(--hot)" stroke-width="3"><circle cx="404" cy="250" r="7"/><circle cx="470" cy="332" r="7"/><circle cx="350" cy="462" r="7"/></g>
+    <g fill="var(--card)" stroke="var(--east)" stroke-width="3"><circle cx="702" cy="150" r="7"/><circle cx="718" cy="280" r="7"/><circle cx="700" cy="430" r="7"/><circle cx="850" cy="346" r="7"/></g>
+
+    <!-- étiquettes ouest -->
+    <text class="b" x="332" y="80" text-anchor="middle">Islande</text>
+    <text class="s" x="332" y="97" text-anchor="middle">vers 870</text>
+    <text class="b" x="180" y="56" text-anchor="middle">Groenland</text>
+    <text class="s" x="180" y="73" text-anchor="middle">985-986</text>
+    <text class="b" x="24" y="232">Terre-Neuve (Vinland)</text>
+    <text class="s" x="24" y="250">vers l'an 1000</text>
+    <!-- étiquettes sud -->
+    <text class="b" x="390" y="282" text-anchor="end">Îles Britanniques</text>
+    <text class="s" x="390" y="299" text-anchor="end">Lindisfarne 793, Danelaw</text>
+    <text class="b" x="486" y="337">Paris 845</text>
+    <text class="s" x="486" y="354">Normandie 911</text>
+    <text class="b" x="366" y="467">Séville 844</text>
+    <text class="s" x="366" y="484">al-Andalus</text>
+    <!-- étiquettes est -->
+    <text class="b" x="702" y="104" text-anchor="middle">Novgorod</text>
+    <text class="s" x="702" y="121" text-anchor="middle">vers 860</text>
+    <text class="b" x="734" y="285">Kiev</text>
+    <text class="b" x="686" y="435" text-anchor="end">Constantinople</text>
+    <text class="s" x="686" y="452" text-anchor="end">mercenaires, commerce</text>
+    <text class="b" x="880" y="378" text-anchor="end">Mer Caspienne</text>
+    <text class="s" x="880" y="395" text-anchor="end">864</text>
+
+    <!-- légende -->
+    <path d="M20 520 H60" stroke="var(--cl)" stroke-width="3"/><text class="s" x="68" y="525">Atlantique nord : îles, colonies</text>
+    <path d="M300 520 H340" stroke="var(--hot)" stroke-width="3"/><text class="s" x="348" y="525">Ouest et sud : raids, conquêtes</text>
+    <path d="M590 520 H630" stroke="var(--east)" stroke-width="3"/><text class="s" x="638" y="525">Est : fleuves, commerce</text>
+    <text class="s" x="20" y="550">Dates : premières mentions ou événements marquants, pas des itinéraires uniques.</text>
+  </svg>
+  <p class="cap">En gros, les Norvégiens partent surtout vers l'Atlantique nord et l'Irlande, les Danois vers l'Angleterre et le royaume franc, les Suédois vers l'est par les fleuves russes.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Qui ?</dt><dd>Danois, Norvégiens et Suédois, païens jusqu'au X<sup>e</sup> siècle</dd>
+    <dt>Quand ?</dt><dd>« Âge des Vikings » : 793-1066 (bornes conventionnelles)</dd>
+    <dt>Autres noms</dt><dd>Normands (Francie), Varègues ou Rus' (Orient), <i>Madjus</i> (monde arabe)</dd>
+    <dt>Bateaux</dt><dd>Coque à clins, voile carrée en laine et rames ; plus de 10 nœuds (≈ 18 km/h)</dd>
+    <dt>Écriture</dt><dd>Les runes, gravées sur pierre, bois ou os</dd>
+    <dt>Fin</dt><dd>Royaumes centralisés et conversion au christianisme</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⛵</span>Un drakkar… au musée</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2b/Exhibition_in_Viking_Ship_Museum%2C_Oslo_01.jpg" alt="Photographie de la proue d'un grand bateau de bois sombre exposé dans une salle blanche : la coque faite de planches qui se chevauchent se relève en une longue étrave sculptée qui s'enroule en spirale à son sommet." loading="lazy" style="width:100%;height:auto;border-radius:10px;max-height:420px;object-fit:cover" onerror="this.closest('figure').remove()">
+    <figcaption>Proue en spirale d'un des navires vikings exposés au musée des bateaux vikings d'Oslo, qui abrite notamment le bateau d'Oseberg, mis au jour en 1904. Photo : Grzegorz Wysocki, 30 août 2007, CC BY 3.0, <a href="https://commons.wikimedia.org/wiki/File:Exhibition_in_Viking_Ship_Museum,_Oslo_01.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>8 juin 793</b><span>Pillage du monastère de Lindisfarne (nord-est de l'Angleterre). Le savant Alcuin écrit qu'une telle terreur n'avait jamais frappé la Bretagne.</span></li>
+    <li><b>844-845</b><span>Une flotte attaque Lisbonne et Séville, en al-Andalus ; l'année suivante, une expédition remonte la Seine jusqu'à Paris.</span></li>
+    <li><b>Vers 860-870</b><span>À l'est, Riourik s'impose à Novgorod ; ses successeurs fondent la Rus' de Kiev. À l'ouest, premiers colons en Islande.</span></li>
+    <li><b>911</b><span>Traité de Saint-Clair-sur-Epte : le roi Charles le Simple cède la région de Rouen au chef Rollon, qui accepte le baptême. Naissance de la Normandie.</span></li>
+    <li><b>930</b><span>Première réunion de l'Althing à Þingvellir, l'assemblée des hommes libres d'Islande.</span></li>
+    <li><b>985-986</b><span>Érik le Rouge mène des colons islandais au Groenland.</span></li>
+    <li><b>Vers 1000</b><span>Son fils Leif Eriksson atteint le « Vinland ». À L'Anse aux Meadows (Terre-Neuve), du bois a été coupé en 1021 par des Scandinaves.</span></li>
+    <li><b>1016-1035</b><span>Knut le Grand, roi d'Angleterre puis aussi du Danemark et de Norvège, règne sur un « empire de la mer du Nord ».</span></li>
+    <li><b>25 sept. 1066</b><span>Harald Hardrada est tué à Stamford Bridge. Dix-neuf jours plus tard, les Normands de Guillaume, descendants de Vikings, gagnent à Hastings.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le bateau long</h3><p><i>Langskip</i> ou <i>snekkja</i> : étroit, à faible tirant d'eau, il traverse la mer et remonte les fleuves.</p></div>
+    <div><h3>Le knörr</h3><p>Navire de charge de haute mer, plus large : c'est lui qui emporte colons, bétail et marchandises.</p></div>
+    <div><h3>Le thing</h3><p>Assemblée des hommes libres qui juge et fait la loi ; l'Althing islandais en est l'exemple le plus célèbre.</p></div>
+    <div><h3>Les runes</h3><p>Écriture des Scandinaves, surtout connue par des pierres levées en mémoire des morts.</p></div>
+    <div><h3>Les Varègues</h3><p>Scandinaves de l'est, marchands sur la Volga et le Dniepr, mercenaires de l'empereur byzantin.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi partir ?</b> Les historiens écartent aujourd'hui l'idée d'une simple surpopulation. Ils mettent en avant l'essor du commerce entre la Scandinavie et le reste de l'Europe, la richesse de monastères peu défendus, les troubles de l'Empire carolingien après Charlemagne, et une société où de nombreux jeunes hommes n'héritent de rien. Le butin, souvent fondu en métal précieux, sert à acheter armes et produits de luxe.</p>
+  <p><b>Du raid à l'installation.</b> Les premiers raids sont rapides et côtiers. Puis les flottes hivernent sur place, remontent les fleuves et exigent des tributs pour partir. Enfin, beaucoup s'installent : le nord-est de l'Angleterre devient le Danelaw, « pays de la loi danoise » ; Dublin et York deviennent des villes vikings ; la Normandie naît d'un accord avec le roi franc. Partout, les nouveaux venus s'assimilent vite, adoptant la langue et la religion locales en quelques générations.</p>
+  <p><b>Une image à corriger.</b> Ce que l'on sait des Vikings vient surtout de leurs victimes, des moines, et de sagas islandaises écrites deux à trois siècles plus tard. L'archéologie nuance ce portrait : des fermes, des ateliers, des comptoirs comme Hedeby, des réseaux d'échange de l'Atlantique à Bagdad. L'ADN montre aussi que les bandes vikings mêlaient Scandinaves, Anglo-Saxons, Pictes ou Baltes.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les Vikings ont redessiné la carte de l'Europe : la Normandie, dont les ducs conquièrent l'Angleterre en 1066, et la Rus' de Kiev, berceau des États d'Europe de l'Est, naissent de leur expansion. L'Islande garde avec l'Althing une des plus anciennes assemblées du monde.</p>
+  <p>Ils restent aussi un mythe vivant, sans cesse réinventé : opéra au XIX<sup>e</sup> siècle, séries, jeux vidéo et fantasy aujourd'hui, avec le risque de prendre la légende pour l'histoire.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le mot « drakkar » est une invention du XIX<sup>e</sup> siècle, tirée du suédois moderne <i>drake</i> (dragon) ; un second « k » a été ajouté pour faire plus exotique. Les Vikings disaient <i>dreki</i>.</li>
+    <li>Après le raid de 844 en al-Andalus, quelques survivants se seraient convertis à l'islam et installés comme éleveurs près de Séville.</li>
+    <li>La ville danoise d'Odense signifie « sanctuaire d'Odin », et Tórshavn, capitale des îles Féroé, « port de Thor ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Les Vikings portaient des casques à cornes. »</b> Jamais au combat : cette image date du XIX<sup>e</sup> siècle et doit beaucoup aux costumes de l'opéra de Wagner. Les casques connus sont ronds, parfois avec un nasal.</li>
+    <li><b>« Viking » est le nom d'un peuple.</b> Non : c'est d'abord une activité, l'expédition de pillage. Un paysan scandinave n'était pas forcément un viking.</li>
+    <li><b>« Viking vient de <i>vík</i>, la baie. »</b> Explication très répandue mais incertaine : l'origine du mot reste discutée.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Jarl</b></dt><dd style="margin:0 0 8px">Chef ou grand seigneur, au rang le plus élevé après le roi.</dd>
+    <dt><b>Danegeld</b></dt><dd style="margin:0 0 8px">Tribut versé aux Vikings pour qu'ils cessent leurs attaques, notamment en Angleterre.</dd>
+    <dt><b>Danelaw</b></dt><dd style="margin:0 0 8px">Partie de l'Angleterre soumise à la loi et aux coutumes danoises.</dd>
+    <dt><b>Saga</b></dt><dd style="margin:0 0 8px">Récit en prose, écrit en Islande aux XII<sup>e</sup>-XIV<sup>e</sup> siècles ; source précieuse mais peu fiable.</dd>
+    <dt><b>Coque à clins</b></dt><dd style="margin:0">Coque dont les planches se chevauchent, comme des tuiles : légère et souple.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« On sait que des Vikings coupaient du bois en Amérique en 1021, soit 471 ans avant Christophe Colomb. La date a été lue dans les cernes du bois, grâce à la trace laissée par une tempête solaire de la fin du X<sup>e</sup> siècle. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel événement ouvre traditionnellement l'âge des Vikings ?</summary><p>Le pillage du monastère de Lindisfarne, en Angleterre, en 793.</p></details>
+  <details><summary>2. Par quel traité, et avec quel chef, naît la Normandie ?</summary><p>Le traité de Saint-Clair-sur-Epte, en 911, entre le roi Charles le Simple et Rollon.</p></details>
+  <details><summary>3. Comment s'appelle le seul site viking confirmé en Amérique ?</summary><p>L'Anse aux Meadows, à Terre-Neuve (Canada), fouillé dans les années 1960 par Helge et Anne Stine Ingstad.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> le musée des bateaux vikings de Roskilde (Danemark), qui expose les navires de Skuldelev, et la tapisserie de Bayeux, qui montre des bateaux de tradition scandinave.</li>
+    <li><b>Visiter :</b> le site de L'Anse aux Meadows à Terre-Neuve, ou Þingvellir en Islande, lieu de l'Althing.</li>
+    <li><b>Lire :</b> une saga islandaise en traduction, comme la <i>Saga d'Érik le Rouge</i>, en gardant à l'esprit qu'elle mêle histoire et légende.</li>
+    <li><b>Fiches liées à faire :</b> la Normandie et Guillaume le Conquérant · la mythologie nordique · les sagas islandaises</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Vikings">Wikipédia – Vikings</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Viking_Age">Wikipedia – Viking Age</a></li>
+    <li><a href="https://www.larousse.fr/encyclopedie/divers/Vikings/148916">Encyclopédie Larousse – Vikings</a></li>
+    <li><a href="https://www.thecanadianencyclopedia.ca/fr/article/expeditions-vikings">L'Encyclopédie canadienne – Expéditions vikings</a></li>
+    <li><a href="https://www.rug.nl/news/2021/10/europeans-in-the-americas-1000-years-ago?lang=en">Université de Groningue – Europeans in the Americas 1000 years ago (2021)</a></li>
+    <li><a href="https://thingvellir.is/en/education/history/settlement-of-iceland">Parc national de Þingvellir – Settlement of Iceland</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
