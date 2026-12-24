@@ -1,0 +1,273 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le plan Marshall</title>
+<meta name="description" content="Fiche de culture générale : le plan Marshall (1948-1951), programme américain d'environ 13 milliards de dollars pour reconstruire l'Europe de l'Ouest après la Seconde Guerre mondiale ; son mécanisme, ses chiffres, ses effets et ses débats.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#d0661b;--c2:light-dark(#fbeee4,#2e2016);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf4ec,#33241a);--cl:light-dark(#b4540f,#f0a06a);--bar:light-dark(#d0661b,#e08a4a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--card);stroke:var(--cl);stroke-width:2.5}
+.fig .bar{fill:var(--bar)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Économie · Après-guerre</span>
+  <h1>Le plan Marshall</h1>
+  <p><b>En une phrase :</b> de 1948 à 1951, les États-Unis ont fourni environ 13 milliards de dollars, surtout en dons, pour relancer l'économie de l'Europe de l'Ouest ruinée par la guerre et la tenir à l'écart de l'influence soviétique.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une aide massive, surtout en nature.</b> Officiellement « Programme de rétablissement européen » (ERP), le plan livre blé, charbon, carburant et machines à seize pays, plus l'Allemagne de l'Ouest. Le chiffre le plus cité est de 13,3 milliards de dollars de l'époque, en grande majorité des dons.</li>
+    <li><b>Un geste économique et politique.</b> Annoncé par le secrétaire d'État George Marshall le 5 juin 1947 à Harvard, il vise à rétablir la prospérité, à ouvrir des débouchés aux produits américains et à endiguer le communisme. L'URSS le refuse et l'interdit à sa zone d'influence.</li>
+    <li><b>Un accélérateur plutôt qu'un miracle.</b> En 1951, la production des pays aidés dépasse d'au moins 35 % celle de 1938. Mais la reprise avait commencé avant ; les économistes jugent l'effet direct modeste, l'effet sur la coopération européenne plus durable.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔄</span>Comment l'argent circulait</h2>
+  <svg viewBox="0 0 900 445" role="img" aria-label="Schéma du mécanisme du plan Marshall. 1 : l'administration américaine de coopération économique paie en dollars des fournisseurs américains. 2 : ceux-ci livrent en Europe blé, charbon, machines et carburant. 3 : les entreprises européennes qui reçoivent ces biens les paient en monnaie locale à leur État, sur un fonds de contrepartie. 4 : ce fonds finance des investissements de reconstruction, avec l'accord des Américains.">
+    <defs>
+      <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le circuit de l'aide : des dollars en Amérique, des investissements en Europe</text>
+    <text class="h" x="20" y="58">États-Unis</text>
+    <rect class="box" x="20" y="70" width="300" height="80" rx="10"/>
+    <text class="b" x="170" y="104" text-anchor="middle">Administration américaine</text>
+    <text class="s" x="170" y="126" text-anchor="middle">(ECA), crédits votés par le Congrès</text>
+    <rect class="box" x="580" y="70" width="300" height="80" rx="10"/>
+    <text class="b" x="730" y="104" text-anchor="middle">Fournisseurs américains</text>
+    <text class="s" x="730" y="126" text-anchor="middle">agriculteurs, industriels, armateurs</text>
+    <path d="M322 110 H574" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <text class="b" x="448" y="98" text-anchor="middle">1. paie en dollars</text>
+    <!-- Atlantique -->
+    <path d="M20 200 H880" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="6 6"/>
+    <text class="s" x="880" y="192" text-anchor="end">océan Atlantique</text>
+    <path d="M730 152 V244" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <text class="b" x="716" y="178" text-anchor="end">2. livrent les biens</text>
+    <text class="s" x="716" y="228" text-anchor="end">blé, charbon, carburant, machines</text>
+    <text class="h" x="20" y="236">Europe</text>
+    <rect class="box" x="580" y="250" width="300" height="80" rx="10"/>
+    <text class="b" x="730" y="284" text-anchor="middle">Entreprises européennes</text>
+    <text class="s" x="730" y="306" text-anchor="middle">reçoivent les marchandises</text>
+    <rect class="box" x="20" y="250" width="300" height="80" rx="10"/>
+    <text class="b" x="170" y="284" text-anchor="middle">Fonds de contrepartie</text>
+    <text class="s" x="170" y="306" text-anchor="middle">géré par l'État bénéficiaire</text>
+    <path d="M578 290 H326" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <text class="b" x="452" y="278" text-anchor="middle">3. paient</text>
+    <text class="s" x="452" y="314" text-anchor="middle">en monnaie locale</text>
+    <path d="M170 332 V366" stroke="#d0661b" stroke-width="3" marker-end="url(#ao)"/>
+    <rect class="chip" x="20" y="370" width="520" height="62" rx="10"/>
+    <text class="b" x="36" y="396">4. Investissements de reconstruction</text>
+    <text class="s" x="36" y="418">ports, voies ferrées, centrales, usines (avec l'accord de l'ECA)</text>
+    <text class="b" x="880" y="394" text-anchor="end">≈ 83 % des achats</text>
+    <text class="s" x="880" y="414" text-anchor="end">ont été faits aux États-Unis</text>
+  </svg>
+  <p class="cap">Schéma simplifié. L'Europe ne recevait pas de chèques : elle recevait des biens, et l'argent payé localement pour ces biens servait une seconde fois, à investir. 5 % des fonds de contrepartie revenaient aux États-Unis pour couvrir les frais.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom officiel</dt><dd>European Recovery Program (ERP), loi dite Economic Cooperation Act</dd>
+    <dt>Durée</dt><dd>Avril 1948 – 1951</dd>
+    <dt>Montant</dt><dd>Environ 13,3 milliards de dollars de l'époque (les estimations varient)</dd>
+    <dt>Nature</dt><dd>85 à 90 % de dons selon les sources, le reste en prêts</dd>
+    <dt>Poids</dt><dd>Environ 3 % du revenu national cumulé des pays aidés</dd>
+    <dt>Gestion</dt><dd>ECA côté américain (Paul Hoffman), OECE côté européen</dd>
+    <dt>Exclus</dt><dd>URSS et bloc de l'Est (refus), Espagne de Franco ; la Finlande décline</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🥖</span>Le contexte en 1947</h2>
+  <p>Deux ans après la guerre, l'Europe manque de tout : villes bombardées, ponts et voies ferrées détruits, millions de réfugiés.</p>
+  <ul class="list">
+    <li>production agricole à 83 % de son niveau de 1938, production industrielle à 88 %, exportations à 59 % ;</li>
+    <li>sécheresse puis hiver très rude 1946-1947 : beaucoup d'Européens vivent avec 1 500 calories par jour ou moins ;</li>
+    <li>surtout, l'Europe n'a plus de dollars pour acheter ce dont elle a besoin aux États-Unis.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>6 sept. 1946</b><span>Discours de Stuttgart du secrétaire d'État James Byrnes : premier signe d'un changement de cap américain envers l'Allemagne vaincue.</span></li>
+    <li><b>Janv. 1947</b><span>Le général George Marshall, ancien chef d'état-major de l'armée, devient secrétaire d'État du président Truman.</span></li>
+    <li><b>5 juin 1947</b><span>À Harvard, Marshall propose d'aider l'Europe si les Européens s'entendent sur un programme commun.</span></li>
+    <li><b>Juill. 1947</b><span>Conférence de Paris. L'URSS claque la porte ; Polonais et Tchécoslovaques sont empêchés d'y participer. Seize pays restent.</span></li>
+    <li><b>Févr. 1948</b><span>Coup de Prague : les communistes prennent le pouvoir en Tchécoslovaquie, ce qui lève les réticences du Congrès.</span></li>
+    <li><b>3 avr. 1948</b><span>Truman signe la loi. L'ECA est créée ; les Européens fondent l'OECE pour se répartir l'aide.</span></li>
+    <li><b>28 juin 1948</b><span>Accord de coopération économique franco-américain, signé à Paris.</span></li>
+    <li><b>1951</b><span>Fin anticipée du plan, sur fond de guerre de Corée : il est remplacé par le Mutual Security Act.</span></li>
+    <li><b>1953</b><span>George Marshall reçoit le prix Nobel de la paix.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📊</span>Qui a reçu le plus ?</h2>
+  <svg viewBox="0 0 900 262" role="img" aria-label="Diagramme en barres des principaux bénéficiaires du plan Marshall, de 1948 à 1951, en millions de dollars de l'époque : Royaume-Uni 3 297, France 2 296, Allemagne de l'Ouest 1 448, Italie avec Trieste 1 204, Pays-Bas 1 128, Belgique et Luxembourg 777.">
+    <text class="t" x="20" y="26">Aide reçue 1948-1951, en millions de dollars de l'époque (6 premiers)</text>
+    <g>
+      <text class="b" x="220" y="62" text-anchor="end">Royaume-Uni</text><rect class="bar" x="232" y="46" width="560" height="22" rx="3"/><text class="b" x="800" y="62">3 297</text>
+      <text class="b" x="220" y="96" text-anchor="end">France</text><rect class="bar" x="232" y="80" width="390" height="22" rx="3"/><text class="b" x="630" y="96">2 296</text>
+      <text class="b" x="220" y="130" text-anchor="end">Allemagne de l'Ouest</text><rect class="bar" x="232" y="114" width="246" height="22" rx="3"/><text class="b" x="486" y="130">1 448</text>
+      <text class="b" x="220" y="164" text-anchor="end">Italie (et Trieste)</text><rect class="bar" x="232" y="148" width="204" height="22" rx="3"/><text class="b" x="444" y="164">1 204</text>
+      <text class="b" x="220" y="198" text-anchor="end">Pays-Bas</text><rect class="bar" x="232" y="182" width="192" height="22" rx="3"/><text class="b" x="432" y="198">1 128</text>
+      <text class="b" x="220" y="232" text-anchor="end">Belgique-Luxemb.</text><rect class="bar" x="232" y="216" width="132" height="22" rx="3"/><text class="b" x="372" y="232">777</text>
+    </g>
+  </svg>
+  <p class="cap">Chiffres de <i>The Marshall Plan Fifty Years Later</i> (2001), repris par Wikipédia ; les totaux varient selon ce que les auteurs comptent dans le plan. L'aide était répartie à peu près selon la population, avec un bonus pour les grandes puissances industrielles.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📜</span>La loi qui lance le plan</h2>
+  <figure style="max-width:440px;margin:0 auto">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/1/1e/Marshall_plan_page_1.jpg" alt="Première page dactylographiée d'une loi américaine : en-tête « Public Law 472 », titre gothique « Eightieth Congress of the United States of America », mention « An Act » et début du texte du Foreign Assistance Act of 1948 ; à gauche et à droite, tampons de réception de la Maison-Blanche et du département d'État datés d'avril 1948." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Première page du <i>Foreign Assistance Act of 1948</i> (Public Law 472, 80<sup>e</sup> Congrès), dont le titre I, l'<i>Economic Cooperation Act</i>, crée le plan Marshall ; tampon de la Maison-Blanche du 3 avril 1948. Document du gouvernement des États-Unis, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Marshall_plan_page_1.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Acteurs et éléments clés</h2>
+  <div class="mini">
+    <div><h3>George Marshall</h3><p>Général, chef d'état-major pendant la guerre, puis secrétaire d'État (1947-1949) ; il donne son nom au plan.</p></div>
+    <div><h3>Harry Truman</h3><p>Président des États-Unis ; sa doctrine d'endiguement du communisme sert de cadre politique au plan.</p></div>
+    <div><h3>L'ECA</h3><p>Agence américaine chargée du plan, dirigée par l'industriel Paul Hoffman, avec un représentant dans chaque capitale.</p></div>
+    <div><h3>L'OECE</h3><p>Organisation européenne de coopération économique, créée en 1948 pour répartir l'aide ; devenue l'OCDE.</p></div>
+    <div><h3>Les fonds de contrepartie</h3><p>L'argent local payé pour les biens américains, réinvesti dans la reconstruction.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi les États-Unis paient.</b> En 1945, ils sortent de la guerre intacts et riches, l'Europe ruinée. Les dirigeants américains craignent trois choses : une Europe affamée qui se tournerait vers les partis communistes, alors très forts en France et en Italie ; la perte de leurs clients européens et un retour du chômage chez eux ; et l'erreur de 1919, quand les réparations imposées à l'Allemagne avaient nourri le ressentiment. D'où un changement de cap : au lieu de punir l'Allemagne, on la remet en route avec ses voisins.</p>
+  <p><b>Une aide sous conditions.</b> Les États-Unis exigent que les Européens se coordonnent entre eux, d'où la création de l'OECE, qu'ils réduisent leurs barrières commerciales et qu'ils investissent. Chaque pays choisit ses priorités. La France, dont le commissaire au Plan est Jean Monnet, mise sur les infrastructures, l'énergie et l'acier, avec par exemple de grands laminoirs dans le Nord et l'Oise. L'Allemagne de l'Ouest consacre davantage aux outils de production ; ses fonds de contrepartie, gérés par une banque publique de reconstruction, la KfW, continuent d'y financer des prêts.</p>
+  <p><b>Le partage de l'Europe.</b> L'URSS est invitée, mais Staline voit dans le plan une machine à arracher l'Europe de l'Est à son influence. Moscou le refuse, oblige ses voisins à faire de même et crée en 1949 le Comecon. Le plan Marshall devient ainsi l'un des premiers signes visibles de la guerre froide et de la coupure du continent en deux blocs.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>« Plan Marshall » est devenu un nom commun pour tout grand programme public de sauvetage : on a réclamé un plan Marshall pour l'Europe de l'Est, pour l'Afrique ou pour le climat. En 2021, la Banque de France a comparé le plan de relance européen post-Covid (Next Generation EU) au plan Marshall : un poids comparable rapporté au PIB, mais davantage de prêts.</p>
+  <p>Surtout, l'OECE a habitué les Européens à décider ensemble : elle a servi de banc d'essai aux institutions de la future Communauté européenne.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Sur le moment, le discours de Harvard passe presque inaperçu : seuls trois journalistes britanniques en rendent compte, et le ministre britannique Ernest Bevin l'apprend en écoutant la BBC.</li>
+    <li>Le film espagnol <i>Bienvenue, Mister Marshall !</i> (1953) raconte un village qui se déguise pour attirer l'aide américaine… et voit le convoi passer sans s'arrêter.</li>
+    <li>Rue de Rivoli, à Paris, deux plaques (en français et en anglais) commémorent depuis 1997 les 50 ans du plan.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'était un prêt que l'Europe a remboursé. »</b> Non pour l'essentiel : il s'agissait surtout de dons ; seule une petite part était en prêts.</li>
+    <li><b>« Il a reconstruit l'Europe à lui seul. »</b> Non : la reprise était engagée, et l'aide représentait environ 3 % du revenu des pays aidés. Il a accéléré et sécurisé la relance.</li>
+    <li><b>« Les États-Unis envoyaient des chèques. »</b> Non : ils finançaient surtout des livraisons de biens américains.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Endiguement</b></dt><dd style="margin:0 0 8px">En anglais <i>containment</i> : stratégie américaine visant à empêcher l'extension du communisme.</dd>
+    <dt><b>Fonds de contrepartie</b></dt><dd style="margin:0 0 8px">Somme en monnaie locale payée pour l'aide reçue, réutilisée pour investir.</dd>
+    <dt><b>Pénurie de dollars</b></dt><dd style="margin:0 0 8px">Manque de devises américaines empêchant l'Europe d'importer.</dd>
+    <dt><b>OECE / OCDE</b></dt><dd style="margin:0 0 8px">Organisation créée en 1948 pour gérer l'aide, devenue l'Organisation de coopération et de développement économiques.</dd>
+    <dt><b>Comecon</b></dt><dd style="margin:0">Conseil d'assistance économique mutuelle, réponse soviétique créée en 1949.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le plan Marshall a valu un prix Nobel… de la paix, pas d'économie : George Marshall, un militaire de carrière, l'a reçu en 1953. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Où et quand George Marshall a-t-il annoncé son plan ?</summary><p>À l'université Harvard, le 5 juin 1947.</p></details>
+  <details><summary>2. Quel pays a reçu la plus grosse part de l'aide ?</summary><p>Le Royaume-Uni (environ 3,3 milliards de dollars), devant la France (environ 2,3 milliards).</p></details>
+  <details><summary>3. Quelle organisation européenne, créée en 1948 pour répartir l'aide, existe encore sous un autre nom ?</summary><p>L'OECE, devenue l'OCDE.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Gérard Bossuat, <i>L'Europe occidentale à l'heure américaine. Le plan Marshall et l'unité européenne, 1945-1952</i> (Complexe, 1992).</li>
+    <li><b>Voir :</b> <i>Bienvenue, Mister Marshall !</i> de Luis García Berlanga (1953), satire tendre du rêve américain.</li>
+    <li><b>Écouter :</b> le discours de Harvard du 5 juin 1947, dont l'enregistrement original est consultable en ligne.</li>
+    <li><b>Fiches liées à faire :</b> la doctrine Truman · le coup de Prague · les Trente Glorieuses</li>
+    <li><b>Voir aussi :</b> <a href="otan.html">L'OTAN</a> · <a href="traite-de-rome.html">Le traité de Rome</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Plan_Marshall">Wikipédia – Plan Marshall</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Marshall_Plan">Wikipedia – Marshall Plan</a></li>
+    <li><a href="https://www.nobelprize.org/prizes/peace/1953/marshall/facts/">Nobel Prize – George C. Marshall, facts</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
