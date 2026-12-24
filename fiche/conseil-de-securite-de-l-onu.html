@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le Conseil de sécurité de l'ONU</title>
+<meta name="description" content="Fiche de culture générale : le Conseil de sécurité des Nations unies, ses 15 membres, le droit de veto des cinq permanents, son histoire depuis 1946 et les débats sur sa réforme.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#2e7d4f;--c2:light-dark(#e8f3ec,#15241b);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#eef6f1,#1a2a20);--cl:light-dark(#2e7d4f,#7fd1a0);--perm:light-dark(#dcefe3,#1f3a2a);--no:light-dark(#b23a3a,#f08c8c);--nobg:light-dark(#fbeaea,#3a1f22)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .perm{fill:var(--perm);stroke:var(--c);stroke-width:1.5}
+.fig .nobox{fill:var(--nobg);stroke:var(--no);stroke-width:1.5}
+.fig .not{fill:var(--no);font:600 14px Inter,sans-serif}
+.fig .ok{fill:var(--c);stroke:none}
+.fig .okt{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .ln{stroke:var(--mute);stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Géopolitique · Institutions internationales</span>
+  <h1>Le Conseil de sécurité de l'ONU</h1>
+  <p><b>En une phrase :</b> l'organe de 15 États chargé par la Charte des Nations unies du maintien de la paix, seul capable d'imposer des décisions obligatoires à tous les pays, où cinq membres permanents disposent depuis 1945 d'un droit de veto que beaucoup veulent réformer.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Quinze membres, deux catégories.</b> Cinq membres permanents (Chine, États-Unis, France, Royaume-Uni, Russie) et dix membres élus pour deux ans par l'Assemblée générale, renouvelés par moitié chaque année.</li>
+    <li><b>Des décisions qui s'imposent.</b> La Charte lui confie « la responsabilité principale du maintien de la paix et de la sécurité internationales ». Il peut décider des sanctions, autoriser le recours à la force ou créer des opérations de maintien de la paix, et les États s'engagent à appliquer ses décisions (article 25).</li>
+    <li><b>Le veto, cœur du débat.</b> Une résolution de fond exige 9 voix sur 15 et aucun vote contre d'un membre permanent. Ce privilège des vainqueurs de 1945 est défendu comme un gage de stabilité et critiqué comme une source de blocage ; la réforme du Conseil est discutée depuis les années 1990 sans aboutir.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🗳️</span>Qui siège, et comment on vote</h2>
+  <svg viewBox="0 0 900 560" role="img" aria-label="Composition du Conseil de sécurité en 2026 et règle de vote. Cinq membres permanents avec droit de veto : Chine, États-Unis, France, Royaume-Uni, Russie. Dix membres élus : pour 2025-2026, Danemark, Grèce, Pakistan, Panama, Somalie ; pour 2026-2027, Bahreïn, Colombie, République démocratique du Congo, Lettonie, Libéria. Une résolution de fond est adoptée si elle obtient au moins 9 voix pour sur 15 et si aucun membre permanent ne vote contre ; sinon elle est rejetée ou bloquée par un veto.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le Conseil de sécurité en 2026 : 15 sièges, 15 voix</text>
+    <!-- en-têtes de colonnes -->
+    <text class="h" x="20" y="62">5 permanents (veto)</text>
+    <text class="h" x="315" y="62">10 élus : mandat 2025-2026</text>
+    <text class="h" x="610" y="62">mandat 2026-2027</text>
+    <!-- permanents -->
+    <g>
+      <rect class="perm" x="20" y="76" width="270" height="30" rx="7"/><text class="b" x="34" y="96">Chine</text>
+      <rect class="perm" x="20" y="112" width="270" height="30" rx="7"/><text class="b" x="34" y="132">États-Unis</text>
+      <rect class="perm" x="20" y="148" width="270" height="30" rx="7"/><text class="b" x="34" y="168">France</text>
+      <rect class="perm" x="20" y="184" width="270" height="30" rx="7"/><text class="b" x="34" y="204">Royaume-Uni</text>
+      <rect class="perm" x="20" y="220" width="270" height="30" rx="7"/><text class="b" x="34" y="240">Russie</text>
+    </g>
+    <!-- élus 2025-2026 -->
+    <g>
+      <rect class="chip" x="315" y="76" width="270" height="30" rx="7"/><text class="b" x="329" y="96">Danemark</text><text class="s" x="573" y="96" text-anchor="end">Europe occ.</text>
+      <rect class="chip" x="315" y="112" width="270" height="30" rx="7"/><text class="b" x="329" y="132">Grèce</text><text class="s" x="573" y="132" text-anchor="end">Europe occ.</text>
+      <rect class="chip" x="315" y="148" width="270" height="30" rx="7"/><text class="b" x="329" y="168">Pakistan</text><text class="s" x="573" y="168" text-anchor="end">Asie-Pacifique</text>
+      <rect class="chip" x="315" y="184" width="270" height="30" rx="7"/><text class="b" x="329" y="204">Panama</text><text class="s" x="573" y="204" text-anchor="end">Amérique latine</text>
+      <rect class="chip" x="315" y="220" width="270" height="30" rx="7"/><text class="b" x="329" y="240">Somalie</text><text class="s" x="573" y="240" text-anchor="end">Afrique</text>
+    </g>
+    <!-- élus 2026-2027 -->
+    <g>
+      <rect class="chip" x="610" y="76" width="270" height="30" rx="7"/><text class="b" x="624" y="96">Bahreïn</text><text class="s" x="868" y="96" text-anchor="end">Asie-Pacifique</text>
+      <rect class="chip" x="610" y="112" width="270" height="30" rx="7"/><text class="b" x="624" y="132">Colombie</text><text class="s" x="868" y="132" text-anchor="end">Amérique latine</text>
+      <rect class="chip" x="610" y="148" width="270" height="30" rx="7"/><text class="b" x="624" y="168">RD Congo</text><text class="s" x="868" y="168" text-anchor="end">Afrique</text>
+      <rect class="chip" x="610" y="184" width="270" height="30" rx="7"/><text class="b" x="624" y="204">Lettonie</text><text class="s" x="868" y="204" text-anchor="end">Europe orientale</text>
+      <rect class="chip" x="610" y="220" width="270" height="30" rx="7"/><text class="b" x="624" y="240">Libéria</text><text class="s" x="868" y="240" text-anchor="end">Afrique</text>
+    </g>
+    <line x1="20" y1="276" x2="880" y2="276" stroke="var(--line)" stroke-width="1.5"/>
+    <!-- vote -->
+    <text class="t" x="20" y="306">Le vote d'une résolution « de fond »</text>
+    <rect class="chip" x="20" y="330" width="150" height="64" rx="8"/>
+    <text class="b" x="95" y="357" text-anchor="middle">Projet de</text><text class="b" x="95" y="377" text-anchor="middle">résolution</text>
+    <path class="ln" d="M172 362 H206" marker-end="url(#ar)"/>
+    <rect class="chip" x="212" y="330" width="200" height="64" rx="8"/>
+    <text class="b" x="312" y="357" text-anchor="middle">Au moins 9 voix</text><text class="b" x="312" y="377" text-anchor="middle">« pour » sur 15 ?</text>
+    <path class="ln" d="M414 362 H448" marker-end="url(#ar)"/>
+    <text class="s" x="431" y="350" text-anchor="middle">oui</text>
+    <rect class="chip" x="454" y="330" width="220" height="64" rx="8"/>
+    <text class="b" x="564" y="357" text-anchor="middle">Aucun « contre » d'un</text><text class="b" x="564" y="377" text-anchor="middle">membre permanent ?</text>
+    <path class="ln" d="M676 362 H710" marker-end="url(#ar)"/>
+    <text class="s" x="693" y="350" text-anchor="middle">oui</text>
+    <rect class="ok" x="716" y="330" width="164" height="64" rx="8"/>
+    <text class="okt" x="798" y="357" text-anchor="middle">Résolution</text><text class="okt" x="798" y="377" text-anchor="middle">adoptée</text>
+    <!-- branches non -->
+    <path class="ln" d="M312 396 V430" marker-end="url(#ar)"/><text class="s" x="322" y="418">non</text>
+    <rect class="nobox" x="232" y="436" width="160" height="40" rx="8"/><text class="not" x="312" y="461" text-anchor="middle">Rejetée</text>
+    <path class="ln" d="M564 396 V430" marker-end="url(#ar)"/><text class="s" x="574" y="418">non</text>
+    <rect class="nobox" x="454" y="436" width="220" height="40" rx="8"/><text class="not" x="564" y="461" text-anchor="middle">Bloquée : c'est le veto</text>
+    <text class="s" x="798" y="418" text-anchor="middle">décisions obligatoires</text>
+    <text class="s" x="798" y="437" text-anchor="middle">pour tous (art. 25)</text>
+    <!-- notes -->
+    <text class="s" x="20" y="512">• Une abstention ou une absence d'un membre permanent ne vaut pas veto.</text>
+    <text class="s" x="20" y="534">• Questions de procédure : 9 voix suffisent, quel que soit le vote des permanents.</text>
+  </svg>
+  <p class="cap">Composition au 1<sup>er</sup> janvier 2026 ; les régions sont les groupes régionaux de l'ONU. Les membres élus sont désignés à la majorité des deux tiers de l'Assemblée générale.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Création</dt><dd>Charte des Nations unies, 1945 (chapitre V)</dd>
+    <dt>1<sup>re</sup> séance</dt><dd>17 janvier 1946, à Church House (Londres)</dd>
+    <dt>Siège</dt><dd>Siège de l'ONU, New York</dd>
+    <dt>Membres</dt><dd>15 : 5 permanents, 10 élus pour 2 ans, non rééligibles immédiatement</dd>
+    <dt>Présidence</dt><dd>Tournante, un mois chacun, dans l'ordre alphabétique anglais des pays</dd>
+    <dt>Majorité</dt><dd>9 voix sur 15, sans « contre » d'un permanent pour les questions de fond</dd>
+    <dt>Outils</dt><dd>Chapitre VI (règlement pacifique), chapitre VII (sanctions, recours à la force)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧭</span>Ce qu'il fait concrètement</h2>
+  <ul class="list">
+    <li><b>Constater</b> une menace contre la paix, une rupture de la paix ou un acte d'agression.</li>
+    <li><b>Recommander</b> des moyens de régler un différend (chapitre VI).</li>
+    <li><b>Contraindre</b> : embargos, gels d'avoirs, autorisation de l'usage de la force (chapitre VII).</li>
+    <li><b>Déployer</b> des opérations de maintien de la paix (les Casques bleus).</li>
+    <li><b>Recommander</b> à l'Assemblée générale l'admission de nouveaux États et la nomination du secrétaire général.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1944-1945</b><span>Aux conférences de Dumbarton Oaks puis de Yalta, les grandes puissances alliées négocient la forme du futur Conseil et le principe du veto.</span></li>
+    <li><b>17 janv. 1946</b><span>Première séance, à Londres. Le Conseil compte alors 11 membres : 5 permanents et 6 élus.</span></li>
+    <li><b>1950</b><span>L'URSS pratique la « politique de la chaise vide » : absente, elle ne peut empêcher les résolutions 83 et 84 sur la Corée. Le 3 novembre, l'Assemblée générale adopte la résolution « Union pour le maintien de la paix », qui lui permet de se saisir d'une crise quand le Conseil est bloqué.</span></li>
+    <li><b>1956</b><span>Crise de Suez : le Royaume-Uni et la France opposent leur veto ; l'Assemblée générale prend le relais en session extraordinaire d'urgence.</span></li>
+    <li><b>1963 → 1965</b><span>Seule réforme de sa composition : un amendement de la Charte, adopté en 1963 et entré en vigueur en 1965, fait passer les membres élus de 6 à 10.</span></li>
+    <li><b>1971</b><span>La république populaire de Chine remplace la république de Chine (Taïwan) au siège chinois.</span></li>
+    <li><b>Déc. 1991</b><span>À la dissolution de l'URSS, la Russie annonce qu'elle lui succède au Conseil, ce que le Conseil entérine en janvier 1992.</span></li>
+    <li><b>26 avril 2022</b><span>L'Assemblée générale décide qu'elle tiendra désormais un débat chaque fois qu'un veto est opposé au Conseil.</span></li>
+    <li><b>3 juin 2026</b><span>Élection des membres pour 2027-2028 : Autriche, Kirghizistan (première fois), Portugal, Trinité-et-Tobago et Zimbabwe.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🏛️</span>Où il siège</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/08/Church_House_Westminster_London_2016_%2802%29.jpg/1280px-Church_House_Westminster_London_2016_%2802%29.jpg" alt="Façade de briques rouges d'un grand bâtiment de cinq étages à toit d'ardoise, vu depuis une pelouse à travers de grands platanes sans feuilles ; des voitures sont garées au pied." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Church House, à Westminster (Londres), où le Conseil a tenu sa première séance le 17 janvier 1946. Photo du 29 mars 2016 : Paasikivi, CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Church_House_Westminster_London_2016_(02).jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <div>
+      <p>Depuis, le Conseil se réunit au siège de l'ONU à New York, dans une salle du deuxième étage conçue par l'architecte norvégien Arnstein Arneberg et en partie financée par la Norvège.</p>
+      <p>La Charte lui permet de se réunir ailleurs : il a ainsi tenu des sessions à Addis-Abeba en 1972 et à Panama en 1973.</p>
+      <p>Ses membres doivent pouvoir être joints en permanence, car le Conseil peut être convoqué à tout moment en cas de crise.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Les « P5 »</h3><p>Les cinq membres permanents, vainqueurs de la Seconde Guerre mondiale, seuls à disposer du veto.</p></div>
+    <div><h3>Les dix élus</h3><p>Répartis par groupes régionaux : 5 pour l'Afrique et l'Asie-Pacifique, 1 pour l'Europe orientale, 2 pour l'Amérique latine, 2 pour l'Europe occidentale et autres.</p></div>
+    <div><h3>L'Assemblée générale</h3><p>Les 193 États membres : elle élit les dix, vote les recommandations et peut se réunir quand le Conseil est paralysé.</p></div>
+    <div><h3>Le secrétaire général</h3><p>Il peut attirer l'attention du Conseil sur toute affaire menaçant la paix ; il est nommé sur recommandation du Conseil.</p></div>
+    <div><h3>Les candidats à la réforme</h3><p>Le G4 (Allemagne, Brésil, Inde, Japon), l'Union africaine, et en face le groupe « Unis pour le consensus ».</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi cinq permanents et un veto ?</b> Les fondateurs de 1945 voulaient éviter l'échec de la Société des Nations, que les grandes puissances avaient quittée ou ignorée. En donnant aux principaux vainqueurs un siège permanent et la possibilité de bloquer toute décision, ils s'assuraient qu'aucune d'elles ne serait entraînée dans une action contre sa volonté, et qu'elles resteraient donc dans l'organisation. À l'époque, ces cinq États, avec leurs empires coloniaux, représentaient plus de la moitié de la population mondiale ; vers 2006, ils n'en représentaient plus qu'environ 30 %.</p>
+  <p><b>Un Conseil inégalement actif.</b> Pendant la guerre froide, l'opposition entre l'Est et l'Ouest a souvent paralysé le Conseil : de 1946 à 1989, il adopte 646 résolutions. Rien que de 1990 à 2000, il en adopte 638, multiplie les sanctions et les opérations de paix. Les blocages sont réapparus depuis, et chaque camp reproche à l'autre de se servir du veto pour protéger ses intérêts ou ses alliés. L'URSS puis la Russie est de loin le premier utilisateur du veto depuis 1946, devant les États-Unis ; la France et le Royaume-Uni ne l'ont plus utilisé depuis 1989.</p>
+  <p><b>Une réforme très difficile.</b> Changer la composition ou le veto suppose d'amender la Charte : il faut un vote des deux tiers de l'Assemblée générale, puis la ratification par deux tiers des États, <i>dont les cinq permanents</i>. Les positions divergent : le G4 veut de nouveaux sièges permanents ; l'Union africaine réclame, depuis le consensus d'Ezulwini (2005), au moins deux sièges permanents pour l'Afrique, veto compris ; le groupe « Unis pour le consensus » (dont l'Italie, le Pakistan, le Mexique, l'Argentine) préfère ajouter des sièges élus. Sur le veto, la France propose depuis 2013 que les permanents renoncent volontairement à l'utiliser en cas d'atrocités de masse. Les négociations se poursuivent à l'Assemblée générale.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le Conseil reste la seule instance qui peut, en droit international, autoriser l'usage de la force hors légitime défense et imposer des sanctions à tous les États. Ses blocages ou ses décisions pèsent donc directement sur la gestion des crises.</p>
+  <p>Sa représentativité est aussi au cœur des débats sur l'ordre mondial : l'Afrique, l'Amérique latine et l'Inde, le pays le plus peuplé du monde, n'y ont aucun siège permanent.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>En 1979, l'Assemblée générale a procédé à 155 tours de scrutin sans pouvoir départager Cuba et la Colombie pour un siège ; c'est finalement le Mexique qui a été élu.</li>
+    <li>Absente en 1950 pour protester contre la présence de Taïwan sur le siège chinois, l'URSS n'a pas pu bloquer les résolutions autorisant l'aide à la Corée du Sud.</li>
+    <li>Pendant plus de trente ans, jusqu'en 2021, une tapisserie reproduisant <i>Guernica</i> de Picasso était accrochée à l'entrée de la salle ; la famille Rockefeller, qui l'avait prêtée, l'a reprise en 2021.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le veto annule une résolution votée. »</b> Non : il empêche son adoption au moment du vote. Le mot « veto » ne figure d'ailleurs pas dans la Charte, qui parle des « voix de tous les membres permanents ».</li>
+    <li><b>« S'abstenir, c'est opposer son veto. »</b> Non : par une pratique constante, l'abstention d'un permanent n'empêche pas l'adoption.</li>
+    <li><b>« Les cinq permanents décident seuls. »</b> Non : à cinq, ils n'ont que 5 voix sur les 9 nécessaires. Il leur faut au moins quatre des dix élus.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Résolution</b></dt><dd style="margin:0 0 8px">Texte voté par le Conseil ; ses « décisions » s'imposent aux États.</dd>
+    <dt><b>Chapitre VII</b></dt><dd style="margin:0 0 8px">Partie de la Charte qui permet des mesures coercitives : sanctions, usage de la force.</dd>
+    <dt><b>P5</b></dt><dd style="margin:0 0 8px">Abréviation onusienne des cinq membres permanents.</dd>
+    <dt><b>Groupe régional</b></dt><dd style="margin:0 0 8px">Ensemble d'États (Afrique, Asie-Pacifique, etc.) entre lesquels sont répartis les sièges élus.</dd>
+    <dt><b>Maintien de la paix</b></dt><dd style="margin:0">Déploiement de forces multinationales sous mandat de l'ONU, les Casques bleus.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« On parle toujours du veto des cinq grands, mais les dix élus ont aussi un pouvoir de blocage collectif : s'ils sont sept à ne pas voter pour, il ne reste que 8 voix possibles, une de moins que les 9 requises. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien de voix faut-il pour adopter une résolution de fond, et à quelle condition ?</summary><p>9 voix sur 15, sans aucun vote contre d'un des cinq membres permanents.</p></details>
+  <details><summary>2. Quelle est la seule réforme de la composition du Conseil depuis 1945 ?</summary><p>L'élargissement de 6 à 10 membres élus, adopté en 1963 et entré en vigueur en 1965.</p></details>
+  <details><summary>3. Quel pays a remplacé la république de Chine (Taïwan) au Conseil, et quand ?</summary><p>La république populaire de Chine, en 1971.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Jean-Marc de La Sablière, <i>Le Conseil de sécurité des Nations unies : ambitions et limites</i> (2015).</li>
+    <li><b>Suivre :</b> le site indépendant <i>Security Council Report</i>, qui publie chaque mois le programme du Conseil (en anglais).</li>
+    <li><b>Voir :</b> <i>Quai d'Orsay</i> de Bertrand Tavernier, en partie tourné dans la salle du Conseil.</li>
+    <li><b>Fiche liée :</b> <a href="canal-de-suez.html">Le canal de Suez</a> (la crise de 1956 et le contournement du veto).</li>
+    <li><b>Fiches liées à faire :</b> l'Assemblée générale de l'ONU · les Casques bleus · la Société des Nations</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Conseil_de_s%C3%A9curit%C3%A9_des_Nations_unies">Wikipédia – Conseil de sécurité des Nations unies</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/United_Nations_Security_Council_veto_power">Wikipedia – United Nations Security Council veto power</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Reform_of_the_United_Nations_Security_Council">Wikipedia – Reform of the United Nations Security Council</a></li>
+    <li><a href="https://www.ungeneva.org/en/news-media/news/2025/06/106978/five-countries-elected-serve-un-security-council">ONU Genève – Five countries elected to serve on UN Security Council (juin 2025)</a></li>
+    <li><a href="https://press.un.org/en/2026/ga12762.doc.htm">ONU, couverture des réunions – élection des membres pour 2027-2028 (juin 2026)</a></li>
+    <li><a href="https://www.csis.org/analysis/africas-design-reformed-un-security-council">CSIS – Africa's Design for a Reformed UN Security Council</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
