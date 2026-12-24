@@ -1,0 +1,340 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le ski alpin</title>
+<meta name="description" content="Fiche de culture générale : le ski alpin, ses disciplines du slalom à la descente, son histoire depuis 1911 et les résultats des Jeux d'hiver de Milan-Cortina 2026.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#e0503d;--c2:light-dark(#fde6e2,#3a1d18);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf1ee,#2a1c19);--cl:light-dark(#b8341f,#ff8a78);--snow:light-dark(#eef4fa,#26303f);--snow2:light-dark(#d5e3f0,#34425a);--red:light-dark(#d23a2a,#ff6f5c);--blue:light-dark(#1f5fbf,#6fa3f0);--gold:light-dark(#d99a00,#f5c400);--bar2:light-dark(#f3b3a8,#7a3328)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.tbl{overflow-x:auto}
+.tbl table{width:100%;border-collapse:collapse;font-size:15px}
+.tbl th,.tbl td{text-align:left;padding:7px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.tbl th{color:var(--mute);font-weight:600;font-size:14px}
+.tbl td:first-child{font-weight:600;white-space:nowrap}
+@media(max-width:700px){.tbl table{font-size:14px}.tbl td:first-child{white-space:normal}}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sport &amp; Loisirs · Sports d'hiver</span>
+  <h1>Le ski alpin</h1>
+  <p><b>En une phrase :</b> une course contre la montre sur une pente enneigée, où il faut passer toutes les portes le plus vite possible, du slalom très technique à la descente à plus de 140 km/h ; né en Suisse en 1911, olympique depuis 1936.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un seul principe : le chrono.</b> Chaque skieur part seul, déclenche lui-même le chronomètre et doit franchir toutes les portes du tracé ; une porte manquée, et il est éliminé.</li>
+    <li><b>Quatre grandes disciplines, de la technique à la vitesse :</b> slalom, slalom géant, super-G et descente. Plus on va vers la descente, moins il y a de portes et plus on va vite. S'y ajoute le combiné, qui mêle les deux familles.</li>
+    <li><b>Milan-Cortina 2026 : la Suisse écrase les épreuves masculines.</b> Huit médailles sur quinze, dont quatre titres sur cinq. Chez les femmes, l'Italienne Federica Brignone gagne deux titres et l'Américaine Mikaela Shiffrin retrouve l'or en slalom.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⛷️</span>Les disciplines, du plus technique au plus rapide</h2>
+  <svg viewBox="0 0 900 500" role="img" aria-label="Quatre pistes stylisées côte à côte. Slalom : beaucoup de portes très rapprochées, faites d'un seul piquet, deux manches. Slalom géant : portes plus espacées, deux piquets et une banderole, deux manches. Super-G : portes encore plus espacées, une seule manche, sans entraînement sur la piste. Descente : très peu de portes, des sauts, une manche, plus de 140 km/h et 800 à 1 100 mètres de dénivelé chez les hommes. Une flèche en bas va de « plus de virages, plus technique » à « plus de vitesse ».">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0503d"/></marker>
+      <linearGradient id="sl" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="var(--snow)"/><stop offset="1" stop-color="var(--snow2)"/></linearGradient>
+    </defs>
+    <text class="t" x="20" y="26">Quatre façons de descendre une pente (tracés stylisés, nombre de portes indicatif)</text>
+
+    <!-- colonnes -->
+    <g>
+      <rect x="20" y="48" width="200" height="250" rx="12" fill="url(#sl)"/>
+      <rect x="240" y="48" width="200" height="250" rx="12" fill="url(#sl)"/>
+      <rect x="460" y="48" width="200" height="250" rx="12" fill="url(#sl)"/>
+      <rect x="680" y="48" width="200" height="250" rx="12" fill="url(#sl)"/>
+    </g>
+
+    <!-- slalom : trajectoire serrée + piquets simples -->
+    <path d="M120 64 C150 76,150 88,120 100 S90 124,120 136 S150 160,120 172 S90 196,120 208 S150 232,120 244 S90 268,120 282" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 4" opacity=".55"/>
+    <g stroke-width="4" stroke-linecap="round">
+      <path d="M146 76 v14" stroke="var(--red)"/><path d="M94 112 v14" stroke="var(--blue)"/>
+      <path d="M146 148 v14" stroke="var(--red)"/><path d="M94 184 v14" stroke="var(--blue)"/>
+      <path d="M146 220 v14" stroke="var(--red)"/><path d="M94 256 v14" stroke="var(--blue)"/>
+    </g>
+
+    <!-- géant : portes doubles + banderole -->
+    <path d="M340 64 C390 90,390 110,340 136 S290 182,340 208 S390 254,340 282" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 4" opacity=".55"/>
+    <g>
+      <rect x="372" y="90" width="30" height="14" fill="var(--red)" opacity=".85"/><path d="M372 88 v22 M402 88 v22" stroke="var(--red)" stroke-width="3"/>
+      <rect x="278" y="162" width="30" height="14" fill="var(--blue)" opacity=".85"/><path d="M278 160 v22 M308 160 v22" stroke="var(--blue)" stroke-width="3"/>
+      <rect x="372" y="234" width="30" height="14" fill="var(--red)" opacity=".85"/><path d="M372 232 v22 M402 232 v22" stroke="var(--red)" stroke-width="3"/>
+    </g>
+
+    <!-- super-G -->
+    <path d="M560 64 C640 110,640 150,560 180 S480 250,560 282" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 4" opacity=".55"/>
+    <g>
+      <rect x="610" y="120" width="30" height="14" fill="var(--red)" opacity=".85"/><path d="M610 118 v22 M640 118 v22" stroke="var(--red)" stroke-width="3"/>
+      <rect x="490" y="226" width="30" height="14" fill="var(--blue)" opacity=".85"/><path d="M490 224 v22 M520 224 v22" stroke="var(--blue)" stroke-width="3"/>
+    </g>
+
+    <!-- descente : presque droit + bosse/saut -->
+    <path d="M780 64 C810 120,800 150,770 190 L780 282" fill="none" stroke="var(--ink)" stroke-width="2" stroke-dasharray="4 4" opacity=".55"/>
+    <path d="M740 206 q30 -20 60 0" fill="none" stroke="var(--mute)" stroke-width="3"/>
+    <text class="s" x="812" y="212">saut</text>
+    <g>
+      <rect x="806" y="126" width="30" height="14" fill="var(--red)" opacity=".85"/><path d="M806 124 v22 M836 124 v22" stroke="var(--red)" stroke-width="3"/>
+    </g>
+    <text class="b" x="692" y="104" style="fill:var(--cl)">140+ km/h</text>
+
+    <!-- légendes -->
+    <text class="h" x="120" y="326" text-anchor="middle">Slalom</text>
+    <text class="s" x="120" y="347" text-anchor="middle">portes très rapprochées</text>
+    <text class="s" x="120" y="365" text-anchor="middle">piquets simples</text>
+    <text class="b" x="120" y="387" text-anchor="middle">2 manches</text>
+    <text class="s" x="120" y="407" text-anchor="middle">né en 1922</text>
+
+    <text class="h" x="340" y="326" text-anchor="middle">Slalom géant</text>
+    <text class="s" x="340" y="347" text-anchor="middle">virages plus larges</text>
+    <text class="s" x="340" y="365" text-anchor="middle">2 piquets + banderole</text>
+    <text class="b" x="340" y="387" text-anchor="middle">2 manches</text>
+    <text class="s" x="340" y="407" text-anchor="middle">né en 1950</text>
+
+    <text class="h" x="560" y="326" text-anchor="middle">Super-G</text>
+    <text class="s" x="560" y="347" text-anchor="middle">grandes courbes rapides</text>
+    <text class="s" x="560" y="365" text-anchor="middle">aucun entraînement sur la piste</text>
+    <text class="b" x="560" y="387" text-anchor="middle">1 manche</text>
+    <text class="s" x="560" y="407" text-anchor="middle">né en 1982</text>
+
+    <text class="h" x="780" y="326" text-anchor="middle">Descente</text>
+    <text class="s" x="780" y="347" text-anchor="middle">sauts, longues lignes droites</text>
+    <text class="s" x="780" y="365" text-anchor="middle">800 à 1 100 m de dénivelé (H)</text>
+    <text class="b" x="780" y="387" text-anchor="middle">1 manche</text>
+    <text class="s" x="780" y="407" text-anchor="middle">la plus ancienne (1911)</text>
+
+    <!-- axe -->
+    <path d="M60 446 H840" stroke="#e0503d" stroke-width="3" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <text class="b" x="60" y="476">Disciplines techniques</text>
+    <text class="s" x="60" y="494">plus de portes, plus de virages</text>
+    <text class="b" x="840" y="476" text-anchor="end">Disciplines de vitesse</text>
+    <text class="s" x="840" y="494" text-anchor="end">moins de portes, plus de vitesse</text>
+  </svg>
+  <p class="cap">En slalom et en géant, on additionne les temps des deux manches, courues sur deux tracés différents. Le combiné associe une épreuve de vitesse et une manche de slalom.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Fédération</dt><dd>FIS, Fédération internationale de ski et de snowboard, fondée en 1924</dd>
+    <dt>Aux JO</dt><dd>Depuis 1936 (Garmisch-Partenkirchen)</dd>
+    <dt>Mondiaux</dt><dd>Depuis 1931, tous les deux ans (années impaires)</dd>
+    <dt>Coupe du monde</dt><dd>Depuis 1967, de novembre à mars ; le vainqueur du classement général reçoit un gros globe de cristal</dd>
+    <dt>Format</dt><dd>Contre la montre, départ individuel, toutes les portes à franchir</dd>
+    <dt>Pistes mythiques</dt><dd>La Streif à Kitzbühel (Autriche), le Lauberhorn à Wengen (Suisse)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🏆</span>Les records du moment</h2>
+  <ul class="list">
+    <li><b>Mikaela Shiffrin</b> (États-Unis) : 110 victoires en Coupe du monde à la fin de la saison 2025-2026, un record absolu, hommes et femmes confondus. Elle a remporté en mars 2026 son 6<sup>e</sup> classement général, égalant le record féminin de l'Autrichienne Annemarie Moser-Pröll.</li>
+    <li><b>Marco Odermatt</b> (Suisse) : 5<sup>e</sup> classement général d'affilée en 2026. Le record masculin reste à l'Autrichien Marcel Hirscher, avec 8 titres consécutifs (2012-2019).</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🥇</span>Milan-Cortina 2026 : les champions olympiques</h2>
+  <p>Épreuves masculines à Bormio (piste Stelvio), féminines à Cortina d'Ampezzo (piste Olimpia delle Tofane), du 7 au 18 février 2026. Nouveauté : le <b>combiné par équipes</b>, où un descendeur et un slalomeur du même pays additionnent leurs temps.</p>
+  <div class="tbl">
+  <table>
+    <thead><tr><th>Épreuve</th><th>Hommes</th><th>Femmes</th></tr></thead>
+    <tbody>
+      <tr><td>Descente</td><td>Franjo von Allmen (Suisse)</td><td>Breezy Johnson (États-Unis)</td></tr>
+      <tr><td>Super-G</td><td>Franjo von Allmen (Suisse)</td><td>Federica Brignone (Italie)</td></tr>
+      <tr><td>Slalom géant</td><td>Lucas Pinheiro Braathen (Brésil)</td><td>Federica Brignone (Italie)</td></tr>
+      <tr><td>Slalom</td><td>Loïc Meillard (Suisse)</td><td>Mikaela Shiffrin (États-Unis)</td></tr>
+      <tr><td>Combiné par équipes</td><td>Suisse (von Allmen, Nef)</td><td>Autriche (Rädler, Huber)</td></tr>
+    </tbody>
+  </table>
+  </div>
+  <div class="fig" style="margin-top:16px">
+    <svg viewBox="0 0 900 340" role="img" aria-label="Médailles de ski alpin à Milan-Cortina 2026 par pays, 30 au total. Suisse 9 dont 4 en or ; Italie 5 dont 2 en or ; États-Unis 4 dont 2 en or ; Autriche 4 dont 1 en or ; Allemagne 2 ; Norvège 2 ; Suède 2 ; Brésil 1, en or ; France 1.">
+      <text class="t" x="20" y="26">Médailles de ski alpin par pays à Milan-Cortina 2026 (30 au total)</text>
+      <g font-family="Inter,sans-serif">
+        <!-- échelle : 1 médaille = 60 px, départ x=170 -->
+        <text class="b" x="160" y="66" text-anchor="end">Suisse</text>
+        <rect x="170" y="50" width="240" height="22" rx="3" fill="var(--gold)"/><rect x="410" y="50" width="300" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="720" y="66">9 (4 or)</text>
+        <text class="b" x="160" y="98" text-anchor="end">Italie</text>
+        <rect x="170" y="82" width="120" height="22" rx="3" fill="var(--gold)"/><rect x="290" y="82" width="180" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="480" y="98">5 (2 or)</text>
+        <text class="b" x="160" y="130" text-anchor="end">États-Unis</text>
+        <rect x="170" y="114" width="120" height="22" rx="3" fill="var(--gold)"/><rect x="290" y="114" width="120" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="420" y="130">4 (2 or)</text>
+        <text class="b" x="160" y="162" text-anchor="end">Autriche</text>
+        <rect x="170" y="146" width="60" height="22" rx="3" fill="var(--gold)"/><rect x="230" y="146" width="180" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="420" y="162">4 (1 or)</text>
+        <text class="b" x="160" y="194" text-anchor="end">Allemagne</text>
+        <rect x="170" y="178" width="120" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="300" y="194">2</text>
+        <text class="b" x="160" y="226" text-anchor="end">Norvège</text>
+        <rect x="170" y="210" width="120" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="300" y="226">2</text>
+        <text class="b" x="160" y="258" text-anchor="end">Suède</text>
+        <rect x="170" y="242" width="120" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="300" y="258">2</text>
+        <text class="b" x="160" y="290" text-anchor="end">Brésil</text>
+        <rect x="170" y="274" width="60" height="22" rx="3" fill="var(--gold)"/><text class="b" x="240" y="290">1 (or)</text>
+        <text class="b" x="160" y="322" text-anchor="end">France</text>
+        <rect x="170" y="306" width="60" height="22" rx="3" fill="var(--bar2)"/><text class="b" x="240" y="322">1</text>
+      </g>
+      <rect x="600" y="230" width="18" height="14" rx="2" fill="var(--gold)"/><text class="s" x="626" y="242">or</text>
+      <rect x="600" y="256" width="18" height="14" rx="2" fill="var(--bar2)"/><text class="s" x="626" y="268">argent ou bronze</text>
+    </svg>
+  </div>
+  <p class="cap">Deux ex æquo à l'argent (combiné par équipes masculin, géant féminin) : 30 médailles pour 10 épreuves. Seule médaille française : Romane Miradoli, argent en super-G.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1911</b><span>À Crans-Montana (Suisse), l'Anglais Arnold Lunn organise la première course de descente, la coupe Kandahar. Le vainqueur met plus d'une heure.</span></li>
+    <li><b>1922</b><span>Premier slalom moderne, à Mürren (Suisse), le 21 janvier.</span></li>
+    <li><b>1924</b><span>Création de la FIS et premiers Jeux d'hiver à Chamonix, mais sans ski alpin : seul le ski nordique est reconnu.</span></li>
+    <li><b>1936</b><span>Le ski alpin entre aux Jeux, à Garmisch-Partenkirchen (Allemagne), avec une seule épreuve, le combiné.</span></li>
+    <li><b>1967</b><span>Première Coupe du monde, imaginée par le journaliste français Serge Lang ; Jean-Claude Killy remporte le premier classement général.</span></li>
+    <li><b>1968</b><span>À Grenoble, Killy gagne les trois titres olympiques (descente, géant, slalom), comme l'Autrichien Toni Sailer en 1956.</span></li>
+    <li><b>1982</b><span>Naissance du super-G en Coupe du monde, au Critérium de la première neige de Val-d'Isère.</span></li>
+    <li><b>2026</b><span>Jeux de Milan-Cortina : première du combiné par équipes ; Franjo von Allmen, triple champion olympique.</span></li>
+    <li><b>2027 → 2030</b><span>Mondiaux à Crans-Montana du 1<sup>er</sup> au 14 février 2027, puis Jeux d'hiver dans les Alpes françaises en 2030.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>La porte</h3><p>Repère que le skieur doit franchir : un piquet en slalom, deux piquets et une banderole ailleurs. Rouge et bleu alternent.</p></div>
+    <div><h3>La manche</h3><p>Une descente chronométrée. Une seule en vitesse, deux en slalom et en géant.</p></div>
+    <div><h3>La reconnaissance</h3><p>Le parcours à pied ou à ski lent avant la course, pour mémoriser le tracé.</p></div>
+    <div><h3>Le globe de cristal</h3><p>Trophée de la Coupe du monde : un petit par discipline, un gros pour le classement général.</p></div>
+    <div><h3>Le combiné</h3><p>Vitesse + slalom. Individuel jadis, il est devenu une épreuve par équipes de deux aux JO 2026.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un sport inventé par des Britanniques en Suisse.</b> À la fin du XIX<sup>e</sup> siècle, le ski est surtout nordique : on parcourt des distances, on saute. Des touristes anglais, menés par Arnold Lunn, veulent au contraire dévaler les pentes des Alpes. Ils inventent la descente (1911), puis le slalom (1922), une épreuve d'abord jugée sur le style. Les pays nordiques, qui dominent la FIS, résistent ; il faut attendre 1930 pour que les épreuves alpines soient reconnues, et 1936 pour les voir aux Jeux.</p>
+  <p><b>Technique contre vitesse.</b> En slalom, les portes s'enchaînent toutes les secondes ou presque : il faut des appuis rapides et précis. En descente, on dépasse 140 km/h, on saute sur des dizaines de mètres ; le courage et la glisse priment. Le géant et le super-G se situent entre les deux. Les skis paraboliques, plus larges aux extrémités, permettent depuis les années 1990 des virages beaucoup plus serrés et ont rendu le slalom plus technique encore. Rares sont ceux qui gagnent partout : la plupart des champions se spécialisent en « technique » ou en « vitesse ».</p>
+  <p><b>Le ski face au climat.</b> Les stations de moyenne montagne voient leur enneigement diminuer, et les courses du début de saison sont souvent menacées. Le recours à la neige de culture s'est généralisé, ce qui pose des questions d'eau et d'énergie.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le ski alpin fait vivre des vallées entières dans les Alpes, les Pyrénées ou les Rocheuses, et la France compte parmi les premières destinations mondiales de sports d'hiver. Il est aussi en première ligne face au réchauffement : le manque de neige oblige déjà certaines petites stations à fermer leurs remontées.</p>
+  <p>Avec les Mondiaux 2027 en Suisse et les Jeux 2030 dans les Alpes françaises, les prochaines années seront chargées pour la discipline.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le premier téléski à enrouleurs a été mis en service à Davos (Suisse) un 24 décembre, en 1934.</li>
+    <li>En gagnant le slalom géant de 2026, Lucas Pinheiro Braathen a offert à l'Amérique du Sud sa toute première médaille aux Jeux d'hiver.</li>
+    <li>En super-G, les coureurs n'ont aucune descente d'entraînement : ils découvrent la piste lors d'une reconnaissance, puis courent une seule fois.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Ski alpin = descente. »</b> Non : la descente n'est qu'une des disciplines du ski alpin, qui compte aussi le slalom, le géant, le super-G et le combiné.</li>
+    <li><b>« En slalom, on gagne la course en une manche. »</b> Non : en slalom et en géant, c'est le total des deux manches qui compte, sur deux tracés différents.</li>
+    <li><b>« Le combiné a disparu. »</b> Le combiné individuel a quitté la Coupe du monde après 2020, mais la formule par équipes a fait ses débuts olympiques en 2026.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Dénivelé</b></dt><dd style="margin:0 0 8px">Différence d'altitude entre le départ et l'arrivée.</dd>
+    <dt><b>Portillon</b></dt><dd style="margin:0 0 8px">Barre du départ ; en la poussant, le skieur déclenche son chrono.</dd>
+    <dt><b>Enfourchement</b></dt><dd style="margin:0 0 8px">Faute de slalom : le piquet passe entre les deux skis. Disqualification.</dd>
+    <dt><b>Ski parabolique</b></dt><dd style="margin:0 0 8px">Ski plus large aux extrémités qu'au centre, qui tourne plus facilement.</dd>
+    <dt><b>Neige de culture</b></dt><dd style="margin:0">Neige fabriquée à partir d'eau pulvérisée dans l'air froid (dite « artificielle »).</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Aux Jeux de 2026, le Suisse Franjo von Allmen a gagné trois titres olympiques : aucun skieur n'avait fait aussi bien depuis Jean-Claude Killy, à Grenoble, en 1968. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelle est la discipline la plus rapide ?</summary><p>La descente, avec des pointes à plus de 140 km/h, en une seule manche.</p></details>
+  <details><summary>2. Quelle nouvelle épreuve a fait ses débuts aux Jeux de Milan-Cortina 2026 ?</summary><p>Le combiné par équipes : un descendeur et un slalomeur du même pays additionnent leurs temps.</p></details>
+  <details><summary>3. Qui détient le record de victoires en Coupe du monde ?</summary><p>L'Américaine Mikaela Shiffrin, avec 110 victoires à la fin de la saison 2025-2026.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Regarder :</b> la descente de Kitzbühel sur la Streif, chaque mois de janvier, l'épreuve la plus redoutée du circuit.</li>
+    <li><b>Suivre :</b> les Mondiaux de Crans-Montana, du 1<sup>er</sup> au 14 février 2027.</li>
+    <li><b>Visiter :</b> le Musée alpin de Chamonix ou les sites des Jeux de Grenoble 1968.</li>
+    <li><b>Fiches liées à faire :</b> les Jeux olympiques d'hiver · le ski nordique et le biathlon · le réchauffement climatique en montagne</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Ski_alpin">Wikipédia – Ski alpin</a></li>
+    <li><a href="https://www.olympedia.org/editions/72/sports/ALP">Olympedia – Alpine Skiing at the 2026 Winter Olympics</a></li>
+    <li><a href="https://www.thestar.com.my/sport/others/2026/02/17/olympics-alpine-skiing-swiss-men-dominate-with-record-eight-medal-haul-pinheiro-braathen-brings-samba-to-stelvio">The Star (Reuters) – Swiss men dominate with record eight-medal haul</a></li>
+    <li><a href="https://www.fis-ski.com/alpine-skiing/news/2025-26/record-equaling-sixth-overall-title-caps-sensational-shiffrin-s-golden-season">FIS – Record-equaling sixth Overall title caps Shiffrin's golden season</a></li>
+    <li><a href="https://www.fis-ski.com/alpine-skiing/news/2025-26/-another-amazing-season-cements-odermatt-s-status-as-all-time-great">FIS – Another amazing season cements Odermatt's status</a></li>
+    <li><a href="https://fis-ski.com/alpine-skiing/news/2024-25/fis-alpine-world-ski-championships-2027-in-crans-montana-confirmed">FIS – World Championships 2027 in Crans-Montana confirmed</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
