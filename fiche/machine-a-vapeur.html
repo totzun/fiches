@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La machine à vapeur</title>
+<meta name="description" content="Fiche de culture générale : la machine à vapeur, de la pompe de Newcomen (1712) au condenseur séparé de James Watt, moteur de la révolution industrielle, jusqu'aux turbines des centrales électriques actuelles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#ecebfb,#1d1c38);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f2f1fc,#232243);--cl:light-dark(#4338ca,#a9abf6);--metal:light-dark(#8a8fa3,#6b7086);--steam:light-dark(#c9cdd8,#4a4f63);--water:light-dark(#9fc3ea,#2f5a8a);--cold:light-dark(#d7e8f8,#1c3048);--fire:#e0661b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .n{fill:#fff;font:700 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .met{fill:var(--chip);stroke:var(--metal);stroke-width:3}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Énergie</span>
+  <h1>La machine à vapeur</h1>
+  <p><b>En une phrase :</b> une machine qui transforme la chaleur du feu en mouvement grâce à la vapeur d'eau ; née pour pomper l'eau des mines anglaises au début du XVIII<sup>e</sup> siècle, perfectionnée par James Watt, elle a été le moteur de la révolution industrielle.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Le principe : chauffer, pousser, refroidir.</b> On fait bouillir de l'eau dans une chaudière. La vapeur entre dans un cylindre et fait bouger un piston ; ce va-et-vient est ensuite transformé en rotation.</li>
+    <li><b>Watt ne l'a pas inventée, il l'a rendue efficace.</b> La première machine à piston utile est celle de Thomas Newcomen, vers 1712. L'idée de James Watt (1765) est de condenser la vapeur dans une chambre séparée : ses machines brûlent environ deux fois moins de charbon.</li>
+    <li><b>Elle n'a jamais disparu.</b> Sous forme de turbine, la vapeur fait encore tourner les alternateurs de la plupart des centrales électriques, au charbon, au gaz ou nucléaires.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⚙️</span>Comment marche une machine de Watt</h2>
+  <svg viewBox="0 0 900 490" role="img" aria-label="Schéma de principe d'une machine à vapeur à balancier de type Watt. 1 : le feu fait bouillir l'eau de la chaudière. 2 : la vapeur passe par un tuyau dans le cylindre et fait bouger le piston. 3 : la vapeur usée part dans un condenseur séparé, plongé dans l'eau froide, où elle redevient liquide en créant un vide. 4 : la tige du piston fait osciller un balancier, dont l'autre extrémité entraîne par une bielle et une manivelle un lourd volant qui tourne.">
+    <defs>
+      <marker id="ai" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#4338ca"/></marker>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Une machine à balancier de type Watt (schéma de principe)</text>
+    <!-- chaudière -->
+    <rect x="40" y="290" width="160" height="110" rx="20" class="met"/>
+    <rect x="43" y="345" width="154" height="52" rx="16" fill="var(--water)"/>
+    <path d="M60 430 l12 -24 l12 24 z M95 430 l14 -30 l14 30 z M135 430 l12 -24 l12 24 z M165 430 l10 -20 l10 20 z" fill="var(--fire)"/>
+    <circle cx="28" cy="300" r="14" fill="var(--c)"/><text class="n" x="28" y="305" text-anchor="middle">1</text>
+    <text class="b" x="40" y="460">Chaudière</text>
+    <text class="s" x="40" y="478">le feu fait bouillir l'eau</text>
+    <!-- tuyau de vapeur -->
+    <path d="M120 290 V180 H300" fill="none" stroke="var(--steam)" stroke-width="12"/>
+    <path d="M150 180 H285" fill="none" stroke="#4338ca" stroke-width="2.5" marker-end="url(#ai)"/>
+    <text class="s" x="150" y="166">vapeur</text>
+    <!-- cylindre -->
+    <rect x="300" y="140" width="80" height="190" rx="6" class="met"/>
+    <rect x="303" y="143" width="74" height="80" fill="var(--steam)"/>
+    <rect x="303" y="223" width="74" height="18" fill="var(--metal)"/>
+    <path d="M340 223 V92" stroke="var(--metal)" stroke-width="6"/>
+    <circle cx="282" cy="150" r="14" fill="var(--c)"/><text class="n" x="282" y="155" text-anchor="middle">2</text>
+    <text class="b" x="392" y="160">Cylindre</text>
+    <text class="s" x="392" y="178">le piston</text>
+    <text class="s" x="392" y="196">monte et</text>
+    <text class="s" x="392" y="214">descend</text>
+    <!-- condenseur -->
+    <path d="M365 330 V380 H420" fill="none" stroke="var(--steam)" stroke-width="10"/>
+    <rect x="400" y="345" width="95" height="80" rx="6" fill="var(--cold)" stroke="var(--water)" stroke-width="2"/>
+    <rect x="420" y="360" width="36" height="52" rx="5" class="met"/>
+    <circle cx="384" cy="356" r="14" fill="var(--c)"/><text class="n" x="384" y="361" text-anchor="middle">3</text>
+    <text class="b" x="300" y="450">Condenseur séparé (l'idée de Watt)</text>
+    <text class="s" x="300" y="468">dans l'eau froide, la vapeur redevient eau :</text>
+    <text class="s" x="300" y="486">le vide créé aide le piston à revenir</text>
+    <!-- pilier + balancier -->
+    <rect x="512" y="92" width="18" height="308" fill="var(--metal)" opacity=".6"/>
+    <path d="M335 92 H710" stroke="var(--metal)" stroke-width="12" stroke-linecap="round"/>
+    <circle cx="521" cy="92" r="9" fill="var(--card)" stroke="var(--metal)" stroke-width="3"/>
+    <text class="b" x="521" y="66" text-anchor="middle">Balancier</text>
+    <path d="M440 56 C470 40 500 40 505 50" fill="none" stroke="#7a8399" stroke-width="2" marker-end="url(#ag)"/>
+    <path d="M602 56 C572 40 542 40 537 50" fill="none" stroke="#7a8399" stroke-width="2" marker-end="url(#ag)"/>
+    <!-- bielle + volant -->
+    <path d="M705 92 L715 260" stroke="var(--metal)" stroke-width="6"/>
+    <circle cx="760" cy="310" r="85" fill="none" stroke="var(--metal)" stroke-width="10"/>
+    <path d="M760 310 L715 260 M760 310 L835 310 M760 310 L760 395 M760 310 L685 310 M760 310 L760 225" stroke="var(--metal)" stroke-width="4"/>
+    <circle cx="760" cy="310" r="8" fill="var(--metal)"/>
+    <circle cx="715" cy="260" r="6" fill="var(--c)"/>
+    <path d="M858 250 A100 100 0 0 1 858 370" fill="none" stroke="#4338ca" stroke-width="2.5" marker-end="url(#ai)"/>
+    <circle cx="682" cy="170" r="14" fill="var(--c)"/><text class="n" x="682" y="175" text-anchor="middle">4</text>
+    <text class="b" x="728" y="175">Bielle</text>
+    <text class="b" x="560" y="250" text-anchor="start">Volant :</text>
+    <text class="s" x="560" y="268">la rotation</text>
+    <text class="s" x="560" y="286">entraîne</text>
+    <text class="s" x="560" y="304">les machines</text>
+  </svg>
+  <p class="cap">Version simplifiée, sans soupapes ni pompes : la vapeur entre par le haut du cylindre et sort vers le condenseur, qui reste froid pendant que le cylindre reste chaud.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Type</dt><dd>Moteur à combustion externe : le feu brûle hors du cylindre</dd>
+    <dt>Fluide</dt><dd>Vapeur d'eau</dd>
+    <dt>Ancêtre</dt><dd>L'éolipyle de Héron d'Alexandrie, au I<sup>er</sup> siècle, une simple curiosité</dd>
+    <dt>Première machine utile</dt><dd>Pompe de Thomas Savery, brevetée en 1698</dd>
+    <dt>Machine à piston</dt><dd>Thomas Newcomen, vers 1712</dd>
+    <dt>Grand progrès</dt><dd>Condenseur séparé de James Watt : idée en 1765, brevet en 1769</dd>
+    <dt>Rendement</dt><dd>1 à 10 % pour une machine à piston simple ; vers 45 % pour une grande centrale moderne</dd>
+  </dl>
+</section>
+
+<section class="card fig">
+  <h2><span class="ico">📈</span>Plus de travail pour le même charbon</h2>
+  <svg viewBox="0 0 440 270" role="img" aria-label="Travail fourni par boisseau de charbon brûlé, en millions de pieds-livres : environ 5 pour une machine de Newcomen courante, 7 pour les meilleures, 17 en moyenne pour une machine de Watt basse pression, jusqu'à 65 pour les machines de Watt à haute pression.">
+    <text class="t" x="0" y="20">« Duty » : travail par boisseau de charbon</text>
+    <text class="s" x="0" y="40">en millions de pieds-livres (unité anglaise)</text>
+    <text class="b" x="0" y="85">Newcomen courante</text>
+    <rect x="182" y="70" width="15" height="22" rx="3" fill="var(--metal)"/><text class="s" x="205" y="86">≈ 5</text>
+    <text class="b" x="0" y="135">Meilleure Newcomen</text>
+    <rect x="182" y="120" width="21" height="22" rx="3" fill="var(--metal)"/><text class="s" x="211" y="136">≈ 7</text>
+    <text class="b" x="0" y="185">Watt (moyenne)</text>
+    <rect x="182" y="170" width="51" height="22" rx="3" fill="var(--cl)"/><text class="s" x="241" y="186">≈ 17</text>
+    <text class="b" x="0" y="235">Watt, haute pression</text>
+    <rect x="182" y="220" width="195" height="22" rx="3" fill="var(--cl)"/><text class="s" x="385" y="236">≈ 65</text>
+  </svg>
+  <p class="cap">Mesure inventée par Watt lui-même pour vendre ses machines. Valeurs approximatives ; l'échelle est la même pour toutes les barres.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>I<sup>er</sup> siècle</b><span>Héron d'Alexandrie décrit l'éolipyle, une sphère qui tourne sous l'effet de jets de vapeur.</span></li>
+    <li><b>1679-1690</b><span>Le Français Denis Papin construit une marmite sous pression munie d'une soupape de sûreté, puis propose le principe du piston.</span></li>
+    <li><b>1698</b><span>Thomas Savery brevette une pompe à vapeur pour assécher les mines.</span></li>
+    <li><b>Vers 1712</b><span>Thomas Newcomen met en service sa machine atmosphérique à piston, près de Dudley, en Angleterre.</span></li>
+    <li><b>1765-1769</b><span>James Watt imagine le condenseur séparé, puis le fait breveter. Il s'associe ensuite avec l'industriel Matthew Boulton (1775).</span></li>
+    <li><b>1770</b><span>Le fardier de Joseph Cugnot, véhicule à vapeur destiné à tirer des canons, est le premier véhicule automobile.</span></li>
+    <li><b>1804</b><span>Le 21 février, la locomotive de Richard Trevithick tire 10 tonnes de fer et 70 passagers sur des rails, au pays de Galles.</span></li>
+    <li><b>1829-1830</b><span>La <i>Rocket</i> de George Stephenson remporte un concours de locomotives ; la ligne Liverpool-Manchester ouvre en 1830.</span></li>
+    <li><b>1884</b><span>Charles Parsons invente la turbine à vapeur moderne, qui finira par équiper centrales électriques et grands navires.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Une machine de Watt dessinée en 1878</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/5c/Watt_steam_pumping_engine.JPG/1280px-Watt_steam_pumping_engine.JPG" alt="Gravure en noir et blanc d'une machine de pompage de Watt, annotée en anglais : en haut un grand balancier articulé ; à droite le cylindre avec son piston et son enveloppe de vapeur ; en bas, dans un bac d'eau froide, le condenseur et la pompe à vide." loading="lazy" style="width:100%;max-width:700px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('figure').remove()">
+    <figcaption>Machine de pompage de Watt, gravure tirée d'un ouvrage de l'ingénieur Robert H. Thurston (1878), légendes en anglais ajoutées. On reconnaît le balancier, le cylindre (<i>cyl.</i>), le condenseur (<i>condenser</i>) et le bac d'eau froide (<i>cold water tank</i>). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Watt_steam_pumping_engine.JPG">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs et pièces clés</h2>
+  <div class="mini">
+    <div><h3>Thomas Newcomen</h3><p>Inventeur anglais (1664-1729). Sa machine pompe l'eau des mines, mais refroidit et réchauffe son cylindre à chaque coup.</p></div>
+    <div><h3>James Watt</h3><p>Ingénieur écossais (1736-1819). Le watt, unité de puissance, porte son nom.</p></div>
+    <div><h3>Matthew Boulton</h3><p>Industriel de Birmingham, associé et financeur de Watt.</p></div>
+    <div><h3>Le condenseur</h3><p>Chambre froide où la vapeur redevient eau. Séparée du cylindre, elle évite de gaspiller la chaleur.</p></div>
+    <div><h3>Le régulateur à boules</h3><p>Deux masses tournantes qui s'écartent quand la machine accélère et réduisent alors l'arrivée de vapeur. Adopté par Watt en 1788.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Au départ, un problème de mines.</b> À la fin du XVII<sup>e</sup> siècle, les mines anglaises sont de plus en plus profondes et se remplissent d'eau. Les savants viennent de découvrir la pression atmosphérique et le vide. Savery, puis Newcomen, en tirent une idée : remplir un cylindre de vapeur, puis la refroidir brusquement. La vapeur redevient eau, un vide se forme, et c'est la pression de l'air qui pousse le piston vers le bas. Le piston actionne une pompe par l'intermédiaire d'un balancier.</p>
+  <p><b>Le coup de génie de Watt.</b> En 1763, Watt répare une machine de Newcomen et constate un énorme gaspillage : on refroidit le cylindre à chaque coup, puis il faut le réchauffer. Sa solution, en 1765 : condenser la vapeur dans une chambre séparée, toujours froide, tandis que le cylindre reste chaud. Il ajoute ensuite un système qui transforme le va-et-vient en rotation (1781), le double effet, où la vapeur pousse le piston dans les deux sens, et le régulateur. La machine peut désormais faire tourner des usines entières, loin des rivières. En 1800, 496 machines Boulton et Watt fonctionnent en Grande-Bretagne.</p>
+  <p><b>Haute pression et mobilité.</b> Le brevet de Watt expire en 1800. Richard Trevithick utilise alors de la vapeur à haute pression : la machine devient plus petite et plus puissante, assez pour se déplacer. Viennent la locomotive (1804), le chemin de fer, puis les bateaux à vapeur. À la fin du XIX<sup>e</sup> siècle, la turbine de Parsons fait tourner directement un rotor à aubes, sans piston : c'est elle qu'on retrouve aujourd'hui dans les centrales.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La machine à vapeur a rendu l'énergie disponible partout et à volonté, et lancé l'ère du charbon. En 1830, le Royaume-Uni compte environ 15 000 machines, la France 3 000 et la Prusse 1 000 : cette avance explique en partie la précocité industrielle britannique.</p>
+  <p>Le principe n'a pas changé : dans une centrale nucléaire ou à charbon, on chauffe de l'eau, la vapeur fait tourner une turbine reliée à un alternateur. Aux États-Unis, environ 90 % de l'électricité est produite ainsi.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le cheval-vapeur est une unité utilisée par Watt pour comparer la force de ses machines à celle des chevaux qu'elles remplaçaient.</li>
+    <li>En 1551, l'Ottoman Taqi al-Din décrit déjà un appareil rudimentaire mû par une turbine à vapeur.</li>
+    <li>L'Espagnol Jerónimo de Ayanz obtient en 1606 des brevets pour 50 inventions, dont une pompe à vapeur pour les mines.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« James Watt a inventé la machine à vapeur. »</b> Non : il a amélioré la machine de Newcomen, en service depuis un demi-siècle.</li>
+    <li><b>« Chez Newcomen, c'est la vapeur qui pousse le piston. »</b> Non : c'est la pression de l'air, qui pousse le piston dans le vide créé par la vapeur condensée.</li>
+    <li><b>« La vapeur, c'est du passé. »</b> Non : les turbines à vapeur produisent encore une grande partie de l'électricité mondiale.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Chaudière</b></dt><dd style="margin:0 0 8px">Réservoir fermé où l'on chauffe l'eau pour produire la vapeur.</dd>
+    <dt><b>Condensation</b></dt><dd style="margin:0 0 8px">Passage de la vapeur à l'état liquide quand elle refroidit.</dd>
+    <dt><b>Bielle-manivelle</b></dt><dd style="margin:0 0 8px">Système qui transforme un va-et-vient en rotation, ou l'inverse.</dd>
+    <dt><b>Rendement</b></dt><dd style="margin:0 0 8px">Part de l'énergie du combustible réellement transformée en travail.</dd>
+    <dt><b>Turbine</b></dt><dd style="margin:0">Roue à aubes que la vapeur fait tourner directement, sans piston.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La machine qui a lancé la révolution industrielle servait d'abord à pomper l'eau des mines de charbon, et elle brûlait ce même charbon pour le faire. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelle invention de James Watt a rendu la machine à vapeur beaucoup plus économe ?</summary><p>Le condenseur séparé : la vapeur est refroidie dans une chambre à part, et le cylindre reste chaud.</p></details>
+  <details><summary>2. À quoi servaient les premières machines de Savery et Newcomen ?</summary><p>À pomper l'eau qui envahissait les mines.</p></details>
+  <details><summary>3. Sous quelle forme la vapeur produit-elle encore de l'électricité aujourd'hui ?</summary><p>Sous forme de turbines à vapeur, dans les centrales thermiques et nucléaires.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> le fardier de Cugnot au musée des Arts et Métiers, à Paris.</li>
+    <li><b>Lire :</b> les ouvrages sur la révolution industrielle britannique, où la machine à vapeur tient la première place.</li>
+    <li><b>Fiches à faire :</b> la révolution industrielle · le chemin de fer · Sadi Carnot et la thermodynamique</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Machine_%C3%A0_vapeur">Wikipédia – Machine à vapeur</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Steam_engine">Wikipedia – Steam engine</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Charles_Algernon_Parsons">Wikipedia – Charles Algernon Parsons</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
