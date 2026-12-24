@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La tour Eiffel</title>
+<meta name="description" content="Fiche de culture générale : la tour Eiffel, tour de fer puddlé de 330 m construite en deux ans pour l'Exposition universelle de 1889, son architecture, son chantier et son histoire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#221a30);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f0fb,#2a2140);--cl:light-dark(#6b3fa0,#c4a5ee);--bar:light-dark(#c9cdd8,#3e4357);--iron:light-dark(#8a5a3c,#c08a66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .lead{stroke:var(--mute);stroke-width:1;stroke-dasharray:3 4;fill:none}
+.fig .bar{fill:var(--bar)}
+.fig .iron{stroke:var(--iron);fill:none;stroke-width:3;stroke-linejoin:round}
+.fig .deck{fill:var(--iron)}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.pics{display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);gap:16px;align-items:start}
+@media(max-width:700px){.pics{grid-template-columns:minmax(0,1fr)}}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Architecture</span>
+  <h1>La tour Eiffel</h1>
+  <p><b>En une phrase :</b> une tour de fer de 300 mètres montée en deux ans pour l'Exposition universelle de 1889, d'abord décriée par les artistes, devenue le plus haut édifice du monde pendant quarante ans puis le symbole de Paris.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une prouesse d'ingénieurs, pas un caprice d'architecte.</b> Le premier croquis est dessiné en juin 1884 par Maurice Koechlin et Émile Nouguier, deux ingénieurs de l'entreprise Eiffel ; l'architecte Stephen Sauvestre l'embellit. Gustave Eiffel achète leurs droits, porte le projet et lui donne son nom.</li>
+    <li><b>Un chantier éclair et sans mort au travail.</b> Du 28 janvier 1887 au 31 mars 1889 : 18 038 pièces de fer préparées en usine à Levallois-Perret, 2,5 millions de rivets, jamais plus de 250 ouvriers sur place.</li>
+    <li><b>Une tour provisoire sauvée par la radio.</b> Prévue pour vingt ans, elle devient indispensable comme antenne de télégraphie sans fil. Sa concession est prolongée en 1910 ; elle est classée monument historique en 1964.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📐</span>La tour en coupe, à l'échelle</h2>
+  <svg viewBox="0 0 900 570" role="img" aria-label="Élévation à l'échelle de la tour Eiffel : base carrée de 125 mètres, premier étage à 57,6 mètres, deuxième à 115,7 mètres, troisième à 276 mètres, 300 mètres au sommet en 1889 et 330 mètres avec les antennes depuis 2022. À gauche, à la même échelle : la cathédrale de Cologne, 157 mètres, l'obélisque de Washington, 169 mètres, et le Chrysler Building, 319 mètres, qui la dépasse en 1930.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6b3fa0"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Hauteurs à l'échelle, face à d'autres records</text>
+    <!-- sol -->
+    <line x1="20" y1="520" x2="880" y2="520" stroke="var(--mute)" stroke-width="1.5"/>
+    <!-- comparaisons -->
+    <rect class="bar" x="30" y="291.6" width="44" height="228.4"/>
+    <text class="b" x="52" y="282" text-anchor="middle">157 m</text>
+    <text class="s" x="52" y="542" text-anchor="middle">Cathédrale</text>
+    <text class="s" x="52" y="560" text-anchor="middle">de Cologne</text>
+    <path class="bar" d="M160 520 L162 280 L172 262 L182 280 L184 520 Z"/>
+    <text class="b" x="172" y="252" text-anchor="middle">169 m</text>
+    <text class="s" x="172" y="542" text-anchor="middle">Obélisque de</text>
+    <text class="s" x="172" y="560" text-anchor="middle">Washington</text>
+    <path class="bar" d="M280 520 L280 140 L288 140 L288 110 L296 100 L300 56 L304 100 L312 110 L312 140 L320 140 L320 520 Z"/>
+    <text class="b" x="300" y="48" text-anchor="middle">319 m</text>
+    <text class="s" x="300" y="542" text-anchor="middle">Chrysler</text>
+    <text class="s" x="300" y="560" text-anchor="middle">Building (1930)</text>
+    <!-- tour Eiffel : jambes -->
+    <path class="iron" d="M469 520 C495 470 512 420 522 352 C532 250 548 160 555 118 L557 84"/>
+    <path class="iron" d="M651 520 C625 470 608 420 598 352 C588 250 572 160 565 118 L563 84"/>
+    <path class="iron" d="M531 520 C536 490 540 470 545 436" stroke-width="2"/>
+    <path class="iron" d="M589 520 C584 490 580 470 575 436" stroke-width="2"/>
+    <!-- arc décoratif (39 m) -->
+    <path d="M482 505 Q560 421 638 505" fill="none" stroke="var(--iron)" stroke-width="2"/>
+    <!-- étages -->
+    <rect class="deck" x="505" y="431" width="110" height="9" rx="1"/>
+    <rect class="deck" x="528" y="348" width="64" height="7" rx="1"/>
+    <rect class="deck" x="545" y="115" width="30" height="7" rx="1"/>
+    <!-- antenne -->
+    <line x1="560" y1="84" x2="560" y2="40" stroke="var(--iron)" stroke-width="2.5"/>
+    <!-- repères à droite -->
+    <path class="lead" d="M612 436 H690"/><text class="b" x="698" y="434">1er étage : 57,6 m</text><text class="s" x="698" y="452">4 200 m² de plancher</text>
+    <path class="lead" d="M594 351 H690"/><text class="b" x="698" y="349">2e étage : 115,7 m</text><text class="s" x="698" y="367">1 650 m²</text>
+    <path class="lead" d="M577 118 H690"/><text class="b" x="698" y="116">3e étage : 276,1 m</text><text class="s" x="698" y="134">350 m², ascenseur seulement</text>
+    <path class="lead" d="M562 84 H690"/><text class="b" x="698" y="82">1889 : 300 m (sans drapeau)</text>
+    <path class="lead" d="M562 40 H690"/><text class="b" x="698" y="38">2022 : 330 m avec antennes</text>
+    <path class="lead" d="M515 470 H440"/><text class="s" x="434" y="467" text-anchor="end">arcs décoratifs,</text><text class="s" x="434" y="485" text-anchor="end">39 m de haut</text>
+    <!-- base -->
+    <path d="M471 538 H649" stroke="#6b3fa0" stroke-width="2" marker-start="url(#am)" marker-end="url(#am)"/>
+    <text class="s" x="560" y="560" text-anchor="middle">base : carré de 125 m</text>
+    <text class="h" x="690" y="230">Fer puddlé</text>
+    <text class="s" x="690" y="250">7 300 t de structure,</text>
+    <text class="s" x="690" y="268">≈ 10 100 t en tout</text>
+  </svg>
+  <p class="cap">Silhouette simplifiée ; hauteurs et base à l'échelle. Les arcs entre les piliers sont décoratifs : ils ne portent rien.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Lieu</dt><dd>Champ-de-Mars, Paris 7e, au bord de la Seine</dd>
+    <dt>Conception</dt><dd>M. Koechlin et É. Nouguier (ingénieurs), S. Sauvestre (architecte), entreprise Gustave Eiffel</dd>
+    <dt>Chantier</dt><dd>28 janvier 1887 → 31 mars 1889</dd>
+    <dt>Matériau</dt><dd>Fer puddlé des forges de Pompey (Lorraine)</dd>
+    <dt>Pièces</dt><dd>18 038 pièces, 2,5 millions de rivets</dd>
+    <dt>Coût</dt><dd>7,8 millions de francs de l'époque</dd>
+    <dt>Marches</dt><dd>1 665 jusqu'au sommet (public : jusqu'au 2e étage)</dd>
+    <dt>Protection</dt><dd>Monument historique (1964) ; Unesco avec les rives de la Seine (1991)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌬️</span>Une forme dictée par le vent</h2>
+  <p>La courbe des piliers n'est pas décorative : elle suit les efforts du vent. Koechlin calcule la structure par la <i>statique graphique</i>, une méthode de dessin enseignée par son professeur Karl Culmann, plutôt que par une équation.</p>
+  <p>Résultat : un treillis ajouré, qui offre peu de prise au vent, et une silhouette proche d'une courbe exponentielle. Lors de la tempête de décembre 1999, le sommet n'a bougé que de 13 cm. La chaleur la fait davantage bouger : le côté au soleil se dilate et le sommet s'en écarte légèrement.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>6 juin 1884</b><span>Koechlin et Nouguier dessinent un pylône de 300 m à quatre piles courbes. Brevet déposé le 18 septembre 1884.</span></li>
+    <li><b>1886-1887</b><span>Concours pour l'Exposition de 1889 (107 projets) ; Eiffel l'emporte. Convention signée le 8 janvier 1887.</span></li>
+    <li><b>14 fév. 1887</b><span>« Protestation des artistes » dans le journal <i>Le Temps</i>, signée notamment par Maupassant, Gounod, Charles Garnier et Alexandre Dumas fils.</span></li>
+    <li><b>7 déc. 1887</b><span>Les quatre piliers sont reliés par les poutres du 1er étage, à 57 m.</span></li>
+    <li><b>31 mars 1889</b><span>Fête de fin de chantier. Le public y monte à partir du 15 mai : environ 2 millions de visiteurs pendant l'Exposition.</span></li>
+    <li><b>1903-1910</b><span>Antenne de TSF du capitaine Ferrié. Utile à l'armée, la tour voit sa concession prolongée de 70 ans en 1910.</span></li>
+    <li><b>1930</b><span>Le Chrysler Building, à New York, lui prend le titre de plus haute structure du monde.</span></li>
+    <li><b>15 mars 2022</b><span>Une antenne de radio numérique (DAB+) posée par hélicoptère la porte à 330 m.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>La tour en chantier, 1888</h2>
+  <div class="pics">
+    
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/8/8a/Eiffel_Tower_1888-10-14.jpg" alt="Photographie ancienne en noir et blanc : la tour inachevée, dont les deux premiers étages sont montés et dont la partie haute s'élève en une pile étroite couronnée de grues, au-dessus des toits de Paris." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Le chantier le 14 octobre 1888 : le 2e étage est posé. Photo : Théophile Féau, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Eiffel_Tower_1888-10-14.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Gustave Eiffel</h3><p>Ingénieur et entrepreneur, maître de l'architecture du fer. Il porte le projet, le défend et finance des expériences scientifiques sur la tour.</p></div>
+    <div><h3>Koechlin et Nouguier</h3><p>Les deux ingénieurs de l'entreprise qui ont eu l'idée et fait les calculs de la tour.</p></div>
+    <div><h3>Stephen Sauvestre</h3><p>L'architecte maison : il ajoute les grands arcs, réduit le nombre de plateformes et donne à la tour son allure.</p></div>
+    <div><h3>Les « voltigeurs »</h3><p>Les monteurs, dirigés par Jean Compagnon, qui assemblaient et rivetaient les pièces en hauteur.</p></div>
+    <div><h3>Édouard Lockroy</h3><p>Ministre du Commerce, il lance le concours en mai 1886 et défend la tour face à ses détracteurs.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une vitrine pour 1889.</b> Depuis Londres en 1851, les Expositions universelles servent aux pays industriels à montrer leur puissance. Pour celle de 1889, qui célèbre le centenaire de la Révolution, la France veut un « clou ». L'idée d'une tour de 1 000 pieds, environ 300 m, circule depuis des décennies, mais la pierre ne peut pas monter si haut : l'obélisque de Washington, plus haute structure du monde à l'époque, plafonne à 169 m. Le fer le permet.</p>
+  <p><b>Un jeu de construction géant.</b> La tour est préparée comme un meuble en kit. Cinquante ingénieurs produisent 5 300 dessins ; chaque pièce a son plan. Les éléments sont assemblés en usine par tronçons de cinq mètres, puis rivetés à chaud sur place. Sous les piliers côté Seine, les ouvriers creusent dans des caissons pressurisés, sous le niveau du fleuve. Des vérins hydrauliques permettent d'ajuster les piliers au centimètre près pour que les poutres du premier étage tombent juste.</p>
+  <p><b>D'objet contesté à emblème.</b> La « Protestation des artistes » dénonce une « gigantesque cheminée d'usine » qui écraserait Notre-Dame et le Louvre. Le public, lui, adopte aussitôt la tour. Après l'Exposition, les visites s'effondrent et sa démolition est envisagée à la fin de la concession, en 1909. La science la sauve : station météo dès 1889, expériences de radio, puis émetteur militaire pendant la Première Guerre mondiale. Elle sert toujours d'émetteur de radio et de télévision.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La tour a montré qu'une structure métallique légère pouvait dépasser tout ce que la pierre avait permis. Elle annonce les gratte-ciel, les pylônes et les grandes charpentes d'acier du XX<sup>e</sup> siècle.</p>
+  <p>Elle reste aussi un monument vivant : il faut environ 60 tonnes de peinture tous les sept ans pour la protéger de la rouille. Elle a accueilli plus de 300 millions de visiteurs depuis 1889.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Fondus et étalés sur sa base de 125 m de côté, les 7 300 tonnes de fer de la structure ne formeraient qu'une plaque d'environ 6 cm d'épaisseur.</li>
+    <li>Au premier étage sont gravés en lettres d'or les noms de 72 savants et ingénieurs français du XIX<sup>e</sup> siècle.</li>
+    <li>En 1925, l'escroc Victor Lustig a « vendu » la tour à un ferrailleur, avec de faux documents officiels.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Eiffel l'a dessinée. »</b> Non : l'idée et les calculs viennent de Koechlin et Nouguier, l'esthétique de Sauvestre. Eiffel a racheté le brevet et mené le projet.</li>
+    <li><b>« Elle est en acier. »</b> Non : en fer puddlé, un fer débarrassé de son excès de carbone, choisi par Eiffel pour ses qualités mécaniques.</li>
+    <li><b>« La photographier est interdit. »</b> Non : la tour elle-même est dans le domaine public. C'est une mise en lumière, créée en 1989 pour le centenaire, que la justice a reconnue comme œuvre protégée (décision confirmée par la Cour de cassation en 1992) : l'éclairage nocturne encadre donc l'usage commercial des photos de nuit.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Fer puddlé</b></dt><dd style="margin:0 0 8px">Fer débarrassé de son excès de carbone par le « puddlage », un brassage du métal en fusion.</dd>
+    <dt><b>Treillis</b></dt><dd style="margin:0 0 8px">Assemblage de barres en triangles, léger et rigide.</dd>
+    <dt><b>Rivet</b></dt><dd style="margin:0 0 8px">Tige de métal posée à chaud, écrasée aux deux bouts, qui serre deux pièces en refroidissant.</dd>
+    <dt><b>Statique graphique</b></dt><dd style="margin:0 0 8px">Méthode de calcul des forces dans une structure par le dessin de vecteurs.</dd>
+    <dt><b>Concession</b></dt><dd style="margin:0">Droit d'exploiter un ouvrage public pour une durée fixée (ici 20 ans au départ).</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La tour Eiffel devait être démontée après vingt ans. Ce n'est pas sa beauté qui l'a sauvée, c'est son antenne : la radio l'a rendue trop utile pour être détruite. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pour quel événement la tour a-t-elle été construite ?</summary><p>L'Exposition universelle de Paris de 1889, qui célébrait le centenaire de la Révolution française.</p></details>
+  <details><summary>2. Quel bâtiment lui a pris le titre de plus haute structure du monde, et quand ?</summary><p>Le Chrysler Building à New York, en 1930.</p></details>
+  <details><summary>3. En quel matériau est-elle faite ?</summary><p>En fer puddlé, produit dans les forges de Pompey, en Lorraine.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> monter à pied au 2<sup>e</sup> étage par l'escalier du pilier est, pour voir le treillis de près.</li>
+    <li><b>Voir :</b> la série de tableaux de Robert Delaunay consacrée à la tour : une trentaine de toiles peintes entre 1910 et 1925.</li>
+    <li><b>Lire :</b> le texte de la « Protestation des artistes » et la réponse d'Eiffel, parus dans <i>Le Temps</i> du 14 février 1887.</li>
+    <li><b>Fiches liées à faire :</b> les Expositions universelles · la statue de la Liberté · l'architecture métallique au XIX<sup>e</sup> siècle</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Tour_Eiffel">Wikipédia – Tour Eiffel</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Eiffel_Tower">Wikipedia – Eiffel Tower</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
