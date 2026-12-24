@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le rugby</title>
+<meta name="description" content="Fiche de culture générale : le rugby à XV, sport de ballon ovale né dans les collèges anglais au XIXe siècle ; règles, points, postes, palmarès de la Coupe du monde (Afrique du Sud, 4 titres) et prochaine édition en Australie en 2027.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#e0503d;--c2:light-dark(#fde6e2,#3a1d18);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf1ee,#2a1c19);--cl:light-dark(#b8341f,#ff8a78);--grass:light-dark(#4d8a43,#2d5a2a);--ingoal:light-dark(#3f7637,#244b22);--fw:#e0503d;--bk:light-dark(#1f5fbf,#5d8fe0);--ball:#8a5a2b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .pl{stroke:#fff;stroke-width:2;fill:none}
+.fig .pd{stroke:#fff;stroke-width:1.5;fill:none;stroke-dasharray:6 5;opacity:.85}
+.fig .fw{fill:var(--fw)}
+.fig .bk{fill:var(--bk)}
+.fig .dim{stroke:var(--mute);stroke-width:1.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sport &amp; Loisirs · Rugby à XV</span>
+  <h1>Le rugby</h1>
+  <p><b>En une phrase :</b> un sport collectif né dans les collèges anglais au XIX<sup>e</sup> siècle, où deux équipes de quinze joueurs se disputent un ballon ovale qu'on porte, qu'on tape au pied, mais qu'on ne passe jamais vers l'avant ; l'Afrique du Sud, quatre fois championne du monde, remet son titre en jeu en Australie en 2027.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Avancer en passant en arrière.</b> On progresse en courant ballon en main ou en le tapant au pied, mais toute passe à la main doit aller vers l'arrière ou à plat. Un ballon lâché ou passé vers l'avant est un « en-avant ».</li>
+    <li><b>Marquer en aplatissant.</b> L'essai, ballon posé au sol dans l'en-but adverse, vaut 5 points et donne droit à une transformation (+2). Pénalités et drops, passés entre les poteaux au-dessus de la barre, valent 3 points.</li>
+    <li><b>Un sport de combat collectif.</b> Le plaquage est permis, mais seulement sur le porteur du ballon et sous les épaules. Mêlées et touches relancent le jeu ; huit « avants » s'y affrontent, sept « arrières » se chargent de la vitesse.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🏉</span>Le terrain et les points</h2>
+  <svg viewBox="0 0 900 450" role="img" aria-label="Schéma d'un terrain de rugby vu de dessus : aire de jeu de 100 mètres au plus entre les deux lignes d'essai et 70 mètres au plus de large, avec la ligne médiane, les lignes des 10 mètres et des 22 mètres, et un en-but derrière chaque ligne d'essai, où se dressent les poteaux. Exemple : un essai aplati dans l'en-but, puis la transformation tirée sur une ligne parallèle aux touches passant par le point de l'essai. Barème : essai 5 points, transformation 2, pénalité 3, drop 3, essai de pénalité 7.">
+    <defs>
+      <marker id="mw" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff"/></marker>
+      <marker id="mg" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a8aa0"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Un terrain de rugby à XV vu de dessus (proportions respectées)</text>
+    <!-- étiquettes des lignes -->
+    <text class="s" x="76" y="60" text-anchor="middle">ligne d'essai</text>
+    <text class="s" x="177" y="60" text-anchor="middle">22 m</text>
+    <text class="s" x="306" y="60" text-anchor="middle">ligne médiane</text>
+    <text class="s" x="435" y="60" text-anchor="middle">22 m</text>
+    <text class="s" x="536" y="60" text-anchor="middle">ligne d'essai</text>
+    <!-- pelouse -->
+    <rect x="30" y="70" width="552" height="322" fill="var(--grass)"/>
+    <rect x="30" y="70" width="46" height="322" fill="var(--ingoal)"/>
+    <rect x="536" y="70" width="46" height="322" fill="var(--ingoal)"/>
+    <rect class="pl" x="30" y="70" width="552" height="322"/>
+    <path class="pl" d="M76 70V392M536 70V392M177 70V392M435 70V392M306 70V392"/>
+    <path class="pd" d="M260 70V392M352 70V392"/>
+    <!-- poteaux -->
+    <path d="M76 198V224M536 198V224" stroke="#fff" stroke-width="4"/>
+    <circle cx="76" cy="198" r="4" fill="#fff"/><circle cx="76" cy="224" r="4" fill="#fff"/>
+    <circle cx="536" cy="198" r="4" fill="#fff"/><circle cx="536" cy="224" r="4" fill="#fff"/>
+    <text class="w" x="53" y="300" text-anchor="middle" transform="rotate(-90 53 300)">en-but</text>
+    <text class="w" x="559" y="300" text-anchor="middle" transform="rotate(-90 559 300)">en-but</text>
+    <text class="w" x="283" y="380" text-anchor="middle">10 m</text>
+    <!-- exemple essai + transformation -->
+    <ellipse cx="560" cy="118" rx="10" ry="6.5" fill="var(--ball)" stroke="#fff" stroke-width="1.5"/>
+    <path class="pd" d="M548 118H468" style="opacity:1"/>
+    <circle cx="460" cy="118" r="5" fill="#fff"/>
+    <path d="M466 124 L528 200" stroke="#fff" stroke-width="2" fill="none" marker-end="url(#mw)"/>
+    <circle cx="560" cy="146" r="12" fill="#fff"/><text class="b" x="560" y="151" text-anchor="middle" style="fill:#1b1a26">1</text>
+    <circle cx="440" cy="146" r="12" fill="#fff"/><text class="b" x="440" y="151" text-anchor="middle" style="fill:#1b1a26">2</text>
+    <!-- cotes -->
+    <path class="dim" d="M80 414H532" marker-start="url(#mg)" marker-end="url(#mg)"/>
+    <text class="s" x="306" y="436" text-anchor="middle">100 m au plus entre les lignes d'essai ; en-but de 6 à 22 m</text>
+    <path class="dim" d="M598 74V388" marker-start="url(#mg)" marker-end="url(#mg)"/>
+    <text class="s" x="612" y="231" text-anchor="middle" transform="rotate(-90 612 231)">70 m au plus</text>
+    <!-- barème -->
+    <circle cx="660" cy="92" r="18" fill="var(--c)"/><text class="w" x="660" y="97" text-anchor="middle">5</text>
+    <text class="b" x="688" y="88">1 · Essai</text>
+    <text class="s" x="688" y="107">ballon aplati dans l'en-but</text>
+    <circle cx="660" cy="152" r="18" fill="var(--c)"/><text class="w" x="660" y="157" text-anchor="middle">+2</text>
+    <text class="b" x="688" y="148">2 · Transformation</text>
+    <text class="s" x="688" y="167">tirée dans l'axe de l'essai</text>
+    <circle cx="660" cy="212" r="18" fill="var(--c)"/><text class="w" x="660" y="217" text-anchor="middle">3</text>
+    <text class="b" x="688" y="208">Pénalité</text>
+    <text class="s" x="688" y="227">tir au but après une faute</text>
+    <circle cx="660" cy="272" r="18" fill="var(--c)"/><text class="w" x="660" y="277" text-anchor="middle">3</text>
+    <text class="b" x="688" y="268">Drop</text>
+    <text class="s" x="688" y="287">coup de pied tombé en jeu</text>
+    <circle cx="660" cy="332" r="18" fill="var(--c)"/><text class="w" x="660" y="337" text-anchor="middle">7</text>
+    <text class="b" x="688" y="328">Essai de pénalité</text>
+    <text class="s" x="688" y="347">faute qui empêche un essai</text>
+  </svg>
+  <p class="cap">Pour marquer au pied, le ballon doit passer entre les poteaux et au-dessus de la barre transversale. Plus l'essai est aplati près des poteaux, plus la transformation est facile.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Équipes</dt><dd>15 joueurs chacune : 8 avants (n° 1 à 8) et 7 arrières (n° 9 à 15), plus des remplaçants</dd>
+    <dt>Durée</dt><dd>2 mi-temps de 40 minutes ; la période se termine au premier arrêt de jeu après la sirène</dd>
+    <dt>Ballon</dt><dd>Ovale, joué à la main et au pied</dd>
+    <dt>Terrain</dt><dd>100 m au plus entre les lignes d'essai, 70 m au plus de large</dd>
+    <dt>Sanctions</dt><dd>Carton jaune : 10 minutes d'exclusion ; carton rouge : exclusion définitive</dd>
+    <dt>Instance</dt><dd>World Rugby, fondée en 1886 (International Rugby Board jusqu'en 2014)</dd>
+    <dt>Grands rendez-vous</dt><dd>Coupe du monde (tous les 4 ans), Tournoi des Six Nations, Rugby Championship</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🏆</span>Palmarès de la Coupe du monde</h2>
+  <ul class="list">
+    <li><b>Afrique du Sud : 4 titres</b> (1995, 2007, 2019, 2023), record.</li>
+    <li><b>Nouvelle-Zélande : 3 titres</b> (1987, 2011, 2015).</li>
+    <li><b>Australie : 2 titres</b> (1991, 1999).</li>
+    <li><b>Angleterre : 1 titre</b> (2003).</li>
+  </ul>
+  <p style="margin-top:10px"><b>Et la France ?</b> Trois finales, trois défaites : 1987, 1999 et 2011 (8-7 contre la Nouvelle-Zélande). Elle a organisé les éditions 2007 et 2023.</p>
+  <p style="margin:0"><b>Dernière finale :</b> 28 octobre 2023, au Stade de France, Afrique du Sud 12, Nouvelle-Zélande 11.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1823</b><span>Selon la légende, William Webb Ellis, élève du collège de Rugby (Angleterre), prend le ballon à la main pendant une partie de football et court vers le but.</span></li>
+    <li><b>1871</b><span>Création de la première fédération, la Rugby Football Union ; le 27 mars, premier match international, Écosse-Angleterre, gagné par l'Écosse.</span></li>
+    <li><b>1895</b><span>Des clubs du nord de l'Angleterre, favorables à l'indemnisation des joueurs, fondent leur propre union : naissance de ce qui deviendra le rugby à XIII.</span></li>
+    <li><b>1900</b><span>Le rugby entre aux Jeux olympiques de Paris (jusqu'en 1924) ; une équipe parisienne remporte le premier titre.</span></li>
+    <li><b>1906-1910</b><span>Premier match officiel de l'équipe de France, contre la Nouvelle-Zélande (1<sup>er</sup> janvier 1906), puis entrée dans le Tournoi des nations en 1910.</span></li>
+    <li><b>1987</b><span>Première Coupe du monde, en Nouvelle-Zélande et en Australie, remportée par les All Blacks.</span></li>
+    <li><b>1995</b><span>Le rugby à XV devient professionnel ; l'Afrique du Sud, de retour après l'apartheid, gagne la Coupe du monde chez elle.</span></li>
+    <li><b>2023</b><span>Quatrième titre mondial de l'Afrique du Sud, en France.</span></li>
+    <li><b>2027</b><span>Coupe du monde en Australie du 1<sup>er</sup> octobre au 13 novembre, avec 24 équipes au lieu de 20.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔢</span>Qui fait quoi : les 15 postes</h2>
+  <svg viewBox="0 0 900 350" role="img" aria-label="Placement type d'une équipe en mêlée, vue de dessus, attaquant vers la droite. Les huit avants sont groupés en mêlée : première ligne 1, 2, 3 devant, deuxième ligne 4 et 5 derrière, troisièmes lignes 6 et 7 sur les côtés et 8 au fond. Les arrières s'étagent en diagonale : 9 près de la mêlée, puis 10, 12, 13 et 14, l'ailier 11 de l'autre côté et l'arrière 15 en retrait.">
+    <defs><marker id="mr" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker></defs>
+    <text class="t" x="20" y="26">Une équipe placée pour une mêlée (schéma indicatif)</text>
+    <text class="s" x="345" y="50" text-anchor="middle" style="fill:var(--cl)">avants : 1 à 8</text>
+    <g class="fw">
+      <circle cx="380" cy="90" r="16"/><circle cx="380" cy="125" r="16"/><circle cx="380" cy="160" r="16"/>
+      <circle cx="343" cy="108" r="16"/><circle cx="343" cy="143" r="16"/>
+      <circle cx="343" cy="73" r="16"/><circle cx="343" cy="178" r="16"/>
+      <circle cx="306" cy="125" r="16"/>
+    </g>
+    <g class="w" text-anchor="middle">
+      <text x="380" y="95">1</text><text x="380" y="130">2</text><text x="380" y="165">3</text>
+      <text x="343" y="113">4</text><text x="343" y="148">5</text>
+      <text x="343" y="78">6</text><text x="343" y="183">7</text>
+      <text x="306" y="130">8</text>
+    </g>
+    <g class="bk">
+      <circle cx="372" cy="216" r="16"/><circle cx="300" cy="240" r="16"/><circle cx="250" cy="268" r="16"/>
+      <circle cx="200" cy="296" r="16"/><circle cx="150" cy="324" r="16"/><circle cx="230" cy="62" r="16"/>
+      <circle cx="90" cy="190" r="16"/>
+    </g>
+    <g class="w" text-anchor="middle">
+      <text x="372" y="221">9</text><text x="300" y="245">10</text><text x="250" y="273">12</text>
+      <text x="200" y="301">13</text><text x="150" y="329">14</text><text x="230" y="67">11</text>
+      <text x="90" y="195">15</text>
+    </g>
+    <text class="s" x="90" y="230" text-anchor="middle" style="fill:var(--bk)">arrières :</text>
+    <text class="s" x="90" y="248" text-anchor="middle" style="fill:var(--bk)">9 à 15</text>
+    <path d="M300 330H400" stroke="var(--cl)" stroke-width="2.5" marker-end="url(#mr)"/>
+    <text class="s" x="350" y="318" text-anchor="middle">sens d'attaque</text>
+    <!-- liste des postes -->
+    <path d="M450 50V330" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="b" x="474" y="70" style="fill:var(--cl)">1-2-3 · première ligne</text>
+    <text class="s" x="474" y="89">piliers (1, 3) et talonneur (2)</text>
+    <text class="b" x="474" y="118" style="fill:var(--cl)">4-5 · deuxième ligne</text>
+    <text class="s" x="474" y="137">les grands sauteurs en touche</text>
+    <text class="b" x="474" y="166" style="fill:var(--cl)">6-7-8 · troisième ligne</text>
+    <text class="s" x="474" y="185">ailes (6, 7) et troisième ligne centre (8)</text>
+    <text class="b" x="474" y="214" style="fill:var(--bk)">9-10 · la charnière</text>
+    <text class="s" x="474" y="233">demi de mêlée (9), demi d'ouverture (10)</text>
+    <text class="b" x="474" y="262" style="fill:var(--bk)">11 à 14 · trois-quarts</text>
+    <text class="s" x="474" y="281">ailiers (11, 14) et centres (12, 13)</text>
+    <text class="b" x="474" y="310" style="fill:var(--bk)">15 · l'arrière</text>
+    <text class="s" x="474" y="329">dernier défenseur, relanceur du jeu</text>
+  </svg>
+  <p class="cap">Placement simplifié : en jeu courant, les joueurs se déplacent librement, mais chacun garde un rôle propre en mêlée et en touche.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>La mêlée</h3><p>Les huit avants de chaque équipe poussent, liés, pour récupérer le ballon introduit entre eux ; elle sanctionne une faute mineure comme l'en-avant.</p></div>
+    <div><h3>La touche</h3><p>Quand le ballon sort sur le côté, le talonneur le lance entre deux files de joueurs qui sautent, soulevés par leurs partenaires.</p></div>
+    <div><h3>Ruck et maul</h3><p>Regroupements après un contact : ballon au sol (ruck) ou tenu en main (maul) ; on pousse pour le gagner.</p></div>
+    <div><h3>Le plaquage</h3><p>Seul le porteur du ballon peut être plaqué, sous la ligne des épaules ; le plaqué doit lâcher le ballon.</p></div>
+    <div><h3>L'arbitre</h3><p>Il dirige seul le match avec deux juges de touche et, au haut niveau, l'assistance vidéo.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un sport de collège devenu planétaire.</b> Au début du XIX<sup>e</sup> siècle, chaque école anglaise a ses propres règles de « football ». Celles du collège de Rugby autorisent à porter le ballon. En 1871, les clubs qui les suivent fondent leur fédération, la Rugby Football Union, pour se distinguer du football association. Le jeu se diffuse dans l'Empire britannique (Afrique du Sud, Australie, Nouvelle-Zélande) et en France, où il s'enracine surtout dans le Sud-Ouest. Le premier championnat de France, en 1892, est remporté par le Racing Club de France ; son arbitre est un certain Pierre de Coubertin.</p>
+  <p><b>Le grand schisme de 1895.</b> Le rugby est longtemps strictement amateur. Les clubs ouvriers du nord de l'Angleterre veulent indemniser leurs joueurs pour le travail perdu ; refusés, ils créent leur propre union en 1895, qui donnera le rugby à XIII, à treize joueurs et aux règles différentes. Le rugby à XV ne deviendra professionnel qu'en 1995, l'année où la Coupe du monde en Afrique du Sud, tout juste sortie de l'apartheid, lui donne une audience mondiale.</p>
+  <p><b>La logique du jeu.</b> Puisque la passe doit aller vers l'arrière, une équipe ne gagne du terrain qu'en perçant la défense balle en main, en avançant au contact ou en tapant au pied. Le jeu alterne donc phases de combat (mêlées, rucks, mauls), où les avants dominent, et phases de vitesse et d'évitement, où brillent les arrières. Une règle fixe tout : le hors-jeu. Seuls les joueurs placés derrière le ballon peuvent participer à l'action.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La Coupe du monde 2027, en Australie, passe à 24 équipes réparties en six poules, avec des huitièmes de finale inédits. La finale aura lieu à Sydney le 13 novembre 2027. La France, double tenante du Tournoi des Six Nations (2025 et 2026), jouera sa poule contre le Japon, les États-Unis et les Samoa.</p>
+  <p>Le rugby féminin change aussi d'échelle : en 2025, l'Angleterre a remporté sa Coupe du monde à domicile en battant le Canada (33-13) à Twickenham. Enfin, la santé des joueurs est devenue un enjeu majeur : un protocole commotion encadre les chocs à la tête depuis 2014 dans le rugby professionnel.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Au début, aplatir dans l'en-but ne rapportait aucun point : cela donnait seulement le droit d'« essayer » de tirer au but. D'où le mot « essai », de l'anglais <i>try</i>.</li>
+    <li>Pour le premier match de la France dans le Tournoi, en 1910, il manquait un joueur la veille à la gare Saint-Lazare : le dirigeant Charles Brennus a recruté en urgence un Parisien pour compléter l'équipe.</li>
+    <li>Les États-Unis sont toujours champions olympiques en titre du rugby à XV : ils ont gagné la dernière édition, à Paris en 1924. Depuis 2016, c'est le rugby à sept qui figure aux Jeux.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Webb Ellis a inventé le rugby. »</b> C'est une légende : elle n'est rapportée que plus de cinquante ans après les faits. Elle a pourtant donné son nom au trophée de la Coupe du monde.</li>
+    <li><b>« Le ballon ne va jamais vers l'avant. »</b> Seule la passe à la main est interdite vers l'avant ; le coup de pied, lui, peut l'envoyer loin devant.</li>
+    <li><b>« XV et XIII, c'est le même sport. »</b> Non : deux fédérations depuis 1895, des règles différentes (pas de vraie mêlée disputée au XIII, essai à 4 points).</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>En-but</b></dt><dd style="margin:0 0 8px">Zone derrière la ligne d'essai où l'on aplatit le ballon.</dd>
+    <dt><b>En-avant</b></dt><dd style="margin:0 0 8px">Ballon passé, lâché ou repoussé de la main vers l'en-but adverse ; sanctionné par une mêlée.</dd>
+    <dt><b>Hors-jeu</b></dt><dd style="margin:0 0 8px">Position d'un joueur devant le ballon (ou devant le dernier pied d'un regroupement) : il ne peut pas jouer.</dd>
+    <dt><b>Drop</b></dt><dd style="margin:0 0 8px">Coup de pied frappé juste après le rebond du ballon au sol.</dd>
+    <dt><b>Pénaltouche</b></dt><dd style="margin:0 0 8px">Pénalité tapée en touche plutôt qu'au but, pour jouer une touche près de l'en-but adverse.</dd>
+    <dt><b>Charnière</b></dt><dd style="margin:0">Le duo demi de mêlée (9) et demi d'ouverture (10), cerveau du jeu.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La finale de 2023 s'est jouée à un point : 12-11. L'Afrique du Sud est devenue la première nation quatre fois championne du monde sans marquer le moindre essai, avec quatre pénalités de son buteur. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien rapporte un essai transformé ?</summary><p>7 points : 5 pour l'essai, 2 pour la transformation.</p></details>
+  <details><summary>2. Quelle équipe a remporté la première Coupe du monde, en 1987 ?</summary><p>La Nouvelle-Zélande (les All Blacks), victorieuse de la France en finale.</p></details>
+  <details><summary>3. Où et avec combien d'équipes se jouera la Coupe du monde 2027 ?</summary><p>En Australie, du 1<sup>er</sup> octobre au 13 novembre 2027, avec 24 équipes.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> <i>Invictus</i> (Clint Eastwood, 2009), sur la Coupe du monde 1995 et la réconciliation sud-africaine.</li>
+    <li><b>Visiter :</b> le World Rugby Museum, au stade de Twickenham (Londres), ou la ville de Rugby et son collège, dans les Midlands.</li>
+    <li><b>Regarder :</b> un match du Tournoi des Six Nations, de février à mars, pour voir mêlées et touches en situation.</li>
+    <li><b>Fiches liées à faire :</b> le rugby à XIII · le Tournoi des Six Nations · la Coupe du monde 1995 et Nelson Mandela</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Rugby_%C3%A0_XV">Wikipédia – Rugby à XV</a></li>
+    <li><a href="https://olympics.com/en/news/rugby-world-cup-2023-final-south-africa-hold-off-new-zealand-retain-crown">Olympics.com – Rugby World Cup 2023 final: South Africa hold off New Zealand</a></li>
+    <li><a href="https://www.world.rugby/news/1019390/pools-confirmed-for-mens-rugby-world-cup-2027-in-australia">World Rugby – Pools confirmed for men's Rugby World Cup 2027 in Australia</a></li>
+    <li><a href="https://www.espn.com.au/rugby/story/_/id/42902810/rugby-world-cup-2027-australia-faqs-dates-schedule-draw-explainer">ESPN – Rugby World Cup 2027 FAQs: format, dates, venues</a></li>
+    <li><a href="https://www.rugbyworld.com/tournaments/rugby-six-nations/six-nations-winners-106318">Rugby World – Six Nations winners</a></li>
+    <li><a href="https://www.skysports.com/rugby-union/news/12504/13439113/england-33-13-canada-red-roses-prove-clinical-in-history-making-womens-rugby-world-cup-final-at-twickenham">Sky Sports – England 33-13 Canada, finale de la Coupe du monde féminine 2025</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
