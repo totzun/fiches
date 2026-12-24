@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'impressionnisme</title>
+<meta name="description" content="Fiche de culture générale : l'impressionnisme, mouvement de peinture né à Paris en 1874, qui peint en plein air la lumière changeante et la vie moderne par touches visibles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#231b33);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f0fb,#2a2140);--cl:light-dark(#6b3fa0,#c6a9ee);--gold:light-dark(#a86f0c,#e7bd4f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hw{fill:#fff;font:600 16px Inter,sans-serif}
+.fig .sw{fill:#fff;font:13.5px Inter,sans-serif;opacity:.92}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--chip);stroke:var(--cl);stroke-width:2}
+.fig .path{stroke:var(--cl);stroke-width:2.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.cmp{width:100%;border-collapse:collapse;font-size:15.5px}
+.cmp th,.cmp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp th{color:var(--cl);font-size:15px}
+.cmp td:first-child{color:var(--mute);font-size:14px;width:22%}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Peinture</span>
+  <h1>L'impressionnisme</h1>
+  <p><b>En une phrase :</b> un mouvement de peinture né à Paris en 1874, qui sort du Salon officiel pour peindre en plein air la lumière qui change et la vie moderne, par touches de couleur visibles.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un nom né d'une moquerie.</b> En 1874, le critique Louis Leroy raille dans <i>Le Charivari</i> le tableau de Monet <i>Impression, soleil levant</i> et baptise ironiquement le groupe « les impressionnistes ». Les peintres adoptent le mot.</li>
+    <li><b>Peindre l'instant et la lumière.</b> Plutôt que les détails, ils cherchent l'effet d'ensemble d'un moment : touches courtes et visibles, couleurs pures, ombres colorées, tableaux achevés dehors, sur le motif.</li>
+    <li><b>Des artistes indépendants.</b> Refusés ou mal vus par le Salon officiel, Monet, Renoir, Pissarro, Sisley, Degas, Morisot et d'autres organisent leurs propres expositions : huit entre 1874 et 1886.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌳</span>D'où il vient, où il mène</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Filiation de l'impressionnisme. À gauche, les précurseurs : Delacroix pour la couleur, Courbet et le réalisme, l'école de Barbizon et Corot, Boudin et Jongkind pour le plein air, Constable et Turner en Angleterre. En haut, les nouveautés techniques et culturelles : tubes de peinture, pigments synthétiques, photographie, estampes japonaises. Au centre, l'impressionnisme, de 1874 à 1886, avec huit expositions et ses principaux peintres. À droite, le post-impressionnisme des années 1880 : Seurat, Van Gogh, Gauguin, Toulouse-Lautrec, Cézanne, qui annonce le cubisme et le futurisme.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">La filiation de l'impressionnisme (schéma simplifié)</text>
+    <!-- nouveautés -->
+    <text class="b" x="450" y="60" text-anchor="middle">Ce qui change dans le monde des peintres</text>
+    <rect class="chip" x="232" y="72" width="212" height="50" rx="10"/>
+    <text class="b" x="338" y="94" text-anchor="middle">Tubes de peinture</text>
+    <text class="s" x="338" y="112" text-anchor="middle">peindre dehors facilement</text>
+    <rect class="chip" x="456" y="72" width="212" height="50" rx="10"/>
+    <text class="b" x="562" y="94" text-anchor="middle">Pigments synthétiques</text>
+    <text class="s" x="562" y="112" text-anchor="middle">bleu de cobalt, céruléen…</text>
+    <rect class="chip" x="232" y="130" width="212" height="50" rx="10"/>
+    <text class="b" x="338" y="152" text-anchor="middle">Photographie</text>
+    <text class="s" x="338" y="170" text-anchor="middle">cadrages « instantanés »</text>
+    <rect class="chip" x="456" y="130" width="212" height="50" rx="10"/>
+    <text class="b" x="562" y="152" text-anchor="middle">Estampes japonaises</text>
+    <text class="s" x="562" y="170" text-anchor="middle">diagonales, aplats</text>
+    <path d="M450 186 V214" class="path" marker-end="url(#am)"/>
+    <!-- précurseurs -->
+    <rect class="box" x="20" y="200" width="215" height="250" rx="12"/>
+    <text class="h" x="127" y="228" text-anchor="middle">Précurseurs</text>
+    <text class="b" x="36" y="258">Delacroix</text><text class="s" x="36" y="276">la couleur</text>
+    <text class="b" x="36" y="304">Courbet, Barbizon</text><text class="s" x="36" y="322">réalisme, paysage</text>
+    <text class="b" x="36" y="350">Corot, Boudin, Jongkind</text><text class="s" x="36" y="368">sur le motif</text>
+    <text class="b" x="36" y="396">Constable, Turner</text><text class="s" x="36" y="414">plein air, lumière</text>
+    <path d="M239 325 H267" class="path" marker-end="url(#am)"/>
+    <!-- impressionnisme -->
+    <rect x="272" y="220" width="356" height="230" rx="14" fill="#6b3fa0"/>
+    <text class="hw" x="450" y="252" text-anchor="middle">L'impressionnisme · 1874-1886</text>
+    <text class="sw" x="450" y="276" text-anchor="middle">8 expositions indépendantes à Paris</text>
+    <text class="sw" x="450" y="310" text-anchor="middle">Monet · Renoir · Pissarro · Sisley</text>
+    <text class="sw" x="450" y="334" text-anchor="middle">Degas · Morisot · Cassatt</text>
+    <text class="sw" x="450" y="358" text-anchor="middle">Caillebotte · Guillaumin · Cézanne</text>
+    <text class="sw" x="450" y="392" text-anchor="middle">Manet : modèle admiré,</text>
+    <text class="sw" x="450" y="414" text-anchor="middle">mais jamais exposé avec eux</text>
+    <path d="M632 325 H660" class="path" marker-end="url(#am)"/>
+    <!-- post -->
+    <rect class="box" x="665" y="200" width="215" height="250" rx="12"/>
+    <text class="h" x="772" y="228" text-anchor="middle">Post-impressionnisme</text>
+    <text class="s" x="772" y="248" text-anchor="middle">à partir des années 1880</text>
+    <text class="b" x="681" y="280">Seurat</text><text class="s" x="681" y="298">pointillisme</text>
+    <text class="b" x="681" y="326">Van Gogh, Gauguin</text>
+    <text class="b" x="681" y="350">Toulouse-Lautrec</text>
+    <text class="b" x="681" y="374">Cézanne</text><text class="s" x="681" y="392">voie très personnelle</text>
+    <text class="s" x="681" y="424">→ annonce cubisme</text>
+    <text class="s" x="681" y="442">et futurisme</text>
+  </svg>
+  <p class="cap">Les flèches indiquent des influences, pas une succession stricte : Cézanne expose avec les impressionnistes avant de suivre sa propre voie.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Lieu</dt><dd>Paris et ses environs, campagne d'Île-de-France, côtes normandes</dd>
+    <dt>Période</dt><dd>Années 1860 (débuts) ; expositions du groupe de 1874 à 1886</dd>
+    <dt>Tableau-manifeste</dt><dd>Monet, <i>Impression, soleil levant</i>, 1872, musée Marmottan Monet (Paris)</dd>
+    <dt>Sujets</dt><dd>Paysages, loisirs, rues, usines : la vie moderne</dd>
+    <dt>Marchand clé</dt><dd>Paul Durand-Ruel, qui les expose aussi à Londres et New York</dd>
+    <dt>Prolongements</dt><dd>Impressionnisme américain, allemand… ; en musique, Debussy et Ravel</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🎨</span>Salon contre impressionnistes</h2>
+  <table class="cmp">
+    <tr><th></th><th>Peinture du Salon</th><th>Impressionnistes</th></tr>
+    <tr><td>Sujets</td><td>Histoire, mythologie</td><td>Paysage, vie moderne</td></tr>
+    <tr><td>Lieu</td><td>Atelier</td><td>Plein air</td></tr>
+    <tr><td>Fond de toile</td><td>Sombre</td><td>Clair, voire blanc</td></tr>
+    <tr><td>Touche</td><td>Lisse, fondue</td><td>Visible, fragmentée</td></tr>
+    <tr><td>Ombres</td><td>Modelées par dégradés</td><td>Colorées, souvent bleues</td></tr>
+  </table>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Début 1860</b><span>Monet, Renoir, Sisley et Bazille se rencontrent dans l'atelier du peintre académique Charles Gleyre et vont peindre ensemble en plein air.</span></li>
+    <li><b>1863</b><span>Le jury du Salon refuse <i>Le Déjeuner sur l'herbe</i> de Manet ; Napoléon III autorise un « Salon des refusés », qui attire plus de monde que le Salon officiel.</span></li>
+    <li><b>1870</b><span>Frédéric Bazille meurt pendant la guerre franco-prussienne.</span></li>
+    <li><b>Déc. 1873</b><span>Fondation d'une « Société anonyme » d'artistes pour exposer hors du Salon.</span></li>
+    <li><b>Avril 1874</b><span>Première exposition, dans l'atelier du photographe Nadar : 30 artistes. L'article de Louis Leroy donne son nom au mouvement.</span></li>
+    <li><b>1886</b><span>Huitième et dernière exposition du groupe ; l'arrivée de Seurat et Signac le divise. Pissarro est le seul à avoir exposé aux huit.</span></li>
+    <li><b>1890-1891</b><span>Monet peint ses <i>Meules</i> : le même motif répété à différentes heures et saisons.</span></li>
+    <li><b>2024</b><span>Pour les 150 ans, le musée d'Orsay présente « Paris 1874. Inventer l'impressionnisme ».</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Deux toiles de Claude Monet</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/59/Monet_-_Impression%2C_Sunrise.jpg/1280px-Monet_-_Impression%2C_Sunrise.jpg" alt="Port du Havre dans la brume à l'aube, en tons gris-bleu : un soleil rond orange vif au centre se reflète en touches orange sur l'eau ; au premier plan, deux petites barques sombres ; au fond, des silhouettes floues de mâts, de grues et de cheminées." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Claude Monet, <i>Impression, soleil levant</i>, 1872, le port du Havre au lever du jour ; musée Marmottan Monet. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Monet_-_Impression,_Sunrise.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d6/Claude_Monet_-_Graystaks_I.JPG/1280px-Claude_Monet_-_Graystaks_I.JPG" alt="Une grande meule de foin à droite, à contre-jour dans un soleil couchant jaune et rose ; sa masse est faite de touches rouges, violettes et brunes, et le champ au premier plan de petites touches mauves, jaunes et vertes." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Claude Monet, une toile de la série des <i>Meules</i>, 1891 : la couleur des ombres change avec l'heure. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Claude_Monet_-_Graystaks_I.JPG">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Claude Monet</h3><p>Le plus fidèle au plein air et à la lumière ; son tableau a donné son nom au mouvement.</p></div>
+    <div><h3>Camille Pissarro</h3><p>L'aîné du groupe, seul présent aux huit expositions.</p></div>
+    <div><h3>Edgar Degas</h3><p>Danseuses, cafés, coulisses ; il préfère le dessin, l'atelier, et déteste le mot « impressionniste ».</p></div>
+    <div><h3>Berthe Morisot</h3><p>Présente à sept des huit expositions ; avec Mary Cassatt, figure majeure des impressionnistes femmes.</p></div>
+    <div><h3>Paul Durand-Ruel</h3><p>Le marchand qui défend et expose leurs toiles, jusqu'à Londres et New York.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un système qui bloque.</b> Au XIX<sup>e</sup> siècle, un peintre se fait connaître par le Salon, exposition officielle dont le jury favorise les grands sujets d'histoire et de mythologie, peints en atelier dans un fini lisse. Dans les années 1860, ce jury écarte régulièrement environ la moitié des envois de Monet et de ses amis. Ceux-ci, qui se retrouvent au café Guerbois autour de Manet, finissent par créer leur propre exposition en 1874.</p>
+  <p><b>Une autre manière de voir.</b> Les impressionnistes veulent rendre la sensation de l'œil face à un instant : un reflet, une brume, un soleil d'hiver. Ils peignent dehors, sur fond clair, avec des touches courtes de couleurs pures posées côte à côte, qui « vibrent » de loin au lieu d'être mélangées sur la toile. Les ombres deviennent bleues ou violettes, reflets du ciel. Les nouveaux tubes de peinture en étain, plus pratiques que les vessies animales où l'on conservait auparavant les couleurs broyées à la main, rendent ce travail en plein air bien plus simple.</p>
+  <p><b>Du scandale au triomphe.</b> La critique est d'abord féroce, Monet et Cézanne en tête des cibles. Mais le public s'habitue. Monet se met à l'abri du besoin au début des années 1880, alors que Sisley meurt dans la pauvreté en 1899. À la fin du siècle, des versions adoucies de leur style se retrouvent jusque dans le Salon, et une nouvelle génération, les post-impressionnistes, part de leurs acquis pour aller ailleurs.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'impressionnisme marque le début de la peinture moderne : l'artiste ne copie plus le réel, il montre comment il le perçoit. Cette liberté ouvre la voie au post-impressionnisme puis aux avant-gardes du XX<sup>e</sup> siècle.</p>
+  <p>Il a aussi inventé un modèle : l'exposition indépendante, organisée par les artistes eux-mêmes, avec un marchand comme relais. C'est aujourd'hui l'un des courants les plus populaires des musées.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>En 2014, un astronome a daté <i>Impression, soleil levant</i> grâce à la position du soleil, aux marées et à la météo : le 13 novembre 1872, vers 7 h 35.</li>
+    <li>Le tableau a été volé au musée Marmottan en 1985, puis retrouvé en 1990.</li>
+    <li>Leroy écrivait qu'un papier peint « à l'état embryonnaire » était plus fini que la marine de Monet.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Manet est un impressionniste. »</b> Il les a inspirés et soutenus, mais n'a participé à aucune de leurs expositions : il visait le Salon. Ne pas confondre Manet et Monet !</li>
+    <li><b>« Van Gogh est impressionniste. »</b> Non : il appartient à la génération suivante, le post-impressionnisme.</li>
+    <li><b>« Un style homogène. »</b> Le groupe tient surtout par l'esprit d'indépendance ; Degas, par exemple, méprisait la peinture en plein air.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Plein air</b></dt><dd style="margin:0 0 8px">Peindre dehors, devant le motif, et non en atelier d'après des croquis.</dd>
+    <dt><b>Salon</b></dt><dd style="margin:0 0 8px">Exposition officielle de peinture à Paris, avec un jury qui accepte ou refuse les œuvres.</dd>
+    <dt><b>Touche</b></dt><dd style="margin:0 0 8px">Trace laissée par le pinceau ; « divisée » ou « fragmentée » chez les impressionnistes.</dd>
+    <dt><b>Japonisme</b></dt><dd style="margin:0 0 8px">Influence des estampes japonaises (ukiyo-e) sur l'art européen de la fin du XIX<sup>e</sup> siècle.</dd>
+    <dt><b>Série</b></dt><dd style="margin:0">Un même motif peint plusieurs fois sous des lumières différentes, comme les <i>Meules</i> de Monet.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le mot "impressionniste" était une insulte : un critique l'a inventé en 1874 pour se moquer d'un tableau de Monet qui lui semblait à peine ébauché. Les peintres l'ont repris à leur compte. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel tableau a donné son nom au mouvement, et quel port représente-t-il ?</summary><p><i>Impression, soleil levant</i> de Claude Monet (1872), qui montre le port du Havre.</p></details>
+  <details><summary>2. Combien d'expositions le groupe a-t-il organisées, et entre quelles années ?</summary><p>Huit, de 1874 à 1886. Seul Pissarro a participé à toutes.</p></details>
+  <details><summary>3. Quelle invention pratique a facilité la peinture en plein air ?</summary><p>Le tube de peinture en étain, prêt à l'emploi.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> le musée d'Orsay et le musée Marmottan Monet à Paris ; le musée des Impressionnismes à Giverny.</li>
+    <li><b>Écouter :</b> les pièces pour piano de Debussy, souvent qualifiées d'impressionnistes (il récusait le mot).</li>
+    <li><b>Fiches liées à faire :</b> Claude Monet · le post-impressionnisme · le japonisme</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Impressionism">Wikipedia – Impressionism</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Impression,_Sunrise">Wikipedia – Impression, Sunrise</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
