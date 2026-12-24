@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le Boléro de Ravel</title>
+<meta name="description" content="Fiche de culture générale : le Boléro de Maurice Ravel (1928), un ballet devenu l'une des œuvres classiques les plus jouées au monde, bâti sur un seul rythme, deux mélodies et un immense crescendo.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#221a2f);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f0fb,#2a2140);--cl:light-dark(#6b3fa0,#c4a6ec);--orb:light-dark(#9aa3b8,#56607a);--sun:#e0a21b;--hot:#d0661b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .wn{fill:#fff;font:13px Inter,sans-serif;opacity:.9}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none;opacity:.55}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.guide{margin:0;padding-left:28px;columns:2 300px;column-gap:28px}.guide li{margin-bottom:6px;break-inside:avoid}.guide .A,.guide .B{display:inline-block;min-width:1.6em;text-align:center;border-radius:5px;font-size:13px;font-weight:600;margin-right:6px}.guide .A{background:var(--chip);color:var(--cl);border:1px solid var(--line)}.guide .B{background:var(--c);color:#fff}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Musique</span>
+  <h1>Le Boléro de Ravel</h1>
+  <p><b>En une phrase :</b> une musique de ballet de 1928 qui répète un seul rythme et deux mélodies pendant un quart d'heure, sans aucun développement, et ne change que par les couleurs de l'orchestre et un immense crescendo ; c'est l'une des œuvres classiques les plus jouées au monde.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une commande devenue un défi.</b> La danseuse Ida Rubinstein demande à Ravel un « ballet de caractère espagnol ». Faute de pouvoir orchestrer une œuvre d'Albéniz, il se lance dans une expérience : un thème répété « sans aucun développement », en faisant seulement grandir l'orchestre.</li>
+    <li><b>Presque rien… et pourtant tout bouge.</b> Le même rythme de caisse claire tourne du début à la fin, la tonalité reste en do majeur, le tempo ne varie pas. Seuls changent les instruments qui jouent la mélodie et le volume, de pianissimo à fortissimo, jusqu'à une brève bascule en mi majeur et l'effondrement final.</li>
+    <li><b>Un succès qui a dépassé son auteur.</b> Créé à l'Opéra de Paris le 22 novembre 1928, le Boléro fait le tour du monde en quelques mois grâce au concert, au disque et à la radio. Ravel, ironique, le disait « vide de musique ».</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🎼</span>L'architecture : 18 fois la même phrase, de plus en plus fort</h2>
+  <svg viewBox="0 0 900 450" role="img" aria-label="Schéma de la structure du Boléro : après deux mesures d'introduction à la caisse claire, dix-huit entrées mélodiques se suivent selon le motif A A B B répété quatre fois, puis A et B. Un crescendo continu va de pianissimo à fortissimo. Entrées 1 à 8 : un soliste à la fois ; 9 à 12 : timbres mélangés ; 13 à 17 : entrée des violons ; 18 : tutti avec modulation en mi majeur, puis retour en do et conclusion. La caisse claire répète la même cellule de deux mesures environ 169 fois.">
+    <text class="t" x="20" y="26">Structure du Boléro (schéma, proportions approximatives)</text>
+    <!-- crescendo -->
+    <polygon points="40,150 880,58 880,152 40,152" fill="var(--cl)" opacity=".22"/>
+    <text class="s" x="44" y="140">pianissimo</text>
+    <text class="b" x="876" y="48" text-anchor="end">fortissimo</text>
+    <text class="s" x="470" y="80" text-anchor="middle">un seul crescendo, environ 15 à 16 minutes</text>
+    <!-- intro -->
+    <rect x="40" y="170" width="46" height="54" rx="6" class="chip" stroke-dasharray="4 3"/>
+    <text class="s" x="63" y="202" text-anchor="middle">intro</text>
+    <!-- 18 entries : step 41, width 37, start 90 -->
+    <g><rect x="90" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="108.5" y="194" text-anchor="middle">A</text><text class="s" x="108.5" y="214" text-anchor="middle">1</text><rect x="131" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="149.5" y="194" text-anchor="middle">A</text><text class="s" x="149.5" y="214" text-anchor="middle">2</text><rect x="172" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="190.5" y="194" text-anchor="middle">B</text><text class="wn" x="190.5" y="214" text-anchor="middle">3</text><rect x="213" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="231.5" y="194" text-anchor="middle">B</text><text class="wn" x="231.5" y="214" text-anchor="middle">4</text><rect x="254" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="272.5" y="194" text-anchor="middle">A</text><text class="s" x="272.5" y="214" text-anchor="middle">5</text><rect x="295" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="313.5" y="194" text-anchor="middle">A</text><text class="s" x="313.5" y="214" text-anchor="middle">6</text><rect x="336" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="354.5" y="194" text-anchor="middle">B</text><text class="wn" x="354.5" y="214" text-anchor="middle">7</text><rect x="377" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="395.5" y="194" text-anchor="middle">B</text><text class="wn" x="395.5" y="214" text-anchor="middle">8</text><rect x="418" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="436.5" y="194" text-anchor="middle">A</text><text class="s" x="436.5" y="214" text-anchor="middle">9</text><rect x="459" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="477.5" y="194" text-anchor="middle">A</text><text class="s" x="477.5" y="214" text-anchor="middle">10</text><rect x="500" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="518.5" y="194" text-anchor="middle">B</text><text class="wn" x="518.5" y="214" text-anchor="middle">11</text><rect x="541" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="559.5" y="194" text-anchor="middle">B</text><text class="wn" x="559.5" y="214" text-anchor="middle">12</text><rect x="582" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="600.5" y="194" text-anchor="middle">A</text><text class="s" x="600.5" y="214" text-anchor="middle">13</text><rect x="623" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="641.5" y="194" text-anchor="middle">A</text><text class="s" x="641.5" y="214" text-anchor="middle">14</text><rect x="664" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="682.5" y="194" text-anchor="middle">B</text><text class="wn" x="682.5" y="214" text-anchor="middle">15</text><rect x="705" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="723.5" y="194" text-anchor="middle">B</text><text class="wn" x="723.5" y="214" text-anchor="middle">16</text><rect x="746" y="170" width="37" height="54" rx="6" class="chip" style="stroke:var(--cl)"/><text class="h" x="764.5" y="194" text-anchor="middle">A</text><text class="s" x="764.5" y="214" text-anchor="middle">17</text><rect x="787" y="170" width="37" height="54" rx="6" fill="#6b3fa0"/><text class="w" x="805.5" y="194" text-anchor="middle">B</text><text class="wn" x="805.5" y="214" text-anchor="middle">18</text></g>
+    <!-- coda -->
+    <rect x="828" y="170" width="52" height="54" rx="6" fill="var(--hot)"/>
+    <text class="w" x="854" y="194" text-anchor="middle">mi</text>
+    <text class="wn" x="854" y="214" text-anchor="middle">puis do</text>
+    <!-- groups -->
+    <g stroke="var(--cl)" stroke-width="2" fill="none">
+      <path d="M90 236 V244 H414 V236"/>
+      <path d="M418 236 V244 H578 V236"/>
+      <path d="M582 236 V244 H783 V236"/>
+      <path d="M787 236 V244 H880 V236"/>
+    </g>
+    <text class="b" x="252" y="266" text-anchor="middle">1-8 : des solos</text>
+    <text class="s" x="252" y="285" text-anchor="middle">flûte, clarinette, basson, saxophones…</text>
+    <text class="b" x="498" y="266" text-anchor="middle">9-12 : timbres mêlés</text>
+    <text class="s" x="498" y="285" text-anchor="middle">cor + célesta + piccolos…</text>
+    <text class="b" x="682" y="266" text-anchor="middle">13-17 : les violons</text>
+    <text class="s" x="682" y="285" text-anchor="middle">cordes, bois, cuivres</text>
+    <text class="b" x="834" y="266" text-anchor="middle">18 : tutti</text>
+    <text class="s" x="834" y="285" text-anchor="middle">bascule en</text>
+    <text class="s" x="834" y="302" text-anchor="middle">mi majeur</text>
+    <!-- ostinato -->
+    <g stroke="var(--cl)" stroke-width="2"><line x1="40" y1="320" x2="40" y2="336"/><line x1="50" y1="326" x2="50" y2="336"/><line x1="60" y1="326" x2="60" y2="336"/><line x1="70" y1="320" x2="70" y2="336"/><line x1="80" y1="326" x2="80" y2="336"/><line x1="90" y1="326" x2="90" y2="336"/><line x1="100" y1="320" x2="100" y2="336"/><line x1="110" y1="326" x2="110" y2="336"/><line x1="120" y1="326" x2="120" y2="336"/><line x1="130" y1="320" x2="130" y2="336"/><line x1="140" y1="326" x2="140" y2="336"/><line x1="150" y1="326" x2="150" y2="336"/><line x1="160" y1="320" x2="160" y2="336"/><line x1="170" y1="326" x2="170" y2="336"/><line x1="180" y1="326" x2="180" y2="336"/><line x1="190" y1="320" x2="190" y2="336"/><line x1="200" y1="326" x2="200" y2="336"/><line x1="210" y1="326" x2="210" y2="336"/><line x1="220" y1="320" x2="220" y2="336"/><line x1="230" y1="326" x2="230" y2="336"/><line x1="240" y1="326" x2="240" y2="336"/><line x1="250" y1="320" x2="250" y2="336"/><line x1="260" y1="326" x2="260" y2="336"/><line x1="270" y1="326" x2="270" y2="336"/><line x1="280" y1="320" x2="280" y2="336"/><line x1="290" y1="326" x2="290" y2="336"/><line x1="300" y1="326" x2="300" y2="336"/><line x1="310" y1="320" x2="310" y2="336"/><line x1="320" y1="326" x2="320" y2="336"/><line x1="330" y1="326" x2="330" y2="336"/><line x1="340" y1="320" x2="340" y2="336"/><line x1="350" y1="326" x2="350" y2="336"/><line x1="360" y1="326" x2="360" y2="336"/><line x1="370" y1="320" x2="370" y2="336"/><line x1="380" y1="326" x2="380" y2="336"/><line x1="390" y1="326" x2="390" y2="336"/><line x1="400" y1="320" x2="400" y2="336"/><line x1="410" y1="326" x2="410" y2="336"/><line x1="420" y1="326" x2="420" y2="336"/><line x1="430" y1="320" x2="430" y2="336"/><line x1="440" y1="326" x2="440" y2="336"/><line x1="450" y1="326" x2="450" y2="336"/><line x1="460" y1="320" x2="460" y2="336"/><line x1="470" y1="326" x2="470" y2="336"/><line x1="480" y1="326" x2="480" y2="336"/><line x1="490" y1="320" x2="490" y2="336"/><line x1="500" y1="326" x2="500" y2="336"/><line x1="510" y1="326" x2="510" y2="336"/><line x1="520" y1="320" x2="520" y2="336"/><line x1="530" y1="326" x2="530" y2="336"/><line x1="540" y1="326" x2="540" y2="336"/><line x1="550" y1="320" x2="550" y2="336"/><line x1="560" y1="326" x2="560" y2="336"/><line x1="570" y1="326" x2="570" y2="336"/><line x1="580" y1="320" x2="580" y2="336"/><line x1="590" y1="326" x2="590" y2="336"/><line x1="600" y1="326" x2="600" y2="336"/><line x1="610" y1="320" x2="610" y2="336"/><line x1="620" y1="326" x2="620" y2="336"/><line x1="630" y1="326" x2="630" y2="336"/><line x1="640" y1="320" x2="640" y2="336"/><line x1="650" y1="326" x2="650" y2="336"/><line x1="660" y1="326" x2="660" y2="336"/><line x1="670" y1="320" x2="670" y2="336"/><line x1="680" y1="326" x2="680" y2="336"/><line x1="690" y1="326" x2="690" y2="336"/><line x1="700" y1="320" x2="700" y2="336"/><line x1="710" y1="326" x2="710" y2="336"/><line x1="720" y1="326" x2="720" y2="336"/><line x1="730" y1="320" x2="730" y2="336"/><line x1="740" y1="326" x2="740" y2="336"/><line x1="750" y1="326" x2="750" y2="336"/><line x1="760" y1="320" x2="760" y2="336"/><line x1="770" y1="326" x2="770" y2="336"/><line x1="780" y1="326" x2="780" y2="336"/><line x1="790" y1="320" x2="790" y2="336"/><line x1="800" y1="326" x2="800" y2="336"/><line x1="810" y1="326" x2="810" y2="336"/><line x1="820" y1="320" x2="820" y2="336"/><line x1="830" y1="326" x2="830" y2="336"/><line x1="840" y1="326" x2="840" y2="336"/><line x1="850" y1="320" x2="850" y2="336"/><line x1="860" y1="326" x2="860" y2="336"/><line x1="870" y1="326" x2="870" y2="336"/><line x1="880" y1="320" x2="880" y2="336"/></g>
+    <text class="b" x="40" y="360">Caisse claire : la même cellule rythmique de 2 mesures, environ 169 fois, sans s'arrêter</text>
+    <line x1="40" y1="382" x2="880" y2="382" stroke="var(--mute)" stroke-width="2" stroke-dasharray="2 6"/>
+    <text class="s" x="40" y="402">Basse obstinée do – sol, en do majeur du début à la fin (sauf les 8 mesures en mi majeur)</text>
+    <!-- legend -->
+    <rect x="40" y="418" width="22" height="18" rx="4" class="chip"/><text class="s" x="70" y="432">A : thème « sage », sans altération</text>
+    <rect x="330" y="418" width="22" height="18" rx="4" fill="#6b3fa0"/><text class="s" x="360" y="432">B : contre-thème plus chromatique</text>
+    <text class="s" x="880" y="432" text-anchor="end">chaque entrée ≈ 18 mesures</text>
+  </svg>
+  <p class="cap">Chaque entrée = 2 mesures de ritournelle rythmique + 16 mesures de mélodie. Ordre : A A B B, quatre fois, puis A et B ; la dernière entrée B dévie en mi majeur avant le retour en do et l'accord final.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Compositeur</dt><dd>Maurice Ravel (1875-1937)</dd>
+    <dt>Genre</dt><dd>Musique de ballet, devenue pièce de concert</dd>
+    <dt>Composition</dt><dd>Mi-juillet à mi-octobre 1928, à Montfort-l'Amaury</dd>
+    <dt>Création</dt><dd>22 novembre 1928, Opéra Garnier, ballets d'Ida Rubinstein</dd>
+    <dt>Dimensions</dt><dd>Un seul mouvement de 340 mesures, à trois temps</dd>
+    <dt>Tonalité</dt><dd>Do majeur, avec une courte modulation en mi majeur</dd>
+    <dt>Durée</dt><dd>Environ 15 à 17 min ; Ravel visait « dix-sept minutes »</dd>
+    <dt>Catalogue</dt><dd>M.81 (catalogue de Marcel Marnat)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🥁</span>Les trois ingrédients</h2>
+  <ul class="list">
+    <li><b>Un rythme</b> de boléro à trois temps, joué en ostinato par la caisse claire et soutenu par les cordes en pizzicato.</li>
+    <li><b>Deux mélodies</b> de 16 mesures : un thème A très conjoint, puis un contre-thème B qui descend sur plus de deux octaves avec des couleurs andalouses.</li>
+    <li><b>Un orchestre qui s'épaissit</b> : chaque reprise change de timbre, puis les instruments s'accumulent jusqu'au tutti.</li>
+  </ul>
+  <p>Ravel l'a résumé lui-même : pas de forme proprement dite, pas de développement, presque pas de modulation ; « un thème, du rythme et de l'orchestre ».</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🎧</span>Guide d'écoute : qui joue la mélodie ?</h2>
+  <ol class="guide">
+    <li><span class="A">A</span>Flûte, dans le grave, pianissimo</li>
+    <li><span class="A">A</span>Clarinette</li>
+    <li><span class="B">B</span>Basson, dans l'aigu</li>
+    <li><span class="B">B</span>Petite clarinette en mi bémol</li>
+    <li><span class="A">A</span>Hautbois d'amour</li>
+    <li><span class="A">A</span>Trompette avec sourdine, doublée par la flûte</li>
+    <li><span class="B">B</span>Saxophone ténor</li>
+    <li><span class="B">B</span>Saxophone soprano</li>
+    <li><span class="A">A</span>Cor, célesta et deux piccolos : le mélange le plus étonnant</li>
+    <li><span class="A">A</span>Hautbois, cor anglais, clarinettes</li>
+    <li><span class="B">B</span>Trombone, tout en haut de sa tessiture</li>
+    <li><span class="B">B</span>Petits bois</li>
+    <li><span class="A">A</span>Premiers violons et bois</li>
+    <li><span class="A">A</span>Violons, bois et saxophone ténor</li>
+    <li><span class="B">B</span>Cordes et première trompette</li>
+    <li><span class="B">B</span>Cordes et premier trombone</li>
+    <li><span class="A">A</span>Violons, flûtes, piccolo et trompettes, fortissimo</li>
+    <li><span class="B">B</span>Tutti, modulation en mi majeur, retour en do, glissandos de trombones et chute finale</li>
+  </ol>
+  <p class="cap">Repères d'après l'analyse de la partition ; chaque entrée dure à peu près 50 secondes au tempo choisi par Ravel dans son enregistrement de 1930.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Fin 1927</b><span>Ida Rubinstein, ancienne vedette des Ballets russes, commande à Ravel un ballet espagnol.</span></li>
+    <li><b>Juin 1928</b><span>Ravel apprend que les droits d'<i>Iberia</i> d'Albéniz sont déjà pris : il abandonne l'orchestration prévue et revient à son idée de thème répété.</span></li>
+    <li><b>Été 1928</b><span>À Saint-Jean-de-Luz, il joue le thème d'un doigt à un ami ; il compose l'œuvre entre mi-juillet et mi-octobre.</span></li>
+    <li><b>22 nov. 1928</b><span>Création à l'Opéra Garnier : chorégraphie de Bronislava Nijinska, décors d'Alexandre Benois, Ida Rubinstein dansant sur une table de taverne.</span></li>
+    <li><b>14 nov. 1929</b><span>Première au concert, à New York, par Arturo Toscanini : triomphe.</span></li>
+    <li><b>Janvier 1930</b><span>Premiers enregistrements ; le 14 janvier, Ravel dirige lui-même l'Orchestre Lamoureux pour le disque.</span></li>
+    <li><b>4 mai 1930</b><span>Toscanini le joue à Paris bien plus vite que prévu : brouille avec Ravel.</span></li>
+    <li><b>1961</b><span>Chorégraphie de Maurice Béjart, l'une des versions dansées les plus célèbres.</span></li>
+    <li><b>2016 → 2024</b><span>L'œuvre entre dans le domaine public en France le 1<sup>er</sup> mai 2016 ; le 28 juin 2024, la justice confirme que Ravel en est le seul auteur.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Maurice Ravel</h3><p>Compositeur français né à Ciboure, maître de l'orchestration ; le Boléro est l'une de ses dernières œuvres avant la maladie.</p></div>
+    <div><h3>Ida Rubinstein</h3><p>Danseuse et mécène russe, commanditaire et dédicataire, première interprète du ballet.</p></div>
+    <div><h3>Bronislava Nijinska</h3><p>Chorégraphe de la création de 1928, dans un décor de taverne espagnole.</p></div>
+    <div><h3>Arturo Toscanini</h3><p>Chef italien qui lance l'œuvre au concert en 1929… et la dirige trop vite au goût de Ravel.</p></div>
+    <div><h3>La caisse claire</h3><p>Le vrai fil conducteur : un rythme répété sans relâche, réputé être « l'Everest » des percussionnistes.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un « thème et variations » sans variations.</b> Dans une œuvre classique, un compositeur développe ses idées : il les transforme, les fait changer de tonalité, les oppose. Ravel fait l'inverse. Il garde la mélodie, le rythme, l'harmonie et le tempo identiques, et ne joue que sur deux paramètres : le timbre (quel instrument joue) et l'intensité. Un critique de 1928, Émile Vuillermoz, parle d'un « thème et variations » où seules varient les couleurs. Pour réussir ce pari, Ravel exige un tempo unique et lent, environ deux fois plus lent que le boléro andalou traditionnel : selon lui, joué vite, le morceau paraît long ; joué lentement, il semble court.</p>
+  <p><b>Une leçon d'orchestration.</b> Les premières entrées présentent des solistes, puis les combinaisons deviennent plus subtiles. À la 9<sup>e</sup>, le cor joue la mélodie tandis que le célesta la double et que deux piccolos la jouent en sol majeur et en mi majeur : on n'entend pas des accords, mais un cor au timbre transformé, car ces notes renforcent ses harmoniques naturelles. Le traité d'orchestration de Charles Koechlin recommande d'étudier toute la partition pour l'équilibre des sonorités.</p>
+  <p><b>Une œuvre qui se prête aux lectures.</b> Ravel la voyait comme une expérience et l'imaginait jouée devant une grande usine. D'autres y ont entendu une danse sensuelle, une danse macabre ou la fin d'un monde, à cause de la tension qui monte et de l'effondrement des dernières mesures. Claude Lévi-Strauss lui consacre plusieurs pages dans <i>L'Homme nu</i>.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 290" role="img" aria-label="Durées de quelques interprétations du Boléro : Stokowski en 1940, 12 minutes ; tempo de la première édition, environ 13 minutes 30 ; seconde édition, environ 14 minutes 10 ; Ravel en 1930, environ 16 minutes ; Freitas Branco en 1953, plus de 18 minutes 30.">
+      <text class="t" x="20" y="26">Même partition, durées différentes : le tempo est tout</text>
+      <g class="s">
+        <text x="20" y="66">Stokowski, 1940</text>
+        <text x="20" y="110">1<tspan baseline-shift="super" font-size="10">re</tspan> édition (♩ = 76)</text>
+        <text x="20" y="154">2<tspan baseline-shift="super" font-size="10">e</tspan> édition (♩ = 72)</text>
+        <text x="20" y="198">Ravel lui-même, 1930</text>
+        <text x="20" y="242">Freitas Branco, 1953</text>
+      </g>
+      <!-- scale : 0 min at x=240, 1 min = 30px -->
+      <rect x="240" y="48" width="360" height="26" rx="5" fill="var(--cl)" opacity=".45"/>
+      <rect x="240" y="92" width="405" height="26" rx="5" fill="var(--cl)" opacity=".45"/>
+      <rect x="240" y="136" width="425" height="26" rx="5" fill="var(--cl)" opacity=".45"/>
+      <rect x="240" y="180" width="480" height="26" rx="5" fill="#6b3fa0"/>
+      <rect x="240" y="224" width="555" height="26" rx="5" fill="var(--cl)" opacity=".45"/>
+      <text class="b" x="610" y="66">12 min</text>
+      <text class="b" x="655" y="110">≈ 13 min 30</text>
+      <text class="b" x="675" y="154">≈ 14 min 10</text>
+      <text class="b" x="730" y="198">≈ 16 min</text>
+      <text class="b" x="805" y="242">18 min 30 +</text>
+      <text class="s" x="240" y="278">Échelle : 0 minute à gauche des barres ; la barre foncée est l'enregistrement que Ravel jugeait fidèle.</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le Boléro reste l'une des pages de musique savante les plus jouées au monde et une porte d'entrée vers la musique classique : on y reconnaît, un à un, les instruments de l'orchestre.</p>
+  <p>Son principe, la répétition d'un motif qui se transforme peu à peu, fait penser à des démarches plus tardives, comme la musique répétitive. Il reste partout : films, publicités, patinage artistique, où Jayne Torvill et Christopher Dean ont remporté l'or olympique en 1984 sur cette musique.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Au lendemain d'un concert radiodiffusé en janvier 1930, Ravel raconte avoir entendu trois ouvriers d'un chantier siffler son Boléro.</li>
+    <li>Après le film américain <i>10</i> (1979), les ventes s'envolent : environ un million de dollars de droits, et Ravel redevient brièvement le compositeur classique le plus vendu.</li>
+    <li>En 1946, Salvador Dalí a peint un tableau intitulé <i>Le Boléro de Ravel</i>, commandé par la société américaine Capehart.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est une seule mélodie répétée. »</b> Non : il y a deux thèmes, A et B, présentés neuf fois chacun, plus une courte déviation en mi majeur.</li>
+    <li><b>« C'est un air populaire espagnol. »</b> Non : la mélodie est de Ravel. Seul le rythme évoque le boléro andalou, en beaucoup plus lent.</li>
+    <li><b>« Ravel le tenait pour son chef-d'œuvre. »</b> C'est plus subtil : il disait y avoir pleinement réalisé ses intentions, tout en le jugeant « vide de musique ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Ostinato</b></dt><dd style="margin:0 0 8px">Motif répété obstinément tout au long d'un morceau, ici le rythme de caisse claire.</dd>
+    <dt><b>Crescendo</b></dt><dd style="margin:0 0 8px">Augmentation progressive de l'intensité sonore.</dd>
+    <dt><b>Orchestration</b></dt><dd style="margin:0 0 8px">Art de répartir une musique entre les instruments de l'orchestre.</dd>
+    <dt><b>Timbre</b></dt><dd style="margin:0 0 8px">« Couleur » d'un son, qui distingue une flûte d'un violon jouant la même note.</dd>
+    <dt><b>Modulation</b></dt><dd style="margin:0 0 8px">Passage d'une tonalité à une autre.</dd>
+    <dt><b>Tutti</b></dt><dd style="margin:0">Passage où tout l'orchestre joue ensemble.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Ravel a dit de lui-même : “Je n'ai fait qu'un chef-d'œuvre, c'est le Boléro ; malheureusement, il est vide de musique.” Et il se fâchait quand on le jouait trop vite : même Toscanini y a eu droit. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qui a commandé le Boléro, et pour quel genre de spectacle ?</summary><p>La danseuse Ida Rubinstein, pour un ballet « de caractère espagnol », créé à l'Opéra Garnier le 22 novembre 1928.</p></details>
+  <details><summary>2. Quels sont les seuls éléments qui changent au fil de l'œuvre ?</summary><p>Les instruments (l'orchestration) et l'intensité (le crescendo), plus une brève modulation en mi majeur à la toute fin.</p></details>
+  <details><summary>3. Quel instrument tient le rythme du début à la fin ?</summary><p>La caisse claire, qui répète la même cellule de deux mesures environ 169 fois.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Écouter :</b> l'enregistrement dirigé par Ravel en 1930 avec l'Orchestre Lamoureux, puis une version moderne, pour comparer les tempos.</li>
+    <li><b>Voir :</b> le <i>Boléro</i> chorégraphié par Maurice Béjart (1961), filmé par Claude Lelouch à la fin des <i>Uns et les Autres</i> (1981).</li>
+    <li><b>Lire :</b> <i>Ravel</i> de Jean Echenoz (2006), court roman sur les dernières années du compositeur.</li>
+    <li><b>Fiches liées à faire :</b> Maurice Ravel · les Ballets russes · l'orchestre symphonique</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Bol%C3%A9ro_(Ravel)">Wikipédia – Boléro (Ravel)</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Bol%C3%A9ro">Wikipedia – Boléro</a></li>
+    <li><a href="https://www.leclubdesjuristes.com/en-bref/maurice-ravel-est-lunique-auteur-du-bolero-selon-la-justice-6479/">Le Club des juristes – Maurice Ravel est l'unique auteur du « Boléro » selon la justice</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
