@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La main invisible d'Adam Smith</title>
+<meta name="description" content="Fiche de culture générale : la main invisible, métaphore d'Adam Smith (1759, 1776) selon laquelle l'intérêt personnel sert parfois, sans le vouloir, l'intérêt de la société ; ce que Smith a vraiment dit, et ce qu'on lui fait dire.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#d0661b;--c2:light-dark(#fbeee3,#2a1d14);--bg:light-dark(#fbfaf8,#141312);--ink:light-dark(#1c1a19,#f0ece9);--mute:light-dark(#5d5753,#b3aaa4);--line:light-dark(#e7dfda,#38302d);--card:light-dark(#fff,#1f1b19);--chip:light-dark(#fdf4ec,#2d221b);--cl:light-dark(#a24a0c,#f4a066);--ok:light-dark(#2e7d4f,#62c08a);--bad:light-dark(#b42318,#ff7b6e);--okbg:light-dark(#eaf5ee,#17271e);--badbg:light-dark(#fbecea,#2c1816)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .mk{fill:var(--c2);stroke:var(--c);stroke-width:2}
+.fig .res{fill:var(--chip);stroke:var(--cl);stroke-width:2}
+.fig .okb{fill:var(--okbg);stroke:var(--ok);stroke-width:1.5}
+.fig .badb{fill:var(--badbg);stroke:var(--bad);stroke-width:1.5}
+.fig .hok{fill:var(--ok);font:600 15px Inter,sans-serif}
+.fig .hbad{fill:var(--bad);font:600 15px Inter,sans-serif}
+.fig .arr{stroke:var(--c);stroke-width:2.5;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.cmp{width:100%;border-collapse:collapse;font-size:15.5px}
+.cmp th,.cmp td{border-bottom:1px solid var(--line);padding:9px 10px;text-align:left;vertical-align:top}
+.cmp th{color:var(--cl);font-weight:600}
+.cmp td:first-child{color:var(--mute);font-size:14px;width:22%}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Économie · Pensée économique</span>
+  <h1>La main invisible d'Adam Smith</h1>
+  <p><b>En une phrase :</b> une image qu'Adam Smith n'emploie qu'une fois dans <i>La Richesse des nations</i> (1776) pour dire qu'en poursuivant son propre intérêt, chacun sert parfois, sans le vouloir, celui de la société ; le XX<sup>e</sup> siècle en a fait le symbole du marché qui s'autorégule.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une idée : des effets heureux que personne n'a voulus.</b> Le boulanger ne cuit pas son pain par bonté mais pour gagner sa vie ; pourtant, grâce à l'échange et à la concurrence, la ville est nourrie. Nul ne pilote l'ensemble, d'où l'image d'une main « invisible ».</li>
+    <li><b>Une formule rare chez Smith.</b> Il ne l'utilise qu'à trois reprises dans toute son œuvre : une fois en astronomie, une fois en morale (1759), une fois en économie (1776). Et il parle d'<i>une</i> main invisible, jamais de « la main invisible du marché ».</li>
+    <li><b>Une métaphore devenue doctrine.</b> Popularisée en 1948 par le manuel de Paul Samuelson, elle sert depuis à résumer l'idée que les marchés libres tendent vers un bon résultat. Smith lui-même voyait des limites : ententes entre marchands, besoin de lois, de justice et de travaux publics.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔄</span>Comment la main invisible est censée agir</h2>
+  <svg viewBox="0 0 900 590" role="img" aria-label="Schéma de la main invisible. En haut, quatre acteurs, le boucher, le brasseur, le boulanger et le client, chacun guidé par son intérêt personnel. Des flèches mènent au marché, où les échanges sont libres et les vendeurs en concurrence. Le marché mène à un résultat collectif non voulu : la ville est approvisionnée à des prix tenus par la concurrence. À droite, une boucle montre les prix comme signaux : le pain manque, son prix monte, le métier devient rentable, de nouveaux boulangers s'installent, l'offre augmente et le prix redescend. En bas, deux encadrés : les conditions selon Smith, et les cas où la main fait défaut.">
+    <defs>
+      <marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+    </defs>
+    <text class="t" x="20" y="28">De l'intérêt de chacun au résultat pour tous (schéma simplifié)</text>
+    <!-- acteurs -->
+    <g>
+      <rect class="chip" x="20" y="52" width="125" height="62" rx="10"/>
+      <text class="b" x="82.5" y="78" text-anchor="middle">Le boucher</text>
+      <text class="s" x="82.5" y="99" text-anchor="middle">vend sa viande</text>
+      <rect class="chip" x="155" y="52" width="125" height="62" rx="10"/>
+      <text class="b" x="217.5" y="78" text-anchor="middle">Le brasseur</text>
+      <text class="s" x="217.5" y="99" text-anchor="middle">vend sa bière</text>
+      <rect class="chip" x="290" y="52" width="125" height="62" rx="10"/>
+      <text class="b" x="352.5" y="78" text-anchor="middle">Le boulanger</text>
+      <text class="s" x="352.5" y="99" text-anchor="middle">vend son pain</text>
+      <rect class="chip" x="425" y="52" width="125" height="62" rx="10"/>
+      <text class="b" x="487.5" y="78" text-anchor="middle">Le client</text>
+      <text class="s" x="487.5" y="99" text-anchor="middle">veut payer moins</text>
+    </g>
+    <text class="s" x="285" y="140" text-anchor="middle">Chacun ne pense qu'à son propre intérêt</text>
+    <path class="arr" d="M82 150 L230 188" marker-end="url(#ao)"/>
+    <path class="arr" d="M217 150 L262 186" marker-end="url(#ao)"/>
+    <path class="arr" d="M352 150 L308 186" marker-end="url(#ao)"/>
+    <path class="arr" d="M487 150 L340 188" marker-end="url(#ao)"/>
+    <!-- marché -->
+    <rect class="mk" x="20" y="196" width="530" height="84" rx="12"/>
+    <text class="h" x="285" y="224" text-anchor="middle">Le marché</text>
+    <text class="s" x="285" y="246" text-anchor="middle">échanges libres, vendeurs en concurrence</text>
+    <text class="s" x="285" y="266" text-anchor="middle">les prix renseignent chacun sur ce qui manque ou abonde</text>
+    <path class="arr" d="M550 238 L582 238" marker-end="url(#ao)"/>
+    <path class="arr" d="M285 280 L285 312" marker-end="url(#ao)"/>
+    <!-- résultat -->
+    <rect class="res" x="20" y="318" width="530" height="96" rx="12"/>
+    <text class="h" x="285" y="344" text-anchor="middle">Un résultat collectif que personne n'a voulu</text>
+    <text class="s" x="285" y="366" text-anchor="middle">la ville est approvisionnée ; la concurrence tient les prix</text>
+    <text class="s" x="285" y="388" text-anchor="middle">« conduit par une main invisible à remplir une fin</text>
+    <text class="s" x="285" y="406" text-anchor="middle">qui n'entre nullement dans ses intentions »</text>
+    <!-- boucle des prix -->
+    <text class="b" x="596" y="64">Les prix, signaux du marché</text>
+    <rect class="chip" x="596" y="78" width="250" height="52" rx="10"/>
+    <text class="b" x="612" y="101">1. Le pain manque</text>
+    <text class="s" x="612" y="120">son prix monte</text>
+    <rect class="chip" x="596" y="152" width="250" height="52" rx="10"/>
+    <text class="b" x="612" y="175">2. Le métier devient rentable</text>
+    <text class="s" x="612" y="194">les profits attirent</text>
+    <rect class="chip" x="596" y="226" width="250" height="52" rx="10"/>
+    <text class="b" x="612" y="249">3. Nouveaux boulangers</text>
+    <text class="s" x="612" y="268">l'offre de pain augmente</text>
+    <rect class="chip" x="596" y="300" width="250" height="52" rx="10"/>
+    <text class="b" x="612" y="323">4. Le prix redescend</text>
+    <text class="s" x="612" y="342">vers un niveau « naturel »</text>
+    <path class="arr" d="M721 130 L721 148" marker-end="url(#ao)"/>
+    <path class="arr" d="M721 204 L721 222" marker-end="url(#ao)"/>
+    <path class="arr" d="M721 278 L721 296" marker-end="url(#ao)"/>
+    <path class="arr" d="M846 326 H872 V104 H852" marker-end="url(#ao)"/>
+    <text class="s" x="721" y="378" text-anchor="middle">… et ainsi de suite, sans chef d'orchestre</text>
+    <!-- conditions et limites -->
+    <rect class="okb" x="20" y="440" width="420" height="138" rx="12"/>
+    <text class="hok" x="38" y="466">Ce qu'il faut, selon Smith</text>
+    <text class="s" x="38" y="490">• des lois respectées et une justice</text>
+    <text class="s" x="38" y="512">• une vraie concurrence entre vendeurs</text>
+    <text class="s" x="38" y="534">• un État qui assure défense, justice</text>
+    <text class="s" x="50" y="556">et certains travaux publics</text>
+    <rect class="badb" x="460" y="440" width="420" height="138" rx="12"/>
+    <text class="hbad" x="478" y="466">Quand la main fait défaut</text>
+    <text class="s" x="478" y="490">• ententes et monopoles (Smith s'en méfiait)</text>
+    <text class="s" x="478" y="512">• pollution et autres « externalités »</text>
+    <text class="s" x="478" y="534">• biens utiles à tous mais non rentables</text>
+    <text class="s" x="478" y="556">• crises, inégalités durables</text>
+  </svg>
+  <p class="cap">Le boucher, le brasseur et le boulanger sont ceux de Smith (livre I, chapitre 2) ; la boucle des prix illustre son idée de prix « naturel », pas une citation. Les limites listées viennent de Smith et de ses critiques.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Expression</dt><dd>« Main invisible » (<i>invisible hand</i>)</dd>
+    <dt>Auteur</dt><dd>Adam Smith (1723-1790), philosophe et économiste écossais</dd>
+    <dt>Passage clé</dt><dd><i>La Richesse des nations</i> (1776), livre IV, chapitre 2</dd>
+    <dt>Sujet du passage</dt><dd>Pourquoi un marchand préfère d'ordinaire investir dans son propre pays</dd>
+    <dt>Idée</dt><dd>L'intérêt personnel peut produire un bien commun non voulu</dd>
+    <dt>Précurseur</dt><dd>Bernard Mandeville, <i>La Fable des abeilles</i> : « vices privés, bénéfices publics »</dd>
+    <dt>Popularisée par</dt><dd>Paul Samuelson, manuel <i>Economics</i> (1948)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">✋</span>Les trois mains de Smith</h2>
+  <ul class="list">
+    <li><b>Histoire de l'astronomie</b> (écrite avant 1758, publiée après sa mort) : la « main invisible de Jupiter », que les peuples anciens invoquent pour expliquer la foudre. Une explication superstitieuse, dont Smith se moque.</li>
+    <li><b>Théorie des sentiments moraux</b> (1759) : le riche propriétaire, qui ne peut tout consommer, fait vivre ceux qui travaillent pour lui ; une main invisible répartit ainsi les biens nécessaires presque comme un partage égal.</li>
+    <li><b>La Richesse des nations</b> (1776) : le marchand qui investit chez lui par prudence enrichit, sans le savoir, son pays.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1714</b><span>Bernard Mandeville publie <i>La Fable des abeilles</i> : les vices privés feraient la prospérité publique.</span></li>
+    <li><b>1723</b><span>Adam Smith est baptisé le 5 juin (calendrier julien) à Kirkcaldy, en Écosse ; sa date de naissance exacte est inconnue.</span></li>
+    <li><b>1751-1764</b><span>Professeur à l'université de Glasgow, de logique puis de philosophie morale ; ami du philosophe David Hume.</span></li>
+    <li><b>1759</b><span>Publie la <i>Théorie des sentiments moraux</i>, sur la sympathie et le jugement moral : première « main invisible » à portée économique.</span></li>
+    <li><b>1764</b><span>Quitte sa chaire pour accompagner en Europe un jeune duc dont il est le précepteur ; en France, il rencontre notamment François Quesnay.</span></li>
+    <li><b>1776</b><span>Publie <i>Recherches sur la nature et les causes de la richesse des nations</i>, souvent tenu pour l'acte de naissance de l'économie moderne.</span></li>
+    <li><b>1778-1790</b><span>Commissaire des douanes en Écosse, à Édimbourg, où il meurt le 17 juillet 1790.</span></li>
+    <li><b>1948</b><span>Le manuel de Paul Samuelson popularise la « main invisible » comme principe général du marché.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📕</span>Le livre de 1776</h2>
+  <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,260px),1fr));gap:18px;align-items:start">
+    <figure style="max-width:376px">
+      <img src="https://upload.wikimedia.org/wikipedia/commons/1/1a/Wealth_of_Nations.jpg" alt="Page de titre imprimée en noir sur fond blanc : « An Inquiry into the Nature and Causes of the Wealth of Nations. By Adam Smith, LL.D. and F.R.S., formerly Professor of Moral Philosophy in the University of Glasgow. In two volumes. Vol. I. London: printed for W. Strahan and T. Cadell, in the Strand. MDCCLXXVI »." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Page de titre du premier volume de <i>La Richesse des nations</i>, Londres, 1776. Numérisation : Gerhard Streminger, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Wealth_of_Nations.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <div>
+      <p><b>Un titre à rallonge.</b> <i>Recherches sur la nature et les causes de la richesse des nations</i> paraît à Londres en 1776, en deux volumes. Smith s'y présente comme « ancien professeur de philosophie morale à l'université de Glasgow ».</p>
+      <p><b>Un plan en cinq livres.</b> La division du travail et les prix (livre I), le capital (II), l'histoire économique de l'Europe (III), la critique du mercantilisme (IV, où se trouve la main invisible), enfin les dépenses et les impôts de l'État (V).</p>
+      <p><b>Une image parmi d'autres.</b> Dans cet ouvrage très long, la main invisible n'occupe qu'une phrase. Elle n'est devenue célèbre que bien plus tard.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">⚖️</span>Ce que Smith a écrit, ce qu'on lui fait dire</h2>
+  <table class="cmp">
+    <thead><tr><th scope="col"></th><th scope="col">Chez Smith</th><th scope="col">Dans l'usage moderne</th></tr></thead>
+    <tbody>
+      <tr><td>Fréquence</td><td>Trois mentions dans toute l'œuvre, une seule dans <i>La Richesse des nations</i></td><td>Raccourci omniprésent pour désigner le marché</td></tr>
+      <tr><td>Portée</td><td>Un cas précis : l'investissement intérieur, la dépense des riches</td><td>Une règle générale : le marché libre produit le meilleur résultat</td></tr>
+      <tr><td>Formule</td><td>« <i>une</i> main invisible », effet heureux « souvent », pas toujours</td><td>« <i>la</i> main invisible <i>du marché</i> »</td></tr>
+      <tr><td>Rôle de l'État</td><td>Justice, défense, certains travaux publics ; méfiance envers les ententes de marchands</td><td>Souvent lue comme un plaidoyer pour l'État minimal</td></tr>
+    </tbody>
+  </table>
+  <p class="cap">Les spécialistes en débattent : certains y voient une Providence divine, d'autres une simple image, voire une pointe d'ironie (thèse de l'historienne Emma Rothschild).</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Adam Smith</h3><p>Professeur de philosophie morale à Glasgow, auteur des deux livres où l'image apparaît.</p></div>
+    <div><h3>Bernard Mandeville</h3><p>Médecin et pamphlétaire ; sa <i>Fable des abeilles</i> annonce l'idée d'intérêts privés utiles à tous.</p></div>
+    <div><h3>David Hume</h3><p>Philosophe écossais, ami intime de Smith, figure des Lumières écossaises.</p></div>
+    <div><h3>Léon Walras et Vilfredo Pareto</h3><p>Économistes qui donnent à l'idée une forme mathématique : l'équilibre général et l'optimum.</p></div>
+    <div><h3>Paul Samuelson</h3><p>Économiste américain dont le manuel de 1948 fait connaître la formule, tout en la jugeant trop absolue.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Contre le mercantilisme.</b> Au XVIII<sup>e</sup> siècle, de nombreux États cherchent à s'enrichir en limitant les importations et en encourageant les exportations, avec force règlements, monopoles et privilèges. Smith répond que la richesse d'une nation tient d'abord au travail et à sa productivité, portée par la division du travail : dans sa célèbre manufacture d'épingles, dix ouvriers spécialisés en fabriquent plus de 48 000 par jour. Et chacun, dit-il, sait mieux qu'un homme d'État comment employer son capital là où il se trouve.</p>
+  <p><b>L'intérêt, ressort de l'échange.</b> « Ce n'est pas de la bienveillance du boucher, du brasseur ou du boulanger que nous attendons notre dîner, mais du soin qu'ils apportent à leurs intérêts. » Dans l'échange, chacun obtient ce qu'il veut en offrant à l'autre ce qu'il veut. La concurrence empêche un vendeur d'abuser, et les prix orientent le travail et le capital vers ce qui manque. Mais Smith met aussi en garde contre les marchands qui s'entendent, une « conspiration contre le public » pour faire monter les prix : la main invisible suppose une concurrence réelle et un cadre de lois.</p>
+  <p><b>Du mot à la théorie.</b> À la fin du XIX<sup>e</sup> siècle et au début du XX<sup>e</sup>, Walras puis Pareto formalisent l'idée : sous des conditions strictes (concurrence parfaite, information complète, pas d'effets externes), un marché concurrentiel aboutit à une situation où l'on ne peut améliorer le sort de personne sans dégrader celui d'un autre. C'est le « premier théorème du bien-être », parfois surnommé « théorème de la main invisible ». Ses critiques, comme Joseph Stiglitz, font remarquer que ces conditions sont rarement réunies : si la main paraît invisible, c'est souvent qu'elle n'est pas là.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La main invisible reste au cœur des grands débats économiques : faut-il laisser faire les marchés ou les encadrer ? Les partisans du libre marché y voient la preuve qu'un ordre efficace peut naître sans plan central. D'autres soulignent les cas où elle échoue : pollution et climat, crises financières, monopoles, inégalités.</p>
+  <p>Comprendre ce que Smith a réellement écrit permet de dépasser la caricature : il n'était ni l'apôtre d'un marché sans règles, ni indifférent à la morale.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le grand défenseur du libre-échange a fini sa carrière… commissaire des douanes, à Édimbourg, de 1778 à sa mort.</li>
+    <li>Peu avant de mourir, Smith a fait détruire presque tous ses manuscrits inédits.</li>
+    <li>Son portrait a figuré sur les billets de 20 livres de la Banque d'Angleterre à partir de 2007 ; il est le premier Écossais à figurer sur un billet anglais.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est le concept central de Smith. »</b> Non : l'expression n'apparaît qu'une fois dans <i>La Richesse des nations</i>, au détour d'un chapitre sur le commerce extérieur. Ses idées phares sont la division du travail et la critique du mercantilisme.</li>
+    <li><b>« Smith voulait un État inexistant. »</b> Non : il lui confie la défense, la justice, certains travaux publics (routes, ponts, ports), une aide à l'instruction élémentaire, et se méfie des marchands qui s'entendent.</li>
+    <li><b>« Smith ne parle que d'égoïsme. »</b> Son premier livre, la <i>Théorie des sentiments moraux</i>, fonde la morale sur la sympathie, la capacité à se mettre à la place d'autrui.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Mercantilisme</b></dt><dd style="margin:0 0 8px">Doctrine des XVI<sup>e</sup>-XVIII<sup>e</sup> siècles : enrichir l'État par l'excédent commercial et l'accumulation de métaux précieux.</dd>
+    <dt><b>Division du travail</b></dt><dd style="margin:0 0 8px">Découpage de la production en tâches spécialisées, source de productivité selon Smith.</dd>
+    <dt><b>Externalité</b></dt><dd style="margin:0 0 8px">Effet d'une activité sur des tiers, sans compensation par le marché (ex. : la pollution).</dd>
+    <dt><b>Optimum de Pareto</b></dt><dd style="margin:0 0 8px">Situation où l'on ne peut améliorer le sort d'une personne sans dégrader celui d'une autre.</dd>
+    <dt><b>Laissez-faire</b></dt><dd style="margin:0">Position selon laquelle l'État doit intervenir le moins possible dans l'économie.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La formule la plus célèbre de l'économie n'apparaît qu'une seule fois dans <i>La Richesse des nations</i>. Et Smith ne parle pas de “la main invisible du marché”, mais d'“une main invisible”, à propos d'un marchand qui préfère investir chez lui. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien de fois l'expression « main invisible » apparaît-elle dans La Richesse des nations ?</summary><p>Une seule fois (livre IV, chapitre 2) ; trois fois en tout dans l'œuvre de Smith.</p></details>
+  <details><summary>2. Quels trois commerçants Smith cite-t-il pour montrer le rôle de l'intérêt personnel ?</summary><p>Le boucher, le brasseur et le boulanger : ce n'est pas de leur bienveillance que nous attendons notre dîner.</p></details>
+  <details><summary>3. Quel économiste a popularisé l'expression au XX<sup>e</sup> siècle ?</summary><p>Paul Samuelson, dans son manuel <i>Economics</i> de 1948.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire Smith :</b> les deux premiers chapitres de <i>La Richesse des nations</i> (la manufacture d'épingles, le boucher et le boulanger), courts et très accessibles.</li>
+    <li><b>Lire sur Smith :</b> Emma Rothschild, <i>Economic Sentiments</i> (2001), sur Smith, Condorcet et les Lumières ; Michaël Biziou, <i>Adam Smith et l'origine du libéralisme</i> (2003).</li>
+    <li><b>Visiter :</b> Panmure House à Édimbourg, dernière maison de Smith, restaurée et ouverte en 2018 ; sa tombe est au cimetière de la Canongate.</li>
+    <li><b>Fiches à faire :</b> La division du travail · Le mercantilisme · Keynes et l'intervention de l'État</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Main_invisible">Wikipédia – Main invisible</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Invisible_hand">Wikipedia – Invisible hand</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Adam_Smith">Wikipedia – Adam Smith</a></li>
+    <li><a href="https://en.wikisource.org/wiki/The_Wealth_of_Nations/Book_I/Chapter_1">Wikisource – The Wealth of Nations, livre I, chapitre 1</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
