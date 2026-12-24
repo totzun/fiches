@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'ADN et la double hélice</title>
+<meta name="description" content="Fiche de culture générale : l'ADN, la molécule qui porte l'information génétique de tous les êtres vivants, et la découverte de sa structure en double hélice en 1953.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8db4f0);--bb:light-dark(#1f5fbf,#8db4f0);--bA:#e0503d;--bT:#e0a21b;--bG:#2e9d5f;--bC:light-dark(#7b4fc4,#a98be0);--new:#d0661b}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .bb1,.fig .bb2{fill:none;stroke:var(--bb);stroke-width:6;stroke-linecap:round}
+.fig .bb2{opacity:.6}
+.fig .dim{stroke:var(--mute);stroke-width:1.5;fill:none}
+.fig .old{stroke:var(--bb);stroke-width:6;fill:none;stroke-linecap:round}
+.fig .nw{stroke:var(--new);stroke-width:6;fill:none;stroke-linecap:round;stroke-dasharray:1 0}
+.fig .rung{stroke:var(--mute);stroke-width:2;opacity:.6}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Biologie</span>
+  <h1>L'ADN et la double hélice</h1>
+  <p><b>En une phrase :</b> l'ADN est la longue molécule qui porte, écrite avec quatre « lettres », l'information héréditaire de tous les êtres vivants ; sa forme en double hélice, décrite en 1953, explique comment elle se recopie.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un texte à quatre lettres.</b> L'ADN (acide désoxyribonucléique) est une chaîne de nucléotides. Chacun porte une base : A (adénine), T (thymine), G (guanine) ou C (cytosine). L'ordre de ces bases est l'information génétique.</li>
+    <li><b>Deux brins qui se répondent.</b> Deux chaînes s'enroulent l'une autour de l'autre. En face d'un A il y a toujours un T, en face d'un G toujours un C : chaque brin contient donc de quoi reconstruire l'autre.</li>
+    <li><b>Une découverte de 1953 à plusieurs mains.</b> James Watson et Francis Crick proposent le modèle de la double hélice dans la revue <i>Nature</i> le 25 avril 1953, en s'appuyant sur les clichés aux rayons X de Rosalind Franklin, Raymond Gosling et Maurice Wilkins.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧬</span>La double hélice, vue de côté</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="Schéma d'un morceau d'ADN sur deux tours d'hélice : deux brins bleus, le squelette sucre-phosphate, s'enroulent l'un autour de l'autre ; entre eux, des barreaux colorés figurent les paires de bases, adénine avec thymine et guanine avec cytosine. Un tour mesure environ 3,4 nanomètres et compte environ 10,5 paires de bases ; le diamètre est d'environ 2 nanomètres. Les deux brins sont orientés en sens inverse.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Un fragment d'ADN « forme B », la plus courante dans les cellules (schéma simplifié)</text>
+    <!-- pas de l'hélice -->
+    <path class="dim" d="M62 112 H318" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <text class="b" x="190" y="78" text-anchor="middle">1 tour ≈ 3,4 nm</text>
+    <text class="s" x="190" y="98" text-anchor="middle">≈ 10,5 paires de bases</text>
+    <!-- diamètre -->
+    <path class="dim" d="M626 132 V298" marker-start="url(#ar)" marker-end="url(#ar)"/>
+    <text class="b" x="634" y="208">≈ 2 nm</text>
+    <text class="s" x="634" y="227">diamètre</text>
+<line x1="72.0" y1="239.3" x2="72.0" y2="244.0" stroke="var(--bA)" stroke-width="7"/>
+<line x1="72.0" y1="244.0" x2="72.0" y2="248.7" stroke="var(--bT)" stroke-width="7"/>
+<line x1="96.8" y1="281.0" x2="96.8" y2="239.9" stroke="var(--bT)" stroke-width="7"/>
+<line x1="96.8" y1="239.9" x2="96.8" y2="198.9" stroke="var(--bA)" stroke-width="7"/>
+<line x1="121.5" y1="299.7" x2="121.5" y2="227.2" stroke="var(--bG)" stroke-width="7"/>
+<line x1="121.5" y1="227.2" x2="121.5" y2="154.7" stroke="var(--bC)" stroke-width="7"/>
+<line x1="146.3" y1="289.0" x2="146.3" y2="210.2" stroke="var(--bC)" stroke-width="7"/>
+<line x1="146.3" y1="210.2" x2="146.3" y2="131.4" stroke="var(--bG)" stroke-width="7"/>
+<line x1="171.0" y1="252.6" x2="171.0" y2="194.9" stroke="var(--bG)" stroke-width="7"/>
+<line x1="171.0" y1="194.9" x2="171.0" y2="137.2" stroke="var(--bC)" stroke-width="7"/>
+<line x1="195.8" y1="203.1" x2="195.8" y2="186.6" stroke="var(--bT)" stroke-width="7"/>
+<line x1="195.8" y1="186.6" x2="195.8" y2="170.0" stroke="var(--bA)" stroke-width="7"/>
+<line x1="220.6" y1="157.8" x2="220.6" y2="188.1" stroke="var(--bA)" stroke-width="7"/>
+<line x1="220.6" y1="188.1" x2="220.6" y2="218.5" stroke="var(--bT)" stroke-width="7"/>
+<line x1="245.3" y1="132.3" x2="245.3" y2="199.0" stroke="var(--bC)" stroke-width="7"/>
+<line x1="245.3" y1="199.0" x2="245.3" y2="265.7" stroke="var(--bG)" stroke-width="7"/>
+<line x1="270.1" y1="135.6" x2="270.1" y2="215.5" stroke="var(--bC)" stroke-width="7"/>
+<line x1="270.1" y1="215.5" x2="270.1" y2="295.3" stroke="var(--bG)" stroke-width="7"/>
+<line x1="294.9" y1="166.5" x2="294.9" y2="231.8" stroke="var(--bG)" stroke-width="7"/>
+<line x1="294.9" y1="231.8" x2="294.9" y2="297.0" stroke="var(--bC)" stroke-width="7"/>
+<line x1="319.6" y1="214.2" x2="319.6" y2="242.2" stroke="var(--bA)" stroke-width="7"/>
+<line x1="319.6" y1="242.2" x2="319.6" y2="270.2" stroke="var(--bT)" stroke-width="7"/>
+<line x1="344.4" y1="262.2" x2="344.4" y2="243.2" stroke="var(--bT)" stroke-width="7"/>
+<line x1="344.4" y1="243.2" x2="344.4" y2="224.2" stroke="var(--bA)" stroke-width="7"/>
+<line x1="369.1" y1="293.8" x2="369.1" y2="234.4" stroke="var(--bT)" stroke-width="7"/>
+<line x1="369.1" y1="234.4" x2="369.1" y2="175.0" stroke="var(--bA)" stroke-width="7"/>
+<line x1="393.9" y1="298.0" x2="393.9" y2="218.9" stroke="var(--bG)" stroke-width="7"/>
+<line x1="393.9" y1="218.9" x2="393.9" y2="139.7" stroke="var(--bC)" stroke-width="7"/>
+<line x1="418.7" y1="273.4" x2="418.7" y2="202.0" stroke="var(--bC)" stroke-width="7"/>
+<line x1="418.7" y1="202.0" x2="418.7" y2="130.6" stroke="var(--bG)" stroke-width="7"/>
+<line x1="443.4" y1="228.4" x2="443.4" y2="189.6" stroke="var(--bA)" stroke-width="7"/>
+<line x1="443.4" y1="189.6" x2="443.4" y2="150.8" stroke="var(--bT)" stroke-width="7"/>
+<line x1="468.2" y1="178.8" x2="468.2" y2="186.0" stroke="var(--bG)" stroke-width="7"/>
+<line x1="468.2" y1="186.0" x2="468.2" y2="193.3" stroke="var(--bC)" stroke-width="7"/>
+<line x1="493.0" y1="141.8" x2="493.0" y2="192.6" stroke="var(--bC)" stroke-width="7"/>
+<line x1="493.0" y1="192.6" x2="493.0" y2="243.3" stroke="var(--bG)" stroke-width="7"/>
+<line x1="517.7" y1="130.2" x2="517.7" y2="206.9" stroke="var(--bT)" stroke-width="7"/>
+<line x1="517.7" y1="206.9" x2="517.7" y2="283.6" stroke="var(--bA)" stroke-width="7"/>
+<line x1="542.5" y1="148.1" x2="542.5" y2="224.0" stroke="var(--bA)" stroke-width="7"/>
+<line x1="542.5" y1="224.0" x2="542.5" y2="300.0" stroke="var(--bT)" stroke-width="7"/>
+<line x1="567.2" y1="189.2" x2="567.2" y2="238.0" stroke="var(--bA)" stroke-width="7"/>
+<line x1="567.2" y1="238.0" x2="567.2" y2="286.8" stroke="var(--bT)" stroke-width="7"/>
+<path class="bb1" d="M60.0 215.0 L62.0 219.1 L64.0 223.2 L66.0 227.3 L68.0 231.3 L70.0 235.3 L72.0 239.3 L74.0 243.2 L76.0 247.1 L78.0 250.8 L80.0 254.5 L82.0 258.1 L84.0 261.6 L86.0 265.0 L88.0 268.2 L90.0 271.4 L92.0 274.4 L94.0 277.2 L96.0 280.0 L98.0 282.5 L100.0 285.0 L102.0 287.2 L104.0 289.3 L106.0 291.2 L108.0 292.9 L110.0 294.5 L112.0 295.8 L114.0 297.0 L116.0 298.0 L118.0 298.8 L120.0 299.4 L122.0 299.8 L124.0 300.0 L126.0 300.0 L128.0 299.8 L130.0 299.4 L132.0 298.8 L134.0 298.0 L136.0 297.0 L138.0 295.8 L140.0 294.5 L142.0 292.9 L144.0 291.2 L146.0 289.3 L148.0 287.2 L150.0 285.0 L152.0 282.5 L154.0 280.0 L156.0 277.2 L158.0 274.4 L160.0 271.4 L162.0 268.2 L164.0 265.0 L166.0 261.6 L168.0 258.1 L170.0 254.5 L172.0 250.8 L174.0 247.1 L176.0 243.2 L178.0 239.3 L180.0 235.3 L182.0 231.3 L184.0 227.3 L186.0 223.2 L188.0 219.1 L190.0 215.0 L192.0 210.9 L194.0 206.8 L196.0 202.7 L198.0 198.7 L200.0 194.7 L202.0 190.7 L204.0 186.8 L206.0 182.9 L208.0 179.2 L210.0 175.5 L212.0 171.9 L214.0 168.4 L216.0 165.0 L218.0 161.8 L220.0 158.6 L222.0 155.6 L224.0 152.8 L226.0 150.0 L228.0 147.5 L230.0 145.0 L232.0 142.8 L234.0 140.7 L236.0 138.8 L238.0 137.1 L240.0 135.5 L242.0 134.2 L244.0 133.0 L246.0 132.0 L248.0 131.2 L250.0 130.6 L252.0 130.2 L254.0 130.0 L256.0 130.0 L258.0 130.2 L260.0 130.6 L262.0 131.2 L264.0 132.0 L266.0 133.0 L268.0 134.2 L270.0 135.5 L272.0 137.1 L274.0 138.8 L276.0 140.7 L278.0 142.8 L280.0 145.0 L282.0 147.5 L284.0 150.0 L286.0 152.8 L288.0 155.6 L290.0 158.6 L292.0 161.8 L294.0 165.0 L296.0 168.4 L298.0 171.9 L300.0 175.5 L302.0 179.2 L304.0 182.9 L306.0 186.8 L308.0 190.7 L310.0 194.7 L312.0 198.7 L314.0 202.7 L316.0 206.8 L318.0 210.9 L320.0 215.0 L322.0 219.1 L324.0 223.2 L326.0 227.3 L328.0 231.3 L330.0 235.3 L332.0 239.3 L334.0 243.2 L336.0 247.1 L338.0 250.8 L340.0 254.5 L342.0 258.1 L344.0 261.6 L346.0 265.0 L348.0 268.2 L350.0 271.4 L352.0 274.4 L354.0 277.2 L356.0 280.0 L358.0 282.5 L360.0 285.0 L362.0 287.2 L364.0 289.3 L366.0 291.2 L368.0 292.9 L370.0 294.5 L372.0 295.8 L374.0 297.0 L376.0 298.0 L378.0 298.8 L380.0 299.4 L382.0 299.8 L384.0 300.0 L386.0 300.0 L388.0 299.8 L390.0 299.4 L392.0 298.8 L394.0 298.0 L396.0 297.0 L398.0 295.8 L400.0 294.5 L402.0 292.9 L404.0 291.2 L406.0 289.3 L408.0 287.2 L410.0 285.0 L412.0 282.5 L414.0 280.0 L416.0 277.2 L418.0 274.4 L420.0 271.4 L422.0 268.2 L424.0 265.0 L426.0 261.6 L428.0 258.1 L430.0 254.5 L432.0 250.8 L434.0 247.1 L436.0 243.2 L438.0 239.3 L440.0 235.3 L442.0 231.3 L444.0 227.3 L446.0 223.2 L448.0 219.1 L450.0 215.0 L452.0 210.9 L454.0 206.8 L456.0 202.7 L458.0 198.7 L460.0 194.7 L462.0 190.7 L464.0 186.8 L466.0 182.9 L468.0 179.2 L470.0 175.5 L472.0 171.9 L474.0 168.4 L476.0 165.0 L478.0 161.8 L480.0 158.6 L482.0 155.6 L484.0 152.8 L486.0 150.0 L488.0 147.5 L490.0 145.0 L492.0 142.8 L494.0 140.7 L496.0 138.8 L498.0 137.1 L500.0 135.5 L502.0 134.2 L504.0 133.0 L506.0 132.0 L508.0 131.2 L510.0 130.6 L512.0 130.2 L514.0 130.0 L516.0 130.0 L518.0 130.2 L520.0 130.6 L522.0 131.2 L524.0 132.0 L526.0 133.0 L528.0 134.2 L530.0 135.5 L532.0 137.1 L534.0 138.8 L536.0 140.7 L538.0 142.8 L540.0 145.0 L542.0 147.5 L544.0 150.0 L546.0 152.8 L548.0 155.6 L550.0 158.6 L552.0 161.8 L554.0 165.0 L556.0 168.4 L558.0 171.9 L560.0 175.5 L562.0 179.2 L564.0 182.9 L566.0 186.8 L568.0 190.7 L570.0 194.7 L572.0 198.7 L574.0 202.7 L576.0 206.8 L578.0 210.9 L580.0 215.0"/>
+<path class="bb2" d="M60.0 269.6 L62.0 266.4 L64.0 263.1 L66.0 259.7 L68.0 256.1 L70.0 252.5 L72.0 248.7 L74.0 244.9 L76.0 241.0 L78.0 237.1 L80.0 233.1 L82.0 229.1 L84.0 225.0 L86.0 220.9 L88.0 216.8 L90.0 212.7 L92.0 208.6 L94.0 204.5 L96.0 200.5 L98.0 196.4 L100.0 192.4 L102.0 188.5 L104.0 184.6 L106.0 180.8 L108.0 177.1 L110.0 173.5 L112.0 170.0 L114.0 166.5 L116.0 163.2 L118.0 160.0 L120.0 156.9 L122.0 154.0 L124.0 151.2 L126.0 148.6 L128.0 146.1 L130.0 143.8 L132.0 141.6 L134.0 139.6 L136.0 137.8 L138.0 136.2 L140.0 134.7 L142.0 133.5 L144.0 132.4 L146.0 131.5 L148.0 130.9 L150.0 130.4 L152.0 130.1 L154.0 130.0 L156.0 130.1 L158.0 130.4 L160.0 130.9 L162.0 131.6 L164.0 132.5 L166.0 133.6 L168.0 134.9 L170.0 136.4 L172.0 138.0 L174.0 139.8 L176.0 141.8 L178.0 144.0 L180.0 146.4 L182.0 148.9 L184.0 151.5 L186.0 154.3 L188.0 157.3 L190.0 160.4 L192.0 163.6 L194.0 166.9 L196.0 170.3 L198.0 173.9 L200.0 177.5 L202.0 181.3 L204.0 185.1 L206.0 189.0 L208.0 192.9 L210.0 196.9 L212.0 200.9 L214.0 205.0 L216.0 209.1 L218.0 213.2 L220.0 217.3 L222.0 221.4 L224.0 225.5 L226.0 229.5 L228.0 233.6 L230.0 237.6 L232.0 241.5 L234.0 245.4 L236.0 249.2 L238.0 252.9 L240.0 256.5 L242.0 260.0 L244.0 263.5 L246.0 266.8 L248.0 270.0 L250.0 273.1 L252.0 276.0 L254.0 278.8 L256.0 281.4 L258.0 283.9 L260.0 286.2 L262.0 288.4 L264.0 290.4 L266.0 292.2 L268.0 293.8 L270.0 295.3 L272.0 296.5 L274.0 297.6 L276.0 298.5 L278.0 299.1 L280.0 299.6 L282.0 299.9 L284.0 300.0 L286.0 299.9 L288.0 299.6 L290.0 299.1 L292.0 298.4 L294.0 297.5 L296.0 296.4 L298.0 295.1 L300.0 293.6 L302.0 292.0 L304.0 290.2 L306.0 288.2 L308.0 286.0 L310.0 283.6 L312.0 281.1 L314.0 278.5 L316.0 275.7 L318.0 272.7 L320.0 269.6 L322.0 266.4 L324.0 263.1 L326.0 259.7 L328.0 256.1 L330.0 252.5 L332.0 248.7 L334.0 244.9 L336.0 241.0 L338.0 237.1 L340.0 233.1 L342.0 229.1 L344.0 225.0 L346.0 220.9 L348.0 216.8 L350.0 212.7 L352.0 208.6 L354.0 204.5 L356.0 200.5 L358.0 196.4 L360.0 192.4 L362.0 188.5 L364.0 184.6 L366.0 180.8 L368.0 177.1 L370.0 173.5 L372.0 170.0 L374.0 166.5 L376.0 163.2 L378.0 160.0 L380.0 156.9 L382.0 154.0 L384.0 151.2 L386.0 148.6 L388.0 146.1 L390.0 143.8 L392.0 141.6 L394.0 139.6 L396.0 137.8 L398.0 136.2 L400.0 134.7 L402.0 133.5 L404.0 132.4 L406.0 131.5 L408.0 130.9 L410.0 130.4 L412.0 130.1 L414.0 130.0 L416.0 130.1 L418.0 130.4 L420.0 130.9 L422.0 131.6 L424.0 132.5 L426.0 133.6 L428.0 134.9 L430.0 136.4 L432.0 138.0 L434.0 139.8 L436.0 141.8 L438.0 144.0 L440.0 146.4 L442.0 148.9 L444.0 151.5 L446.0 154.3 L448.0 157.3 L450.0 160.4 L452.0 163.6 L454.0 166.9 L456.0 170.3 L458.0 173.9 L460.0 177.5 L462.0 181.3 L464.0 185.1 L466.0 189.0 L468.0 192.9 L470.0 196.9 L472.0 200.9 L474.0 205.0 L476.0 209.1 L478.0 213.2 L480.0 217.3 L482.0 221.4 L484.0 225.5 L486.0 229.5 L488.0 233.6 L490.0 237.6 L492.0 241.5 L494.0 245.4 L496.0 249.2 L498.0 252.9 L500.0 256.5 L502.0 260.0 L504.0 263.5 L506.0 266.8 L508.0 270.0 L510.0 273.1 L512.0 276.0 L514.0 278.8 L516.0 281.4 L518.0 283.9 L520.0 286.2 L522.0 288.4 L524.0 290.4 L526.0 292.2 L528.0 293.8 L530.0 295.3 L532.0 296.5 L534.0 297.6 L536.0 298.5 L538.0 299.1 L540.0 299.6 L542.0 299.9 L544.0 300.0 L546.0 299.9 L548.0 299.6 L550.0 299.1 L552.0 298.4 L554.0 297.5 L556.0 296.4 L558.0 295.1 L560.0 293.6 L562.0 292.0 L564.0 290.2 L566.0 288.2 L568.0 286.0 L570.0 283.6 L572.0 281.1 L574.0 278.5 L576.0 275.7 L578.0 272.7 L580.0 269.6"/>
+    <!-- extrémités -->
+    <text class="b" x="46" y="220" text-anchor="end">5′</text>
+    <text class="b" x="594" y="220">3′</text>
+    <text class="b" x="46" y="275" text-anchor="end">3′</text>
+    <text class="b" x="594" y="275">5′</text>
+    <!-- légende des bases -->
+    <text class="h" x="715" y="70">Les paires de bases</text>
+    <rect x="715" y="88" width="26" height="12" rx="3" fill="var(--bA)"/><rect x="741" y="88" width="26" height="12" rx="3" fill="var(--bT)"/>
+    <text class="b" x="779" y="99">A – T</text>
+    <text class="s" x="715" y="122">adénine – thymine</text>
+    <text class="s" x="715" y="141">2 liaisons hydrogène</text>
+    <rect x="715" y="164" width="26" height="12" rx="3" fill="var(--bG)"/><rect x="741" y="164" width="26" height="12" rx="3" fill="var(--bC)"/>
+    <text class="b" x="779" y="175">G – C</text>
+    <text class="s" x="715" y="198">guanine – cytosine</text>
+    <text class="s" x="715" y="217">3 liaisons hydrogène</text>
+    <rect x="715" y="246" width="52" height="7" rx="3" fill="var(--bb)"/>
+    <text class="b" x="779" y="254">Squelette</text>
+    <text class="s" x="715" y="277">sucre (désoxyribose)</text>
+    <text class="s" x="715" y="296">+ phosphate, à l'extérieur</text>
+    <!-- bas -->
+    <text class="b" x="20" y="352">Les deux brins sont antiparallèles</text>
+    <text class="s" x="20" y="372">L'un va de 5′ vers 3′, l'autre en sens inverse,</text>
+    <text class="s" x="20" y="391">comme les deux voies d'une autoroute.</text>
+    <text class="b" x="460" y="352">Les bases sont à l'intérieur, empilées</text>
+    <text class="s" x="460" y="372">Elles se font face deux à deux ; leur ordre</text>
+    <text class="s" x="460" y="391">sur un brin dicte l'ordre sur l'autre.</text>
+    <text class="s" x="20" y="426">1 nm (nanomètre) = un milliardième de mètre. Séquence des barreaux choisie pour l'exemple.</text>
+  </svg>
+  <p class="cap">En vrai, l'hélice tourne vers la droite et les deux brins délimitent un « grand » et un « petit » sillon, où se fixent beaucoup de protéines.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Nom</dt><dd>Acide désoxyribonucléique (ADN ; en anglais DNA)</dd>
+    <dt>Briques</dt><dd>Nucléotides = un sucre (désoxyribose) + un phosphate + une base (A, T, G ou C)</dd>
+    <dt>Forme</dt><dd>Double hélice droite de 2 nm de diamètre environ</dd>
+    <dt>Génome humain</dt><dd>Environ 3 milliards de paires de bases, réparties sur 46 chromosomes</dd>
+    <dt>Part codante</dt><dd>Environ 1,5 % du génome humain code des protéines</dd>
+    <dt>Où ?</dt><dd>Surtout dans le noyau des cellules ; un peu dans les mitochondries (et les chloroplastes des plantes)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📏</span>Long et minuscule à la fois</h2>
+  <p>Une paire de bases n'occupe qu'environ 0,34 nm. Mais il y en a tant qu'une molécule devient très longue :</p>
+  <ul class="list">
+    <li>le <b>chromosome 1</b>, le plus grand chez l'humain, compte environ 220 millions de paires de bases, soit plus de <b>7 cm</b> d'ADN déroulé ;</li>
+    <li>mis bout à bout, l'ADN d'une seule cellule humaine mesure de l'ordre de <b>2 mètres</b>.</li>
+  </ul>
+  <p>Pour tenir dans un noyau de quelques millièmes de millimètre, il s'enroule autour de protéines, les histones : c'est la chromatine.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1869</b><span>Le Suisse Friedrich Miescher isole dans des noyaux de globules blancs (tirés du pus de bandages) une substance riche en phosphore : la « nucléine ».</span></li>
+    <li><b>1944</b><span>L'expérience d'Avery, MacLeod et McCarty montre que l'ADN porte l'information génétique (et non les protéines, comme on le pensait souvent).</span></li>
+    <li><b>1952</b><span>Règles de Chargaff : autant de A que de T, autant de G que de C. En mai, Raymond Gosling, sous la direction de Rosalind Franklin, prend le « cliché 51 ».</span></li>
+    <li><b>25 avril 1953</b><span>Trois articles dans <i>Nature</i> : le modèle de Watson et Crick, et les données de Wilkins et de Franklin et Gosling.</span></li>
+    <li><b>1958</b><span>Expérience de Meselson et Stahl : chaque copie d'ADN garde un brin ancien et un brin neuf (réplication semi-conservative). Rosalind Franklin meurt la même année.</span></li>
+    <li><b>1962</b><span>Prix Nobel de physiologie ou médecine pour Crick, Watson et Wilkins.</span></li>
+    <li><b>2003</b><span>Fin du Projet génome humain : la séquence de l'ADN humain est publiée (une version vraiment complète, sans trous, suit en 2022).</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔬</span>Une molécule d'ADN, vue au microscope</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/c/ca/DNA_Under_electron_microscope_Image_3576B-PH.jpg/1280px-DNA_Under_electron_microscope_Image_3576B-PH.jpg" alt="Photographie en noir et blanc au microscope électronique : un long filament sombre et sinueux forme une grande boucle irrégulière sur un fond clair moucheté ; en médaillon, en bas à droite, un agrandissement d'une portion du filament." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Filament d'ADN photographié au microscope électronique (date et auteur inconnus). Image des National Institutes of Health (États-Unis), domaine public, <a href="https://commons.wikimedia.org/wiki/File:DNA_Under_electron_microscope_Image_3576B-PH.jpg">Wikimedia Commons</a>. On ne voit pas l'hélice elle-même, trop fine (2 nm), mais la longueur du fil.</figcaption>
+  </figure>
+</section>
+
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le nucléotide</h3><p>La brique de base : sucre + phosphate + une des quatre bases.</p></div>
+    <div><h3>Le gène</h3><p>Un segment d'ADN qui sert de modèle pour fabriquer un ARN, souvent ensuite une protéine.</p></div>
+    <div><h3>Le chromosome</h3><p>Une très longue molécule d'ADN compactée avec des protéines ; l'humain en a 46.</p></div>
+    <div><h3>L'ARN</h3><p>Le cousin à un seul brin, copie de travail d'un gène ; il utilise U (uracile) à la place de T.</p></div>
+    <div><h3>Rosalind Franklin</h3><p>Chimiste britannique (1920-1958) dont les clichés aux rayons X ont été décisifs.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Comment on a trouvé la forme.</b> Au début des années 1950, plusieurs équipes cherchent la structure de l'ADN. À Londres, au King's College, Rosalind Franklin et Raymond Gosling obtiennent des images de diffraction aux rayons X d'une grande netteté ; le motif en croix du cliché 51 trahit une hélice. Franklin a aussi établi que le squelette phosphaté est à l'extérieur. À Cambridge, Watson et Crick construisent des modèles en carton et en métal. Ils combinent ces données, qu'on leur a montrées à l'insu de Franklin, avec les règles de Chargaff. En février 1953, ils arrivent à deux brins antiparallèles, bases à l'intérieur, A face à T et G face à C. La place de Franklin dans cette histoire reste discutée : morte en 1958, elle ne figure pas parmi les lauréats du Nobel de 1962.</p>
+  <p><b>Pourquoi la forme explique la fonction.</b> Dans leur article, Watson et Crick notent que l'appariement des bases « suggère immédiatement » un moyen de copier le matériel génétique. Il suffit d'ouvrir l'hélice : chaque brin sert de modèle et l'enzyme ADN polymérase place en face les bases complémentaires. On obtient deux molécules identiques, une pour chaque cellule fille.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 230" role="img" aria-label="Schéma de la réplication : une double hélice parentale, à gauche, s'ouvre en fourche ; chacun des deux brins anciens, en bleu, sert de modèle à un brin neuf, en orange. On obtient à droite deux molécules, chacune faite d'un brin ancien et d'un brin neuf.">
+      <text class="t" x="20" y="26">La copie de l'ADN (réplication), en schéma</text>
+      <g class="rung">
+        <path d="M60 112V128M90 112V128M120 112V128M150 112V128M180 112V128M210 112V128M240 112V128"/>
+        <path d="M470 72V88M510 72V88M550 72V88M590 72V88M630 72V88M670 72V88"/>
+        <path d="M470 152V168M510 152V168M550 152V168M590 152V168M630 152V168M670 152V168"/>
+      </g>
+      <path class="old" d="M40 112 H270 L380 72 H700"/>
+      <path class="old" d="M40 128 H270 L380 168 H700"/>
+      <path class="nw" d="M450 88 H700"/>
+      <path class="nw" d="M450 152 H700"/>
+      <text class="b" x="150" y="160" text-anchor="middle">ADN parent</text>
+      <text class="s" x="150" y="179" text-anchor="middle">deux brins anciens</text>
+      <text class="s" x="300" y="66" text-anchor="middle">la fourche s'ouvre</text>
+      <text class="b" x="716" y="78">molécule 1</text>
+      <text class="b" x="716" y="166">molécule 2</text>
+      <text class="s" x="716" y="97">ancien + neuf</text>
+      <text class="s" x="716" y="185">ancien + neuf</text>
+      <line x1="40" y1="212" x2="70" y2="212" class="old"/><text class="s" x="80" y="217">brin ancien (modèle)</text>
+      <line x1="270" y1="212" x2="300" y2="212" class="nw"/><text class="s" x="310" y="217">brin neuf, construit par l'ADN polymérase</text>
+    </svg>
+  </div>
+  <p><b>Du texte à l'action.</b> L'ADN ne fabrique rien lui-même. Un gène est d'abord transcrit en ARN, puis cet ARN est traduit en protéine : chaque triplet de bases (un codon) correspond à un acide aminé. Crick a résumé ce flux en 1957 ; c'est le « dogme central » de la biologie moléculaire.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Lire l'ADN sert partout : diagnostic de maladies génétiques, médecine personnalisée, police scientifique (empreinte génétique), études de parenté et reconstitution de l'histoire des espèces.</p>
+  <p>On sait aussi le modifier de plus en plus précisément, avec des outils comme CRISPR-Cas9, ce qui ouvre des thérapies nouvelles et des débats éthiques. Et des chercheurs testent l'ADN comme support d'archivage numérique très dense et durable.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La première source d'ADN étudiée était du pus récupéré sur des bandages d'hôpital.</li>
+    <li>Le chimiste américain Linus Pauling avait proposé, peu avant Watson et Crick, un modèle à trois brins, avec les phosphates au centre. Il était faux.</li>
+    <li>Le peintre Salvador Dalí, fasciné, a glissé la double hélice dans plusieurs de ses tableaux entre 1956 et 1976.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Watson et Crick ont découvert l'ADN. »</b> Non : l'ADN est connu depuis 1869. Ils ont proposé sa <i>structure</i>, grâce aux données d'autres chercheurs.</li>
+    <li><b>« Tout notre ADN, ce sont des gènes. »</b> Non : environ 1,5 % du génome humain code des protéines ; plus de la moitié est faite de séquences répétées.</li>
+    <li><b>« Plus d'ADN = organisme plus complexe. »</b> Non : certaines plantes ont un génome bien plus grand que le nôtre. C'est le « paradoxe de la valeur C ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Base azotée</b></dt><dd style="margin:0 0 8px">La partie « lettre » du nucléotide : A, T, G ou C.</dd>
+    <dt><b>Complémentaire</b></dt><dd style="margin:0 0 8px">Se dit de deux brins dont les bases se répondent (A-T, G-C).</dd>
+    <dt><b>Génome</b></dt><dd style="margin:0 0 8px">L'ensemble de l'ADN d'une cellule ou d'un organisme.</dd>
+    <dt><b>Réplication</b></dt><dd style="margin:0 0 8px">La copie de l'ADN avant la division d'une cellule.</dd>
+    <dt><b>Diffraction des rayons X</b></dt><dd style="margin:0 0 8px">Technique qui déduit la forme d'une molécule de la façon dont elle disperse des rayons X.</dd>
+    <dt><b>Séquençage</b></dt><dd style="margin:0">Lecture de l'ordre des bases d'un fragment d'ADN.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« L'article de Watson et Crick de 1953 est très court, et sa phrase la plus célèbre est une litote : la structure suggère un mécanisme de copie de l'hérédité. Ce “détail” a fondé la biologie moléculaire. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Avec quelle base l'adénine s'apparie-t-elle dans l'ADN ?</summary><p>Avec la thymine (A-T), par deux liaisons hydrogène. La guanine s'apparie avec la cytosine, par trois.</p></details>
+  <details><summary>2. Comment s'appelle le cliché aux rayons X pris en 1952 dans l'équipe de Rosalind Franklin ?</summary><p>Le « cliché 51 » (ou photo 51), réalisé par Raymond Gosling.</p></details>
+  <details><summary>3. Que montre l'expérience de Meselson et Stahl (1958) ?</summary><p>Que la réplication est semi-conservative : chaque nouvelle molécule garde un brin ancien et reçoit un brin neuf.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>La Double Hélice</i>, de James Watson (1968), récit très personnel et contesté de la course à la structure.</li>
+    <li><b>Voir :</b> la pièce <i>Photograph 51</i>, d'Anna Ziegler, consacrée à Rosalind Franklin.</li>
+    <li><b>Fiches à faire :</b> Charles Darwin et l'évolution · CRISPR-Cas9 · Gregor Mendel et l'hérédité</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Acide_d%C3%A9soxyribonucl%C3%A9ique">Wikipédia – Acide désoxyribonucléique</a></li>
+    <li><a href="https://www.genome.gov/human-genome-project/What">NHGRI – What is the Human Genome Project?</a></li>
+    <li><a href="https://www.nih.gov/news-events/nih-research-matters/first-complete-sequence-human-genome">NIH – First complete sequence of a human genome (2022)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
