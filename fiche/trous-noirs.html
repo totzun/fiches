@@ -1,0 +1,299 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les trous noirs</title>
+<meta name="description" content="Fiche de culture générale : les trous noirs, régions de l'espace dont même la lumière ne peut s'échapper ; prédits par la relativité générale, photographiés pour la première fois en 2019.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8db4f0);--orb:light-dark(#9aa3b8,#56607a);--sun:#e0a21b;--hot:#d0661b;--hole:light-dark(#0b0b12,#000)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hb{fill:var(--hot);font:600 14px Inter,sans-serif}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;fill:none}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Astrophysique</span>
+  <h1>Les trous noirs</h1>
+  <p><b>En une phrase :</b> une masse si concentrée que rien, pas même la lumière, ne peut s'en échapper une fois franchie une frontière invisible, l'horizon ; prédits par la relativité générale, ils ont été « entendus » en 2015 et photographiés en 2019.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un point de non-retour.</b> Autour d'un trou noir, une sphère appelée horizon des événements marque la limite : ce qui la franchit ne ressort plus. Son rayon est proportionnel à la masse, environ 3 km par masse solaire.</li>
+    <li><b>Des étoiles mortes aux monstres des galaxies.</b> Les trous noirs stellaires naissent de l'effondrement d'étoiles massives (quelques dizaines de masses solaires au plus). Les trous noirs supermassifs, au cœur des galaxies, pèsent des millions à des milliards de Soleils.</li>
+    <li><b>Invisibles, mais détectés.</b> On les repère par leurs effets : étoiles qui tournent autour d'un objet sombre, gaz qui brille en tombant, ondes gravitationnelles émises quand deux trous noirs fusionnent.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🕳️</span>Anatomie d'un trou noir</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Schéma d'un trou noir vu de profil. Au centre, une sphère noire limitée par l'horizon des événements, de rayon rs. Autour, la sphère de photons à 1,5 rs, où la lumière peut tourner en orbite. Plus loin, à 3 rs, la dernière orbite stable marque le bord intérieur du disque d'accrétion, un disque de gaz chaud qui brille. Deux jets de matière partent perpendiculairement au disque. La singularité est au centre.">
+    <defs>
+      <linearGradient id="disk" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#e0a21b" stop-opacity=".25"/><stop offset=".38" stop-color="#d0661b" stop-opacity=".95"/><stop offset=".5" stop-color="#f6d27a"/><stop offset=".62" stop-color="#d0661b" stop-opacity=".95"/><stop offset="1" stop-color="#e0a21b" stop-opacity=".25"/></linearGradient>
+      <linearGradient id="jetu" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#5b8fe0" stop-opacity=".85"/><stop offset="1" stop-color="#5b8fe0" stop-opacity="0"/></linearGradient>
+      <linearGradient id="jetd" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#5b8fe0" stop-opacity=".85"/><stop offset="1" stop-color="#5b8fe0" stop-opacity="0"/></linearGradient>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Un trou noir vu de profil (schéma ; rayons des sphères à l'échelle entre eux)</text>
+    <!-- jets -->
+    <path d="M292 200 L270 50 L330 50 L308 200 Z" fill="url(#jetu)"/>
+    <path d="M292 290 L270 450 L330 450 L308 290 Z" fill="url(#jetd)"/>
+    <!-- disque : moitié arrière -->
+    <path d="M10 245 A290 46 0 0 1 590 245 L438 245 A138 22 0 0 0 162 245 Z" fill="url(#disk)"/>
+    <!-- dernière orbite stable -->
+    <ellipse cx="300" cy="245" rx="138" ry="22" fill="none" stroke="var(--cl)" stroke-width="1.6" stroke-dasharray="5 4"/>
+    <!-- sphère de photons -->
+    <circle cx="300" cy="245" r="69" fill="none" stroke="var(--cl)" stroke-width="1.8" stroke-dasharray="3 4"/>
+    <!-- horizon -->
+    <circle cx="300" cy="245" r="46" fill="var(--hole)" stroke="var(--cl)" stroke-width="2.5"/>
+    <circle cx="300" cy="245" r="3" fill="#fff"/>
+    <!-- disque : moitié avant -->
+    <path d="M10 245 A290 46 0 0 0 590 245 L438 245 A138 22 0 0 1 162 245 Z" fill="url(#disk)"/>
+    <!-- étiquettes -->
+    <path class="lead" d="M318 70 H610"/>
+    <text class="b" x="618" y="66">Jets de matière</text>
+    <text class="s" x="618" y="85">lancés presque à la vitesse de la lumière</text>
+
+    <path class="lead" d="M349 196 L610 145"/>
+    <text class="b" x="618" y="141">Sphère de photons : 1,5 rₛ</text>
+    <text class="s" x="618" y="160">la lumière peut y tourner en orbite</text>
+
+    <path class="lead" d="M332 212 L610 212"/>
+    <text class="b" x="618" y="208">Horizon des événements : rₛ</text>
+    <text class="s" x="618" y="227">le point de non-retour</text>
+
+    <path class="lead" d="M303 243 L340 262 L610 280"/>
+    <text class="b" x="618" y="276">Singularité, au centre</text>
+    <text class="s" x="618" y="295">là où la théorie actuelle cesse de valoir</text>
+
+    <path class="lead" d="M438 255 L610 348"/>
+    <text class="b" x="618" y="344">Dernière orbite stable : 3 rₛ</text>
+    <text class="s" x="618" y="363">bord intérieur du disque</text>
+
+    <path class="lead" d="M520 278 L610 414"/>
+    <text class="hb" x="618" y="410">Disque d'accrétion</text>
+    <text class="s" x="618" y="429">gaz échauffé par frottement : il brille</text>
+    <text class="s" x="618" y="448">(lumière, rayons X)</text>
+    <text class="s" x="20" y="455">rₛ ≈ 3 km par masse solaire</text>
+  </svg>
+  <p class="cap">Cas d'un trou noir sans rotation (dit de Schwarzschild). Le trou noir lui-même n'émet rien : tout ce qui brille se trouve à l'extérieur de l'horizon.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Définition</dt><dd>Région de l'espace-temps dont rien ne peut s'échapper, limitée par l'horizon</dd>
+    <dt>Taille</dt><dd>Proportionnelle à la masse : ≈ 3 km pour une masse solaire</dd>
+    <dt>Signalement</dt><dd>Trois paramètres seulement : masse, rotation (moment cinétique), charge électrique</dd>
+    <dt>Naissance</dt><dd>Effondrement d'un cœur d'étoile de plus de ~3 masses solaires (limite d'Oppenheimer-Volkoff)</dd>
+    <dt>Le plus proche du centre</dt><dd>Sagittarius A*, au cœur de la Voie lactée : environ 4,3 millions de masses solaires, à quelque 27 000 années-lumière</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📏</span>Et si…</h2>
+  <p>Comprimé en trou noir, le Soleil tiendrait dans une sphère d'environ 3 km de rayon ; la Terre, dans une bille d'environ 9 mm.</p>
+  <p>Et si le Soleil était remplacé par un trou noir de même masse ? Les planètes continueraient de tourner presque exactement sur les mêmes orbites (dans le noir et le froid). Un trou noir n'attire pas plus qu'une étoile de même masse, vu de loin.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⚖️</span>Une famille aux masses très différentes</h2>
+  <svg viewBox="0 0 900 250" role="img" aria-label="Échelle logarithmique des masses de trous noirs, de 1 à 10 milliards de masses solaires. Trous noirs stellaires : de quelques masses solaires à quelques dizaines, par exemple les deux trous noirs de GW150914, de 30 et 35 masses solaires. Trous noirs intermédiaires : quelques milliers de masses solaires, encore discutés. Trous noirs supermassifs : de un million à plusieurs milliards, dont Sagittarius A* à 4,3 millions et M87* à 6,5 milliards de masses solaires.">
+    <text class="t" x="20" y="26">Masse des trous noirs, en masses solaires (échelle logarithmique)</text>
+    <!-- zones -->
+    <rect x="60" y="92" width="160" height="34" rx="8" fill="#1f5fbf" opacity=".22"/>
+    <rect x="300" y="92" width="200" height="34" rx="8" fill="#7a8399" opacity=".22"/>
+    <rect x="560" y="92" width="320" height="34" rx="8" fill="#d0661b" opacity=".24"/>
+    <text class="b" x="140" y="114" text-anchor="middle">Stellaires</text>
+    <text class="b" x="400" y="114" text-anchor="middle">Intermédiaires ?</text>
+    <text class="b" x="720" y="114" text-anchor="middle">Supermassifs</text>
+    <!-- axe : 0 à 10 → x = 60 + 80·n -->
+    <path d="M60 150 H880" stroke="var(--ink)" stroke-width="2"/>
+    <g stroke="var(--ink)" stroke-width="1.5">
+      <path d="M60 145v10M140 145v10M220 145v10M300 145v10M380 145v10M460 145v10M540 145v10M620 145v10M700 145v10M780 145v10M860 145v10"/>
+    </g>
+    <g class="s" text-anchor="middle">
+      <text x="60" y="174">1</text><text x="140" y="174">10</text><text x="220" y="174">100</text><text x="300" y="174">1 000</text><text x="460" y="174">100 000</text><text x="540" y="174">1 million</text><text x="700" y="174">100 millions</text><text x="780" y="174">1 milliard</text>
+    </g>
+    <!-- repères -->
+    <circle class="dot" cx="178" cy="150" r="6"/><circle class="dot" cx="184" cy="150" r="6"/>
+    <path class="lead" d="M181 157 V198"/>
+    <text class="s" x="70" y="214">GW150914 : 30 et 35</text>
+    <circle class="dot" cx="591" cy="150" r="6"/>
+    <path class="lead" d="M591 157 V198"/>
+    <text class="s" x="591" y="214" text-anchor="middle">Sagittarius A* : 4,3 millions</text>
+    <circle class="dot" cx="845" cy="150" r="6"/>
+    <path class="lead" d="M845 157 V228"/>
+    <text class="s" x="880" y="244" text-anchor="end">M87* : 6,5 milliards</text>
+    <text class="s" x="60" y="70">Effondrement d'étoiles</text>
+    <text class="s" x="560" y="70">Au cœur des grandes galaxies</text>
+  </svg>
+  <p class="cap">Chaque graduation multiplie la masse par 10. Les trous noirs « primordiaux », beaucoup plus légers et qui seraient nés juste après le Big Bang, restent hypothétiques.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1783</b><span>John Michell imagine des « étoiles sombres » si massives que leur lumière retomberait sur elles ; Laplace a la même idée peu après.</span></li>
+    <li><b>1916</b><span>Karl Schwarzschild trouve la première solution des équations de la relativité générale d'Einstein décrivant un trou noir.</span></li>
+    <li><b>1939</b><span>Oppenheimer et Snyder montrent qu'une étoile assez massive peut s'effondrer sans fin sur elle-même.</span></li>
+    <li><b>1964-1967</b><span>L'expression <i>black hole</i> apparaît dans la presse en 1964 ; le physicien John Wheeler la popularise à partir de 1967.</span></li>
+    <li><b>1965-1973</b><span>Cygnus X-1, source de rayons X découverte en 1965, devient le premier trou noir largement accepté.</span></li>
+    <li><b>1974</b><span>Stephen Hawking montre que, par des effets quantiques, un trou noir doit émettre un faible rayonnement et s'« évaporer ».</span></li>
+    <li><b>2015</b><span>Première détection d'ondes gravitationnelles (GW150914) par LIGO : la fusion de deux trous noirs à environ 1,4 milliard d'années-lumière.</span></li>
+    <li><b>2019 · 2022</b><span>L'Event Horizon Telescope publie l'image de M87* (10 avril 2019), puis celle de Sagittarius A* (12 mai 2022).</span></li>
+  </ul>
+</section>
+
+<section class="card full" id="image-m87">
+  <h2><span class="ico">🖼️</span>La première image d'un trou noir</h2>
+  <figure id="fig-m87">
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4f/Black_hole_-_Messier_87_crop_max_res.jpg/1280px-Black_hole_-_Messier_87_crop_max_res.jpg" alt="Image radio de M87* : un anneau orange lumineux, plus brillant en bas, entourant une tache centrale sombre, sur fond noir." loading="lazy" style="width:100%;max-width:560px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('figure').remove()">
+    <figcaption>M87*, le trou noir supermassif de la galaxie Messier 87, à environ 55 millions d'années-lumière, vu par l'Event Horizon Telescope (image publiée le 10 avril 2019). L'anneau est du gaz très chaud ; la zone sombre est l'« ombre » du trou noir. Event Horizon Telescope, CC BY 4.0, <a href="https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>L'horizon des événements</h3><p>Pas une surface solide : une frontière immatérielle au-delà de laquelle aucun signal ne revient.</p></div>
+    <div><h3>La singularité</h3><p>Le centre, où la densité deviendrait infinie selon la relativité générale ; signe qu'il manque une théorie quantique de la gravitation.</p></div>
+    <div><h3>Le disque d'accrétion</h3><p>Gaz qui tourne en spirale avant de tomber ; il chauffe et brille. Les quasars, parmi les objets les plus lumineux de l'Univers, en sont des cas extrêmes.</p></div>
+    <div><h3>Les ondes gravitationnelles</h3><p>Ondulations de l'espace-temps émises lorsque deux trous noirs tournent l'un autour de l'autre puis fusionnent.</p></div>
+    <div><h3>Le rayonnement de Hawking</h3><p>Faible émission prédite en 1974 ; plus un trou noir est petit, plus il est « chaud ». Jamais observée à ce jour.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une question de vitesse de libération.</b> Pour quitter la Terre, une fusée doit atteindre environ 11 km/s. Plus un astre est massif et compact, plus cette vitesse est grande. Au XVIII<sup>e</sup> siècle, Michell et Laplace se demandent ce qui se passerait si elle dépassait la vitesse de la lumière : l'astre serait invisible. La relativité générale d'Einstein (1915) change le cadre : la gravité n'est plus une force mais une courbure de l'espace-temps. Près d'un trou noir, cette courbure est telle que, sous l'horizon, toutes les trajectoires mènent vers le centre.</p>
+  <p><b>Comment ils naissent.</b> Une étoile tient tant que la pression de son cœur compense son poids. À la fin de sa vie, une étoile très massive n'a plus de combustible : son cœur s'effondre. S'il dépasse environ 3 masses solaires, aucune force connue ne peut arrêter la chute, et un trou noir se forme. Les trous noirs supermassifs, eux, grossissent au fil des milliards d'années en avalant du gaz et en fusionnant ; leur origine précise reste débattue.</p>
+  <p><b>Le temps et l'espace déformés.</b> Vu de loin, une horloge qui s'approche de l'horizon semble ralentir, et sa lumière rougit : c'est la dilatation gravitationnelle du temps. Un objet qui tombe est étiré par la différence d'attraction entre ses deux extrémités, ce que les physiciens appellent la « spaghettification ». Enfin, la rencontre de la relativité et de la physique quantique pose un problème ouvert : que devient l'information sur ce qui est tombé dans un trou noir quand celui-ci s'évapore ?</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les trous noirs sont des laboratoires naturels où la gravité est extrême : chaque observation met la relativité générale à l'épreuve, et pour l'instant elle tient bon. Ils jouent aussi un rôle dans l'évolution des galaxies, dont la masse est liée à celle de leur trou noir central.</p>
+  <p>Deux prix Nobel de physique récents leur doivent beaucoup : 2017 pour la détection des ondes gravitationnelles, 2020 pour Roger Penrose (théorie), Reinhard Genzel et Andrea Ghez (trou noir du centre de la Voie lactée).</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Plus un trou noir est massif, moins il est dense en moyenne : à 100 millions de masses solaires, sa densité moyenne sous l'horizon serait comparable à celle de l'eau.</li>
+    <li>L'étoile S2 tourne autour de Sagittarius A* en environ 16 ans. C'est en suivant ces étoiles pendant des décennies que deux équipes ont prouvé la présence du trou noir.</li>
+    <li>Le nom a d'abord gêné : certains physiciens francophones et russophones le jugeaient inconvenant. On parlait avant d'« astre occlus » ou de « corps de Schwarzschild ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Un trou noir aspire tout. »</b> Non : à bonne distance, il attire comme n'importe quel astre de même masse. Il faut s'en approcher très près pour être capturé.</li>
+    <li><b>« On a photographié le trou noir lui-même. »</b> Pas exactement : l'image montre le gaz brillant autour et l'ombre qu'il dessine. Elle est reconstruite à partir de radiotélescopes répartis sur toute la Terre.</li>
+    <li><b>« C'est un trou dans l'espace. »</b> Non : c'est un objet doté d'une masse, d'une rotation, qui peut graviter autour d'une étoile ou d'un autre trou noir.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Horizon des événements</b></dt><dd style="margin:0 0 8px">Frontière au-delà de laquelle rien ne peut revenir.</dd>
+    <dt><b>Rayon de Schwarzschild</b></dt><dd style="margin:0 0 8px">Rayon de l'horizon d'un trou noir sans rotation.</dd>
+    <dt><b>Vitesse de libération</b></dt><dd style="margin:0 0 8px">Vitesse minimale pour échapper à l'attraction d'un astre.</dd>
+    <dt><b>Accrétion</b></dt><dd style="margin:0 0 8px">Capture progressive de matière par un astre.</dd>
+    <dt><b>Spaghettification</b></dt><dd style="margin:0 0 8px">Étirement d'un objet par les forces de marée près d'un trou noir.</dd>
+    <dt><b>Ondes gravitationnelles</b></dt><dd style="margin:0">Vibrations de l'espace-temps produites par des masses en mouvement violent.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Si l'on remplaçait le Soleil par un trou noir de même masse, la Terre ne serait pas avalée : elle continuerait de tourner sur la même orbite. Il ferait juste très noir, et très froid. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel serait, environ, le rayon de l'horizon d'un trou noir d'une masse solaire ?</summary><p>Environ 3 km (le rayon est proportionnel à la masse).</p></details>
+  <details><summary>2. Quel trou noir a été le premier « photographié », et quand ?</summary><p>M87*, au centre de la galaxie Messier 87 : image publiée le 10 avril 2019 par l'Event Horizon Telescope.</p></details>
+  <details><summary>3. Que signifie GW150914 ?</summary><p>Le premier signal d'ondes gravitationnelles détecté (GW pour <i>gravitational wave</i>, puis la date : 2015, 14 septembre), émis par la fusion de deux trous noirs.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Stephen Hawking, <i>Une brève histoire du temps</i> (1988), un classique de la vulgarisation.</li>
+    <li><b>Voir :</b> <i>Interstellar</i> (Christopher Nolan, 2014), dont le trou noir Gargantua a été conçu avec le physicien Kip Thorne, futur Nobel 2017.</li>
+    <li><b>Explorer :</b> les images et simulations publiées par l'Event Horizon Telescope et l'Observatoire européen austral (ESO).</li>
+    <li><b>Fiches liées à faire :</b> la relativité générale · les ondes gravitationnelles · les étoiles à neutrons</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Trou_noir">Wikipédia – Trou noir</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Black_hole">Wikipedia – Black hole</a></li>
+    <li><a href="https://www.eso.org/public/news/eso0846/">ESO – Unprecedented 16-year long study tracks stars orbiting Milky Way black hole (2008)</a></li>
+    <li><a href="https://www.sciencenews.org/article/black-hole-first-picture-event-horizon-telescope">Science News – The first picture of a black hole opens a new era of astrophysics (2019)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
