@@ -1,0 +1,271 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La relativité restreinte et E = mc²</title>
+<meta name="description" content="Fiche de culture générale : la relativité restreinte d'Einstein (1905), la vitesse de la lumière identique pour tous, le temps qui ralentit et l'équivalence masse-énergie E = mc².">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8db8f5);--orb:light-dark(#9aa3b8,#56607a);--sun:#e0a21b;--hot:light-dark(#c2410c,#f29a5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hot{fill:var(--hot);font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .mir{fill:var(--orb)}
+.fig .ray{stroke:var(--sun);stroke-width:3;fill:none}
+.fig .bar{fill:var(--c)}
+.fig .ax{stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Physique</span>
+  <h1>La relativité restreinte et E = mc²</h1>
+  <p><b>En une phrase :</b> en 1905, Einstein montre que la vitesse de la lumière est la même pour tous les observateurs ; il en découle que le temps et les longueurs dépendent du mouvement, et que la masse est une forme d'énergie, E = mc².</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Deux principes simples.</b> Les lois de la physique sont les mêmes pour tous les observateurs en mouvement uniforme, et la lumière va dans le vide à la même vitesse, c ≈ 300 000 km/s, pour chacun d'eux.</li>
+    <li><b>Des conséquences étranges mais vérifiées.</b> Une horloge en mouvement bat plus lentement, un objet en mouvement paraît raccourci, et deux événements simultanés pour l'un ne le sont pas pour l'autre. Aucune expérience ne l'a contredit.</li>
+    <li><b>E = mc² : la masse est de l'énergie.</b> Un corps au repos contient une énergie égale à sa masse multipliée par le carré de la vitesse de la lumière. Un gramme de matière équivaut à 90 000 milliards de joules.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⏱️</span>Pourquoi le temps ralentit : l'horloge de lumière</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="À gauche, une horloge de lumière dans un train : la lumière fait un aller-retour vertical entre deux miroirs. Vue du quai, la même horloge avance avec le train et la lumière suit un zigzag plus long ; comme sa vitesse est toujours c, chaque tic dure plus longtemps. À droite, le facteur de ralentissement gamma : environ 1 pour un avion, 1,15 à 50 % de la vitesse de la lumière, 2 à 87 %, 7,1 à 99 %.">
+    <defs>
+      <marker id="ay" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#e0a21b"/></marker>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Même vitesse de la lumière pour tous, donc des durées différentes</text>
+    <!-- Panneau A -->
+    <text class="h" x="110" y="72" text-anchor="middle">À bord du train</text>
+    <rect class="mir" x="80" y="100" width="60" height="8" rx="2"/>
+    <rect class="mir" x="80" y="320" width="60" height="8" rx="2"/>
+    <path class="ray" d="M103 112 V314" marker-end="url(#ay)"/>
+    <path class="ray" d="M117 316 V114" marker-end="url(#ay)"/>
+    <text class="s" x="110" y="356" text-anchor="middle">aller-retour vertical</text>
+    <text class="s" x="110" y="375" text-anchor="middle">1 tic = 1 aller-retour</text>
+    <!-- séparation -->
+    <path d="M200 60 V400" class="ax" stroke-dasharray="4 5"/>
+    <!-- Panneau B -->
+    <text class="h" x="330" y="72" text-anchor="middle">Vu du quai</text>
+    <g opacity=".45"><rect class="mir" x="220" y="100" width="40" height="8" rx="2"/><rect class="mir" x="220" y="320" width="40" height="8" rx="2"/></g>
+    <g opacity=".7"><rect class="mir" x="310" y="100" width="40" height="8" rx="2"/><rect class="mir" x="310" y="320" width="40" height="8" rx="2"/></g>
+    <rect class="mir" x="400" y="100" width="40" height="8" rx="2"/><rect class="mir" x="400" y="320" width="40" height="8" rx="2"/>
+    <path class="ray" d="M240 316 L327 114" marker-end="url(#ay)"/>
+    <path class="ray" d="M333 114 L418 314" marker-end="url(#ay)"/>
+    <path d="M225 346 H432" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <text class="s" x="330" y="372" text-anchor="middle">le train avance à la vitesse v</text>
+    <text class="hot" x="330" y="398" text-anchor="middle">zigzag plus long, même vitesse c</text>
+    <text class="hot" x="330" y="418" text-anchor="middle">⇒ chaque tic dure plus longtemps</text>
+    <!-- séparation -->
+    <path d="M470 60 V400" class="ax" stroke-dasharray="4 5"/>
+    <!-- Panneau C : gamma -->
+    <text class="h" x="495" y="72">Le facteur de ralentissement γ</text>
+    <text class="s" x="495" y="98">vitesse</text>
+    <text class="s" x="640" y="98" text-anchor="end">γ</text>
+    <path d="M650 108 V300" class="ax"/>
+    <text class="b" x="495" y="135">Avion, 900 km/h</text><text class="b" x="640" y="135" text-anchor="end">≈ 1</text><rect class="bar" x="650" y="120" width="30" height="22" rx="3"/>
+    <text class="b" x="495" y="180">50 % de c</text><text class="b" x="640" y="180" text-anchor="end">1,15</text><rect class="bar" x="650" y="165" width="35" height="22" rx="3"/>
+    <text class="b" x="495" y="225">87 % de c</text><text class="b" x="640" y="225" text-anchor="end">2,0</text><rect class="bar" x="650" y="210" width="60" height="22" rx="3"/>
+    <text class="b" x="495" y="270">99 % de c</text><text class="b" x="640" y="270" text-anchor="end">7,1</text><rect class="bar" x="650" y="255" width="213" height="22" rx="3"/>
+    <text class="s" x="495" y="330">Quand 1 heure passe à bord, il s'écoule</text>
+    <text class="s" x="495" y="349">γ heures pour l'observateur resté à quai.</text>
+    <text class="h" x="495" y="385">γ = 1 / √(1 − v²/c²)</text>
+    <text class="s" x="495" y="410">γ devient infini quand v approche c.</text>
+  </svg>
+  <p class="cap">Expérience de pensée classique, schéma non à l'échelle. L'effet est réel mais minuscule à notre échelle : il ne devient spectaculaire qu'à une fraction notable de la vitesse de la lumière.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Auteur</dt><dd>Albert Einstein, 26 ans, employé à l'Office des brevets de Berne</dd>
+    <dt>Article fondateur</dt><dd>« De l'électrodynamique des corps en mouvement », <i>Annalen der Physik</i>, 1905</dd>
+    <dt>Précurseurs</dt><dd>Hendrik Lorentz, Henri Poincaré</dd>
+    <dt>Vitesse de la lumière</dt><dd>c = 299 792 458 m/s dans le vide</dd>
+    <dt>Formule phare</dt><dd>E = mc² (énergie au repos = masse × c²)</dd>
+    <dt>Domaine</dt><dd>Mouvements uniformes, sans gravitation ; la gravité relève de la relativité générale</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🚀</span>Les vitesses ne s'additionnent plus</h2>
+  <p>Chez Galilée et Newton, une balle lancée à 1 km/s depuis une fusée qui file à 7 km/s va à 8 km/s vue de la Terre. Avec la lumière, cela ne marche plus : un rayon émis par la fusée va toujours à c, ni plus ni moins.</p>
+  <p>La relativité remplace donc l'addition simple par une formule qui ne dépasse jamais c. Deux vitesses de 75 % de c chacune se composent en 96 % de c, pas en 150 %.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1887</b><span>Expérience de Michelson et Morley : impossible de mesurer le mouvement de la Terre dans l'« éther » censé porter la lumière.</span></li>
+    <li><b>Avant 1904</b><span>Hendrik Lorentz établit les formules qui portent son nom ; Henri Poincaré en approfondit le sens.</span></li>
+    <li><b>Juin-sept. 1905</b><span>Einstein envoie son article le 30 juin ; il paraît le 26 septembre dans les <i>Annalen der Physik</i>. L'éther devient inutile.</span></li>
+    <li><b>21 nov. 1905</b><span>Article de trois pages : « L'inertie d'un corps dépend-elle de son contenu en énergie ? ». Naissance de l'équivalence masse-énergie.</span></li>
+    <li><b>1908</b><span>Hermann Minkowski réunit espace et temps en un « espace-temps » à quatre dimensions.</span></li>
+    <li><b>1932-1933</b><span>Découverte du neutron, puis vérification de E = mc² sur une réaction nucléaire (lithium + proton), à 0,5 % près.</span></li>
+    <li><b>1971</b><span>Hafele et Keating font le tour du monde en avion de ligne avec des horloges atomiques : elles se décalent comme prévu.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini">
+    <div><h3>Référentiel inertiel</h3><p>Point de vue d'un observateur immobile ou en mouvement rectiligne uniforme, sans accélération.</p></div>
+    <div><h3>Dilatation du temps</h3><p>Une horloge en mouvement bat plus lentement que les horloges immobiles, d'un facteur γ.</p></div>
+    <div><h3>Contraction des longueurs</h3><p>Un objet en mouvement est plus court, dans le sens du déplacement, du même facteur γ.</p></div>
+    <div><h3>Relativité de la simultanéité</h3><p>Deux événements simultanés pour un observateur peuvent se suivre pour un autre.</p></div>
+    <div><h3>Masse-énergie</h3><p>La masse est une énergie « au repos » : en perdre libère de l'énergie, en gagner en absorbe.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une crise autour de la lumière.</b> À la fin du XIX<sup>e</sup> siècle, les équations de Maxwell décrivent la lumière comme une onde électromagnétique de vitesse fixe. Mais fixe par rapport à quoi ? On imagine un milieu invisible, l'éther. Or Michelson et Morley ne détectent aucun « vent d'éther ». Lorentz invente des formules pour sauver la théorie, sans bien en comprendre la signification physique.</p>
+  <p><b>Le coup de génie d'Einstein.</b> Plutôt que de bricoler, Einstein prend la constance de la vitesse de la lumière comme un principe de départ. Si c est la même pour tous, ce sont le temps et l'espace qui doivent s'ajuster. Le temps absolu de Newton disparaît : chaque observateur a son propre temps, et seule la combinaison espace-temps est commune à tous.</p>
+  <p><b>D'où vient E = mc².</b> Dans son second article de 1905, Einstein montre qu'un corps qui émet de la lumière perd de la masse, en proportion de l'énergie émise divisée par c². Il ne l'écrit pas encore « E = mc² », mais l'idée est là : masse et énergie sont deux faces d'une même grandeur. Comme c² est énorme, une infime masse représente une énergie colossale. C'est ce qui alimente le Soleil, les centrales nucléaires… et les bombes.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 210" role="img" aria-label="Échelle de E égale m c au carré : un gramme de masse équivaut à environ 90 000 milliards de joules, soit l'énergie de 21 500 tonnes de TNT, ou la combustion d'environ 2,6 millions de litres d'essence. Dans la bombe de Nagasaki, environ un gramme de matière a disparu.">
+      <defs><marker id="a2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker></defs>
+      <text class="t" x="20" y="26">Ce que pèse un gramme, en énergie</text>
+      <rect class="chip" x="20" y="50" width="200" height="100" rx="12"/>
+      <text class="h" x="120" y="92" text-anchor="middle">1 gramme</text>
+      <text class="s" x="120" y="116" text-anchor="middle">de masse</text>
+      <path d="M228 100 H282" stroke="#1f5fbf" stroke-width="3" marker-end="url(#a2)"/>
+      <text class="s" x="255" y="88" text-anchor="middle">× c²</text>
+      <rect class="chip" x="290" y="50" width="250" height="100" rx="12"/>
+      <text class="h" x="415" y="92" text-anchor="middle">≈ 9 × 10¹³ joules</text>
+      <text class="s" x="415" y="116" text-anchor="middle">90 000 milliards de joules</text>
+      <path d="M548 100 H602" stroke="#1f5fbf" stroke-width="3" marker-end="url(#a2)"/>
+      <rect class="chip" x="610" y="50" width="270" height="100" rx="12"/>
+      <text class="b" x="745" y="85" text-anchor="middle">≈ 21 500 tonnes de TNT</text>
+      <text class="s" x="745" y="108" text-anchor="middle">ou ≈ 2,6 millions de litres</text>
+      <text class="s" x="745" y="127" text-anchor="middle">d'essence brûlés</text>
+      <text class="hot" x="20" y="190">Repère : dans la bombe de Nagasaki (1945), environ 1 gramme de matière a disparu en énergie.</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les accélérateurs de particules, comme le LHC du CERN, sont conçus avec les formules relativistes : leurs protons filent à plus de 99,99 % de c. Les centrales nucléaires et l'imagerie médicale par TEP (où matière et antimatière s'annihilent en lumière) appliquent directement E = mc².</p>
+  <p>Votre GPS corrige aussi la marche des horloges des satellites : leur vitesse les fait retarder d'environ 7 microsecondes par jour, un effet de relativité restreinte que la relativité générale vient ensuite compenser et dépasser.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Des muons, particules créées par les rayons cosmiques à plus de 10 km d'altitude, atteignent le sol alors qu'ils vivent à peine quelques microsecondes : leur « horloge interne » ralentit avec la vitesse.</li>
+    <li>Einstein n'a pas reçu le prix Nobel pour la relativité, mais pour l'effet photoélectrique (prix 1921).</li>
+    <li>Il ne reste que quatre exemplaires connus de la formule écrite de la main d'Einstein. Une lettre qui la contient a été vendue 1,2 million de dollars aux enchères en 2021.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Tout est relatif. »</b> Non : la théorie repose sur des invariants, à commencer par la vitesse de la lumière et les lois de la physique, identiques pour tous.</li>
+    <li><b>« E = mc² a permis de fabriquer la bombe. »</b> Pas vraiment : la formule mesure l'énergie libérée, mais la physique de la fission n'est pas relativiste. Le physicien Robert Serber du projet Manhattan l'a souligné.</li>
+    <li><b>« Rien ne va plus vite que la lumière, nulle part. »</b> La limite est c, la vitesse dans le vide. Dans l'eau, la lumière ralentit, et des particules peuvent la dépasser : c'est l'effet Tcherenkov, la lueur bleue des piscines de réacteurs.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Éther</b></dt><dd style="margin:0 0 8px">Milieu hypothétique où la lumière se propagerait ; abandonné après 1905.</dd>
+    <dt><b>Transformations de Lorentz</b></dt><dd style="margin:0 0 8px">Formules qui convertissent les mesures de temps et d'espace d'un observateur à l'autre.</dd>
+    <dt><b>Facteur γ (gamma)</b></dt><dd style="margin:0 0 8px">Nombre qui dit de combien le temps se dilate et les longueurs se contractent.</dd>
+    <dt><b>Espace-temps</b></dt><dd style="margin:0 0 8px">Cadre à quatre dimensions (trois d'espace, une de temps) proposé par Minkowski.</dd>
+    <dt><b>Énergie de masse</b></dt><dd style="margin:0">Énergie qu'un corps possède du seul fait de sa masse, même immobile : mc².</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Dans son article de 1905, Einstein n'écrit pas E = mc² : il note qu'un corps qui rayonne une énergie L perd une masse L/V². La forme célèbre, avec la lettre c, n'apparaît sous sa plume qu'en 1907. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quels sont les deux postulats de la relativité restreinte ?</summary><p>Les lois de la physique sont les mêmes dans tous les référentiels inertiels, et la vitesse de la lumière dans le vide y a partout la même valeur.</p></details>
+  <details><summary>2. À 87 % de la vitesse de la lumière, combien d'heures s'écoulent sur Terre pendant une heure à bord ?</summary><p>Environ deux heures : le facteur γ vaut 2.</p></details>
+  <details><summary>3. Quelle expérience de 1887 n'a pas réussi à détecter l'éther ?</summary><p>L'expérience de Michelson et Morley.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>La Relativité</i>, d'Albert Einstein (1916), écrite pour le grand public ; <i>L'Univers élégant</i>, de Brian Greene.</li>
+    <li><b>Voir :</b> la maison d'Einstein à Berne (Kramgasse 49), où il vivait en 1905.</li>
+    <li><b>Fiches liées :</b> <a href="gps.html">Le GPS</a>, qui corrige chaque jour les effets relativistes · <a href="trous-noirs.html">Les trous noirs</a>, enfants de la relativité générale</li>
+    <li><b>Fiches à faire :</b> la relativité générale · le paradoxe des jumeaux · l'effet photoélectrique</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Relativit%C3%A9_restreinte">Wikipédia – Relativité restreinte</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Mass%E2%80%93energy_equivalence">Wikipedia – Mass–energy equivalence</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Hafele%E2%80%93Keating_experiment">Wikipedia – Hafele–Keating experiment</a></li>
+    <li><a href="https://sites.pitt.edu/~jdnorton/teaching/HPS_0410/chapters/origins_pathway/On-the_electrodynamics/index.html">John D. Norton (université de Pittsburgh) – On the Electrodynamics of Moving Bodies</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 24 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
