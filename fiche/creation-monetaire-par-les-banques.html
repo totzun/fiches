@@ -1,0 +1,312 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La création monétaire par les banques</title>
+<meta name="description" content="Fiche de culture générale : comment les banques créent la monnaie en accordant des crédits, comment elle circule et disparaît au remboursement, et ce qui limite ce pouvoir.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#d0661b;--c2:light-dark(#fcf0e6,#2a1e15);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf4ec,#33251a);--cl:light-dark(#b4530f,#f2a467);--plus:light-dark(#2e7d4f,#7fd1a0);--minus:light-dark(#b3261e,#f28b82);--ar:light-dark(#8a7f74,#a89c90)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none;opacity:.55}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+.fig .pl{fill:var(--plus);font:600 15px Inter,sans-serif}
+.fig .mi{fill:var(--minus);font:600 15px Inter,sans-serif}
+.fig .tline{stroke:var(--ink);stroke-width:1.5}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Économie · Monnaie et banque</span>
+  <h1>La création monétaire par les banques</h1>
+  <p><b>En une phrase :</b> quand une banque accorde un crédit, elle ne prête pas l'argent de ses déposants : elle crée de la monnaie nouvelle par une simple écriture, qui disparaît lorsque le prêt est remboursé.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Les crédits font les dépôts.</b> En accordant un prêt, la banque inscrit une créance à son actif et crédite d'autant le compte de l'emprunteur. Cette monnaie n'existait pas avant : elle est créée « d'un trait de plume ».</li>
+    <li><b>L'essentiel de notre monnaie vient de là.</b> La monnaie scripturale, celle des comptes bancaires, représentait environ 91 % de la masse monétaire de la zone euro en 2017. Les billets et les pièces ne sont qu'une petite partie de l'ensemble.</li>
+    <li><b>Un pouvoir réel mais encadré.</b> La banque doit trouver des emprunteurs solvables, respecter des règles de fonds propres, disposer de réserves auprès de la banque centrale et payer le taux directeur fixé par celle-ci.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🏦</span>La vie d'un euro de crédit, en trois étapes</h2>
+  <svg viewBox="0 0 900 410" role="img" aria-label="Schéma en trois étapes. Un : la banque A prête 10 000 euros à Alice ; à son bilan, l'actif augmente d'une créance de 10 000 euros et le passif d'un dépôt de 10 000 euros sur le compte d'Alice ; la masse monétaire augmente de 10 000 euros. Deux : Alice paie un artisan client de la banque B ; le dépôt passe de A à B et A règle B en monnaie centrale ; la masse monétaire ne change pas. Trois : quand le prêt est remboursé, la créance et le dépôt disparaissent ; la masse monétaire diminue de 10 000 euros, seuls les intérêts restent à la banque.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ar)"/></marker>
+    </defs>
+    <!-- panneaux -->
+    <rect class="chip" x="20" y="20" width="270" height="330" rx="12"/>
+    <rect class="chip" x="315" y="20" width="270" height="330" rx="12"/>
+    <rect class="chip" x="610" y="20" width="270" height="330" rx="12"/>
+    <path d="M292 185 H312" stroke="var(--ar)" stroke-width="2.5" marker-end="url(#ar)"/>
+    <path d="M587 185 H607" stroke="var(--ar)" stroke-width="2.5" marker-end="url(#ar)"/>
+
+    <!-- 1 -->
+    <circle cx="48" cy="56" r="16" fill="var(--c)"/><text x="48" y="61" text-anchor="middle" fill="#fff" style="font:600 15px Inter,sans-serif">1</text>
+    <text class="h" x="74" y="52">Le prêt</text>
+    <text class="b" x="74" y="72">crée la monnaie</text>
+    <text class="s" x="155" y="112" text-anchor="middle">Bilan de la banque A</text>
+    <path class="tline" d="M40 124 H270 M155 124 V214"/>
+    <text class="b" x="97" y="144" text-anchor="middle">Actif</text>
+    <text class="b" x="213" y="144" text-anchor="middle">Passif</text>
+    <text class="s" x="97" y="176" text-anchor="middle">Crédit à Alice</text>
+    <text class="pl" x="97" y="198" text-anchor="middle">+10 000 €</text>
+    <text class="s" x="213" y="176" text-anchor="middle">Dépôt d'Alice</text>
+    <text class="pl" x="213" y="198" text-anchor="middle">+10 000 €</text>
+    <text class="s" x="155" y="252" text-anchor="middle">Aucun compte d'épargnant</text>
+    <text class="s" x="155" y="271" text-anchor="middle">n'est débité : la somme</text>
+    <text class="s" x="155" y="290" text-anchor="middle">est créée par l'écriture.</text>
+    <text class="pl" x="155" y="331" text-anchor="middle">Masse monétaire : +10 000 €</text>
+
+    <!-- 2 -->
+    <circle cx="343" cy="56" r="16" fill="var(--c)"/><text x="343" y="61" text-anchor="middle" fill="#fff" style="font:600 15px Inter,sans-serif">2</text>
+    <text class="h" x="369" y="52">La dépense</text>
+    <text class="b" x="369" y="72">fait circuler la monnaie</text>
+    <rect x="335" y="104" width="104" height="44" rx="8" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="b" x="387" y="124" text-anchor="middle">Banque A</text>
+    <text class="s" x="387" y="141" text-anchor="middle">Alice</text>
+    <rect x="461" y="104" width="104" height="44" rx="8" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="b" x="513" y="124" text-anchor="middle">Banque B</text>
+    <text class="s" x="513" y="141" text-anchor="middle">l'artisan</text>
+    <path d="M440 126 H458" stroke="var(--ar)" stroke-width="2.5" marker-end="url(#ar)"/>
+    <text class="s" x="450" y="182" text-anchor="middle">Alice paie un artisan, client</text>
+    <text class="s" x="450" y="201" text-anchor="middle">d'une autre banque : le dépôt</text>
+    <text class="s" x="450" y="220" text-anchor="middle">passe de A à B.</text>
+    <text class="s" x="450" y="252" text-anchor="middle">A règle B en monnaie centrale :</text>
+    <text class="s" x="450" y="271" text-anchor="middle">ses réserves sur son compte</text>
+    <text class="s" x="450" y="290" text-anchor="middle">à la banque centrale.</text>
+    <text class="b" x="450" y="331" text-anchor="middle">Masse monétaire : inchangée</text>
+
+    <!-- 3 -->
+    <circle cx="638" cy="56" r="16" fill="var(--c)"/><text x="638" y="61" text-anchor="middle" fill="#fff" style="font:600 15px Inter,sans-serif">3</text>
+    <text class="h" x="664" y="52">Le remboursement</text>
+    <text class="b" x="664" y="72">détruit la monnaie</text>
+    <text class="s" x="745" y="112" text-anchor="middle">Bilan de la banque A</text>
+    <path class="tline" d="M630 124 H860 M745 124 V214"/>
+    <text class="b" x="687" y="144" text-anchor="middle">Actif</text>
+    <text class="b" x="803" y="144" text-anchor="middle">Passif</text>
+    <text class="s" x="687" y="176" text-anchor="middle">Crédit à Alice</text>
+    <text class="mi" x="687" y="198" text-anchor="middle">−10 000 €</text>
+    <text class="s" x="803" y="176" text-anchor="middle">Dépôt d'Alice</text>
+    <text class="mi" x="803" y="198" text-anchor="middle">−10 000 €</text>
+    <text class="s" x="745" y="252" text-anchor="middle">Alice rembourse avec l'argent</text>
+    <text class="s" x="745" y="271" text-anchor="middle">de son compte. Les intérêts</text>
+    <text class="s" x="745" y="290" text-anchor="middle">restent : c'est le gain de la banque.</text>
+    <text class="mi" x="745" y="331" text-anchor="middle">Masse monétaire : −10 000 €</text>
+
+    <text class="s" x="20" y="382">Exemple simplifié : un prêt de 10 000 € accordé par la banque A à sa cliente Alice.</text>
+    <text class="s" x="20" y="401">Billets et pièces mis à part, c'est ainsi que naît et disparaît l'essentiel de la monnaie en circulation.</text>
+  </svg>
+  <p class="cap">Un prêt ajoute la même somme des deux côtés du bilan de la banque ; son remboursement l'efface des deux côtés.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Qui crée ?</dt><dd>Les banques commerciales (agréées), en accordant des crédits ou en achetant des titres et des devises</dd>
+    <dt>Quoi ?</dt><dd>De la monnaie scripturale : des dépôts sur des comptes</dd>
+    <dt>Poids</dt><dd>Environ 91 % de la masse monétaire de la zone euro (2017)</dd>
+    <dt>Destruction</dt><dd>Au remboursement du crédit</dd>
+    <dt>Contrôle</dt><dd>Banque centrale (taux directeurs, réserves) et superviseurs (règles de Bâle ; en France, l'ACPR)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧱</span>Ce qui freine les banques</h2>
+  <ul class="list">
+    <li><b>Le risque :</b> une banque ne prête que si elle pense être remboursée.</li>
+    <li><b>La fuite des dépôts :</b> l'argent prêté part souvent vers d'autres banques, qu'il faut régler en monnaie centrale ; la banque doit donc s'en procurer.</li>
+    <li><b>Le prix de la monnaie centrale :</b> les taux directeurs rendent le crédit plus ou moins cher.</li>
+    <li><b>Les règles prudentielles :</b> chaque crédit doit être couvert par une part de fonds propres (accords de Bâle).</li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🏛️</span>Une monnaie à deux étages</h2>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Schéma à trois niveaux. En haut, la banque centrale crée la monnaie centrale : billets et réserves des banques ; elle fixe le prix de cette monnaie plutôt que sa quantité. Elle refinance les banques commerciales au taux directeur. Au milieu, les banques commerciales créent la monnaie scripturale, les dépôts, en accordant des crédits aux ménages et aux entreprises, en bas. Les dépôts représentaient environ 91 % de la masse monétaire de la zone euro en 2017.">
+    <defs>
+      <marker id="ar2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ar)"/></marker>
+    </defs>
+    <rect x="260" y="20" width="380" height="66" rx="10" fill="var(--c)"/>
+    <text x="450" y="48" text-anchor="middle" fill="#fff" style="font:600 16px Inter,sans-serif">Banque centrale</text>
+    <text x="450" y="70" text-anchor="middle" fill="#fff" style="font:13.5px Inter,sans-serif">BCE et banques centrales nationales</text>
+    <rect class="chip" x="260" y="126" width="380" height="56" rx="10"/>
+    <text class="h" x="450" y="160" text-anchor="middle">Banques commerciales</text>
+    <rect x="260" y="222" width="380" height="56" rx="10" fill="var(--card)" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="b" x="450" y="256" text-anchor="middle">Ménages et entreprises</text>
+    <path d="M330 88 V122" stroke="var(--ar)" stroke-width="2.5" marker-end="url(#ar2)"/>
+    <text class="s" x="342" y="110">prêts aux banques au taux directeur</text>
+    <path d="M330 184 V218" stroke="var(--ar)" stroke-width="2.5" marker-end="url(#ar2)"/>
+    <text class="s" x="342" y="206">crédits = création de dépôts</text>
+    <!-- gauche -->
+    <text class="b" x="240" y="48" text-anchor="end">Monnaie centrale</text>
+    <text class="s" x="240" y="68" text-anchor="end">billets + réserves</text>
+    <text class="b" x="240" y="150" text-anchor="end">Monnaie scripturale</text>
+    <text class="s" x="240" y="170" text-anchor="end">dépôts sur les comptes</text>
+    <text class="b" x="240" y="246" text-anchor="end">Masse monétaire</text>
+    <text class="s" x="240" y="266" text-anchor="end">billets + dépôts détenus</text>
+    <!-- droite -->
+    <text class="s" x="660" y="48">Fixe surtout le prix de</text>
+    <text class="s" x="660" y="68">sa monnaie, pas sa quantité</text>
+    <text class="s" x="660" y="150">Freinées par le risque,</text>
+    <text class="s" x="660" y="170">les fonds propres et les taux</text>
+    <text class="s" x="660" y="246">≈ 91 % de dépôts</text>
+    <text class="s" x="660" y="266">(zone euro, 2017)</text>
+  </svg>
+  <p class="cap">Seules les banques circulent dans la monnaie centrale ; le public utilise des billets et, surtout, des dépôts bancaires.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>XVII<sup>e</sup> s.</b><span>Naissance des premières banques centrales ; elles obtiennent peu à peu le monopole d'émission des billets.</span></li>
+    <li><b>1971</b><span>Fin de la convertibilité du dollar en or : plus aucune grande monnaie n'est liée à un métal.</span></li>
+    <li><b>1992</b><span>Le traité de Maastricht interdit aux banques centrales de l'Union de financer directement les États (règle reprise à l'article 123 du traité sur le fonctionnement de l'UE).</span></li>
+    <li><b>2008</b><span>Crise financière : l'excès de crédit immobilier aux États-Unis montre les dangers d'une création monétaire mal maîtrisée.</span></li>
+    <li><b>2012</b><span>La BCE abaisse le taux de réserves obligatoires des banques de 2 % à 1 %.</span></li>
+    <li><b>2014</b><span>La Banque d'Angleterre publie « Money creation in the modern economy » : les crédits créent les dépôts, et non l'inverse.</span></li>
+    <li><b>2015</b><span>La BCE lance son grand programme d'achats de titres (assouplissement quantitatif), qui gonfle la monnaie centrale.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>La banque commerciale</h3><p>Elle accorde les crédits et crée ainsi les dépôts de ses clients.</p></div>
+    <div><h3>La banque centrale</h3><p>Elle émet les billets et la monnaie centrale, et fixe les taux directeurs.</p></div>
+    <div><h3>L'emprunteur</h3><p>Ménage ou entreprise : sans demande de crédit solvable, pas de création.</p></div>
+    <div><h3>Le superviseur</h3><p>Il impose des fonds propres et contrôle les risques (en France, l'ACPR).</p></div>
+    <div><h3>Le bilan bancaire</h3><p>Les crédits à l'actif, les dépôts au passif : la création se lit des deux côtés.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le mécanisme.</b> Une banque qui accorde un prêt n'a pas besoin de puiser dans l'épargne de ses clients. Elle écrit deux lignes : à son actif, une créance sur l'emprunteur ; à son passif, un dépôt du même montant sur le compte de l'emprunteur. Ce dépôt est de la monnaie au plein sens du terme : on peut payer avec. D'où la formule des économistes : « les crédits font les dépôts ». Quand le prêt est remboursé, les deux lignes s'effacent et la monnaie disparaît. La masse monétaire augmente donc quand les nouveaux crédits dépassent les remboursements.</p>
+  <p><b>Le rôle de la banque centrale.</b> Les banques ont besoin de monnaie centrale pour deux raisons : fournir des billets à leurs clients et se régler entre elles, car l'argent prêté finit souvent dans une autre banque. Longtemps, on a enseigné que la banque centrale fixait une quantité de réserves que les banques « multipliaient ». Aujourd'hui, le FMI et la Banque d'Angleterre soulignent l'inverse : les banques centrales visent un taux d'intérêt et fournissent les réserves demandées. Elles pilotent le crédit par son prix, pas par une quantité fixe.</p>
+  <p><b>Les risques.</b> Ce pouvoir rend le crédit souple, mais il peut s'emballer : des crédits trop faciles alimentent des bulles, comme celle de l'immobilier américain avant 2008. À l'inverse, quand les banques prêtent trop peu, l'activité ralentit. C'est pourquoi la création monétaire est surveillée de près, et pourquoi certains économistes ou mouvements proposent de la réserver à la banque centrale.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Comprendre la création monétaire, c'est comprendre pourquoi une hausse des taux directeurs freine les prêts immobiliers, pourquoi le crédit peut nourrir l'<a href="inflation.html">inflation</a> et pourquoi les crises bancaires touchent toute l'économie.</p>
+  <p>Le sujet nourrit aussi des débats actuels : euro numérique, cryptoactifs, rôle des banques dans le financement de la transition écologique.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Pour une banque centrale, un billet est une dette : il est inscrit au passif de son bilan quand il est mis en circulation.</li>
+    <li>Un exportateur qui reçoit des dollars crée aussi de la monnaie : sa banque crédite son compte en euros et garde la créance en devises.</li>
+    <li>Chèques-cadeaux, miles ou jetons de casino sont des « quasi-monnaies », émises par d'autres acteurs que les banques.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« La banque prête l'argent des épargnants. »</b> Non : un crédit crée un dépôt nouveau, sans débiter le compte de quiconque.</li>
+    <li><b>« C'est la planche à billets qui crée l'argent. »</b> Non : les billets ne sont qu'une petite part de la monnaie, et le financement direct des États par la banque centrale est interdit dans la zone euro.</li>
+    <li><b>« Les banques peuvent créer autant d'argent qu'elles veulent. »</b> Non : il faut des emprunteurs solvables, des fonds propres et de la monnaie centrale, qui a un coût.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Monnaie scripturale</b></dt><dd style="margin:0 0 8px">Monnaie inscrite sur les comptes bancaires, utilisée par carte, virement ou chèque.</dd>
+    <dt><b>Monnaie fiduciaire</b></dt><dd style="margin:0 0 8px">Billets et pièces ; leur valeur repose sur la confiance (<i>fiducia</i>).</dd>
+    <dt><b>Monnaie centrale</b></dt><dd style="margin:0 0 8px">Billets et réserves des banques sur leur compte à la banque centrale.</dd>
+    <dt><b>Masse monétaire</b></dt><dd style="margin:0 0 8px">Ensemble de la monnaie détenue par le public, mesurée par les agrégats M1, M2 et M3.</dd>
+    <dt><b>Taux directeur</b></dt><dd style="margin:0">Taux fixé par la banque centrale pour prêter aux banques ou rémunérer leurs dépôts.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Quand vous remboursez la dernière mensualité de votre prêt immobilier, vous détruisez de la monnaie : elle disparaît, tout simplement, des comptes de votre banque. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Que se passe-t-il dans le bilan d'une banque quand elle accorde un prêt ?</summary><p>L'actif augmente d'une créance et le passif d'un dépôt du même montant : de la monnaie est créée.</p></details>
+  <details><summary>2. Que devient cette monnaie quand le prêt est remboursé ?</summary><p>Elle est détruite ; seuls les intérêts restent acquis à la banque.</p></details>
+  <details><summary>3. Pourquoi une banque a-t-elle besoin de monnaie centrale ?</summary><p>Pour fournir des billets à ses clients et régler les paiements vers les autres banques.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> l'article de la Banque d'Angleterre « Money creation in the modern economy » (2014), clair et illustré.</li>
+    <li><b>Explorer :</b> les pages pédagogiques de la Banque de France et de la BCE sur la monnaie et la politique monétaire.</li>
+    <li><b>Fiches liées à faire :</b> la Banque centrale européenne · les taux directeurs · l'assouplissement quantitatif</li>
+    <li><b>Voir aussi :</b> <a href="inflation.html">L'inflation</a> · <a href="etalon-or.html">L'étalon-or</a> · <a href="crise-des-subprimes.html">La crise des subprimes de 2008</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Cr%C3%A9ation_mon%C3%A9taire">Wikipédia – Création monétaire</a></li>
+    <li><a href="https://www.bankofengland.co.uk/quarterly-bulletin/2014/q1/money-creation-in-the-modern-economy">Bank of England – Money creation in the modern economy (2014)</a></li>
+    <li><a href="https://www.ecb.europa.eu/press/pr/date/2011/html/pr111208_1.en.html">BCE – Mesures du 8 décembre 2011 (taux de réserves à 1 %)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
