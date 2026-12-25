@@ -1,0 +1,356 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les groupes sanguins (système ABO)</title>
+<meta name="description" content="Fiche de culture générale : le système ABO des groupes sanguins, découvert par Karl Landsteiner en 1901 : antigènes, anticorps, compatibilités pour la transfusion, hérédité et rhésus.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8fb4ee);--red:light-dark(#c9384a,#d65464);--red2:light-dark(#e88a95,#a93445);--ga:light-dark(#d0661b,#f0a060);--gb:light-dark(#2e7d4f,#6cc795);--okb:light-dark(#e4f3ea,#183326);--okk:light-dark(#1f6b40,#7fd3a2);--nob:light-dark(#fbe7e9,#3a1c22);--nok:light-dark(#a8283a,#f08c98)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .rbc{fill:var(--red)}
+.fig .rbc2{fill:var(--red2)}
+.fig .agA{fill:var(--ga)}
+.fig .agB{fill:var(--gb)}
+.fig .abA{stroke:var(--ga);stroke-width:3;fill:none;stroke-linecap:round}
+.fig .abB{stroke:var(--gb);stroke-width:3;fill:none;stroke-linecap:round}
+.fig .plasma{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .track{fill:var(--line)}
+.fig .bar{fill:var(--c)}
+.fig .ok{fill:var(--okb)}.fig .no{fill:var(--nob)}
+.fig .okt{fill:var(--okk);font:600 14px Inter,sans-serif}.fig .not{fill:var(--nok);font:600 14px Inter,sans-serif}
+.fig .ln{stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Biologie et médecine</span>
+  <h1>Les groupes sanguins (système ABO)</h1>
+  <p><b>En une phrase :</b> selon les sucres qui hérissent leurs globules rouges, les humains se répartissent en quatre groupes, A, B, AB et O ; découverte par Karl Landsteiner en 1901, cette classification a rendu la transfusion sanguine sûre.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une affaire d'antigènes.</b> Le groupe dépend de deux marqueurs possibles à la surface des globules rouges : l'antigène A et l'antigène B. On a A, B, les deux (AB) ou aucun (O).</li>
+    <li><b>Des anticorps « naturels » contre ce qu'on n'a pas.</b> Dès la petite enfance, le plasma fabrique des anticorps contre l'antigène absent : anti-B chez les A, anti-A chez les B, les deux chez les O, aucun chez les AB. Transfuser le mauvais sang déclenche une réaction qui peut être mortelle.</li>
+    <li><b>Un seul gène, trois versions.</b> Le gène ABO, sur le chromosome 9, existe en versions A, B et O. A et B dominent O : deux parents A et B peuvent donc avoir un enfant de n'importe quel groupe.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🩸</span>Le tableau des quatre groupes</h2>
+  <svg viewBox="0 0 900 450" role="img" aria-label="Les quatre groupes sanguins. Groupe A : antigène A sur les globules rouges, anticorps anti-B dans le plasma, donne à A et AB, reçoit de A et O, environ 45 % des Français. Groupe B : antigène B, anticorps anti-A, donne à B et AB, reçoit de B et O, environ 9 %. Groupe AB : antigènes A et B, aucun anticorps, donne seulement à AB, reçoit de tous, environ 4 %. Groupe O : ni A ni B, anticorps anti-A et anti-B, donne à tous, reçoit seulement de O, environ 42 %.">
+    <text class="t" x="20" y="26">Antigènes, anticorps et compatibilités des globules rouges</text>
+    <polygon points="560,15 567,28 553,28" class="agA"/><text class="s" x="574" y="27">antigène A</text>
+    <rect x="664" y="15" width="12" height="12" class="agB"/><text class="s" x="682" y="27">antigène B</text>
+    <path d="M790 32 V20 M790 20 L784 12 M790 20 L796 12" class="abA"/><text class="s" x="804" y="27">anticorps</text>
+    <line x1="240" y1="60" x2="240" y2="440" class="ln"/><line x1="450" y1="60" x2="450" y2="440" class="ln"/><line x1="660" y1="60" x2="660" y2="440" class="ln"/>
+<text class="h" x="135" y="78" text-anchor="middle">Groupe A</text>
+<circle cx="135" cy="165" r="46" class="rbc"/><circle cx="135" cy="165" r="22" class="rbc2"/>
+<polygon points="135.0,103.0 142.0,116.0 128.0,116.0" class="agA"/>
+<polygon points="182.6,130.5 189.6,143.5 175.6,143.5" class="agA"/>
+<polygon points="182.6,185.5 189.6,198.5 175.6,198.5" class="agA"/>
+<polygon points="135.0,213.0 142.0,226.0 128.0,226.0" class="agA"/>
+<polygon points="87.4,185.5 94.4,198.5 80.4,198.5" class="agA"/>
+<polygon points="87.4,130.5 94.4,143.5 80.4,143.5" class="agA"/>
+<text class="b" x="135" y="250" text-anchor="middle">antigène A</text>
+<rect x="43" y="264" width="184" height="62" rx="10" class="plasma"/>
+<path d="M135 300 V286 M135 286 L128 276 M135 286 L142 276" class="abB"/>
+<text class="s" x="135" y="318" text-anchor="middle">anti-B</text>
+<text class="s" x="135" y="356" text-anchor="middle">donne à : <tspan class="b">A, AB</tspan></text>
+<text class="s" x="135" y="378" text-anchor="middle">reçoit de : <tspan class="b">A, O</tspan></text>
+<rect x="54" y="398" width="162" height="12" rx="6" class="track"/><rect x="54" y="398" width="145.8" height="12" rx="6" class="bar"/>
+<text class="b" x="135" y="432" text-anchor="middle">≈ 45 % en France</text>
+<text class="h" x="345" y="78" text-anchor="middle">Groupe B</text>
+<circle cx="345" cy="165" r="46" class="rbc"/><circle cx="345" cy="165" r="22" class="rbc2"/>
+<rect x="339.0" y="104.0" width="12" height="12" class="agB"/>
+<rect x="386.6" y="131.5" width="12" height="12" class="agB"/>
+<rect x="386.6" y="186.5" width="12" height="12" class="agB"/>
+<rect x="339.0" y="214.0" width="12" height="12" class="agB"/>
+<rect x="291.4" y="186.5" width="12" height="12" class="agB"/>
+<rect x="291.4" y="131.5" width="12" height="12" class="agB"/>
+<text class="b" x="345" y="250" text-anchor="middle">antigène B</text>
+<rect x="253" y="264" width="184" height="62" rx="10" class="plasma"/>
+<path d="M345 300 V286 M345 286 L338 276 M345 286 L352 276" class="abA"/>
+<text class="s" x="345" y="318" text-anchor="middle">anti-A</text>
+<text class="s" x="345" y="356" text-anchor="middle">donne à : <tspan class="b">B, AB</tspan></text>
+<text class="s" x="345" y="378" text-anchor="middle">reçoit de : <tspan class="b">B, O</tspan></text>
+<rect x="264" y="398" width="162" height="12" rx="6" class="track"/><rect x="264" y="398" width="29.2" height="12" rx="6" class="bar"/>
+<text class="b" x="345" y="432" text-anchor="middle">≈ 9 % en France</text>
+<text class="h" x="555" y="78" text-anchor="middle">Groupe AB</text>
+<circle cx="555" cy="165" r="46" class="rbc"/><circle cx="555" cy="165" r="22" class="rbc2"/>
+<polygon points="555.0,103.0 562.0,116.0 548.0,116.0" class="agA"/>
+<rect x="596.6" y="131.5" width="12" height="12" class="agB"/>
+<polygon points="602.6,185.5 609.6,198.5 595.6,198.5" class="agA"/>
+<rect x="549.0" y="214.0" width="12" height="12" class="agB"/>
+<polygon points="507.4,185.5 514.4,198.5 500.4,198.5" class="agA"/>
+<rect x="501.4" y="131.5" width="12" height="12" class="agB"/>
+<text class="b" x="555" y="250" text-anchor="middle">antigènes A et B</text>
+<rect x="463" y="264" width="184" height="62" rx="10" class="plasma"/>
+<text class="s" x="555" y="292" text-anchor="middle">—</text>
+<text class="s" x="555" y="318" text-anchor="middle">aucun</text>
+<text class="s" x="555" y="356" text-anchor="middle">donne à : <tspan class="b">AB seulement</tspan></text>
+<text class="s" x="555" y="378" text-anchor="middle">reçoit de : <tspan class="b">A, B, AB, O</tspan></text>
+<rect x="474" y="398" width="162" height="12" rx="6" class="track"/><rect x="474" y="398" width="13.0" height="12" rx="6" class="bar"/>
+<text class="b" x="555" y="432" text-anchor="middle">≈ 4 % en France</text>
+<text class="h" x="765" y="78" text-anchor="middle">Groupe O</text>
+<circle cx="765" cy="165" r="46" class="rbc"/><circle cx="765" cy="165" r="22" class="rbc2"/>
+<text class="b" x="765" y="250" text-anchor="middle">ni A ni B</text>
+<rect x="673" y="264" width="184" height="62" rx="10" class="plasma"/>
+<path d="M751 300 V286 M751 286 L744 276 M751 286 L758 276" class="abA"/>
+<path d="M779 300 V286 M779 286 L772 276 M779 286 L786 276" class="abB"/>
+<text class="s" x="765" y="318" text-anchor="middle">anti-A et anti-B</text>
+<text class="s" x="765" y="356" text-anchor="middle">donne à : <tspan class="b">A, B, AB, O</tspan></text>
+<text class="s" x="765" y="378" text-anchor="middle">reçoit de : <tspan class="b">O seulement</tspan></text>
+<rect x="684" y="398" width="162" height="12" rx="6" class="track"/><rect x="684" y="398" width="136.1" height="12" rx="6" class="bar"/>
+<text class="b" x="765" y="432" text-anchor="middle">≈ 42 % en France</text>
+
+  </svg>
+  <p class="cap">Globule rouge au centre, antigènes en périphérie ; dans l'encadré, les anticorps du plasma. Compatibilités valables pour les globules rouges, hors rhésus. Fréquences en France, arrondies (barre pleine = 50 %).</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Découverte</dt><dd>1901, Karl Landsteiner, à Vienne (prix Nobel 1930)</dd>
+    <dt>Gène</dt><dd>ABO, sur le bras long du chromosome 9 (9q34)</dd>
+    <dt>Antigènes</dt><dd>Des sucres : N-acétylgalactosamine (A) ou galactose (B)</dd>
+    <dt>Anticorps</dt><dd>Anti-A et anti-B, surtout de type IgM, apparus dans les premières années de vie</dd>
+    <dt>En France</dt><dd>A ≈ 45 %, O ≈ 42 %, B ≈ 9 %, AB ≈ 4 % ; environ 85 % de rhésus positifs</dd>
+    <dt>Autres systèmes</dt><dd>48 systèmes de groupes sanguins reconnus (Société internationale de transfusion sanguine, 2025)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">➕</span>Et le « + » ou « – » ?</h2>
+  <p>C'est le <b>rhésus</b>, un second système découvert vers 1939-1940 par Landsteiner et Alexander Wiener. Son nom vient du macaque rhésus, utilisé dans leurs expériences.</p>
+  <ul class="list">
+    <li><b>Rh+</b> : l'antigène D est présent (environ 85 % des Français).</li>
+    <li><b>Rh–</b> : il est absent (environ 15 %).</li>
+  </ul>
+  <p>Combiné à l'ABO, il donne les 8 groupes courants : O–, O+, A–, A+, B–, B+, AB–, AB+.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔄</span>Qui peut donner ses globules rouges à qui ?</h2>
+  <svg viewBox="0 0 900 360" role="img" aria-label="Tableau de compatibilité des globules rouges. Un donneur O est compatible avec les receveurs O, A, B et AB. Un donneur A est compatible avec A et AB. Un donneur B avec B et AB. Un donneur AB uniquement avec AB. Toutes les autres combinaisons sont dangereuses.">
+    <text class="t" x="20" y="26">Transfusion de globules rouges : la règle des antigènes</text>
+<text class="s" x="570" y="62" text-anchor="middle">receveur (patient) →</text>
+<text class="h" x="345" y="92" text-anchor="middle">O</text>
+<text class="h" x="495" y="92" text-anchor="middle">A</text>
+<text class="h" x="645" y="92" text-anchor="middle">B</text>
+<text class="h" x="795" y="92" text-anchor="middle">AB</text>
+<text class="h" x="230" y="141" text-anchor="end">O</text>
+<rect x="276" y="113" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="345" y="141" text-anchor="middle">✓ compatible</text>
+<rect x="426" y="113" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="495" y="141" text-anchor="middle">✓ compatible</text>
+<rect x="576" y="113" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="645" y="141" text-anchor="middle">✓ compatible</text>
+<rect x="726" y="113" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="795" y="141" text-anchor="middle">✓ compatible</text>
+<text class="h" x="230" y="195" text-anchor="end">A</text>
+<rect x="276" y="167" width="138" height="44" rx="8" class="no"/>
+<text class="not" x="345" y="195" text-anchor="middle">✗ danger</text>
+<rect x="426" y="167" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="495" y="195" text-anchor="middle">✓ compatible</text>
+<rect x="576" y="167" width="138" height="44" rx="8" class="no"/>
+<text class="not" x="645" y="195" text-anchor="middle">✗ danger</text>
+<rect x="726" y="167" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="795" y="195" text-anchor="middle">✓ compatible</text>
+<text class="h" x="230" y="249" text-anchor="end">B</text>
+<rect x="276" y="221" width="138" height="44" rx="8" class="no"/>
+<text class="not" x="345" y="249" text-anchor="middle">✗ danger</text>
+<rect x="426" y="221" width="138" height="44" rx="8" class="no"/>
+<text class="not" x="495" y="249" text-anchor="middle">✗ danger</text>
+<rect x="576" y="221" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="645" y="249" text-anchor="middle">✓ compatible</text>
+<rect x="726" y="221" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="795" y="249" text-anchor="middle">✓ compatible</text>
+<text class="h" x="230" y="303" text-anchor="end">AB</text>
+<rect x="276" y="275" width="138" height="44" rx="8" class="no"/>
+<text class="not" x="345" y="303" text-anchor="middle">✗ danger</text>
+<rect x="426" y="275" width="138" height="44" rx="8" class="no"/>
+<text class="not" x="495" y="303" text-anchor="middle">✗ danger</text>
+<rect x="576" y="275" width="138" height="44" rx="8" class="no"/>
+<text class="not" x="645" y="303" text-anchor="middle">✗ danger</text>
+<rect x="726" y="275" width="138" height="44" rx="8" class="ok"/>
+<text class="okt" x="795" y="303" text-anchor="middle">✓ compatible</text>
+<text class="s" x="40" y="141">donneur</text><text class="s" x="40" y="160">(globules</text><text class="s" x="40" y="179">rouges) ↓</text>
+
+    <text class="s" x="20" y="350">Règle : le donneur ne doit apporter aucun antigène que le receveur ne possède pas déjà.</text>
+  </svg>
+  <p class="cap">Pour le plasma, c'est l'inverse : le plasma AB, sans anticorps anti-A ni anti-B, convient à tous les groupes.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1900</b><span>Karl Landsteiner remarque que le sérum de certaines personnes agglutine les globules rouges d'autres personnes.</span></li>
+    <li><b>1901</b><span>Il classe le sang humain en trois groupes, A, B et C (notre O).</span></li>
+    <li><b>1902</b><span>Ses élèves Alfred von Decastello et Adriano Sturli décrivent un quatrième type, le futur AB.</span></li>
+    <li><b>1907</b><span>Le Tchèque Jan Janský propose quatre groupes numérotés I à IV ; à New York, Reuben Ottenberg réalise la première transfusion guidée par le groupage.</span></li>
+    <li><b>1910</b><span>Emil von Dungern et Ludwik Hirszfeld nomment les groupes O et AB et montrent qu'ils sont héréditaires.</span></li>
+    <li><b>1924</b><span>Felix Bernstein établit le bon modèle d'hérédité : un seul gène à trois versions.</span></li>
+    <li><b>1930</b><span>Landsteiner reçoit le prix Nobel de physiologie ou médecine.</span></li>
+    <li><b>1939-1940</b><span>Découverte du système rhésus par Landsteiner et Wiener.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Les antigènes</h3><p>Des chaînes de sucres fixées sur la membrane des globules rouges, qui servent de « carte d'identité ».</p></div>
+    <div><h3>Les anticorps</h3><p>Des protéines du plasma qui reconnaissent un antigène étranger et font s'agglutiner les globules qui le portent.</p></div>
+    <div><h3>L'enzyme du gène ABO</h3><p>Elle accroche le sucre A ou le sucre B ; la version O est une enzyme inactive, qui n'accroche rien.</p></div>
+    <div><h3>Karl Landsteiner</h3><p>Médecin autrichien (1868-1943), découvreur des groupes ABO puis, avec Wiener, du rhésus.</p></div>
+    <div><h3>Le groupage</h3><p>Le test qui détermine le groupe en mélangeant le sang à des sérums anti-A et anti-B.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi le mauvais sang tue.</b> Si l'on transfuse des globules A à une personne B, ses anticorps anti-A les reconnaissent aussitôt comme étrangers. Les globules s'agglutinent et éclatent dans les vaisseaux : c'est l'accident hémolytique, qui peut entraîner un état de choc et une insuffisance rénale. Avant 1901, les transfusions réussissaient ou échouaient sans qu'on sache pourquoi. Aujourd'hui, on vérifie le groupe du patient et celui de la poche juste avant la transfusion.</p>
+  <p><b>D'où viennent ces anticorps ?</b> Ils apparaissent sans transfusion préalable, dans les premières années de vie. Une hypothèse répandue : certaines bactéries de l'intestin ou de l'environnement portent des sucres qui ressemblent aux antigènes A et B ; le système immunitaire apprend à les combattre, sauf s'il les possède déjà sur ses propres globules.</p>
+  <p><b>L'hérédité.</b> Chacun reçoit une version du gène de chaque parent. A et B sont « codominantes » (les deux s'expriment ensemble chez les AB) et dominent O, qui ne s'exprime que si l'on en a deux copies. Un parent A peut ainsi porter en secret une version O et la transmettre.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 260" role="img" aria-label="Exemple d'hérédité : un parent de groupe A porteur des versions A et O, et un parent de groupe B porteur des versions B et O. Leurs enfants ont une chance sur quatre d'être AB, A, B ou O.">
+      <text class="t" x="20" y="26">Un parent A (versions A et O) × un parent B (versions B et O)</text>
+      <text class="s" x="215" y="70" text-anchor="middle">parent 1 →</text>
+      <text class="h" x="350" y="70" text-anchor="middle">A</text><text class="h" x="510" y="70" text-anchor="middle">O</text>
+      <text class="s" x="215" y="94" text-anchor="middle">parent 2 ↓</text>
+      <text class="h" x="250" y="130" text-anchor="middle">B</text><text class="h" x="250" y="210" text-anchor="middle">O</text>
+      <rect x="276" y="88" width="148" height="70" rx="10" class="chip"/><text class="b" x="350" y="120" text-anchor="middle">AB</text><text class="s" x="350" y="142" text-anchor="middle">groupe AB</text>
+      <rect x="436" y="88" width="148" height="70" rx="10" class="chip"/><text class="b" x="510" y="120" text-anchor="middle">BO</text><text class="s" x="510" y="142" text-anchor="middle">groupe B</text>
+      <rect x="276" y="168" width="148" height="70" rx="10" class="chip"/><text class="b" x="350" y="200" text-anchor="middle">AO</text><text class="s" x="350" y="222" text-anchor="middle">groupe A</text>
+      <rect x="436" y="168" width="148" height="70" rx="10" class="chip"/><text class="b" x="510" y="200" text-anchor="middle">OO</text><text class="s" x="510" y="222" text-anchor="middle">groupe O</text>
+      <text class="b" x="620" y="130">25 % pour chaque case :</text>
+      <text class="s" x="620" y="154">les quatre groupes sont</text>
+      <text class="s" x="620" y="174">possibles chez les enfants.</text>
+      <text class="s" x="620" y="210">Deux parents O, eux,</text>
+      <text class="s" x="620" y="230">n'ont (presque) que des enfants O.</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Chaque transfusion, chaque greffe d'organe et chaque grossesse impliquent un contrôle des groupes. Le système rhésus explique notamment la maladie hémolytique du nouveau-né : une mère Rh– peut fabriquer des anticorps contre un fœtus Rh+. Une injection d'anticorps anti-D la prévient désormais.</p>
+  <p>Les besoins changent selon les groupes : le sang O– est très demandé en urgence, quand on n'a pas le temps de grouper le patient, alors qu'il ne concerne qu'environ 6 % des Français.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le « O » est à l'origine un zéro : « 0 », pour l'absence d'antigène. Landsteiner a ensuite retenu la lettre O, de l'allemand <i>ohne</i>, « sans ».</li>
+    <li>Le groupe ABO existe aussi chez d'autres primates, comme les grands singes.</li>
+    <li>Le rare phénotype « Bombay », décrit en Inde, ne fabrique même pas la base des antigènes : ces personnes ne peuvent recevoir que du sang Bombay.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le groupe O est donneur universel. »</b> Seulement pour les globules rouges, et seulement s'il est O–. Pour le plasma, c'est l'AB qui est universel.</li>
+    <li><b>« Le groupe sanguin révèle la personnalité. »</b> Croyance très populaire au Japon, mais sans aucun fondement scientifique : c'est une pseudoscience.</li>
+    <li><b>« Deux parents A ont forcément un enfant A. »</b> Non : s'ils portent tous deux une version O, l'enfant peut être O.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Antigène</b></dt><dd style="margin:0 0 8px">Molécule reconnue par le système immunitaire ; ici, un sucre à la surface du globule rouge.</dd>
+    <dt><b>Anticorps</b></dt><dd style="margin:0 0 8px">Protéine qui se fixe sur un antigène précis pour le neutraliser.</dd>
+    <dt><b>Agglutination</b></dt><dd style="margin:0 0 8px">Formation d'amas de globules rouges liés par des anticorps.</dd>
+    <dt><b>Plasma</b></dt><dd style="margin:0 0 8px">Partie liquide du sang, où circulent les anticorps.</dd>
+    <dt><b>Codominance</b></dt><dd style="margin:0">Deux versions d'un gène qui s'expriment ensemble, comme A et B chez les AB.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Au départ, Landsteiner n'avait pas de groupe O : il l'appelait C. Il a fallu une décennie de confusions entre classements rivaux avant d'adopter les lettres A, B, AB et O, devenues universelles au début des années 1950. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quels anticorps trouve-t-on dans le plasma d'une personne de groupe O ?</summary><p>Des anti-A et des anti-B : c'est pourquoi elle ne peut recevoir que des globules rouges O.</p></details>
+  <details><summary>2. Un parent A et un parent B peuvent-ils avoir un enfant O ?</summary><p>Oui, si chacun porte une version O cachée (AO × BO) : une chance sur quatre.</p></details>
+  <details><summary>3. Qui a découvert les groupes sanguins, et en quelle année ?</summary><p>Karl Landsteiner, en 1901, à Vienne ; prix Nobel en 1930.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Explorer :</b> les pages pédagogiques de l'Établissement français du sang (EFS) sur les groupes et le don.</li>
+    <li><b>Agir :</b> un don de sang, qui commence justement par la détermination de votre groupe.</li>
+    <li><b>Fiches liées à faire :</b> Karl Landsteiner · l'histoire de la transfusion · le système immunitaire</li>
+    <li><b>Voir aussi :</b> <a href="la-vaccination.html">La vaccination</a> (anticorps et mémoire immunitaire)</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/ABO_blood_group_system">Wikipedia – ABO blood group system</a></li>
+    <li><a href="https://www.techno-science.net/fr/definitions/groupe-rhesus">Techno-Science – Groupe Rhésus</a> (répartition ABO et rhésus en France)</li>
+    <li><a href="https://www.futura-sciences.com/sante/questions-reponses/corps-humain-differents-groupes-sanguins-1991/">Futura – Les différents groupes sanguins</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
