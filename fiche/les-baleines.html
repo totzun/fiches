@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les baleines</title>
+<meta name="description" content="Fiche de culture générale : les baleines, mammifères marins descendus d'ancêtres terrestres, dont le rorqual bleu, plus grand animal connu ; fanons et dents, migrations, chasse et protection.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f1f3e2,#262a17);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--chip:light-dark(#f4f6e8,#232817);--cl:light-dark(#5a6819,#c3d26a);--cold:light-dark(#1f5fbf,#7fb0f0);--coldbg:light-dark(#e6f0fb,#172538);--warm:light-dark(#c0561a,#f0955a);--warmbg:light-dark(#fdf0e4,#33241a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hc{fill:var(--cold);font:600 16px Inter,sans-serif}
+.fig .hw{fill:var(--warm);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+.cmp{width:100%;border-collapse:collapse;font-size:15px}.cmp th,.cmp td{text-align:left;vertical-align:top;padding:8px 10px;border-bottom:1px solid var(--line)}.cmp thead th{color:var(--cl);font-size:16px}.cmp tbody th{color:var(--mute);font-weight:500;font-size:14px;width:22%}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Mammifères marins</span>
+  <h1>Les baleines</h1>
+  <p><b>En une phrase :</b> de grands mammifères marins qui respirent de l'air et allaitent leurs petits, descendants d'ancêtres terrestres, parmi lesquels le rorqual bleu, le plus grand animal connu ; chassées pendant des siècles, elles sont aujourd'hui protégées.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Des mammifères, pas des poissons.</b> Les baleines respirent par un évent au sommet du crâne, ont le sang chaud, une épaisse couche de graisse et nourrissent leur petit avec du lait. Elles descendent de mammifères terrestres partis vers la mer il y a environ 50 millions d'années ; leurs plus proches parents vivants sont les hippopotames.</li>
+    <li><b>Deux grandes familles.</b> Les baleines « vraies », ou mysticètes, n'ont pas de dents mais des fanons qui filtrent le krill. Les odontocètes, comme le cachalot, ont des dents et chassent calmars et poissons en se repérant par écho.</li>
+    <li><b>Du harpon à la protection.</b> Chassées pour leur huile, leurs fanons et leur viande, plusieurs espèces ont frôlé l'extinction au XX<sup>e</sup> siècle. Un moratoire international sur la chasse commerciale s'applique depuis 1986, et certaines populations se reconstituent.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧭</span>L'année d'une baleine à fanons</h2>
+  <svg viewBox="0 0 900 450" role="img" aria-label="Schéma du cycle annuel d'une baleine à fanons. L'été, dans les eaux polaires, elle mange énormément de krill et accumule de la graisse. À l'automne, elle part vers les tropiques, sur des milliers de kilomètres, souvent sans manger. L'hiver, dans les eaux tropicales, elle s'accouple, met bas et allaite ; la mère jeûne. Au printemps, elle revient vers les pôles.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+    </defs>
+    <text class="t" x="20" y="28">Le grand aller-retour annuel (schéma général, valable pour la plupart des espèces)</text>
+    <!-- boîte polaire -->
+    <rect x="20" y="50" width="290" height="290" rx="14" fill="var(--coldbg)" stroke="var(--cold)" stroke-width="2"/>
+    <text class="hc" x="165" y="82" text-anchor="middle">❄ Eaux polaires</text>
+    <text class="s" x="165" y="104" text-anchor="middle">l'été : la saison des repas</text>
+    <text class="b" x="40" y="148">Repas géants</text>
+    <text class="s" x="40" y="170">krill, plancton, petits poissons</text>
+    <text class="s" x="40" y="191">rorqual bleu : ≈ 1 tonne</text>
+    <text class="s" x="40" y="211">de krill par jour en moyenne</text>
+    <text class="b" x="40" y="255">Réserves de graisse</text>
+    <text class="s" x="40" y="277">lard jusqu'à 28 cm d'épaisseur,</text>
+    <text class="s" x="40" y="297">jusqu'à la moitié du poids</text>
+    <text class="s" x="40" y="317">du corps</text>
+    <!-- boîte tropicale -->
+    <rect x="590" y="50" width="290" height="290" rx="14" fill="var(--warmbg)" stroke="var(--warm)" stroke-width="2"/>
+    <text class="hw" x="735" y="82" text-anchor="middle">☀ Eaux tropicales</text>
+    <text class="s" x="735" y="104" text-anchor="middle">l'hiver : la saison des naissances</text>
+    <text class="b" x="610" y="148">Accouplements, naissances</text>
+    <text class="s" x="610" y="170">le baleineau naît avec peu de</text>
+    <text class="s" x="610" y="191">graisse : l'eau chaude le protège</text>
+    <text class="s" x="610" y="211">du froid</text>
+    <text class="b" x="610" y="255">Allaitement</text>
+    <text class="s" x="610" y="277">lait si gras qu'il a la</text>
+    <text class="s" x="610" y="297">consistance d'un dentifrice ;</text>
+    <text class="s" x="610" y="317">la mère, elle, jeûne</text>
+    <!-- flèches -->
+    <path d="M318 150 Q450 70 582 150" fill="none" stroke="var(--cl)" stroke-width="3" marker-end="url(#am)"/>
+    <path d="M582 250 Q450 330 318 250" fill="none" stroke="var(--cl)" stroke-width="3" marker-end="url(#am)"/>
+    <text class="b" x="450" y="148" text-anchor="middle">Automne</text>
+    <text class="s" x="450" y="168" text-anchor="middle">cap sur les tropiques</text>
+    <text class="h" x="450" y="204" text-anchor="middle">des milliers de km</text>
+    <text class="s" x="450" y="224" text-anchor="middle">souvent sans s'alimenter</text>
+    <text class="b" x="450" y="318" text-anchor="middle">Printemps</text>
+    <text class="s" x="450" y="338" text-anchor="middle">retour vers les pôles</text>
+    <!-- bandeau bas -->
+    <rect x="20" y="362" width="860" height="72" rx="12" class="chip"/>
+    <text class="b" x="40" y="391">Reproduction lente</text>
+    <text class="s" x="40" y="415">gestation ≈ 12 mois · un seul petit, tous les 2 à 3 ans · sevrage vers 11 mois · maturité vers 7-10 ans</text>
+  </svg>
+  <p class="cap">Schéma simplifié. Les dates exactes des migrations restent mal connues pour beaucoup d'espèces ; la baleine franche australe, par exemple, met bas en Patagonie ou en Nouvelle-Zélande, hors des tropiques.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Groupe</dt><dd>Cétacés (comme les dauphins et les marsouins)</dd>
+    <dt>Espèces</dt><dd>Au moins 86 espèces de cétacés reconnues, dont une quinzaine de mysticètes</dd>
+    <dt>Le plus grand</dt><dd>Rorqual bleu : environ 30 m et jusqu'à 190 tonnes</dd>
+    <dt>Le plus petit</dt><dd>Cachalot nain : 2,6 m et 135 kg</dd>
+    <dt>Le plus rapide</dt><dd>Rorqual commun : jusqu'à 47 km/h</dd>
+    <dt>Plongée record</dt><dd>Cachalot : jusqu'à 90 minutes sous l'eau</dd>
+    <dt>Doyenne</dt><dd>Baleine boréale : plus de 200 ans estimés</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🐋</span>Fanons ou dents ?</h2>
+  <table class="cmp">
+    <thead><tr><th></th><th>Mysticètes</th><th>Odontocètes</th></tr></thead>
+    <tbody>
+      <tr><th>Bouche</th><td>Fanons en kératine (comme nos ongles)</td><td>Dents coniques</td></tr>
+      <tr><th>Évents</th><td>Deux</td><td>Un seul</td></tr>
+      <tr><th>Repas</th><td>Filtrent krill et plancton</td><td>Chassent calmars et poissons</td></tr>
+      <tr><th>Exemples</th><td>Rorqual bleu, baleine à bosse, baleine franche, baleine grise</td><td>Cachalot, béluga, narval, baleines à bec</td></tr>
+    </tbody>
+  </table>
+  <p class="cap">Les deux lignées se sont séparées il y a environ 34 millions d'années.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>≈ 49 Ma</b><span>Premiers cétacés à aller en mer, comme <i>Ambulocetus</i>, encore pourvu de pattes (Ma : millions d'années avant notre ère).</span></li>
+    <li><b>≈ 34 Ma</b><span>Séparation des baleines à fanons et des baleines à dents ; les pattes arrière ont disparu.</span></li>
+    <li><b>≈ 6000 av. J.-C.</b><span>Gravures rupestres de Bangudae (Corée du Sud) : un tiers des quelque 300 animaux représentés sont des baleines (datées entre 7000 et 3500 av. J.-C.).</span></li>
+    <li><b>XI<sup>e</sup> siècle</b><span>Les Basques chassent la baleine en mer ; au XVI<sup>e</sup> siècle, ils vont jusqu'à Terre-Neuve.</span></li>
+    <li><b>1851</b><span>Herman Melville publie <i>Moby Dick</i>, inspiré d'un vrai cachalot albinos, « Mocha Dick ».</span></li>
+    <li><b>1946</b><span>Création de la Commission baleinière internationale (CBI), chargée de fixer des quotas de chasse.</span></li>
+    <li><b>1966</b><span>La chasse du rorqual bleu, presque exterminé, est totalement interdite.</span></li>
+    <li><b>1982 → 1986</b><span>La CBI vote un moratoire sur la chasse commerciale, appliqué à partir de 1986. La Norvège, l'Islande et le Japon (sorti de la CBI en 2019) pratiquent encore la chasse.</span></li>
+  </ul>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🦴</span>De la terre à la mer</h2>
+  <svg viewBox="0 0 900 250" role="img" aria-label="Frise de l'évolution des baleines, non à l'échelle : vers 49 millions d'années, Ambulocetus vit entre terre et eau ; vers 43 millions d'années, Protocetus a un corps profilé et une nageoire caudale ; vers 35 millions d'années, chez Basilosaurus, les bras sont devenus des nageoires ; vers 34 millions d'années, séparation entre baleines à fanons et à dents et disparition des pattes arrière ; aujourd'hui, il reste chez certaines espèces des os vestigiaux de pattes arrière.">
+    <text class="t" x="20" y="28">Les grandes étapes, en millions d'années (Ma), non à l'échelle</text>
+    <path d="M40 90 H860" stroke="var(--c)" stroke-width="4" marker-end="url(#am2)" opacity=".7"/>
+    <defs><marker id="am2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker></defs>
+    <g text-anchor="middle">
+      <circle class="dot" cx="110" cy="90" r="9"/><text class="h" x="110" y="68">≈ 49 Ma</text>
+      <text class="b" x="110" y="130">Ambulocetus</text><text class="s" x="110" y="152">entre terre et eau ;</text><text class="s" x="110" y="172">il entend par</text><text class="s" x="110" y="192">la mâchoire</text>
+      <circle class="dot" cx="280" cy="90" r="9"/><text class="h" x="280" y="68">≈ 43 Ma</text>
+      <text class="b" x="280" y="130">Protocetus</text><text class="s" x="280" y="152">corps profilé,</text><text class="s" x="280" y="172">nageoire caudale</text>
+      <circle class="dot" cx="450" cy="90" r="9"/><text class="h" x="450" y="68">≈ 35 Ma</text>
+      <text class="b" x="450" y="130">Basilosaurus</text><text class="s" x="450" y="152">les bras sont</text><text class="s" x="450" y="172">devenus nageoires</text>
+      <circle class="dot" cx="620" cy="90" r="9"/><text class="h" x="620" y="68">≈ 34 Ma</text>
+      <text class="b" x="620" y="130">Deux lignées</text><text class="s" x="620" y="152">fanons d'un côté,</text><text class="s" x="620" y="172">dents de l'autre ;</text><text class="s" x="620" y="192">plus de pattes arrière</text>
+      <circle class="dot" cx="790" cy="90" r="9"/><text class="h" x="790" y="68">Aujourd'hui</text>
+      <text class="b" x="790" y="130">Des traces</text><text class="s" x="790" y="152">os vestigiaux de</text><text class="s" x="790" y="172">pattes chez certaines</text><text class="s" x="790" y="192">espèces</text>
+    </g>
+    <text class="s" x="20" y="235">Autres transformations : narines migrées vers le haut du crâne (l'évent), membres avant à quatre doigts sous la nageoire.</text>
+  </svg>
+  <p class="cap">L'évolution des baleines est l'un des exemples les mieux documentés par les fossiles du passage de la terre à l'eau.</p>
+</section>
+
+<section class="card full" id="photos">
+  <h2><span class="ico">📷</span>En images</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Humpback_whale_bubble_net_feeding_Christin_Khan_NOAA.jpg/1280px-Humpback_whale_bubble_net_feeding_Christin_Khan_NOAA.jpg" alt="Vue aérienne de la mer bleu sombre : une baleine à bosse sort la tête de l'eau, gueule ouverte, au centre d'un large anneau de bulles turquoise et d'écume blanche." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Baleine à bosse pêchant au « filet de bulles » : elle encercle un banc de poissons d'un rideau de bulles, puis remonte la bouche ouverte au centre. Photo : Christin Khan, NOAA, 7 juillet 2013, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Humpback_whale_bubble_net_feeding_Christin_Khan_NOAA.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3d/Baleine_%C3%A0_bosse_et_son_baleineau_2.jpg/1280px-Baleine_%C3%A0_bosse_et_son_baleineau_2.jpg" alt="En pleine mer agitée, une baleine à bosse adulte jaillit presque entièrement hors de l'eau, dans une gerbe d'écume, sa longue nageoire pectorale blanche déployée ; à côté, le dos sombre de son baleineau affleure à la surface." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Une baleine à bosse saute hors de l'eau près de son baleineau, 18 octobre 2015. Photo : Jérémie Silvestro, licence CC BY-SA 4.0, <a href="https://commons.wikimedia.org/wiki/File:Baleine_%C3%A0_bosse_et_son_baleineau_2.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Quelques grandes figures</h2>
+  <div class="mini">
+    <div><h3>Le rorqual bleu</h3><p>Ou baleine bleue : le plus grand animal connu. Son cœur pèse environ 180 kg ; il se nourrit presque uniquement de krill.</p></div>
+    <div><h3>La baleine à bosse</h3><p>Célèbre pour les longs chants des mâles et ses sauts spectaculaires ; ses poumons contiennent environ 5 000 litres d'air.</p></div>
+    <div><h3>Le cachalot</h3><p>Le plus grand prédateur à dents : il plonge très profond pour chasser le calmar et possède le plus lourd cerveau du règne animal (7,8 kg).</p></div>
+    <div><h3>La baleine boréale</h3><p>Vit dans l'Arctique, sous une graisse très épaisse ; c'est sans doute le mammifère qui vit le plus longtemps.</p></div>
+    <div><h3>La baleine franche de l'Atlantique Nord</h3><p>Lente et proche des côtes, elle a été si chassée qu'il en reste moins de 500 : elle est en danger critique.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une vie de mammifère dans l'eau.</b> Une baleine doit remonter respirer : elle expire par l'évent, ce qui forme le « souffle » visible de loin, puis inspire avant de replonger. Pour tenir longtemps sous l'eau, elle ralentit son cœur (jusqu'à 2 battements par minute chez le rorqual bleu en profondeur) et stocke l'oxygène dans ses muscles. Comme elle respire consciemment, elle ne peut pas dormir profondément : en captivité, on a observé des cétacés à dents qui dorment avec une seule moitié du cerveau à la fois.</p>
+  <p><b>Manger petit pour devenir géant.</b> Les mysticètes avalent d'énormes gorgées d'eau en dilatant les plis de leur gorge, puis la chassent à travers les fanons, sorte de peigne qui retient le krill. Les odontocètes, eux, émettent des clics depuis le « melon », un organe graisseux du front, et écoutent l'écho pour localiser leurs proies dans l'obscurité, comme les chauves-souris. Le rorqual bleu émet aussi des sons très graves, entre 8 et 25 hertz, parmi les plus puissants du monde animal.</p>
+  <p><b>La grande chasse.</b> Des Inuits aux Basques, les peuples côtiers chassent la baleine depuis des millénaires. Aux XVIII<sup>e</sup> et XIX<sup>e</sup> siècles, l'industrie baleinière européenne puis américaine fournit l'huile des lampes, les fanons des corsets et l'ambre gris des parfums. Avec les navires-usines du XX<sup>e</sup> siècle, les prises explosent et plusieurs espèces s'effondrent. La CBI impose des quotas en 1946, protège le rorqual bleu en 1966, puis décrète le moratoire de 1986. Les peuples autochtones gardent un droit de chasse de subsistance encadré.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les baleines fertilisent l'océan : elles se nourrissent en profondeur et rejettent en surface des excréments riches en fer et en azote qui nourrissent le plancton. Dans le golfe du Maine, cet apport dépasserait celui de tous les fleuves réunis. À leur mort, leur carcasse coule et nourrit pendant des décennies des centaines d'espèces des grands fonds.</p>
+  <p>Les menaces ont changé : collisions avec les navires, filets de pêche, pollution, sonar militaire et réchauffement des eaux polaires. L'observation des baleines, elle, attirait déjà 13 millions de personnes en 2008.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Un baleineau de rorqual bleu mesure 6 à 7 m à la naissance, pèse 2 à 3 tonnes et grossit d'environ 90 kg par jour.</li>
+    <li>En 2007, on a retrouvé dans une baleine boréale chassée en Alaska une pointe de harpon fabriquée vers 1880 : elle avait plus de 115 ans. D'autres analyses ont estimé l'âge d'un mâle à environ 211 ans.</li>
+    <li>Le chant des baleines à bosse change au fil des saisons, et un même chant peut se répandre d'une population à l'autre à travers un océan.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« L'orque est une baleine. »</b> Non : en français, l'orque est un grand dauphin. « Baleine tueuse » est une traduction maladroite de l'anglais <i>killer whale</i>, où <i>whale</i> désigne tous les grands cétacés.</li>
+    <li><b>« Le cachalot est une baleine. »</b> Par abus de langage seulement : au sens strict, les baleines sont les cétacés à fanons, et le cachalot a des dents.</li>
+    <li><b>« La baleine crache de l'eau. »</b> Le souffle est surtout de l'air expiré, chaud et humide, qui forme un nuage de vapeur en sortant ; sa forme permet d'identifier l'espèce.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Cétacés</b></dt><dd style="margin:0 0 8px">Mammifères entièrement marins : baleines, cachalots, dauphins, marsouins.</dd>
+    <dt><b>Fanons</b></dt><dd style="margin:0 0 8px">Lames de kératine fixées à la mâchoire supérieure, qui servent de filtre.</dd>
+    <dt><b>Évent</b></dt><dd style="margin:0 0 8px">Narine située sur le dessus de la tête, qui permet de respirer en surface.</dd>
+    <dt><b>Krill</b></dt><dd style="margin:0 0 8px">Petits crustacés, de quelques centimètres, qui vivent en bancs immenses.</dd>
+    <dt><b>Écholocation</b></dt><dd style="margin:0 0 8px">Repérage par l'écho de sons émis, utilisé par les cétacés à dents.</dd>
+    <dt><b>Moratoire</b></dt><dd style="margin:0">Suspension décidée pour une durée indéterminée, ici celle de la chasse commerciale.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le plus grand animal connu n'est pas un dinosaure : c'est le rorqual bleu, qui vit aujourd'hui. Et son plus proche cousin sur la terre ferme, c'est l'hippopotame. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. En quelle matière sont faits les fanons ?</summary><p>En kératine, la même protéine que nos ongles et nos cheveux.</p></details>
+  <details><summary>2. Quel est le plus proche parent vivant des baleines ?</summary><p>L'hippopotame : les cétacés descendent de mammifères terrestres à sabots.</p></details>
+  <details><summary>3. Pourquoi beaucoup de baleines à fanons migrent-elles chaque année ?</summary><p>Elles se nourrissent l'été dans les eaux polaires, riches en krill, et rejoignent l'hiver les eaux tropicales pour s'accoupler et mettre bas.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Moby Dick</i> d'Herman Melville (1851), le grand roman de la chasse au cachalot.</li>
+    <li><b>Voir :</b> les squelettes de cétacés de la Galerie de paléontologie et d'anatomie comparée, au Jardin des Plantes à Paris.</li>
+    <li><b>Observer :</b> le sanctuaire Pelagos, en Méditerranée entre la Provence, la Corse et la Ligurie, fréquenté par le rorqual commun et le cachalot.</li>
+    <li><b>Fiches liées à faire :</b> les dauphins · le krill et le plancton · <i>Moby Dick</i></li>
+    <li><b>Voir aussi :</b> <a href="theorie-de-l-evolution-darwin.html">La théorie de l'évolution de Darwin</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Baleine">Wikipédia – Baleine</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Whale">Wikipedia – Whale</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Blue_whale">Wikipedia – Blue whale</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Bowhead_whale">Wikipedia – Bowhead whale</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/International_Whaling_Commission">Wikipedia – International Whaling Commission</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
