@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'escalade</title>
+<meta name="description" content="Fiche de culture générale : l'escalade, née de l'alpinisme à la fin du XIXe siècle, devenue sport olympique en 2021 ; disciplines, assurage, cotations et grandes dates.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#e0503d;--c2:light-dark(#fdecea,#2a1816);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#fdf1ef,#2c1b19);--cl:light-dark(#b93a29,#f2907f);--rock:light-dark(#e3d8c4,#3f392f);--rock2:light-dark(#c9b896,#6e6252);--rope:light-dark(#d2402c,#ff8a78);--gear:light-dark(#4a4f63,#c9cbd8)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .rock{fill:var(--rock);stroke:var(--rock2);stroke-width:2}
+.fig .rope{fill:none;stroke:var(--rope);stroke-width:3;stroke-linejoin:round}
+.fig .gear{fill:none;stroke:var(--gear);stroke-width:2.5;stroke-linecap:round}
+.fig .bolt{fill:var(--gear)}
+.fig .man{fill:none;stroke:var(--ink);stroke-width:3;stroke-linecap:round}
+.fig .ground{stroke:var(--mute);stroke-width:2}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sport &amp; Loisirs · Sports de montagne</span>
+  <h1>L'escalade</h1>
+  <p><b>En une phrase :</b> l'art de gravir une paroi, rocher ou mur artificiel, à la force des doigts et des pieds, la corde ne servant qu'à se protéger ; née de l'alpinisme à la fin du XIX<sup>e</sup> siècle, elle est devenue sport olympique aux Jeux de Tokyo.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Grimper pour grimper.</b> D'abord simple moyen d'atteindre un sommet, l'escalade devient une activité à part entière en 1886, quand un Anglais gravit une aiguille rocheuse de 20 m pour le seul plaisir du geste.</li>
+    <li><b>Trois façons de s'affronter à la paroi.</b> La <i>difficulté</i> (une longue voie avec corde, le plus haut possible), le <i>bloc</i> (des passages courts et durs, sans corde, au-dessus de tapis) et la <i>vitesse</i> (un mur standard de 15 m, le plus vite possible).</li>
+    <li><b>Du rocher aux salles et aux Jeux.</b> Démocratisée dans les années 1980 grâce aux points d'ancrage fixes et aux murs artificiels, l'escalade entre aux Jeux olympiques en 2021 ; à Los Angeles en 2028, chaque discipline aura ses propres médailles.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧗</span>Comment la corde protège le grimpeur</h2>
+  <svg viewBox="0 0 900 530" role="img" aria-label="Deux schémas d'assurage. À gauche, en tête : le grimpeur monte avec la corde et la clippe au fur et à mesure dans des dégaines fixées aux points d'ancrage ; s'il tombe alors qu'il est à une distance d au-dessus de son dernier point, il chute d'au moins deux fois d, plus l'étirement de la corde ; l'assureur, au sol, donne du mou et bloque la corde. À droite, en moulinette : la corde passe déjà par le relais en haut de la voie ; le grimpeur est assuré par le haut et ne descend presque pas s'il tombe.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+      <marker id="ag" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--mute)"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Assurer une chute : deux méthodes (schéma simplifié)</text>
+    <text class="h" x="20" y="58">① En tête : le grimpeur emmène la corde</text>
+    <text class="h" x="500" y="58">② En moulinette</text>
+    <line x1="480" y1="44" x2="480" y2="480" stroke="var(--line)" stroke-width="2"/>
+
+    <!-- PANNEAU 1 -->
+    <rect class="rock" x="200" y="80" width="110" height="390" rx="6"/>
+    <!-- relais -->
+    <circle class="bolt" cx="243" cy="96" r="4"/><circle class="bolt" cx="267" cy="96" r="4"/>
+    <path class="gear" d="M243 96 L255 112 L267 96"/>
+    <text class="b" x="360" y="100">Relais</text>
+    <text class="s" x="360" y="118">2 points reliés</text>
+    <path d="M354 100 H280" stroke="var(--mute)" stroke-width="1.5" marker-end="url(#ag)"/>
+    <!-- points d'ancrage + dégaines -->
+    <g>
+      <circle class="bolt" cx="230" cy="412" r="4"/><path class="gear" d="M230 412 V428"/>
+      <circle class="bolt" cx="275" cy="352" r="4"/><path class="gear" d="M275 352 V368"/>
+      <circle class="bolt" cx="235" cy="292" r="4"/><path class="gear" d="M235 292 V308"/>
+      <circle class="bolt" cx="270" cy="232" r="4"/><path class="gear" d="M270 232 V248"/>
+    </g>
+    <!-- corde : assureur -> dégaines -> grimpeur -->
+    <path class="rope" d="M150 440 L230 428 L275 368 L235 308 L270 248 L258 176"/>
+    <!-- grimpeur (pictogramme) -->
+    <g class="man">
+      <circle cx="258" cy="140" r="8"/>
+      <path d="M258 148 V176 M258 156 L242 142 M258 156 L272 136 M258 176 L246 196 M258 176 L272 190"/>
+    </g>
+    <text class="b" x="360" y="158">Grimpeur</text>
+    <text class="s" x="360" y="176">encordé au baudrier</text>
+    <text class="s" x="360" y="194">(nœud en huit)</text>
+    <!-- distance d -->
+    <path d="M188 176 V248" stroke="var(--ink)" stroke-width="1.5"/>
+    <path d="M182 176 H194 M182 248 H194" stroke="var(--ink)" stroke-width="1.5"/>
+    <text class="h" x="176" y="218" text-anchor="end">d</text>
+    <!-- chute -->
+    <path d="M335 180 V318" stroke="var(--cl)" stroke-width="2.5" stroke-dasharray="6 5" marker-end="url(#ar)"/>
+    <text class="b" x="360" y="252">Chute ≥ 2 × d</text>
+    <text class="s" x="360" y="270">+ étirement de la corde</text>
+    <!-- dégaine -->
+    <text class="b" x="360" y="356">Dégaine</text>
+    <text class="s" x="360" y="374">relie la corde au</text>
+    <text class="s" x="360" y="392">point d'ancrage</text>
+    <path d="M354 360 H286" stroke="var(--mute)" stroke-width="1.5" marker-end="url(#ag)"/>
+    <!-- corde -->
+    <text class="b" x="20" y="290">Corde dynamique</text>
+    <text class="s" x="20" y="308">elle s'étire</text>
+    <text class="s" x="20" y="326">pour amortir</text>
+    <text class="s" x="20" y="344">le choc</text>
+    <!-- assureur -->
+    <g class="man">
+      <circle cx="140" cy="418" r="8"/>
+      <path d="M140 426 V450 M140 434 L152 440 M140 434 L128 444 M140 450 L132 470 M140 450 L148 470"/>
+    </g>
+    <text class="b" x="20" y="392">Assureur</text>
+    <text class="s" x="20" y="410">donne du mou,</text>
+    <text class="s" x="20" y="428">bloque la corde</text>
+    <text class="s" x="20" y="446">si le grimpeur</text>
+    <text class="s" x="20" y="464">tombe</text>
+    <line class="ground" x1="20" y1="471" x2="460" y2="471"/>
+
+    <!-- PANNEAU 2 -->
+    <rect class="rock" x="600" y="80" width="90" height="390" rx="6"/>
+    <circle class="bolt" cx="633" cy="96" r="4"/><circle class="bolt" cx="657" cy="96" r="4"/>
+    <path class="gear" d="M633 96 L645 112 L657 96"/>
+    <path class="rope" d="M652 306 L645 112 L548 438"/>
+    <g class="man">
+      <circle cx="652" cy="270" r="8"/>
+      <path d="M652 278 V306 M652 286 L636 272 M652 286 L666 268 M652 306 L640 326 M652 306 L666 320"/>
+    </g>
+    <g class="man">
+      <circle cx="540" cy="418" r="8"/>
+      <path d="M540 426 V450 M540 434 L552 440 M540 434 L528 444 M540 450 L532 470 M540 450 L548 470"/>
+    </g>
+    <text class="b" x="710" y="100">Relais</text>
+    <text class="s" x="710" y="118">la corde y passe</text>
+    <text class="s" x="710" y="136">avant le départ</text>
+    <text class="b" x="710" y="270">Grimpeur</text>
+    <text class="s" x="710" y="288">toujours assuré</text>
+    <text class="s" x="710" y="306">par le haut</text>
+    <text class="b" x="710" y="380">S'il tombe…</text>
+    <text class="s" x="710" y="398">la corde est déjà</text>
+    <text class="s" x="710" y="416">tendue : il descend</text>
+    <text class="s" x="710" y="434">à peine</text>
+    <line class="ground" x1="500" y1="471" x2="880" y2="471"/>
+    <text class="s" x="540" y="492" text-anchor="middle">assureur</text>
+
+    <text class="s" x="20" y="520">La moulinette sert à débuter ou à « travailler » une voie ; une voie n'est vraiment « réussie » qu'en tête.</text>
+  </svg>
+  <p class="cap">Pictogrammes et distances non à l'échelle. En bloc, il n'y a ni corde ni baudrier : on chute sur des tapis épais (crash pads), guidé par un partenaire qui « pare ».</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Autres noms</dt><dd>Grimpe ; « varappe » (désuet)</dd>
+    <dt>Naissance</dt><dd>1886, Napes Needle (Lake District, Angleterre)</dd>
+    <dt>Fédération</dt><dd>Fédération internationale d'escalade (IFSC), fondée en 2007</dd>
+    <dt>Disciplines</dt><dd>Difficulté, bloc, vitesse ; aussi grande voie, escalade traditionnelle, solo</dd>
+    <dt>Olympique</dt><dd>Depuis Tokyo 2020 (disputés en 2021)</dd>
+    <dt>Cotation</dt><dd>En France, de 3 à 9c ; la vraie escalade commence vers le 4</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🎒</span>Le matériel</h2>
+  <ul class="list">
+    <li><b>Chaussons</b> à semelle adhérente et <b>magnésie</b> contre la transpiration des mains : c'est tout, en bloc, avec un tapis.</li>
+    <li><b>Baudrier</b>, <b>corde dynamique</b> et <b>dégaines</b> pour les voies.</li>
+    <li><b>Système d'assurage</b> : un frein (descendeur en huit, nœud de demi-cabestan) ou un appareil autobloquant.</li>
+    <li><b>Casque</b>, contre les chutes de pierres ; <b>coinceurs</b> et sangles en escalade traditionnelle.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1492</b><span>Antoine de Ville atteint le sommet du mont Aiguille (Vercors) : première ascension reconnue de l'histoire de l'alpinisme.</span></li>
+    <li><b>1886</b><span>Walter Parry Haskett Smith gravit Napes Needle, piton rocheux de 20 m : l'escalade devient une fin en soi.</span></li>
+    <li><b>1932</b><span>Fondation à Chamonix de l'Union internationale des associations d'alpinisme (UIAA).</span></li>
+    <li><b>1985</b><span>Première compétition moderne, sur les falaises de Bardonecchia (Italie), devant 6 000 spectateurs. La France organise l'année suivante la première épreuve en salle, à Vaulx-en-Velin.</span></li>
+    <li><b>1991</b><span>L'Allemand Wolfgang Güllich réussit <i>Action directe</i>, première voie du 9<sup>e</sup> degré.</span></li>
+    <li><b>1993</b><span>L'Américaine Lynn Hill réussit la première ascension en libre de <i>The Nose</i>, 1 000 m sur El Capitan (Yosemite).</span></li>
+    <li><b>2007</b><span>Création de la Fédération internationale d'escalade, qui succède à l'UIAA pour les compétitions.</span></li>
+    <li><b>2021 → 2028</b><span>Entrée aux Jeux de Tokyo (un seul classement combiné), deux épreuves à Paris en 2024, trois à Los Angeles en 2028.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les disciplines</h2>
+  <div class="mini">
+    <div><h3>La difficulté</h3><p>Une voie d'au moins 12 m, grimpée en tête et à vue, en un seul essai : le gagnant est celui qui monte le plus haut.</p></div>
+    <div><h3>Le bloc</h3><p>Des « problèmes » de quelques mouvements sur un mur bas, sans corde ; plusieurs essais permis dans un temps limité. L'explosivité prime.</p></div>
+    <div><h3>La vitesse</h3><p>Un mur de 15 m incliné de 5°, aux prises identiques partout dans le monde. Records du monde : 4,58 s chez les hommes et moins de 6 s chez les femmes depuis 2026 (Emma Hunt).</p></div>
+    <div><h3>La grande voie</h3><p>Une paroi de plusieurs longueurs, grimpée en cordée : on s'arrête à chaque relais pour assurer le second.</p></div>
+    <div><h3>Le solo intégral</h3><p>Sans corde ni protection, à ses risques et périls : une pratique extrême et marginale.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">📈</span>L'échelle des difficultés</h2>
+  <svg viewBox="0 0 900 260" role="img" aria-label="Échelle de cotation française, du 3 au 9c. Le niveau 4 marque le début de l'escalade proprement dite. Le 6e degré, proposé en 1925, passait pour la limite humaine. Premier 8a en 1979, premier 9a en 1991, premier 9c en 2017.">
+    <defs><linearGradient id="gr" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#f6c1b8"/><stop offset="1" stop-color="#e0503d"/></linearGradient></defs>
+    <text class="t" x="20" y="26">La cotation française : un chiffre, une lettre (a, b, c), parfois un « + »</text>
+    <rect x="40" y="100" width="820" height="26" rx="13" fill="url(#gr)"/>
+    <g text-anchor="middle">
+      <text class="b" x="70" y="150">3</text><text class="b" x="187" y="150">4</text><text class="b" x="304" y="150">5</text><text class="b" x="421" y="150">6</text><text class="b" x="538" y="150">7</text><text class="b" x="655" y="150">8</text><text class="b" x="772" y="150">9</text>
+      <text class="b" x="846" y="150">9c</text>
+    </g>
+    <g stroke="var(--ink)" stroke-width="2">
+      <path d="M187 92 V100"/><path d="M421 92 V100"/><path d="M655 158 V176"/><path d="M772 158 V224"/><path d="M846 92 V100"/>
+    </g>
+    <g text-anchor="middle">
+      <text class="b" x="187" y="66">Début de l'escalade</text><text class="s" x="187" y="84">au sens propre</text>
+      <text class="b" x="421" y="66">1925 : échelle de Welzenbach</text><text class="s" x="421" y="84">le 6 passe pour la limite humaine</text>
+      <text class="b" x="760" y="66">2017 : premier 9c</text><text class="s" x="760" y="84"><tspan>Silence</tspan>, Adam Ondra (Norvège)</text>
+      <text class="b" x="640" y="196">1979 : premier 8a</text><text class="s" x="640" y="214">Grand Illusion, États-Unis</text>
+      <text class="b" x="764" y="240" text-anchor="end">1991 : premier 9a</text>
+    </g>
+  </svg>
+  <p class="cap">Graduations régulières par commodité : en réalité, chaque degré supérieur est beaucoup plus dur que le précédent. D'autres pays utilisent leurs propres échelles (américaine, britannique…).</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>De l'alpinisme au sport.</b> Pendant des siècles, grimper sert à atteindre un abri, une vue ou un sommet. À la fin du XIX<sup>e</sup> siècle, les alpinistes s'entraînent sur des rochers proches de chez eux, comme les blocs de Fontainebleau, les falaises du Salève ou celles de Dresde, et finissent par y trouver un intérêt en soi. Dans les années 1970, l'« escalade libre » s'impose : on n'utilise plus les pitons pour se hisser, seulement pour se protéger d'une chute.</p>
+  <p><b>Le grand essor.</b> Dans les années 1980, les points d'ancrage scellés (spits) rendent les voies plus sûres et naissent l'escalade sportive et les murs artificiels en ville. En France, le documentaire <i>La Vie au bout des doigts</i> (1982), consacré à Patrick Edlinger, fait découvrir ce sport au grand public. Les premières compétitions internationales suivent, malgré l'opposition de grimpeurs qui refusent l'esprit de compétition. L'URSS, elle, organisait des concours de vitesse dès 1947.</p>
+  <p><b>Un sport d'équilibre plus que de force.</b> Les jambes, bien plus puissantes que les bras, portent l'essentiel du poids. Les débutants apprennent la règle des « trois points d'appui » (deux pieds et une main, ou l'inverse) ; les experts enchaînent ensuite des mouvements dynamiques, jusqu'au « jeté » où le grimpeur lâche tout pour attraper une prise plus haute.</p>
+</section>
+
+<section class="card full" id="photos">
+  <h2><span class="ico">📷</span>Le berceau de l'alpinisme</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/1/16/Mont-Aiguille.jpg/1280px-Mont-Aiguille.jpg" alt="Le mont Aiguille, vu depuis une prairie fleurie : une montagne aux flancs boisés surmontée d'une grande table de calcaire gris aux parois verticales, sous un ciel bleu nuageux ; au premier plan, quelques fermes et des arbres." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Le mont Aiguille (Vercors, Isère), dont Antoine de Ville atteint le sommet le 28 juin 1492. Photo : Daniel Culsan, 24 mai 2010, licence CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Mont-Aiguille.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'escalade s'est installée en ville : les salles de bloc permettent de grimper sans matériel ni sortie en falaise. Son entrée aux Jeux a accéléré sa reconnaissance ; à Los Angeles en 2028, bloc, difficulté et vitesse distribueront chacun leurs médailles.</p>
+  <p>Elle pose aussi des questions d'accès aux sites naturels, de protection des falaises et d'éthique : faut-il équiper un rocher de points fixes ou n'y laisser aucune trace, comme le veut l'escalade traditionnelle ?</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Dans l'échelle imaginée par Willo Welzenbach, le niveau 1 correspondait en gros à se tenir debout : c'est pourquoi l'escalade ne commence vraiment qu'au 4.</li>
+    <li>Le record du monde de vitesse a perdu plus d'un quart de son temps depuis 2011, en passant de 6,26 s à 4,58 s chez les hommes.</li>
+    <li>Le « psicobloc » consiste à grimper sans corde au-dessus de l'eau profonde, par exemple à Majorque ou dans les Calanques de Marseille.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Tout est dans les bras. »</b> Non : un bon grimpeur se sert d'abord de ses pieds et de ses jambes et économise ses bras.</li>
+    <li><b>« Escalade à mains nues = sans corde. »</b> Non : l'expression désigne l'escalade libre, où le matériel ne sert qu'à se protéger. Sans aucune protection, c'est le solo intégral.</li>
+    <li><b>« Escalade et alpinisme, c'est pareil. »</b> L'alpinisme vise un sommet en montagne ; l'escalade s'intéresse à la paroi elle-même, souvent à quelques mètres du sol.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Voie</b></dt><dd style="margin:0 0 8px">Itinéraire défini sur une paroi ; une « longueur » est la portion entre deux relais.</dd>
+    <dt><b>Dégaine</b></dt><dd style="margin:0 0 8px">Deux mousquetons reliés par une sangle, entre le point d'ancrage et la corde.</dd>
+    <dt><b>Moulinette</b></dt><dd style="margin:0 0 8px">Escalade avec la corde déjà passée en haut de la voie.</dd>
+    <dt><b>À vue</b></dt><dd style="margin:0 0 8px">Réussir une voie du premier coup, sans l'avoir vue grimper ni reçu de conseils.</dd>
+    <dt><b>Crux</b></dt><dd style="margin:0 0 8px">Le passage le plus difficile d'une voie ou d'un bloc.</dd>
+    <dt><b>SAE</b></dt><dd style="margin:0">Structure artificielle d'escalade : mur de salle ou d'extérieur à prises vissées.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Au mur de vitesse, les prises sont placées exactement au même endroit partout dans le monde : c'est pour cela qu'on peut y battre des records, comme sur une piste d'athlétisme. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelles sont les trois disciplines de compétition ?</summary><p>La difficulté, le bloc et la vitesse.</p></details>
+  <details><summary>2. Pourquoi la corde d'escalade doit-elle être « dynamique » ?</summary><p>Parce qu'elle s'étire pour amortir le choc d'une chute, contrairement à une corde statique.</p></details>
+  <details><summary>3. Quelle ascension de 1886 est considérée comme la naissance de l'escalade ?</summary><p>Celle de Napes Needle, piton rocheux de 20 m du Lake District anglais, par Walter Parry Haskett Smith.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> <i>La Vie au bout des doigts</i> (Jean-Paul Janssen, 1982) et le documentaire <i>Free Solo</i> (2018).</li>
+    <li><b>Essayer :</b> une séance d'initiation en salle de bloc, ou les circuits balisés des blocs de Fontainebleau, classés par couleur de difficulté.</li>
+    <li><b>Visiter :</b> le mont Aiguille, dans le Vercors, berceau de l'alpinisme.</li>
+    <li><b>Fiches liées à faire :</b> l'alpinisme · la forêt de Fontainebleau · les Jeux olympiques modernes</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Escalade">Wikipédia – Escalade</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Speed_climbing">Wikipedia – Speed climbing</a></li>
+    <li><a href="https://www.planetmountain.com/en/news/interviews/adam-ondra-climbs-worlds-first-9c-at-flatanger-in-norway.html">Planetmountain – Adam Ondra climbs Silence, world's first 9c</a></li>
+    <li><a href="https://www.outside.fr/lescalade-aura-bien-ses-3-medailles-aux-jeux-olympiques-de-2028">Outside – L'escalade aura bien ses 3 médailles aux Jeux olympiques de 2028</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
