@@ -1,0 +1,319 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le réfrigérateur et la chaîne du froid</title>
+<meta name="description" content="Fiche de culture générale : comment fonctionne un réfrigérateur (cycle à compression de vapeur), son histoire de Perkins (1834) aux réfrigérateurs domestiques, et la chaîne du froid qui conserve aliments et médicaments.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#eceafb,#1d1c38);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f0fc,#22213f);--cl:light-dark(#4338ca,#a9a3f5);--cold:light-dark(#2f7fd6,#6fb0f5);--hot:light-dark(#d0661b,#f0954f);--box:light-dark(#f4f6fb,#20222f);--wall:light-dark(#8b8ea3,#666a80)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .hc{fill:var(--cold);font:600 14px Inter,sans-serif}
+.fig .hh{fill:var(--hot);font:600 14px Inter,sans-serif}
+.fig .n{fill:#fff;font:700 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none;opacity:.55}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Vie quotidienne</span>
+  <h1>Le réfrigérateur et la chaîne du froid</h1>
+  <p><b>En une phrase :</b> un réfrigérateur ne « fabrique » pas de froid : c'est une pompe à chaleur qui prend la chaleur des aliments et la rejette dans la cuisine, dernier maillon d'une chaîne du froid qui va du producteur à l'assiette.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Il déplace la chaleur.</b> Un fluide circule en boucle fermée : il s'évapore à l'intérieur en absorbant la chaleur, puis se condense à l'arrière en la rejetant. Le compresseur fait tourner le cycle.</li>
+    <li><b>Une invention du XIX<sup>e</sup> siècle, un objet du XX<sup>e</sup>.</b> La première machine à compression date de 1834 ; les premiers réfrigérateurs électriques domestiques apparaissent aux États-Unis en 1913 et se répandent à partir de la fin des années 1920.</li>
+    <li><b>Une chaîne qui ne doit jamais casser.</b> Du producteur au consommateur, les aliments frais restent entre 0 et 8 °C selon le produit, les surgelés à −18 °C. Une seule rupture suffit à laisser proliférer les bactéries.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">❄️</span>Comment marche un réfrigérateur</h2>
+  <svg viewBox="0 0 900 490" role="img" aria-label="Schéma du cycle frigorifique d'un réfrigérateur. Un fluide circule en boucle fermée entre quatre éléments : l'évaporateur, dans l'appareil, où le fluide s'évapore à basse pression en absorbant la chaleur des aliments ; le compresseur, qui comprime la vapeur et la réchauffe ; le condenseur, grille située à l'arrière, où la vapeur redevient liquide en cédant sa chaleur à la cuisine ; le détendeur, un tube très fin où la pression chute, ce qui refroidit le liquide avant qu'il retourne dans l'évaporateur.">
+    <defs>
+      <marker id="mc" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#2f7fd6"/></marker>
+      <marker id="mh" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d0661b"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le cycle frigorifique (schéma simplifié, températures indicatives)</text>
+    <!-- caisson -->
+    <rect x="40" y="56" width="290" height="380" rx="10" fill="var(--box)" stroke="var(--wall)" stroke-width="6"/>
+    <path d="M60 236 H310 M60 330 H310" stroke="var(--wall)" stroke-width="2" opacity=".6"/>
+    <!-- aliments -->
+    <g fill="var(--line)" stroke="var(--wall)" stroke-width="1.2">
+      <rect x="80" y="200" width="46" height="36" rx="4"/><rect x="140" y="212" width="34" height="24" rx="4"/><rect x="230" y="190" width="30" height="46" rx="6"/>
+      <rect x="90" y="292" width="60" height="38" rx="4"/><rect x="200" y="300" width="56" height="30" rx="4"/>
+    </g>
+    <text class="b" x="185" y="268" text-anchor="middle">Intérieur ≈ 4 °C</text>
+    <text class="s" x="185" y="400" text-anchor="middle">la paroi isolante limite</text>
+    <text class="s" x="185" y="419" text-anchor="middle">les entrées de chaleur</text>
+    <!-- chaleur des aliments vers évaporateur -->
+    <path d="M103 196 L103 156" stroke="#d0661b" stroke-width="2.5" marker-end="url(#mh)"/>
+    <path d="M245 186 L245 156" stroke="#d0661b" stroke-width="2.5" marker-end="url(#mh)"/>
+    <text class="hh" x="185" y="180" text-anchor="middle">chaleur</text>
+    <!-- évaporateur -->
+    <path d="M70 92 H300 V108 H70 V124 H300 V140" fill="none" stroke="var(--cold)" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="185" cy="72" r="12" fill="#2f7fd6"/><text class="n" x="185" y="77" text-anchor="middle">1</text>
+    <!-- conduite A : évaporateur -> compresseur (vapeur froide, basse pression) -->
+    <path d="M70 92 H54 V458 H420 V432" fill="none" stroke="var(--cold)" stroke-width="3.5" stroke-dasharray="7 5"/>
+    <path d="M200 458 H260" stroke="var(--cold)" stroke-width="3" marker-end="url(#mc)"/>
+    <text class="s" x="60" y="482">vapeur froide, basse pression</text>
+    <!-- compresseur -->
+    <rect x="370" y="380" width="110" height="52" rx="12" fill="var(--c)"/>
+    <text class="n" x="425" y="411" text-anchor="middle">2</text>
+    <!-- conduite B : compresseur -> condenseur (vapeur chaude, haute pression) -->
+    <path d="M480 406 H530 V150 H440 V164" fill="none" stroke="var(--hot)" stroke-width="3.5"/>
+    <path d="M530 330 V280" stroke="var(--hot)" stroke-width="3" marker-end="url(#mh)"/>
+    <!-- condenseur -->
+    <path d="M440 164 H470 V188 H410 V212 H470 V236 H410 V260 H470 V284 H410 V308 H470 V332 H440 V350" fill="none" stroke="var(--hot)" stroke-width="5" stroke-linejoin="round"/>
+    <circle cx="390" cy="150" r="12" fill="#d0661b"/><text class="n" x="390" y="155" text-anchor="middle">3</text>
+    <!-- conduite C : condenseur -> détendeur -> évaporateur (liquide) -->
+    <path d="M440 350 V362 H350 V140 H300" fill="none" stroke="var(--cl)" stroke-width="3"/>
+    <path d="M350 345 V305" stroke="var(--cl)" stroke-width="3" marker-end="url(#mc)"/>
+    <path d="M350 232 l-6 6 l12 6 l-12 6 l12 6 l-6 6" fill="none" stroke="var(--cl)" stroke-width="3" stroke-linejoin="round"/>
+    <circle cx="374" cy="247" r="12" fill="#6a5acd"/><text class="n" x="374" y="252" text-anchor="middle">4</text>
+    <!-- légende -->
+    <g transform="translate(570 0)">
+      <circle cx="12" cy="74" r="12" fill="#2f7fd6"/><text class="n" x="12" y="79" text-anchor="middle">1</text>
+      <text class="hc" x="32" y="79">Évaporateur (dans l'appareil)</text>
+      <text class="s" x="32" y="99">le liquide s'évapore à basse pression</text>
+      <text class="s" x="32" y="118">et absorbe la chaleur (≈ −25 °C)</text>
+      <circle cx="12" cy="152" r="12" fill="var(--c)"/><text class="n" x="12" y="157" text-anchor="middle">2</text>
+      <text class="b" x="32" y="157">Compresseur (moteur)</text>
+      <text class="s" x="32" y="177">comprime la vapeur, qui sort</text>
+      <text class="s" x="32" y="196">chaude (≈ 50 °C) et sous pression</text>
+      <circle cx="12" cy="230" r="12" fill="#d0661b"/><text class="n" x="12" y="235" text-anchor="middle">3</text>
+      <text class="hh" x="32" y="235">Condenseur (grille à l'arrière)</text>
+      <text class="s" x="32" y="255">la vapeur redevient liquide et</text>
+      <text class="s" x="32" y="274">cède sa chaleur à la cuisine</text>
+      <circle cx="12" cy="308" r="12" fill="#6a5acd"/><text class="n" x="12" y="313" text-anchor="middle">4</text>
+      <text class="b" x="32" y="313">Détendeur (tube capillaire)</text>
+      <text class="s" x="32" y="333">la pression chute : le liquide se</text>
+      <text class="s" x="32" y="352">refroidit, et le cycle recommence</text>
+      <text class="b" x="0" y="404">Bilan : la chaleur passe de</text>
+      <text class="b" x="0" y="423">l'intérieur vers la cuisine</text>
+    </g>
+  </svg>
+  <p class="cap">Le fluide frigorigène (aujourd'hui souvent de l'isobutane en Europe) ne s'use pas : il tourne indéfiniment dans le circuit fermé. Les températures sont des ordres de grandeur.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Principe</dt><dd>Pompe à chaleur à compression de vapeur</dd>
+    <dt>Compartiment frais</dt><dd>Moins de 5 °C (idéal : environ 4 °C)</dd>
+    <dt>Congélateur</dt><dd>−18 °C</dd>
+    <dt>Fluide actuel</dt><dd>Isobutane (R600a) chez la plupart des fabricants européens ; les CFC sont bannis</dd>
+    <dt>Consommation</dt><dd>Aux États-Unis, d'environ 1 800 kWh par an (1974) à environ 450 (2001)</dd>
+    <dt>Variantes</dt><dd>À absorption (silencieux, sans compresseur), à effet Peltier (glacières électriques)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧊</span>Où ranger quoi ?</h2>
+  <p>Les températures varient selon les zones de l'appareil :</p>
+  <ul class="list">
+    <li><b>Zone la plus froide</b> (souvent l'étagère au-dessus du bac à légumes) : viande et poisson frais.</li>
+    <li><b>Étagères du milieu</b> (4 à 5 °C) : laitages, œufs, restes, produits entamés.</li>
+    <li><b>Bac à légumes</b> (jusqu'à 10 °C) : fruits et légumes, que trop de froid abîme.</li>
+    <li><b>Porte</b>, la zone la moins froide : boissons, beurre, moutarde.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Avant 1800</b><span>On conserve au cellier et dans des glacières : des fosses isolées où l'on entasse la glace découpée l'hiver sur les étangs, entre des couches de paille.</span></li>
+    <li><b>1755-1756</b><span>L'Écossais William Cullen obtient un peu de glace en faisant évaporer de l'eau sous vide : premier froid artificiel.</span></li>
+    <li><b>1834</b><span>L'Américain Jacob Perkins construit, en Grande-Bretagne, la première machine frigorifique à compression de vapeur, à l'éther.</span></li>
+    <li><b>1851-1854</b><span>En Australie, James Harrison fabrique de la glace à la machine, puis refroidit brasseries et abattoirs.</span></li>
+    <li><b>1876</b><span>Carl von Linde brevette une machine à ammoniac fiable et efficace. Le navire <i>Le Frigorifique</i>, équipé selon les principes du Français Charles Tellier, entre en service.</span></li>
+    <li><b>1913</b><span>Premiers réfrigérateurs électriques domestiques aux États-Unis : le DOMELRE de Fred W. Wolf.</span></li>
+    <li><b>1927-1928</b><span>Le « Monitor-Top » de General Electric est le premier modèle largement diffusé. Thomas Midgley met au point les CFC (fréon), non toxiques, pour remplacer l'ammoniac et le dioxyde de soufre.</span></li>
+    <li><b>1987</b><span>Le protocole de Montréal organise l'abandon des CFC, qui détruisent la couche d'ozone.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Une machine à glace du XIX<sup>e</sup> siècle</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/AppareilCarr%C3%A9.jpg/1280px-AppareilCarr%C3%A9.jpg" alt="Gravure en noir et blanc d'une installation industrielle : à gauche, une chaudière en briques surmontée d'un dôme en cuivre ; au centre, une charpente portant cuves, cylindres et une grande roue ; à droite, un grand bac rectangulaire. Des tuyaux relient l'ensemble ; chaque élément porte une lettre de A à G." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Grand appareil de Ferdinand Carré pour fabriquer de la glace, une machine frigorifique à l'eau et à l'ammoniac. Gravure d'Auguste Jahandier dans <i>L'Eau</i> de Gaston Tissandier (2<sup>e</sup> édition, 1869). Domaine public, <a href="https://commons.wikimedia.org/wiki/File:AppareilCarr%C3%A9.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🚚</span>La chaîne du froid, maillon par maillon</h2>
+  <svg viewBox="0 0 900 266" role="img" aria-label="Les six maillons de la chaîne du froid : production, entrepôt frigorifique, camion frigorifique, magasin avec vitrine froide, trajet des courses en sac isotherme, et maison avec réfrigérateur et congélateur. Les produits frais restent entre 0 et 8 degrés selon le produit, les surgelés à moins 18 degrés ou moins, sans interruption. Le trajet des courses est un maillon fragile.">
+    <defs><marker id="ma" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6a5acd"/></marker></defs>
+    <text class="t" x="20" y="26">Six maillons, une seule règle : ne jamais interrompre le froid</text>
+    <g>
+      <rect x="20" y="50" width="124" height="62" rx="10" class="chip"/>
+      <text class="b" x="82" y="76" text-anchor="middle">Production</text><text class="s" x="82" y="96" text-anchor="middle">refroidissement</text>
+      <rect x="167" y="50" width="124" height="62" rx="10" class="chip"/>
+      <text class="b" x="229" y="76" text-anchor="middle">Entrepôt</text><text class="s" x="229" y="96" text-anchor="middle">frigorifique</text>
+      <rect x="314" y="50" width="124" height="62" rx="10" class="chip"/>
+      <text class="b" x="376" y="76" text-anchor="middle">Camion</text><text class="s" x="376" y="96" text-anchor="middle">frigorifique</text>
+      <rect x="461" y="50" width="124" height="62" rx="10" class="chip"/>
+      <text class="b" x="523" y="76" text-anchor="middle">Magasin</text><text class="s" x="523" y="96" text-anchor="middle">vitrine froide</text>
+      <rect x="608" y="50" width="124" height="62" rx="10" class="chip" style="stroke:#d0661b;stroke-width:2.5"/>
+      <text class="b" x="670" y="76" text-anchor="middle">Courses</text><text class="s" x="670" y="96" text-anchor="middle">sac isotherme</text>
+      <rect x="755" y="50" width="124" height="62" rx="10" class="chip"/>
+      <text class="b" x="817" y="76" text-anchor="middle">Maison</text><text class="s" x="817" y="96" text-anchor="middle">réfrigérateur</text>
+    </g>
+    <g stroke="#6a5acd" stroke-width="2.5">
+      <path d="M145 81 H164" marker-end="url(#ma)"/><path d="M292 81 H311" marker-end="url(#ma)"/><path d="M439 81 H458" marker-end="url(#ma)"/><path d="M586 81 H605" marker-end="url(#ma)"/><path d="M733 81 H752" marker-end="url(#ma)"/>
+    </g>
+    <path d="M620 122 Q670 136 720 122" fill="none" stroke="var(--hot)" stroke-width="2"/>
+    <text class="hh" x="670" y="154" text-anchor="middle">maillon fragile</text>
+    <rect x="20" y="176" width="860" height="10" rx="5" fill="#4fae9b" opacity=".75"/>
+    <text class="b" x="20" y="207">Produits frais : entre 0 et 8 °C selon le produit</text>
+    <text class="s" x="440" y="207">(poisson frais : 0 à 2 °C ; beaucoup de produits : 2 à 8 °C)</text>
+    <rect x="20" y="222" width="860" height="10" rx="5" fill="var(--cold)"/>
+    <text class="b" x="20" y="253">Surgelés : −18 °C ou moins, du début à la fin</text>
+  </svg>
+  <p class="cap">Le mot « chaîne » insiste sur la continuité : si un seul maillon faillit, tout le bénéfice des précédents est perdu.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>Le fluide frigorigène</h3><p>Liquide qui bout à très basse température : en s'évaporant, il « pompe » la chaleur.</p></div>
+    <div><h3>Le compresseur</h3><p>Le cœur de l'appareil : ce petit moteur fait circuler le fluide et remonte sa pression.</p></div>
+    <div><h3>L'isolation</h3><p>Liège dans les premiers modèles, laine de roche puis mousses : elle freine l'entrée de la chaleur.</p></div>
+    <div><h3>Le congélateur</h3><p>Compartiment à −18 °C : à cette température, les microbes ne se multiplient plus.</p></div>
+    <div><h3>L'enregistreur de température</h3><p>Petit boîtier qui suit chaque lot pour prouver que le froid n'a pas été interrompu.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Faire bouillir pour refroidir.</b> Quand un liquide s'évapore, il prend de la chaleur à ce qui l'entoure : c'est pour cela qu'on a froid en sortant du bain. Le réfrigérateur exploite ce phénomène en boucle. Son fluide bout à très basse température quand la pression est faible : il s'évapore donc dans les tubes de l'évaporateur, à l'intérieur, en prenant la chaleur des aliments. Le compresseur aspire cette vapeur et la comprime ; elle devient plus chaude que la cuisine et se condense dans la grille à l'arrière, en cédant sa chaleur. Un tube très fin fait ensuite chuter la pression, et le cycle recommence. C'est pour cela que l'arrière d'un frigo est tiède.</p>
+  <p><b>Pourquoi le froid conserve.</b> Les bactéries et les moisissures qui gâtent les aliments se multiplient beaucoup plus lentement au froid. Le froid ne les tue pas : il les met au ralenti. Si un produit se réchauffe, elles reprennent leur croissance, d'où l'importance de ne jamais rompre la chaîne. Une rupture peut laisser se développer des salmonelles, des staphylocoques ou la listeria, responsables d'intoxications alimentaires.</p>
+  <p><b>Une révolution logistique.</b> Avant la machine frigorifique, on dépendait de la glace naturelle, récoltée l'hiver et parfois transportée par bateau sur de longues distances. Les navires frigorifiques de la fin du XIX<sup>e</sup> siècle ont permis de transporter de la viande d'un continent à l'autre. L'expression « chaîne du froid » apparaît en 1908, chez l'ingénieur français Albert Barrier. Aujourd'hui, elle concerne aussi les médicaments : de nombreux vaccins et produits biologiques perdent leur efficacité s'ils sortent de leur plage de température.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Une grande partie de notre nourriture passe par le froid à un moment ou un autre : environ 60 % selon une estimation de 2014. La chaîne du froid limite les pertes, mais elle consomme beaucoup d'électricité, et les fuites de fluides frigorigènes contribuent à l'effet de serre.</p>
+  <p>D'où les efforts actuels : appareils plus sobres, fluides moins nocifs comme l'isobutane, et recherche sur de nouvelles techniques, comme la réfrigération magnétique. Le réfrigérateur reste rare dans une partie des pays en développement, où les modèles solaires sont une piste.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Albert Einstein a déposé en 1930, avec Leó Szilárd, un brevet de réfrigérateur fonctionnant avec du butane, de l'eau et de l'ammoniac.</li>
+    <li>James Harrison, pionnier australien de la glace artificielle, a fait faillite en 1860 : la glace naturelle importée d'Amérique par bateau restait moins chère.</li>
+    <li>Le mot « frigidaire » vient d'une marque, Frigidaire, créée par General Motors. « Frigo », lui, est une simple abréviation.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le frigo produit du froid. »</b> Non : il retire de la chaleur à l'intérieur et la rejette dehors. Le « froid » n'est qu'une absence de chaleur.</li>
+    <li><b>« Laisser le frigo ouvert rafraîchit la cuisine. »</b> Non : l'appareil rejette à l'arrière toute la chaleur qu'il prend, plus celle de son moteur. La pièce se réchauffe.</li>
+    <li><b>« Le froid tue les microbes. »</b> Non : il les ralentit. Un aliment décongelé redevient vite un terrain favorable ; il ne faut pas le recongeler tel quel.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Pompe à chaleur</b></dt><dd style="margin:0 0 8px">Machine qui fait passer de la chaleur d'un milieu froid vers un milieu chaud, grâce à de l'énergie.</dd>
+    <dt><b>Fluide frigorigène</b></dt><dd style="margin:0 0 8px">Substance qui circule dans le circuit et change d'état pour transporter la chaleur.</dd>
+    <dt><b>Évaporateur / condenseur</b></dt><dd style="margin:0 0 8px">Échangeurs où le fluide s'évapore (en absorbant la chaleur) / se condense (en la rejetant).</dd>
+    <dt><b>CFC</b></dt><dd style="margin:0 0 8px">Chlorofluorocarbures : anciens fluides, dont le fréon, qui détruisent la couche d'ozone.</dd>
+    <dt><b>Froid ventilé (« no frost »)</b></dt><dd style="margin:0">Système où un ventilateur brasse l'air froid : moins de givre, température plus homogène.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Votre frigo est un cousin de la pompe à chaleur qui chauffe les maisons : même cycle, même compresseur. Simplement, lui garde le côté froid et jette la chaleur dans votre cuisine. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pourquoi la grille à l'arrière d'un réfrigérateur est-elle tiède ?</summary><p>C'est le condenseur : le fluide comprimé et chaud s'y condense en rejetant dans la pièce la chaleur prise aux aliments.</p></details>
+  <details><summary>2. À quelle température doivent rester les surgelés tout au long de la chaîne du froid ?</summary><p>À −18 °C ou moins, sans interruption.</p></details>
+  <details><summary>3. Quel traité international a organisé l'abandon des CFC, et en quelle année ?</summary><p>Le protocole de Montréal, signé en 1987.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Expérimenter :</b> posez un thermomètre sur chaque étagère de votre réfrigérateur pour repérer sa zone la plus froide.</li>
+    <li><b>Visiter :</b> une glacière ancienne, ces fosses où l'on stockait la glace récoltée l'hiver ; certaines se visitent encore.</li>
+    <li><b>Explorer :</b> l'histoire du protocole de Montréal et du trou de la couche d'ozone.</li>
+    <li><b>Fiches liées à faire :</b> la pompe à chaleur · la couche d'ozone · la conservation des aliments à travers l'histoire</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/R%C3%A9frig%C3%A9rateur">Wikipédia – Réfrigérateur</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Cha%C3%AEne_du_froid">Wikipédia – Chaîne du froid</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Refrigerator">Wikipedia – Refrigerator</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Montreal_Protocol">Wikipedia – Montreal Protocol</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
