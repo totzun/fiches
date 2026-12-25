@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le code de Hammurabi</title>
+<meta name="description" content="Fiche de culture générale : le code de Hammurabi, recueil de 282 lois gravé à Babylone vers 1750 av. J.-C., aujourd'hui au Louvre.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#8c2335;--c2:light-dark(#f6e6e9,#2f1a1f);--cs:light-dark(#8c2335,#e07a8c);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--stone:light-dark(#3b3f4a,#4a4f5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cs);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cs)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cs)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .ws{fill:#fff;font:13px Inter,sans-serif;opacity:.92}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--cs);stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;align-items:center}
+@media(max-width:700px){.photo{grid-template-columns:minmax(0,1fr)}}
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cs);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+@media(max-width:520px){.tl li{grid-template-columns:5.6em minmax(0,1fr);gap:22px;font-size:15px}.tl::before{left:6.2em}.tl li::after{left:calc(6.2em - 5px)}.tl b{white-space:normal}}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Histoire · Mésopotamie antique</span>
+  <h1>Le code de Hammurabi</h1>
+  <p><b>En une phrase :</b> un recueil de 282 lois gravé vers 1750 av. J.-C. sur une stèle de basalte par le roi de Babylone Hammurabi, l'un des plus anciens et le plus complet des textes juridiques de l'Antiquité qui nous soient parvenus.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un roi qui se présente en juge.</b> Hammurabi, qui règne sur Babylone d'environ 1792 à 1750 av. J.-C., fait graver ses décisions de justice pour montrer qu'il gouverne avec équité, sous le regard des dieux.</li>
+    <li><b>Des cas concrets, pas des grands principes.</b> Chaque loi suit le schéma « Si quelqu'un fait ceci… alors il subira cela » : vol, dettes, mariage, héritage, salaires, erreurs de médecin ou de maçon…</li>
+    <li><b>Une justice inégale.</b> La peine dépend du rang de la victime et du coupable : homme libre, « subalterne » ou esclave. Le fameux « œil pour œil » ne vaut qu'entre égaux.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🗿</span>Ce que contient la stèle</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="Schéma de la stèle : en haut un relief, puis un prologue, 282 lois regroupées par grands domaines, et un épilogue.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#a8455a"/></marker>
+      <pattern id="cun" width="18" height="12" patternUnits="userSpaceOnUse"><path d="M2 6h10M14 3v6" stroke="#9aa0ad" stroke-width="1.2" opacity=".55"/></pattern>
+    </defs>
+    <!-- Stèle -->
+    <path d="M60 420 V90 Q60 30 145 30 Q230 30 230 90 V420 Z" fill="var(--stone)"/>
+    <path d="M70 140 V92 Q70 42 145 42 Q220 42 220 92 V140 Z" fill="#6b7080" opacity=".7"/>
+    <text x="145" y="98" fill="#fff" font-size="14" font-weight="600" text-anchor="middle">relief</text>
+    <rect x="72" y="150" width="146" height="40" fill="url(#cun)"/>
+    <rect x="72" y="198" width="146" height="170" fill="url(#cun)"/>
+    <rect x="72" y="376" width="146" height="36" fill="url(#cun)"/>
+    <text x="145" y="438" class="s" text-anchor="middle">2,25 m de basalte noir</text>
+    <!-- Connecteurs -->
+    <path class="ln" d="M222 95 H292" marker-end="url(#ar)"/>
+    <path class="ln" d="M222 170 H292" marker-end="url(#ar)"/>
+    <path class="ln" d="M222 280 H292" marker-end="url(#ar)"/>
+    <path class="ln" d="M222 394 H292" marker-end="url(#ar)"/>
+    <!-- Relief -->
+    <rect class="box" x="300" y="66" width="580" height="58" rx="10"/>
+    <text class="t" x="316" y="91">Le relief</text>
+    <text class="s" x="316" y="112">Hammurabi debout face à Shamash, dieu du Soleil et de la justice, assis</text>
+    <!-- Prologue -->
+    <rect class="box" x="300" y="141" width="580" height="58" rx="10"/>
+    <text class="t" x="316" y="166">Le prologue</text>
+    <text class="s" x="316" y="187">Le roi se dit choisi par les dieux pour faire régner la justice dans le pays</text>
+    <!-- Lois -->
+    <rect x="300" y="214" width="580" height="160" rx="10" class="acc"/>
+    <text class="w" x="316" y="238">Les 282 lois, par grands domaines (numéros approximatifs)</text>
+    <g font-family="Inter,sans-serif">
+      <rect x="312" y="250" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="322" y="272">Procès, témoins · 1-5</text>
+      <rect x="500" y="250" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="510" y="272">Vol, recel · 6-25</text>
+      <rect x="688" y="250" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="698" y="272">Soldats, fiefs · 26-41</text>
+      <rect x="312" y="290" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="322" y="312">Champs, irrigation</text>
+      <rect x="500" y="290" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="510" y="312">Commerce, dettes</text>
+      <rect x="688" y="290" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="698" y="312">Famille · 127-195</text>
+      <rect x="312" y="330" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="322" y="352">Coups · 196-214</text>
+      <rect x="500" y="330" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="510" y="352">Métiers · 215-240</text>
+      <rect x="688" y="330" width="180" height="34" rx="7" fill="#fff" opacity=".16"/><text class="ws" x="698" y="352">Bétail, salaires…</text>
+    </g>
+    <!-- Épilogue -->
+    <rect class="box" x="300" y="384" width="580" height="50" rx="10"/>
+    <text class="t" x="316" y="405">L'épilogue</text>
+    <text class="s" x="316" y="425">Tout opprimé peut se faire lire la stèle ; malédiction à qui l'abîmera</text>
+  </svg>
+  <p class="cap">Schéma simplifié : environ 4 130 lignes en écriture cunéiforme, en akkadien. Plusieurs colonnes ont été effacées dans l'Antiquité ; on les reconstitue grâce à d'autres copies.</p>
+</section>
+
+<section class="card full photo">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/9/94/P1050763_Louvre_code_Hammurabi_face_rwk-gradient.jpg/1280px-P1050763_Louvre_code_Hammurabi_face_rwk-gradient.jpg" alt="La stèle du code de Hammurabi au Louvre : un haut bloc de basalte noir arrondi au sommet, avec un relief sculpté en haut et des colonnes de texte cunéiforme en dessous." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Stèle du code de Hammurabi, vers 1750 av. J.-C., musée du Louvre. Photo Mbzt, 2011, licence CC BY 3.0 – <a href="https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk-gradient.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <div class="id">
+    <h2><span class="ico">🪪</span>Carte d'identité</h2>
+    <dl>
+      <dt>Auteur</dt><dd>Hammurabi, 6e roi de la 1re dynastie de Babylone (règne v. 1792-1750 av. J.-C.)</dd>
+      <dt>Date</dt><dd>Gravé vers 1750 av. J.-C., à la fin du règne</dd>
+      <dt>Support</dt><dd>Stèle de basalte noir de plus de 2,25 m</dd>
+      <dt>Langue</dt><dd>Akkadien (babylonien ancien), écriture cunéiforme</dd>
+      <dt>Contenu</dt><dd>Prologue, 282 lois, épilogue</dd>
+      <dt>Où la voir</dt><dd>Musée du Louvre, Antiquités orientales (aile Richelieu), depuis 1904</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères chronologiques</h2>
+  <ul class="tl">
+    <li><b>v. 2100 av.</b><span>À Ur, le code d'Ur-Nammu, en sumérien : le plus ancien recueil de lois connu à ce jour.</span></li>
+    <li><b>v. 1792 av.</b><span>Hammurabi monte sur le trône de Babylone, alors petit royaume ; il soumet peu à peu toute la Mésopotamie.</span></li>
+    <li><b>v. 1750 av.</b><span>Gravure de la stèle, probablement dressée à Sippar ; des copies circulent dans le royaume.</span></li>
+    <li><b>XIIe s. av.</b><span>Le roi élamite Shutruk-Nahhunte emporte la stèle comme butin de guerre à Suse (dans l'actuel Iran) et fait effacer quelques colonnes.</span></li>
+    <li><b>1901-1902</b><span>La mission archéologique française de Jacques de Morgan retrouve la stèle, brisée en quelques gros fragments, sur l'acropole de Suse.</span></li>
+    <li><b>1902</b><span>Le père Jean-Vincent Scheil publie la première traduction, en français, et popularise le mot « code ».</span></li>
+    <li><b>1904</b><span>La stèle est exposée au Louvre, où elle se trouve toujours.</span></li>
+    <li><b>1947-1952</b><span>On découvre des recueils plus anciens (Lipit-Ishtar, Eshnunna, Ur-Nammu) : Hammurabi perd son titre de « premier législateur ».</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs et notions clés</h2>
+  <div class="mini">
+    <div><h3>Hammurabi</h3><p>Roi amorrite de Babylone, conquérant et administrateur, qui se veut « roi de justice ».</p></div>
+    <div><h3>Shamash</h3><p>Dieu du Soleil, qui voit tout : il est le garant divin de la justice.</p></div>
+    <div><h3>L'awīlum</h3><p>L'homme libre de plein droit, au sommet de l'échelle sociale du code.</p></div>
+    <div><h3>Le muškēnum</h3><p>Un homme libre de rang inférieur, souvent traduit par « subalterne » ou « dépendant ».</p></div>
+    <div><h3>Le wardum</h3><p>L'esclave, traité à la fois comme une personne et comme un bien.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Un recueil de jugements exemplaires.</b> Le mot « code », choisi en 1902, est trompeur. Le texte ne couvre pas tout le droit et les juges de l'époque ne le citent presque jamais dans leurs décisions. Pour beaucoup d'historiens, c'est plutôt un recueil de cas modèles, une sorte de manuel de bonne justice, mais aussi un monument de propagande royale : il montre à tous, et aux dieux, que le roi a bien rempli sa mission.</p>
+  <p><b>Une logique de cas en série.</b> Les scribes partent d'une situation puis font varier un détail : la victime, le résultat, le statut social. Un médecin qui guérit un homme libre touche 10 sicles d'argent ; s'il le tue, on lui coupe la main. Cette méthode, typique de la pensée mésopotamienne, sert aussi dans les traités de divination et de médecine.</p>
+  <svg viewBox="0 0 900 230" role="img" aria-label="Même blessure, peine différente : œil pour œil entre hommes libres, une mine d'argent si la victime est un subalterne, la moitié de son prix si c'est un esclave." style="margin:14px 0 6px">
+    <text class="t" x="20" y="24">Même blessure, peine différente : « Si quelqu'un crève l'œil de… »</text>
+    <text class="s" x="20" y="72">un homme libre</text>
+    <rect x="200" y="50" width="660" height="34" rx="7" class="acc"/><text class="w" x="216" y="73">… on lui crèvera l'œil (loi 196) : la loi du talion</text>
+    <text class="s" x="20" y="132">un subalterne</text>
+    <rect x="200" y="110" width="430" height="34" rx="7" fill="var(--c)" opacity=".7"/><text class="w" x="216" y="133">… il paiera 1 mine d'argent (loi 198)</text>
+    <text class="s" x="20" y="192">l'esclave d'un autre</text>
+    <rect x="200" y="170" width="330" height="34" rx="7" fill="var(--c)" opacity=".45"/><text x="216" y="193" fill="var(--ink)" font-size="15" font-weight="600">… la moitié de son prix (loi 199)</text>
+  </svg>
+  <p class="cap">Une mine d'argent pèse environ 500 g. Le talion ne joue qu'entre égaux ; ailleurs, la blessure se paie en argent.</p>
+  <p style="margin-top:12px"><b>Une source précieuse sur la vie quotidienne.</b> Au-delà des peines, les lois parlent de location de bœufs, de salaires de moissonneurs, de prêts à intérêt, de dot, d'adoption ou de divorce. Elles dessinent une société urbaine, commerçante et très hiérarchisée, il y a près de 3 800 ans.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le code de Hammurabi est devenu le symbole de l'idée qu'une loi écrite, connue de tous, vaut mieux que l'arbitraire. Des répliques de la stèle se trouvent au siège de l'ONU à New York et au Palais de la Paix de La Haye, et le profil de Hammurabi figure parmi les grands législateurs au Capitole des États-Unis.</p>
+  <p>Il intéresse aussi les historiens de la Bible : plusieurs lois, comme celle du bœuf qui encorne un passant, ressemblent beaucoup à des passages de l'Exode.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Si une maison s'effondre et tue son propriétaire, le maçon qui l'a construite est mis à mort (loi 229) : une forme très ancienne de garantie décennale.</li>
+    <li>Les deux premières lois punissent celui qui accuse quelqu'un de meurtre sans pouvoir le prouver : une ébauche de la présomption d'innocence.</li>
+    <li>Le texte a été recopié par les scribes pendant plus de mille ans, comme un classique étudié à l'école.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« C'est le plus ancien code du monde. »</b> Non : le code d'Ur-Nammu est plus vieux de trois siècles environ. Celui de Hammurabi est le plus complet conservé.</li>
+    <li><b>« Œil pour œil, c'était la règle générale. »</b> Non : le talion ne s'applique qu'entre hommes libres de même rang ; la plupart des peines sont des amendes.</li>
+    <li><b>« La stèle a été trouvée à Babylone. »</b> Non : à Suse, en Iran, où elle avait été emportée comme butin plus de 500 ans après sa création.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Stèle</b></dt><dd style="margin:0 0 8px">Pierre dressée portant une inscription ou un décor sculpté.</dd>
+    <dt><b>Cunéiforme</b></dt><dd style="margin:0 0 8px">Écriture faite de signes en forme de clous, inventée en Mésopotamie vers 3300 av. J.-C.</dd>
+    <dt><b>Akkadien</b></dt><dd style="margin:0 0 8px">Langue sémitique parlée en Mésopotamie, dont le babylonien est un dialecte.</dd>
+    <dt><b>Loi du talion</b></dt><dd style="margin:0 0 8px">Principe selon lequel la peine reproduit le tort causé (« œil pour œil »).</dd>
+    <dt><b>Droit casuistique</b></dt><dd style="margin:0">Droit rédigé sous forme de cas précis (« si… alors… ») plutôt que de règles générales.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La stèle de Hammurabi que l'on admire au Louvre a déjà été pillée une fois : un roi élamite l'avait emportée à Suse comme trophée, six siècles après sa création. C'est là, en Iran, que des archéologues français l'ont retrouvée en 1902. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien de lois compte le code de Hammurabi ?</summary><p>282, encadrées par un prologue et un épilogue.</p></details>
+  <details><summary>2. Dans quelle ville la stèle a-t-elle été découverte ?</summary><p>À Suse, dans l'actuel Iran, en 1901-1902, par une mission archéologique française.</p></details>
+  <details><summary>3. Le principe « œil pour œil » s'applique-t-il à tout le monde ?</summary><p>Non : seulement entre hommes libres de même rang. Pour un subalterne ou un esclave, la peine est une somme d'argent.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Voir :</b> la stèle elle-même, au musée du Louvre (département des Antiquités orientales, aile Richelieu).</li>
+    <li><b>Lire :</b> Dominique Charpin, <i>Hammu-rabi de Babylone</i> (PUF, 2003), par l'un des meilleurs spécialistes de la période.</li>
+    <li><b>Fiche liée :</b> <a href="code-civil-de-1804.html">Le Code civil de 1804</a>, l'autre grand « code » de l'histoire du droit.</li>
+    <li><b>Fiches à faire :</b> l'écriture cunéiforme · Babylone · l'épopée de Gilgamesh</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.louvre.fr/le-code-de-hammurabi">Musée du Louvre – Le Code de Hammurabi</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Code_of_Hammurabi">Wikipedia – Code of Hammurabi</a></li>
+    <li><a href="https://cdli.ox.ac.uk/wiki/codex_hammurapi">CDLI – Codex Hammurapi</a></li>
+    <li><a href="https://www.worldhistory.org/trans/fr/1-19882/code-de-hammurabi/">World History Encyclopedia – Code de Hammurabi</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Les numéros de lois suivent la numérotation usuelle ; les traductions varient selon les éditions. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
