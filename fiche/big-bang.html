@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le Big Bang</title>
+<meta name="description" content="Fiche de culture générale : le Big Bang, le modèle qui décrit un Univers en expansion depuis un état très dense et très chaud, il y a 13,8 milliards d'années.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f1f5fc,#1e2840);--cl:light-dark(#1f5fbf,#8fb4f0);--hot:#d0661b;--sun:#e0a21b;--cone:light-dark(#dfe8f7,#1d2a44)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .tick{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Cosmologie</span>
+  <h1>Le Big Bang</h1>
+  <p><b>En une phrase :</b> le modèle selon lequel l'Univers, très dense et très chaud il y a 13,8 milliards d'années, n'a cessé depuis de se dilater et de se refroidir ; ce n'est pas une explosion dans l'espace, mais l'expansion de l'espace lui-même.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un Univers en expansion.</b> Les galaxies lointaines s'éloignent de nous d'autant plus vite qu'elles sont loin (Hubble, 1929). En remontant le film, on arrive à un passé où tout était beaucoup plus serré, plus dense et plus chaud.</li>
+    <li><b>Une histoire, pas un instant.</b> Le modèle décrit l'évolution de l'Univers depuis cet état primordial ; il ne dit pas ce qu'il y avait « avant », ni s'il y a eu un véritable instant zéro.</li>
+    <li><b>Des preuves solides.</b> Le rayonnement fossile détecté en 1965, l'abondance de l'hydrogène et de l'hélium, et l'évolution des galaxies observées dans le passé lointain concordent avec ses prédictions.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌌</span>13,8 milliards d'années en un coup d'œil</h2>
+  <svg viewBox="0 0 900 450" role="img" aria-label="Frise schématique de l'histoire de l'Univers, de gauche à droite : ère de Planck, inflation, formation des premiers noyaux entre 1 seconde et 3 minutes, libération de la lumière du fond diffus 380 000 ans après, âges sombres, premières étoiles et galaxies avant un milliard d'années, formation du Soleil et de la Terre il y a 4,6 milliards d'années, et aujourd'hui, 13,8 milliards d'années après. La forme en entonnoir qui s'évase figure l'expansion.">
+    <defs>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <linearGradient id="heat" x1="0" y1="0" x2="1" y2="0">
+        <stop offset="0" stop-color="#e0a21b" stop-opacity=".95"/>
+        <stop offset=".3" stop-color="#d0661b" stop-opacity=".55"/>
+        <stop offset=".34" stop-color="#1f5fbf" stop-opacity=".18"/>
+        <stop offset="1" stop-color="#1f5fbf" stop-opacity=".22"/>
+      </linearGradient>
+    </defs>
+    <text class="t" x="20" y="26">L'histoire de l'Univers selon le modèle du Big Bang (schéma, temps non à l'échelle)</text>
+    <!-- entonnoir de l'expansion -->
+    <path d="M55 196 L85 196 C105 196 112 160 150 156 C400 146 650 128 865 112 L865 288 C650 272 400 254 150 244 C112 240 105 204 85 204 L55 204 Z" fill="var(--cone)"/>
+    <path d="M55 196 L85 196 C105 196 112 160 150 156 C400 146 650 128 865 112 L865 288 C650 272 400 254 150 244 C112 240 105 204 85 204 L55 204 Z" fill="url(#heat)" stroke="var(--c)" stroke-width="1.5"/>
+    <!-- fond diffus : bande lumineuse -->
+    <rect x="296" y="151" width="8" height="98" fill="#e0a21b" opacity=".9"/>
+    <!-- galaxies -->
+    <g fill="var(--cl)">
+      <circle cx="560" cy="170" r="3"/><circle cx="585" cy="215" r="2.5"/><circle cx="610" cy="185" r="3"/><circle cx="575" cy="240" r="2.5"/>
+      <circle cx="650" cy="160" r="3.5"/><circle cx="690" cy="230" r="3"/><circle cx="720" cy="175" r="3.5"/><circle cx="660" cy="255" r="3"/>
+      <circle cx="770" cy="150" r="4"/><circle cx="800" cy="215" r="3.5"/><circle cx="835" cy="170" r="4"/><circle cx="790" cy="265" r="3.5"/><circle cx="845" cy="245" r="3.5"/>
+    </g>
+    <circle cx="700" cy="200" r="6" fill="var(--sun)"/>
+    <!-- repères au-dessus -->
+    <path class="tick" d="M70 108 V194"/>
+    <text class="b" x="70" y="80" text-anchor="middle">Ère de Planck</text>
+    <text class="s" x="70" y="98" text-anchor="middle">physique inconnue</text>
+    <path class="tick" d="M205 108 V151"/>
+    <text class="b" x="205" y="80" text-anchor="middle">Premiers noyaux</text>
+    <text class="s" x="205" y="98" text-anchor="middle">de 1 s à 3 min</text>
+    <path class="tick" d="M430 108 V146"/>
+    <text class="b" x="430" y="80" text-anchor="middle">Âges sombres</text>
+    <text class="s" x="430" y="98" text-anchor="middle">pas encore d'étoiles</text>
+    <path class="tick" d="M700 108 V192"/>
+    <text class="b" x="700" y="80" text-anchor="middle">Soleil et Terre</text>
+    <text class="s" x="700" y="98" text-anchor="middle">il y a 4,6 Ga</text>
+    <!-- repères en dessous -->
+    <path class="tick" d="M125 230 V316"/>
+    <text class="b" x="125" y="334" text-anchor="middle">Inflation</text>
+    <text class="s" x="125" y="352" text-anchor="middle">fraction infime</text>
+    <text class="s" x="125" y="370" text-anchor="middle">de seconde</text>
+    <path class="tick" d="M300 251 V316"/>
+    <text class="b" x="300" y="334" text-anchor="middle">Lumière libérée</text>
+    <text class="s" x="300" y="352" text-anchor="middle">380 000 ans</text>
+    <text class="s" x="300" y="370" text-anchor="middle">= fond diffus</text>
+    <path class="tick" d="M540 262 V316"/>
+    <text class="b" x="540" y="334" text-anchor="middle">Premières étoiles</text>
+    <text class="s" x="540" y="352" text-anchor="middle">et galaxies, avant</text>
+    <text class="s" x="540" y="370" text-anchor="middle">1 milliard d'années</text>
+    <path class="tick" d="M840 285 V316"/>
+    <text class="b" x="885" y="334" text-anchor="end">Aujourd'hui</text>
+    <text class="s" x="885" y="352" text-anchor="end">13,8 Ga · 2,7 K</text>
+    <!-- flèche du temps -->
+    <path d="M60 400 H860" stroke="#1f5fbf" stroke-width="3" marker-end="url(#ab)"/>
+    <text class="h" x="60" y="425">temps</text>
+    <text class="s" x="885" y="425" text-anchor="end">chaud et dense → froid et dilué · Ga = milliard d'années</text>
+  </svg>
+  <p class="cap">La largeur de l'entonnoir figure la taille d'une même région de l'Univers qui grandit : l'Univers n'a pas de bord ni de centre. Le dégradé orange → bleu indique le refroidissement.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Âge</dt><dd>13,8 milliards d'années (mesure du satellite Planck)</dd>
+    <dt>Température actuelle</dt><dd>Fond diffus à 2,7 K, soit environ −270 °C</dd>
+    <dt>Ingrédients</dt><dd>≈ 5 % de matière ordinaire, 27 % de matière noire, 68 % d'énergie noire</dd>
+    <dt>Éléments d'origine</dt><dd>Hydrogène, hélium et un peu de lithium ; le reste vient des étoiles</dd>
+    <dt>Bases théoriques</dt><dd>Relativité générale d'Einstein (1915) et physique des particules</dd>
+    <dt>Nom</dt><dd>« Big Bang », lancé par Fred Hoyle en 1949</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🔭</span>Les trois piliers observés</h2>
+  <ul class="list">
+    <li><b>La fuite des galaxies</b> : leur lumière est décalée vers le rouge, signe que l'espace s'étire entre elles et nous.</li>
+    <li><b>Le fond diffus cosmologique</b> : une lueur micro-onde venue de toutes les directions, à 2,7 K, émise 380 000 ans après le Big Bang.</li>
+    <li><b>Les éléments légers</b> : les proportions d'hydrogène, d'hélium et de lithium observées correspondent à celles calculées pour les trois premières minutes.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1915</b><span>Einstein publie la relativité générale ; il la complète en 1917 d'une « constante cosmologique » pour garder un Univers statique.</span></li>
+    <li><b>1922</b><span>Le Russe Alexandre Friedmann trouve des solutions des équations d'Einstein décrivant un Univers en expansion.</span></li>
+    <li><b>1927</b><span>Le Belge Georges Lemaître, prêtre et physicien, relie l'expansion à la fuite des galaxies ; en 1931, il imagine un « atome primitif ».</span></li>
+    <li><b>1929</b><span>Edwin Hubble montre que les galaxies s'éloignent à une vitesse proportionnelle à leur distance.</span></li>
+    <li><b>1949</b><span>Fred Hoyle, partisan d'un Univers éternel, parle ironiquement de « Big Bang » à la radio de la BBC.</span></li>
+    <li><b>1965</b><span>Arno Penzias et Robert Wilson captent par hasard le fond diffus cosmologique (prix Nobel 1978).</span></li>
+    <li><b>Années 1980</b><span>Alan Guth propose l'inflation, une phase d'expansion fulgurante qui explique l'homogénéité de l'Univers.</span></li>
+    <li><b>1989-2013</b><span>Les satellites COBE, WMAP puis Planck cartographient le fond diffus avec une précision croissante.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>La plus vieille lumière… et l'antenne qui l'a captée</h2>
+  <div class="grid" style="margin-top:0">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/3/3a/Oldest_Light_in_the_Universe_%28SVS30133%29.jpg/1280px-Oldest_Light_in_the_Universe_%28SVS30133%29.jpg" alt="Carte ovale de tout le ciel, mouchetée de taches bleues et orangées : les minuscules écarts de température du fond diffus cosmologique." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Carte du fond diffus cosmologique sur tout le ciel : les couleurs montrent des écarts de température d'environ un cent-millième de degré, germes des futures galaxies. Visualisation NASA Scientific Visualization Studio, 2013, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Oldest_Light_in_the_Universe_(SVS30133).jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f7/Horn_Antenna-in_Holmdel%2C_New_Jersey.jpeg/1280px-Horn_Antenna-in_Holmdel%2C_New_Jersey.jpeg" alt="Photo en noir et blanc d'une immense antenne cornet en forme d'entonnoir couché, montée sur une grande roue et une plateforme tournante, sur un terrain de gravier ; deux minuscules silhouettes au pied donnent l'échelle." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>L'antenne cornet des laboratoires Bell à Holmdel (New Jersey), avec laquelle Penzias et Wilson ont détecté le fond diffus en 1965. Photo NASA, juin 1962, domaine public, <a href="https://commons.wikimedia.org/wiki/File:Horn_Antenna-in_Holmdel,_New_Jersey.jpeg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les éléments clés</h2>
+  <div class="mini">
+    <div><h3>L'expansion</h3><p>Les distances entre galaxies lointaines augmentent : c'est l'espace qui s'étire, pas les galaxies qui fuient dans un vide.</p></div>
+    <div><h3>Le fond diffus</h3><p>La première lumière libre de l'Univers, refroidie par l'expansion jusqu'à 2,7 K.</p></div>
+    <div><h3>La nucléosynthèse primordiale</h3><p>Entre 1 seconde et 3 minutes environ, protons et neutrons forment les premiers noyaux légers.</p></div>
+    <div><h3>L'inflation</h3><p>Hypothèse d'une expansion fulgurante au tout début, qui rend l'Univers homogène et sème ses futures structures.</p></div>
+    <div><h3>Matière et énergie noires</h3><p>Deux composantes invisibles, déduites de leurs effets, qui font ensemble 95 % du contenu de l'Univers.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>De l'Univers statique à l'Univers en expansion.</b> Avec la relativité générale (1915), l'Univers entier devient un objet de physique. Einstein le croit immobile et ajoute un terme à ses équations pour l'y contraindre. Friedmann puis Lemaître montrent que ces équations autorisent un Univers qui grandit, et Hubble observe en 1929 que les galaxies s'écartent les unes des autres. Si l'Univers se dilate, il était autrefois plus dense ; et comme un gaz qu'on comprime, plus chaud.</p>
+  <p><b>Un Univers qui refroidit.</b> Au début, il fait si chaud que ni atomes ni noyaux ne tiennent. En refroidissant, la matière s'organise par étapes : premiers noyaux en quelques minutes, puis, vers 380 000 ans, les électrons s'accrochent aux noyaux pour former des atomes. L'Univers devient transparent et la lumière, enfin libre, voyage jusqu'à nous : c'est le fond diffus. Ensuite, la gravité rassemble lentement la matière dans les zones un peu plus denses, et les étoiles puis les galaxies s'allument.</p>
+  <p><b>Ce que le modèle ne dit pas.</b> Aux tout premiers instants, l'ère de Planck, il faudrait une théorie unissant gravité et physique quantique, qui n'existe pas encore. Le modèle du Big Bang ne décrit donc pas la « naissance » de l'Univers mais son évolution. Plusieurs pistes restent ouvertes : la nature de la matière noire et de l'énergie noire, le détail de l'inflation, ou l'origine du léger excès de matière sur l'antimatière.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 196" role="img" aria-label="Barre de répartition du contenu de l'Univers aujourd'hui : environ 5 % de matière ordinaire, 27 % de matière noire et 68 % d'énergie noire.">
+      <text class="t" x="20" y="26">De quoi est fait l'Univers aujourd'hui (valeurs arrondies, satellite Planck)</text>
+      <rect x="20" y="50" width="43" height="50" rx="4" fill="#d0661b"/>
+      <rect x="65" y="50" width="232" height="50" rx="4" fill="#4a5568"/>
+      <rect x="299" y="50" width="581" height="50" rx="4" fill="#1f5fbf"/>
+      <text class="w" x="181" y="81" text-anchor="middle">27 %</text>
+      <text class="w" x="590" y="81" text-anchor="middle">68 %</text>
+      <rect x="20" y="118" width="14" height="14" rx="3" fill="#d0661b"/><text class="b" x="44" y="130">5 % matière ordinaire</text><text class="s" x="230" y="130">atomes : étoiles, gaz, planètes, nous</text>
+      <rect x="20" y="144" width="14" height="14" rx="3" fill="#4a5568"/><text class="b" x="44" y="156">27 % matière noire</text><text class="s" x="230" y="156">invisible, mais elle attire par sa gravité</text>
+      <rect x="20" y="170" width="14" height="14" rx="3" fill="#1f5fbf"/><text class="b" x="44" y="182">68 % énergie noire</text><text class="s" x="230" y="182">accélère l'expansion depuis quelques milliards d'années</text>
+    </svg>
+  </div>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le Big Bang est le cadre commun de toute l'astronomie moderne : il explique d'où viennent l'hydrogène des étoiles, l'âge des plus vieux objets et la répartition des galaxies.</p>
+  <p>Il pose aussi les grandes énigmes actuelles. Depuis 1998, on sait que l'expansion accélère, sans savoir pourquoi. Et deux méthodes de mesure du rythme de l'expansion (la « constante de Hubble ») donnent des valeurs qui ne concordent pas : on parle de « tension de Hubble ». Le télescope spatial James Webb scrute aujourd'hui les toutes premières galaxies pour tester le modèle.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le nom « Big Bang » (« grand boum ») a été lancé le 28 mars 1949 par Fred Hoyle, l'un des plus farouches adversaires du modèle.</li>
+    <li>Penzias et Wilson ont d'abord cru que le mystérieux bruit capté par leur antenne venait des fientes de pigeons qui la salissaient.</li>
+    <li>En 2018, l'Union astronomique internationale a recommandé de dire « loi de Hubble-Lemaître » pour rendre justice au savant belge.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Une explosion en un point de l'espace. »</b> Non : rien n'explose dans un espace préexistant. C'est l'espace lui-même qui se dilate, partout à la fois.</li>
+    <li><b>« L'Univers a un centre, là où tout a commencé. »</b> Non : de n'importe quelle galaxie, on verrait les autres s'éloigner de la même façon.</li>
+    <li><b>« Le Big Bang explique l'origine de tout. »</b> Non : il décrit l'évolution depuis un état très chaud et très dense, pas ce qui l'aurait précédé.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Cosmologie</b></dt><dd style="margin:0 0 8px">Science de l'Univers pris comme un tout : sa structure, son histoire, son avenir.</dd>
+    <dt><b>Décalage vers le rouge</b></dt><dd style="margin:0 0 8px">Allongement de la longueur d'onde de la lumière d'objets lointains, étirée par l'expansion.</dd>
+    <dt><b>Fond diffus cosmologique</b></dt><dd style="margin:0 0 8px">Rayonnement fossile, aujourd'hui micro-onde, émis quand l'Univers est devenu transparent.</dd>
+    <dt><b>Recombinaison</b></dt><dd style="margin:0 0 8px">Moment où électrons et noyaux s'assemblent en atomes, vers 380 000 ans.</dd>
+    <dt><b>Énergie noire</b></dt><dd style="margin:0">Nom donné à la cause inconnue de l'accélération de l'expansion.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le Big Bang a été imaginé par un prêtre, Georges Lemaître, et baptisé par son pire ennemi, Fred Hoyle, qui voulait s'en moquer. Le surnom est resté, et c'est Hoyle qui a perdu le débat. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel âge donne-t-on aujourd'hui à l'Univers ?</summary><p>Environ 13,8 milliards d'années.</p></details>
+  <details><summary>2. Quelle découverte de 1965 a fait pencher la balance en faveur du Big Bang ?</summary><p>Le fond diffus cosmologique, capté par Penzias et Wilson : une lueur fossile à 2,7 K venue de tout le ciel.</p></details>
+  <details><summary>3. Quels éléments chimiques datent des premières minutes de l'Univers ?</summary><p>L'hydrogène, l'hélium et un peu de lithium ; les éléments plus lourds, comme le carbone ou l'oxygène, ont été fabriqués plus tard dans les étoiles.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Steven Weinberg, <i>Les Trois Premières Minutes de l'Univers</i> (1977), un classique de la vulgarisation.</li>
+    <li><b>Explorer :</b> les pages de l'ESA consacrées à la mission Planck et celles de la NASA sur le télescope James Webb.</li>
+    <li><b>Fiches liées à faire :</b> la matière noire · l'énergie noire · Georges Lemaître · le télescope James Webb</li>
+    <li><b>Voir aussi :</b> <a href="trous-noirs.html">Les trous noirs</a> · <a href="relativite-restreinte.html">La relativité restreinte et E = mc²</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Big_Bang">Wikipédia – Big Bang</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Fond_diffus_cosmologique">Wikipédia – Fond diffus cosmologique</a></li>
+    <li><a href="https://iau.org/news/pressreleases/detail/iau1812">UAI – Communiqué iau1812 sur la loi de Hubble-Lemaître (2018)</a></li>
+    <li><a href="https://www.aps.org/funding-recognition/historic-sites/holmdel-horn-antenna">American Physical Society – Holmdel Horn Antenna</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
