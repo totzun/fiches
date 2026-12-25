@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les Contes de Perrault</title>
+<meta name="description" content="Fiche de culture générale : les Contes de Perrault (1697), huit contes en prose avec moralités qui ont fixé le Petit Chaperon rouge, Cendrillon, la Belle au bois dormant ou le Petit Poucet.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#221a31);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f0fb,#2a2140);--cl:light-dark(#6b3fa0,#c4a5ec);--gold:#b7852a}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .main{fill:var(--c);stroke:none}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .wt{fill:#fff;font:400 21px "DM Serif Display",Georgia,serif}
+.fig .ws{fill:#fff;font:13.5px Inter,sans-serif;opacity:.92}
+.fig .arr{stroke:#8a63c4;stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.cmp{width:100%;border-collapse:collapse;font-size:15px;margin:6px 0 10px}
+.cmp th,.cmp td{text-align:left;padding:8px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+.cmp th{color:var(--cl);font-weight:600}
+.cmp td:first-child{font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:18px;align-items:start}
+@media(max-width:700px){.split{grid-template-columns:minmax(0,1fr)}}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Littérature du XVII<sup>e</sup> siècle</span>
+  <h1>Les Contes de Perrault</h1>
+  <p><b>En une phrase :</b> en 1697, un académicien de 69 ans, Charles Perrault, met par écrit huit contes venus de la tradition orale, du Petit Chaperon rouge à Cendrillon, et fixe pour trois siècles la forme du conte de fées français.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un petit livre de 1697.</b> Les <i>Histoires ou contes du temps passé, avec des moralités</i>, surnommées <i>Contes de ma mère l'Oye</i>, réunissent huit contes en prose : la Belle au bois dormant, le Petit Chaperon rouge, la Barbe bleue, le Chat botté, les Fées, Cendrillon, Riquet à la houppe et le Petit Poucet.</li>
+    <li><b>Des histoires réécrites, pas inventées.</b> Perrault reprend des récits que les nourrices racontaient aux enfants, et sans doute des recueils italiens. Il les polit pour les salons, les adoucit et termine chacun par une moralité en vers.</li>
+    <li><b>Un succès qui a éclipsé son auteur.</b> Perrault fut un haut fonctionnaire de Colbert et le chef des « Modernes » à l'Académie française. On a oublié tout cela : il reste l'homme des contes.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌳</span>D'où viennent les contes, et où ils sont allés</h2>
+  <svg viewBox="0 0 900 450" role="img" aria-label="Schéma de filiation. À gauche, les sources : contes oraux des nourrices, Straparola à Venise vers 1550, Basile à Naples vers 1634, auteurs latins comme Apulée et Virgile. Au centre, le parcours de Perrault : trois récits en vers de 1691 à 1694, un manuscrit de cinq contes en 1695, puis le recueil imprimé du 11 janvier 1697 avec huit contes en prose et leurs moralités. À droite, les héritiers : traduction anglaise de 1729, frères Grimm en 1812, gravures de Gustave Doré dans les années 1860, ballet de Tchaïkovski en 1890, Ravel et le cinéma au XXe siècle.">
+    <defs>
+      <marker id="ap" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a63c4"/></marker>
+    </defs>
+    <text class="t" x="20" y="24">Les contes de Perrault : sources, recueil et descendance</text>
+    <text class="h" x="20" y="56">Sources</text>
+    <text class="h" x="450" y="56" text-anchor="middle">Perrault</text>
+    <text class="h" x="880" y="56" text-anchor="end">Héritiers</text>
+
+    <!-- Sources -->
+    <rect class="chip" x="20" y="104" width="260" height="56" rx="10"/>
+    <text class="b" x="34" y="127">Contes oraux</text>
+    <text class="s" x="34" y="147">racontés par nourrices et servantes</text>
+    <rect class="chip" x="20" y="172" width="260" height="56" rx="10"/>
+    <text class="b" x="34" y="195">Straparola (Venise)</text>
+    <text class="s" x="34" y="215"><tspan font-style="italic">Les Nuits facétieuses</tspan>, 1550-1553</text>
+    <rect class="chip" x="20" y="240" width="260" height="56" rx="10"/>
+    <text class="b" x="34" y="263">Basile (Naples)</text>
+    <text class="s" x="34" y="283"><tspan font-style="italic">Le Pentamerone</tspan>, vers 1634</text>
+    <rect class="chip" x="20" y="308" width="260" height="56" rx="10"/>
+    <text class="b" x="34" y="331">Auteurs latins</text>
+    <text class="s" x="34" y="351">Apulée, Virgile</text>
+    <path class="arr" d="M280 132 C305 132 305 262 324 262" marker-end="url(#ap)"/>
+    <path class="arr" d="M280 200 C303 200 303 292 324 292" marker-end="url(#ap)"/>
+    <path class="arr" d="M280 268 C300 268 300 322 324 322" marker-end="url(#ap)"/>
+    <path class="arr" d="M280 336 C300 336 300 352 324 352" marker-end="url(#ap)"/>
+
+    <!-- Parcours de Perrault -->
+    <rect class="chip" x="330" y="70" width="240" height="56" rx="10"/>
+    <text class="b" x="450" y="93" text-anchor="middle">1691-1694</text>
+    <text class="s" x="450" y="113" text-anchor="middle">3 récits en vers, dont Peau d'Âne</text>
+    <path class="arr" d="M450 126 V142" marker-end="url(#ap)"/>
+    <rect class="chip" x="330" y="146" width="240" height="56" rx="10"/>
+    <text class="b" x="450" y="169" text-anchor="middle">1695</text>
+    <text class="s" x="450" y="189" text-anchor="middle">manuscrit de 5 contes en prose</text>
+    <path class="arr" d="M450 202 V218" marker-end="url(#ap)"/>
+    <rect class="main" x="330" y="222" width="240" height="176" rx="12"/>
+    <text class="w" x="450" y="250" text-anchor="middle">11 janvier 1697</text>
+    <text class="wt" x="450" y="282" text-anchor="middle">Histoires ou contes</text>
+    <text class="wt" x="450" y="308" text-anchor="middle">du temps passé</text>
+    <text class="ws" x="450" y="338" text-anchor="middle">8 contes en prose</text>
+    <text class="ws" x="450" y="358" text-anchor="middle">+ une moralité en vers chacun</text>
+    <text class="ws" x="450" y="382" text-anchor="middle">chez Claude Barbin, Paris</text>
+
+    <!-- Héritiers -->
+    <rect class="chip" x="620" y="70" width="260" height="56" rx="10"/>
+    <text class="b" x="634" y="93">1729 : en anglais</text>
+    <text class="s" x="634" y="113">les « Mother Goose Tales »</text>
+    <rect class="chip" x="620" y="138" width="260" height="56" rx="10"/>
+    <text class="b" x="634" y="161">1812 : frères Grimm</text>
+    <text class="s" x="634" y="181">reprennent plusieurs contes</text>
+    <rect class="chip" x="620" y="206" width="260" height="56" rx="10"/>
+    <text class="b" x="634" y="229">Années 1860 : Doré</text>
+    <text class="s" x="634" y="249">gravures pour l'édition Hetzel</text>
+    <rect class="chip" x="620" y="274" width="260" height="56" rx="10"/>
+    <text class="b" x="634" y="297">1890 : Tchaïkovski</text>
+    <text class="s" x="634" y="317">ballet <tspan font-style="italic">La Belle au bois dormant</tspan></text>
+    <rect class="chip" x="620" y="342" width="260" height="56" rx="10"/>
+    <text class="b" x="634" y="365">XX<tspan baseline-shift="super" font-size="10">e</tspan> siècle : Ravel, cinéma</text>
+    <text class="s" x="634" y="385"><tspan font-style="italic">Ma mère l'Oye</tspan>, <tspan font-style="italic">Peau d'âne</tspan>…</text>
+    <path class="arr" d="M570 300 C595 300 590 98 614 98" marker-end="url(#ap)"/>
+    <path class="arr" d="M570 305 C595 305 592 166 614 166" marker-end="url(#ap)"/>
+    <path class="arr" d="M570 310 C595 310 594 234 614 234" marker-end="url(#ap)"/>
+    <path class="arr" d="M570 315 C592 315 596 302 614 302" marker-end="url(#ap)"/>
+    <path class="arr" d="M570 320 C594 320 594 370 614 370" marker-end="url(#ap)"/>
+
+    <text class="s" x="20" y="436">Flèches : influences et reprises. La part exacte de chaque source reste discutée par les historiens.</text>
+  </svg>
+  <p class="cap">Perrault ne cite jamais ses sources : on les reconstitue en comparant ses contes à des récits plus anciens.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Titre</dt><dd><i>Histoires ou contes du temps passé, avec des moralités</i></dd>
+    <dt>Surnom</dt><dd><i>Contes de ma mère l'Oye</i> (prononcer « l'oie »)</dd>
+    <dt>Parution</dt><dd>11 janvier 1697, chez Claude Barbin, à Paris</dd>
+    <dt>Auteur</dt><dd>Charles Perrault (1628-1703), membre de l'Académie française</dd>
+    <dt>Signature</dt><dd>Dédicace signée « P. Darmancour », nom de son fils Pierre</dd>
+    <dt>Contenu</dt><dd>8 contes en prose, chacun suivi d'une ou deux moralités en vers</dd>
+    <dt>À part</dt><dd>3 récits en vers plus anciens : Grisélidis, les Souhaits ridicules, Peau d'Âne</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📜</span>Les huit contes de 1697</h2>
+  <ul class="list">
+    <li><b>La Belle au bois dormant</b> : cent ans de sommeil, puis une ogresse.</li>
+    <li><b>Le Petit Chaperon rouge</b> : le loup gagne, sans chasseur.</li>
+    <li><b>La Barbe bleue</b> : la clé tachée de sang et « sœur Anne ».</li>
+    <li><b>Le Maître chat ou le Chat botté</b> : un chat rusé fait la fortune de son maître.</li>
+    <li><b>Les Fées</b> : des perles pour la gentille, des crapauds pour la méchante.</li>
+    <li><b>Cendrillon ou la Petite Pantoufle de verre</b>.</li>
+    <li><b>Riquet à la houppe</b> : l'esprit rend beau, l'amour aussi.</li>
+    <li><b>Le Petit Poucet</b> : sept frères, un ogre et des bottes de sept lieues.</li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1628</b><span>Naissance de Charles Perrault à Paris, le 12 janvier, dernier d'une fratrie de bourgeois cultivés.</span></li>
+    <li><b>1663</b><span>Colbert le charge de la politique artistique et littéraire de Louis XIV.</span></li>
+    <li><b>1671</b><span>Il entre à l'Académie française.</span></li>
+    <li><b>1687</b><span>Son poème <i>Le Siècle de Louis le Grand</i>, qui place son époque au-dessus de l'Antiquité, lance la querelle des Anciens et des Modernes.</span></li>
+    <li><b>1691-1694</b><span>Publication de trois récits en vers : Grisélidis, les Souhaits ridicules, Peau d'Âne.</span></li>
+    <li><b>1695</b><span>Un manuscrit illustré de cinq contes en prose est offert à « Mademoiselle », nièce de Louis XIV.</span></li>
+    <li><b>1697</b><span>Le recueil imprimé paraît le 11 janvier, avec huit contes. Il est réimprimé deux fois la même année.</span></li>
+    <li><b>1703</b><span>Mort de Perrault à Paris, le 16 mai. La mode des contes de fées passe ; elle reviendra au XIX<sup>e</sup> siècle.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>Le frontispice de 1697</h2>
+  <div class="split">
+    <figure>
+      <img src="https://upload.wikimedia.org/wikipedia/commons/9/98/Histoires_ou_contes_du_temps_pass%C3%A9_frontispice_1697.jpg" alt="Double page ancienne et jaunie. À gauche, une gravure en couleurs : une vieille femme file la laine près d'une cheminée et parle à trois enfants bien habillés ; au mur, une pancarte indique « Contes de ma mère l'Oye ». À droite, la page de titre : Histoires ou contes du temps passé, avec des moralitez, à Paris, chez Claude Barbin, 1697." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+      <figcaption>Frontispice et page de titre de l'édition originale, 1697, gravure attribuée à Antoine Clouzier. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Histoires_ou_contes_du_temps_pass%C3%A9_frontispice_1697.jpg">Wikimedia Commons</a>.</figcaption>
+    </figure>
+    <div>
+      <p><b>Une mise en scène.</b> L'image montre une vieille femme qui file la laine au coin du feu et raconte des histoires à des enfants de bonne famille. Au mur, une pancarte donne le titre populaire du livre : <i>Contes de ma mère l'Oye</i>.</p>
+      <p><b>Qui est « ma mère l'Oye » ?</b> Personne en particulier : c'est une figure de conteuse paysanne, comme une grand-mère imaginaire. L'image affirme ainsi que ces contes viennent du peuple, alors que le livre vise les lecteurs raffinés de la cour et des salons.</p>
+    </div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les personnages et objets clés</h2>
+  <div class="mini">
+    <div><h3>L'ogre</h3><p>Il veut dévorer le héros, mais chez Perrault il est toujours berné : celui du Petit Poucet tue ses propres filles par erreur.</p></div>
+    <div><h3>La fée marraine</h3><p>Protectrice, elle aide l'héroïne avec sa baguette, comme pour Cendrillon.</p></div>
+    <div><h3>La marâtre</h3><p>La belle-mère cruelle, fréquente à une époque où les veufs se remariaient souvent.</p></div>
+    <div><h3>Le loup</h3><p>Danger de la forêt ; la moralité en fait une image des séducteurs qui menacent les jeunes filles.</p></div>
+    <div><h3>Les objets magiques</h3><p>La baguette, les bottes de sept lieues, la clé « fée » de la Barbe bleue qui garde la tache de sang.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une mode de salon.</b> Dans les années 1690, les contes de fées font fureur chez les adultes de la noblesse et de la bourgeoisie parisienne. Des femmes de lettres comme Marie-Jeanne Lhéritier, nièce de Perrault, ou Madame d'Aulnoy en publient aussi. Il n'existe alors aucune littérature pour enfants : les contes circulent oralement, par les nourrices venues des campagnes. Perrault en choisit quelques-uns et les réécrit dans une prose simple, malicieuse, parfois ironique.</p>
+  <p><b>Un manifeste des « Modernes ».</b> Perrault défend l'idée que son siècle vaut bien l'Antiquité. Publier des contes du terroir, c'est montrer que la France a ses propres récits, aussi dignes que les fables grecques et latines. Pour ne pas relancer la querelle avec Boileau, avec qui il s'était réconcilié en 1694, il signe la dédicace du nom de son fils. L'attribution exacte a été discutée, mais la plupart des spécialistes y voient bien l'œuvre du père.</p>
+  <p><b>Plus cruels qu'on ne le croit.</b> Sous un style léger, les contes sont violents : parents qui abandonnent leurs enfants, ogresse qui veut manger sa belle-fille « à la sauce Robert », épouses assassinées. Beaucoup de détails « adoucis » que l'on attribue à Perrault viennent en fait de versions plus tardives :</p>
+  <table class="cmp">
+    <thead><tr><th scope="col">Conte</th><th scope="col">Chez Perrault (1697)</th><th scope="col">Dans des versions plus tardives</th></tr></thead>
+    <tbody>
+      <tr><td>Le Petit Chaperon rouge</td><td>Le loup mange la grand-mère puis la fillette. Fin.</td><td>Chez les Grimm (1812), un chasseur les sauve du ventre du loup.</td></tr>
+      <tr><td>La Belle au bois dormant</td><td>Elle s'éveille seule au bout de cent ans ; suit une seconde partie avec une ogresse.</td><td>Le réveil par un baiser du prince vient des Grimm, repris par le cinéma ; l'ogresse disparaît.</td></tr>
+      <tr><td>Cendrillon</td><td>Une pantoufle de <b>verre</b>.</td><td>Balzac, puis le dictionnaire Littré, proposent « vair » (une fourrure) : une correction, pas l'original.</td></tr>
+    </tbody>
+  </table>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Ces contes font partie d'une culture commune mondiale : chacun connaît Cendrillon ou le Petit Poucet sans avoir lu Perrault. Ils ont nourri le ballet, l'opéra (Rossini, Massenet), la musique de Ravel et une grande partie du cinéma d'animation.</p>
+  <p>Ils restent aussi un objet d'étude : historiens des mentalités, folkloristes et psychanalystes, comme Bruno Bettelheim, y cherchent les peurs et les rêves des enfants, et les règles d'une société.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Perrault avait un frère jumeau, François, mort six mois après leur naissance. Un autre frère, Claude, médecin et architecte, a dessiné la colonnade du Louvre.</li>
+    <li>À l'Académie française, c'est Perrault qui a eu l'idée de rendre publiques les séances de réception et d'élire les membres à bulletin secret.</li>
+    <li>La traduction anglaise de Robert Samber, en 1729, a popularisé dans le monde anglophone l'expression « Mother Goose », reprise de « ma mère l'Oye ».</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Perrault a inventé ces histoires. »</b> Non : il a réécrit des contes qui existaient déjà, à l'oral et chez des auteurs italiens.</li>
+    <li><b>« C'est une pantoufle de vair. »</b> Non : Perrault écrit bien « verre ». La lecture « vair » est une correction du XIX<sup>e</sup> siècle.</li>
+    <li><b>« Les contes de Perrault et ceux de Grimm, c'est pareil. »</b> Les Grimm écrivent plus d'un siècle après, reprennent plusieurs de ses contes et en changent souvent la fin.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Conte merveilleux</b></dt><dd style="margin:0 0 8px">Récit court où le surnaturel (fées, ogres, objets magiques) est accepté sans surprise.</dd>
+    <dt><b>Moralité</b></dt><dd style="margin:0 0 8px">Leçon en vers placée à la fin de chaque conte, souvent ironique.</dd>
+    <dt><b>Frontispice</b></dt><dd style="margin:0 0 8px">Gravure placée face à la page de titre d'un livre.</dd>
+    <dt><b>Marâtre</b></dt><dd style="margin:0 0 8px">Belle-mère, et par extension mère cruelle.</dd>
+    <dt><b>Querelle des Anciens et des Modernes</b></dt><dd style="margin:0">Débat littéraire de la fin du XVII<sup>e</sup> siècle : faut-il imiter l'Antiquité ou peut-on la dépasser ?</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Chez Perrault, il n'y a pas de chasseur : le Petit Chaperon rouge se fait manger, point final. Et la moralité explique que les loups les plus dangereux sont les plus doucereux. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel est le titre officiel du recueil de 1697 ?</summary><p><i>Histoires ou contes du temps passé, avec des moralités</i> ; « Contes de ma mère l'Oye » n'est que son surnom.</p></details>
+  <details><summary>2. Sous quel nom la dédicace du recueil est-elle signée ?</summary><p>« P. Darmancour », le nom du fils de Perrault, Pierre.</p></details>
+  <details><summary>3. Dans quelle querelle littéraire Perrault était-il le chef d'un camp ?</summary><p>La querelle des Anciens et des Modernes, où il menait les Modernes contre Boileau.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> le texte original de 1697, librement disponible sur Wikisource, avec ses moralités.</li>
+    <li><b>Écouter :</b> <i>Ma mère l'Oye</i> de Maurice Ravel, suite pour piano à quatre mains devenue ballet, ou <i>La Belle au bois dormant</i> de Tchaïkovski.</li>
+    <li><b>Regarder :</b> les gravures de Gustave Doré pour les contes, dans le domaine public.</li>
+    <li><b>Fiches liées à faire :</b> la querelle des Anciens et des Modernes · les contes des frères Grimm · Gustave Doré</li>
+    <li><b>Voir aussi :</b> <a href="fables-de-la-fontaine.html">Les Fables de La Fontaine</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Contes_de_ma_m%C3%A8re_l%27Oye">Wikipédia – Contes de ma mère l'Oye</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Charles_Perrault">Wikipédia – Charles Perrault</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Histoires_ou_contes_du_temps_pass%C3%A9">Wikipedia – Histoires ou contes du temps passé</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
