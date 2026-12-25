@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le mythe de Sisyphe et l'absurde chez Camus</title>
+<meta name="description" content="Fiche de culture générale : Le Mythe de Sisyphe (1942), l'essai d'Albert Camus sur l'absurde : la confrontation entre notre besoin de sens et le silence du monde, le refus du suicide et la révolte lucide.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4a5568;--c2:light-dark(#eef0f4,#1f232c);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f2f4f7,#232733);--cl:light-dark(#4a5568,#b9c3d6);--nob:light-dark(#f7eceb,#2e2024);--nok:light-dark(#9b3b3b,#e39a9a);--sun:light-dark(#c98a12,#e8b54a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .big{fill:#fff;font:600 19px Inter,sans-serif;letter-spacing:.06em}
+.fig .wt{fill:#fff;font:13.5px Inter,sans-serif;opacity:.92}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .core{fill:var(--c)}
+.fig .no{fill:var(--nob);stroke:var(--line);stroke-width:1.5}
+.fig .nok{fill:var(--nok);font:600 14px Inter,sans-serif}
+.fig .yes{fill:var(--chip);stroke:var(--cl);stroke-width:3}
+.fig .arr{stroke:var(--cl);stroke-width:2.5;fill:none}
+.fig .mnt{fill:var(--chip);stroke:var(--cl);stroke-width:2}
+.fig .rock{fill:var(--cl)}
+.fig .dash{stroke:var(--cl);stroke-width:2.5;fill:none;stroke-dasharray:7 6}
+.fig .hot{stroke:var(--sun);stroke-width:3.5;fill:none}
+.fig .hott{fill:var(--sun);font:600 14px Inter,sans-serif}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Philosophie &amp; Religions · XX<sup>e</sup> siècle</span>
+  <h1>Le mythe de Sisyphe et l'absurde chez Camus</h1>
+  <p><b>En une phrase :</b> dans cet essai de 1942, Albert Camus part du sentiment que la vie n'a pas de sens garanti et refuse d'en conclure au désespoir : comme Sisyphe poussant éternellement son rocher, l'homme peut vivre lucide, révolté… et heureux.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>L'absurde n'est ni dans l'homme ni dans le monde, mais entre les deux.</b> Il naît de la rencontre entre notre besoin de sens et de clarté et un monde qui ne répond pas. Camus parle d'un « divorce ».</li>
+    <li><b>Ni suicide, ni « saut » dans l'espoir.</b> La question de départ est radicale : si la vie n'a pas de sens, faut-il en finir ? Camus répond non, mais refuse aussi de fuir dans une foi ou un système qui effacerait la contradiction.</li>
+    <li><b>La révolte lucide.</b> Il faut garder les yeux ouverts sur l'absurde et vivre pleinement malgré lui. D'où la célèbre conclusion : « il faut imaginer Sisyphe heureux ».</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧭</span>Le raisonnement de l'essai en un schéma</h2>
+  <svg viewBox="0 0 900 490" role="img" aria-label="Schéma du raisonnement. L'appel humain, c'est-à-dire le besoin de sens, d'unité et de clarté, rencontre le silence du monde, qui ne répond pas. De cette confrontation naît l'absurde. Trois issues sont envisagées : le suicide, rejeté ; le saut dans l'espoir, que Camus appelle suicide philosophique, rejeté ; la révolte lucide, retenue. Celle-ci a trois conséquences : la révolte, la liberté et la passion.">
+    <defs><marker id="m" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker></defs>
+    <text class="t" x="20" y="26">De l'absurde à la révolte : le chemin de Camus</text>
+    <rect x="20" y="50" width="280" height="96" rx="12" class="chip"/>
+    <text class="h" x="160" y="82" text-anchor="middle">L'appel humain</text>
+    <text class="s" x="160" y="106" text-anchor="middle">besoin de sens, d'unité,</text>
+    <text class="s" x="160" y="126" text-anchor="middle">de clarté</text>
+    <rect x="600" y="50" width="280" height="96" rx="12" class="chip"/>
+    <text class="h" x="740" y="82" text-anchor="middle">Le silence du monde</text>
+    <text class="s" x="740" y="106" text-anchor="middle">un univers qui ne donne</text>
+    <text class="s" x="740" y="126" text-anchor="middle">aucune réponse</text>
+    <path d="M304 98 H352" class="arr" marker-end="url(#m)"/>
+    <path d="M596 98 H548" class="arr" marker-end="url(#m)"/>
+    <rect x="360" y="58" width="180" height="80" rx="12" class="core"/>
+    <text class="big" x="450" y="94" text-anchor="middle">L'ABSURDE</text>
+    <text class="wt" x="450" y="118" text-anchor="middle">naît du face-à-face</text>
+    <path d="M450 142 V186" class="arr" marker-end="url(#m)"/>
+    <text class="s" x="466" y="172">que faire ?</text>
+    <rect x="20" y="196" width="270" height="118" rx="12" class="no"/>
+    <text class="b" x="155" y="226" text-anchor="middle">1. Le suicide</text>
+    <text class="s" x="155" y="250" text-anchor="middle">supprime l'homme, donc</text>
+    <text class="s" x="155" y="270" text-anchor="middle">l'un des deux termes</text>
+    <text class="nok" x="155" y="298" text-anchor="middle">✗ rejeté</text>
+    <rect x="315" y="196" width="270" height="118" rx="12" class="no"/>
+    <text class="b" x="450" y="226" text-anchor="middle">2. Le « saut »</text>
+    <text class="s" x="450" y="250" text-anchor="middle">l'espoir en Dieu ou en une</text>
+    <text class="s" x="450" y="270" text-anchor="middle">raison absolue qui explique tout</text>
+    <text class="nok" x="450" y="298" text-anchor="middle">✗ « suicide philosophique »</text>
+    <rect x="610" y="196" width="270" height="118" rx="12" class="yes"/>
+    <text class="b" x="745" y="226" text-anchor="middle">3. La révolte lucide</text>
+    <text class="s" x="745" y="250" text-anchor="middle">vivre l'absurde en face,</text>
+    <text class="s" x="745" y="270" text-anchor="middle">sans l'oublier ni l'esquiver</text>
+    <text class="h" x="745" y="298" text-anchor="middle">✓ la voie de Camus</text>
+    <path d="M745 318 V352" class="arr" marker-end="url(#m)"/>
+    <text class="b" x="450" y="378" text-anchor="middle">Ses trois conséquences</text>
+    <rect x="20" y="394" width="270" height="78" rx="12" class="chip"/>
+    <text class="h" x="155" y="424" text-anchor="middle">Révolte</text>
+    <text class="s" x="155" y="450" text-anchor="middle">refuser sans cesse la résignation</text>
+    <rect x="315" y="394" width="270" height="78" rx="12" class="chip"/>
+    <text class="h" x="450" y="424" text-anchor="middle">Liberté</text>
+    <text class="s" x="450" y="450" text-anchor="middle">affranchie de l'espoir d'un « après »</text>
+    <rect x="610" y="394" width="270" height="78" rx="12" class="chip"/>
+    <text class="h" x="745" y="424" text-anchor="middle">Passion</text>
+    <text class="s" x="745" y="450" text-anchor="middle">vivre « le plus », pas « le mieux »</text>
+  </svg>
+  <p class="cap">Résumé du premier chapitre, « Un raisonnement absurde » : les mots entre guillemets sont ceux de Camus.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité de l'essai</h2>
+  <dl>
+    <dt>Titre</dt><dd><i>Le Mythe de Sisyphe</i>, sous-titré « essai sur l'absurde »</dd>
+    <dt>Auteur</dt><dd>Albert Camus (1913-1960), écrivain et philosophe français né en Algérie</dd>
+    <dt>Parution</dt><dd>1942, chez Gallimard, en pleine Occupation</dd>
+    <dt>Plan</dt><dd>Quatre chapitres et un appendice sur Kafka</dd>
+    <dt>Dédicace</dt><dd>À Pascal Pia, journaliste qui avait lancé Camus à <i>Alger républicain</i></dd>
+    <dt>Cycle</dt><dd>« Cycle de l'absurde », avec <i>L'Étranger</i> (roman), <i>Caligula</i> et <i>Le Malentendu</i> (théâtre)</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🪨</span>Qui est Sisyphe ?</h2>
+  <p>Dans la mythologie grecque, Sisyphe est le roi rusé de Corinthe. Les versions divergent sur sa faute, mais toutes racontent qu'il a défié les dieux, par exemple en révélant un secret de Zeus.</p>
+  <p>Sa punition, aux Enfers : pousser un énorme rocher jusqu'au sommet d'une montagne, d'où il retombe toujours avant d'arriver. Un travail inutile et sans fin, que l'expression « un travail de Sisyphe » a rendu proverbial.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⛰️</span>Le moment qui intéresse Camus</h2>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Schéma stylisé : une montagne ; sur la pente de gauche, une flèche monte avec le rocher jusque près du sommet, puis le rocher retombe. Une flèche dorée redescend la pente : c'est le retour de Sisyphe vers le bas, le moment de la conscience selon Camus.">
+    <defs>
+      <marker id="m2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+      <marker id="m3" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#c98a12"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">La montée, la chute… et le retour (schéma stylisé)</text>
+    <polygon points="80,280 470,70 860,280" class="mnt"/>
+    <circle cx="420" cy="80" r="17" class="rock"/>
+    <path d="M150 220 L380 96" class="dash" marker-end="url(#m2)"/>
+    <path d="M430 130 L222 242" class="hot" marker-end="url(#m3)"/>
+    <text class="b" x="30" y="120">1. La montée</text>
+    <text class="s" x="30" y="140">l'effort, recommencé</text>
+    <text class="s" x="30" y="158">à l'infini</text>
+    <text class="b" x="610" y="96">2. Le rocher retombe</text>
+    <text class="s" x="610" y="116">juste avant le sommet</text>
+    <text class="hott" x="455" y="210">3. Sisyphe redescend</text>
+    <text class="s" x="455" y="230">cette pause est le moment</text>
+    <text class="s" x="455" y="250">de la conscience</text>
+  </svg>
+  <p class="cap">Camus s'arrête sur la descente : Sisyphe sait que son effort est vain, et c'est cette lucidité qui le rend supérieur à son sort.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>Antiquité</b><span>L'<i>Odyssée</i>, attribuée à Homère, montre déjà Sisyphe aux Enfers, poussant son rocher.</span></li>
+    <li><b>1913</b><span>Naissance d'Albert Camus le 7 novembre à Mondovi, en Algérie.</span></li>
+    <li><b>1940</b><span>Il travaille à l'essai pendant la débâcle et l'exode de juin.</span></li>
+    <li><b>1942</b><span>Parution de <i>L'Étranger</i>, puis du <i>Mythe de Sisyphe</i>, chez Gallimard.</span></li>
+    <li><b>1951</b><span><i>L'Homme révolté</i> prolonge la réflexion : de la révolte individuelle à la révolte collective.</span></li>
+    <li><b>1955</b><span>Première traduction anglaise, par Justin O'Brien, avec une préface de Camus.</span></li>
+    <li><b>1957</b><span>Prix Nobel de littérature, à 44 ans.</span></li>
+    <li><b>1960</b><span>Camus meurt le 4 janvier dans un accident de voiture, à 46 ans.</span></li>
+  </ul>
+</section>
+
+<figure class="card full" id="img-sis" style="margin:0">
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/4/43/Punishment_sisyph.jpg/1280px-Punishment_sisyph.jpg" alt="Peinture sombre et tourmentée : un homme musclé, vêtu d'un simple pagne, gravit une pente rocheuse pieds nus en portant sur ses épaules et sa nuque un énorme rocher brun ; à gauche, dans l'ombre, des flammes et une tête de monstre évoquent les Enfers." loading="lazy" style="width:100%;max-width:440px;height:auto;border-radius:10px;display:block;margin:0 auto" onerror="this.closest('figure').remove()">
+  <figcaption style="text-align:center">Titien, <i>Sisyphe</i>, huile sur toile peinte entre 1548 et 1549 (musée du Prado, Madrid) : le héros porte son rocher sur les épaules. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Punishment_sisyph.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini">
+    <div><h3>L'absurde</h3><p>Le divorce entre l'exigence humaine de sens et le monde qui reste muet.</p></div>
+    <div><h3>Le suicide philosophique</h3><p>Fuir l'absurde par un « saut » dans l'espoir (Kierkegaard, Chestov) ou dans une raison absolue (Husserl).</p></div>
+    <div><h3>La révolte</h3><p>Le refus permanent de se résigner, tout en gardant les yeux ouverts.</p></div>
+    <div><h3>L'homme absurde</h3><p>Ses figures : le séducteur (Don Juan), l'acteur, le conquérant, puis le créateur.</p></div>
+    <div><h3>La création absurde</h3><p>Un art qui décrit sans expliquer ni promettre ; Camus y analyse Dostoïevski et Kafka.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une question de départ brutale.</b> L'essai s'ouvre sur une phrase restée célèbre : il n'y aurait qu'un seul « problème philosophique vraiment sérieux », celui du suicide. Juger si la vie vaut la peine d'être vécue, voilà pour Camus la question fondamentale. Il ne part pas d'une théorie mais d'un sentiment que chacun peut éprouver : un jour, la routine se fissure, on se demande « pourquoi ? », et le monde paraît soudain étranger.</p>
+  <p><b>Tenir les deux bouts.</b> L'absurde dépend à la fois de l'homme et du monde : supprimer l'un des deux termes, c'est le supprimer lui aussi. Le suicide élimine l'homme ; la foi ou les grands systèmes rationnels promettent un sens caché qui ferait disparaître la contradiction. Camus refuse ces deux « solutions » : la seule attitude honnête est de maintenir la tension, sans espoir d'un au-delà mais sans renoncer à vivre.</p>
+  <p><b>Sisyphe heureux.</b> Le dernier chapitre relit le mythe. Les dieux pensaient qu'il n'y a pas de pire châtiment qu'un travail inutile et sans espoir. Mais Sisyphe connaît son sort, et cette conscience même est sa victoire : il fait de son rocher son affaire. La lutte vers les sommets, écrit Camus, suffit à remplir un cœur d'homme. Le bonheur ne vient pas du but atteint, mais de l'effort pleinement assumé.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le texte est un classique de la philosophie française du XX<sup>e</sup> siècle, souvent étudié en classe de philosophie. Il offre une réponse laïque à la question du sens de la vie, sans Dieu mais sans nihilisme.</p>
+  <p>On le cite volontiers à propos des métiers répétitifs, du sentiment d'épuisement ou de perte de sens au travail : le « travail de Sisyphe » parle à chacun.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Camus refusait l'étiquette d'« existentialiste », souvent accolée à son nom et à celui de Sartre : il tenait à distinguer sa pensée de l'absurde.</li>
+    <li>Dans la préface de l'édition anglaise de 1955, Camus résume sa thèse : même pour qui ne croit pas en Dieu, le suicide n'est pas légitime.</li>
+    <li>Mort en 1960, Camus entrera dans le domaine public en France le 1<sup>er</sup> janvier 2031.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« L'absurde, c'est que le monde est absurde. »</b> Non : pour Camus, le monde est simplement déraisonnable et muet. L'absurde naît de sa rencontre avec notre attente.</li>
+    <li><b>« Camus prône le désespoir. »</b> C'est l'inverse : il rejette le suicide et fait l'éloge d'une vie intense et lucide.</li>
+    <li><b>« Sisyphe est heureux parce qu'il finit par réussir. »</b> Non : le rocher retombe toujours. Il est heureux parce qu'il assume sa tâche en pleine conscience.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Absurde</b></dt><dd style="margin:0 0 8px">Chez Camus, la confrontation entre le besoin humain de sens et le silence du monde.</dd>
+    <dt><b>Lucidité</b></dt><dd style="margin:0 0 8px">Le fait de voir sa condition telle qu'elle est, sans illusion.</dd>
+    <dt><b>Révolte</b></dt><dd style="margin:0 0 8px">Refus constant de la résignation ; attitude de l'homme absurde.</dd>
+    <dt><b>Nihilisme</b></dt><dd style="margin:0 0 8px">Doctrine pour laquelle rien n'a de valeur ; Camus cherche à le dépasser.</dd>
+    <dt><b>Existentialisme</b></dt><dd style="margin:0">Courant (Sartre, Beauvoir) centré sur la liberté de l'existence humaine ; Camus en est proche mais s'en démarque.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Pour Camus, le vrai moment de Sisyphe n'est pas l'effort de la montée, mais la descente : ce bref répit où il sait que tout est à refaire, et où sa lucidité le rend plus fort que son châtiment. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Où naît l'absurde, selon Camus ?</summary><p>Ni dans l'homme ni dans le monde seuls, mais dans leur confrontation : notre appel au sens face au silence du monde.</p></details>
+  <details><summary>2. Qu'appelle-t-il « suicide philosophique » ?</summary><p>Le fait d'échapper à l'absurde par un « saut » dans l'espoir religieux ou dans une raison absolue, au lieu de l'affronter.</p></details>
+  <details><summary>3. Quelles sont les trois conséquences de l'absurde pleinement reconnu ?</summary><p>La révolte, la liberté et la passion.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Le Mythe de Sisyphe</i> (collection Folio essais), puis <i>L'Étranger</i>, sa version romanesque.</li>
+    <li><b>Prolonger :</b> <i>L'Homme révolté</i> (1951), où Camus passe de l'absurde à la révolte collective.</li>
+    <li><b>Fiches liées à faire :</b> Albert Camus · <i>L'Étranger</i> · l'existentialisme de Sartre</li>
+    <li><b>Voir aussi :</b> <a href="stoicisme.html">Le stoïcisme</a>, autre philosophie de l'acceptation lucide de ce qui ne dépend pas de nous</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Le_Mythe_de_Sisyphe">Wikipédia – Le Mythe de Sisyphe</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/The_Myth_of_Sisyphus">Wikipedia – The Myth of Sisyphus</a></li>
+    <li><a href="https://www.nobelprize.org/prizes/literature/1957/camus/facts/">NobelPrize.org – Albert Camus, Facts</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
