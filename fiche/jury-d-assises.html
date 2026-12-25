@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le jury d'assises</title>
+<meta name="description" content="Fiche de culture générale : le jury de la cour d'assises en France, comment les jurés sont tirés au sort, comment ils jugent avec les magistrats, et les réformes récentes (cours criminelles départementales, loi de juillet 2026).">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#137a7f;--c2:light-dark(#e6f4f4,#142729);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#eef8f8,#1a2e30);--cl:light-dark(#137a7f,#7fd6d9);--hot:light-dark(#b8560f,#f0a060)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .o{fill:var(--hot);font:600 14px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--card);stroke:var(--cl);stroke-width:2}
+.fig .arw{stroke:var(--mute);stroke-width:2;fill:none}
+.fig .mag{fill:var(--c)}
+.fig .jur{fill:var(--card);stroke:var(--cl);stroke-width:2.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Société · Justice</span>
+  <h1>Le jury d'assises</h1>
+  <p><b>En une phrase :</b> six citoyens tirés au sort sur les listes électorales (neuf en appel) qui jugent les crimes les plus graves aux côtés de trois magistrats professionnels, et dont la place se réduit depuis la création des cours criminelles départementales sans jurés.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Des citoyens qui jugent.</b> La cour d'assises est la seule juridiction pénale française de droit commun où siègent des jurés populaires : 6 jurés et 3 magistrats en première instance, 9 jurés et 3 magistrats en appel. Ils décident ensemble de la culpabilité et de la peine.</li>
+    <li><b>Une majorité qui protège l'accusé.</b> Toute décision défavorable à l'accusé exige 7 voix sur 9 (8 sur 12 en appel) : les magistrats ne peuvent jamais condamner sans l'accord d'une majorité des jurés.</li>
+    <li><b>Un jury qui recule.</b> Depuis le 1<sup>er</sup> janvier 2023, les crimes punis de 15 ou 20 ans de réclusion commis par des majeurs vont devant une cour criminelle départementale, composée de cinq juges professionnels. La loi du 23 juillet 2026 lui confie aussi les récidivistes.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⚖️</span>Qui juge un crime en France ?</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Parcours d'une affaire criminelle : après l'instruction et la mise en accusation, l'affaire va soit devant la cour d'assises, avec 3 magistrats et 6 jurés, pour les crimes punis de 30 ans ou de la perpétuité et pour les accusés mineurs de plus de 16 ans ; soit devant la cour criminelle départementale, avec 5 magistrats, pour les crimes punis de 15 ou 20 ans commis par des majeurs. Dans les deux cas, l'appel est jugé par une cour d'assises d'appel composée de 3 magistrats et 9 jurés.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#7a8399"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le parcours d'une affaire criminelle (règles en vigueur fin 2026)</text>
+    <!-- ligne 1 -->
+    <rect class="chip" x="20" y="50" width="200" height="64" rx="10"/>
+    <text class="b" x="120" y="77" text-anchor="middle">Un crime</text>
+    <text class="s" x="120" y="97" text-anchor="middle">meurtre, viol, vol armé…</text>
+    <path class="arw" d="M222 82 H262" marker-end="url(#am)"/>
+    <rect class="chip" x="268" y="50" width="330" height="64" rx="10"/>
+    <text class="b" x="433" y="77" text-anchor="middle">Enquête et instruction</text>
+    <text class="s" x="433" y="97" text-anchor="middle">un juge d'instruction, obligatoire pour un crime</text>
+    <path class="arw" d="M600 82 H640" marker-end="url(#am)"/>
+    <rect class="chip" x="646" y="50" width="234" height="64" rx="10"/>
+    <text class="b" x="763" y="77" text-anchor="middle">Mise en accusation</text>
+    <text class="s" x="763" y="97" text-anchor="middle">renvoi devant une cour</text>
+    <!-- embranchement -->
+    <path class="arw" d="M763 116 V140 H230 V166" marker-end="url(#am)"/>
+    <path class="arw" d="M763 140 H670 V166" marker-end="url(#am)"/>
+    <!-- cour d'assises -->
+    <rect class="box" x="20" y="172" width="420" height="140" rx="12"/>
+    <text class="h" x="40" y="200">Cour d'assises</text>
+    <text class="b" x="40" y="224">3 magistrats + 6 jurés tirés au sort</text>
+    <text class="s" x="40" y="248">• crimes punis de 30 ans ou de la perpétuité</text>
+    <text class="s" x="40" y="270">• accusés mineurs de 16 à 18 ans (cour des mineurs)</text>
+    <text class="s" x="40" y="292">• vote : 7 voix sur 9 pour une décision défavorable</text>
+    <!-- CCD -->
+    <rect class="box" x="460" y="172" width="420" height="140" rx="12" style="stroke-dasharray:6 4"/>
+    <text class="h" x="480" y="200">Cour criminelle départementale</text>
+    <text class="b" x="480" y="224">5 magistrats professionnels, aucun juré</text>
+    <text class="s" x="480" y="248">• crimes punis de 15 ou 20 ans, accusés majeurs</text>
+    <text class="s" x="480" y="270">• près de 9 affaires sur 10 : des viols (bilan 2022)</text>
+    <text class="o" x="480" y="292">• depuis juillet 2026 : aussi les récidivistes</text>
+    <!-- appel -->
+    <path class="arw" d="M230 314 V342 H400 V358" marker-end="url(#am)"/>
+    <path class="arw" d="M670 314 V342 H500 V358" marker-end="url(#am)"/>
+    <text class="s" x="242" y="334">appel (10 jours)</text>
+    <text class="s" x="658" y="334" text-anchor="end">appel (10 jours)</text>
+    <rect class="box" x="230" y="364" width="440" height="84" rx="12" style="fill:var(--chip)"/>
+    <text class="h" x="450" y="392" text-anchor="middle">Cour d'assises d'appel</text>
+    <text class="b" x="450" y="416" text-anchor="middle">3 magistrats + 9 jurés · 8 voix sur 12</text>
+    <text class="s" x="450" y="437" text-anchor="middle">devant une autre cour d'assises, l'affaire est rejugée</text>
+  </svg>
+  <p class="cap">Schéma simplifié. Le terrorisme, certains trafics de stupéfiants et les crimes militaires relèvent d'une cour d'assises « spécialement composée », formée uniquement de magistrats.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité du juré</h2>
+  <dl>
+    <dt>Qui ?</dt><dd>Un Français de plus de 23 ans, inscrit sur les listes électorales, sachant lire et écrire le français</dd>
+    <dt>Exclus</dt><dd>Certaines personnes condamnées ou sous mesure de protection ; incompatibles : ministres, parlementaires, magistrats, policiers, militaires en activité…</dd>
+    <dt>Désignation</dt><dd>Tirage au sort, en plusieurs étapes</dd>
+    <dt>Durée</dt><dd>Une session, en général de 15 jours à 3 semaines</dd>
+    <dt>Obligation</dt><dd>Siéger est un devoir civique ; une absence injustifiée peut coûter jusqu'à 3 750 € d'amende</dd>
+    <dt>Rémunération</dt><dd>Aucun salaire, mais des indemnités (journée d'audience, transport, perte de revenus)</dd>
+    <dt>Secret</dt><dd>À vie sur le délibéré : le violer est puni d'un an de prison et 15 000 € d'amende</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🎲</span>Du bureau de vote au box des jurés</h2>
+  <ol class="list">
+    <li><b>En mairie :</b> chaque année, des noms sont tirés au sort sur les listes électorales (liste préparatoire).</li>
+    <li><b>Au tribunal :</b> une commission écarte ceux qui ne remplissent pas les conditions et arrête la liste annuelle du département.</li>
+    <li><b>Avant chaque session :</b> 35 jurés et 10 suppléants sont tirés au sort et convoqués.</li>
+    <li><b>À l'ouverture de chaque procès :</b> on tire 6 noms dans une urne. La défense peut en récuser 4 et l'avocat général 3, sans avoir à se justifier (5 et 4 en appel).</li>
+  </ol>
+  <p class="cap">Des jurés supplémentaires suivent souvent le procès pour remplacer un juré empêché ; ils ne délibèrent pas sinon.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs du procès</h2>
+  <div class="mini">
+    <div><h3>Le président</h3><p>Magistrat de la cour d'appel : il dirige les débats, interroge l'accusé et les témoins ; il a étudié le dossier écrit.</p></div>
+    <div><h3>Les deux assesseurs</h3><p>Magistrats professionnels qui siègent à ses côtés et votent comme les jurés.</p></div>
+    <div><h3>Les jurés</h3><p>Ils découvrent l'affaire à l'audience, peuvent poser des questions avec l'accord du président et prennent des notes.</p></div>
+    <div><h3>L'avocat général</h3><p>Représentant du ministère public : il soutient l'accusation et requiert une peine.</p></div>
+    <div><h3>Défense et parties civiles</h3><p>Les avocats des victimes plaident d'abord ; la défense parle toujours en dernier.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1791</b><span>La Révolution crée des tribunaux criminels départementaux avec un jury de citoyens, innovation inspirée de l'Angleterre.</span></li>
+    <li><b>1810</b><span>La loi du 20 avril donne aux tribunaux criminels le nom de « cours d'assises ».</span></li>
+    <li><b>1942</b><span>Fin de la séparation des rôles : jurés et magistrats décident désormais ensemble de la culpabilité et de la peine.</span></li>
+    <li><b>2000</b><span>La loi du 15 juin sur la présomption d'innocence crée l'appel des verdicts d'assises, devant une autre cour d'assises.</span></li>
+    <li><b>2012</b><span>Le jury passe de 9 à 6 jurés (de 12 à 9 en appel) et les cours doivent motiver leurs décisions sur la culpabilité.</span></li>
+    <li><b>2019</b><span>Premières cours criminelles sans jurés, à titre d'essai dans quelques départements (septembre).</span></li>
+    <li><b>2023</b><span>Généralisation des cours criminelles départementales à toute la France (1<sup>er</sup> janvier). Le Conseil constitutionnel les juge conformes le 24 novembre.</span></li>
+    <li><b>2026</b><span>Loi du 23 juillet sur la justice criminelle et le respect des victimes : récidivistes renvoyés devant les cours criminelles, audiences mieux préparées, appel possible sur les seules peines complémentaires.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Juger sur l'intime conviction.</b> Aux assises, tout se joue à l'audience : c'est le principe de l'oralité. Les jurés n'ont pas accès au dossier ; ils se forgent un avis en écoutant l'accusé, les victimes, les témoins et les experts. Avant le délibéré, le président leur lit un texte du code de procédure pénale : la loi ne leur demande pas de justifier par quels moyens ils sont convaincus, elle leur pose une seule question, « avez-vous une intime conviction ? ». Depuis 2012, la cour doit pourtant motiver par écrit ses décisions sur la culpabilité, et depuis 2019 aussi sur la peine.</p>
+  <p><b>Un vote secret et des majorités renforcées.</b> Les neuf membres de la cour votent à bulletin secret, d'abord sur la culpabilité, puis sur la peine. Un bulletin blanc ou nul compte en faveur de l'accusé. Pour le déclarer coupable, il faut 7 voix sur 9, donc au moins 4 jurés ; la peine maximale exige la même majorité, les autres peines la majorité absolue.</p>
+  <div class="fig" style="margin:14px 0 14px">
+    <svg viewBox="0 0 900 180" role="img" aria-label="Autour de la table du délibéré en première instance : 3 magistrats et 6 jurés, soit 9 voix. Il faut 7 voix pour condamner : même si les 3 magistrats votent pour, il faut l'accord d'au moins 4 jurés.">
+      <text class="t" x="20" y="26">Le délibéré en première instance : 9 voix</text>
+      <g>
+        <circle class="mag" cx="80" cy="100" r="24"/><circle class="mag" cx="145" cy="100" r="24"/><circle class="mag" cx="210" cy="100" r="24"/>
+        <circle class="jur" cx="300" cy="100" r="24"/><circle class="jur" cx="365" cy="100" r="24"/><circle class="jur" cx="430" cy="100" r="24"/>
+        <circle class="jur" cx="495" cy="100" r="24"/><circle class="jur" cx="560" cy="100" r="24"/><circle class="jur" cx="625" cy="100" r="24"/>
+      </g>
+      <text class="b" x="145" y="62" text-anchor="middle">3 magistrats</text>
+      <text class="b" x="462" y="62" text-anchor="middle">6 jurés</text>
+      <path d="M276 130 V140 H524 V130" fill="none" stroke="var(--hot)" stroke-width="2"/>
+      <text class="o" x="400" y="164" text-anchor="middle">au moins 4 jurés nécessaires</text>
+      <rect class="chip" x="680" y="56" width="200" height="88" rx="10"/>
+      <text class="h" x="780" y="86" text-anchor="middle">Condamner =</text>
+      <text class="b" x="780" y="110" text-anchor="middle">7 voix sur 9</text>
+      <text class="s" x="780" y="131" text-anchor="middle">en appel : 8 sur 12</text>
+    </svg>
+  </div>
+  <p><b>Pourquoi le jury recule.</b> Les procès d'assises sont longs et coûteux, et les affaires en attente s'accumulent. Pour accélérer, la loi du 23 mars 2019 a testé des cours criminelles sans jurés, généralisées en 2023. Elles jugent désormais la majorité des crimes, en grande partie des viols. Leurs partisans mettent en avant des audiences plus courtes (2,7 jours en moyenne en 2024, contre 3,5 aux assises, selon le Sénat). Leurs critiques, dont de nombreux barreaux et des associations féministes, y voient un recul de la participation citoyenne. Le bilan sur les délais reste discuté : fin 2025, près de 6 000 affaires criminelles attendaient d'être jugées, contre environ 2 200 fin 2019.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le jury d'assises est l'une des rares occasions où un citoyen ordinaire exerce directement une part du pouvoir de l'État : les arrêts sont rendus « au nom du peuple français », et le peuple siège littéralement.</p>
+  <p>Son avenir fait débat. Les réformes successives cherchent à juger plus vite sans sacrifier les droits de la défense. La loi de juillet 2026 a élargi la compétence des cours sans jurés, mais le « plaider-coupable » pour les crimes, un temps envisagé, a été retiré du texte faute de consensus.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Il y a une cour d'assises par département, sauf dans le Territoire de Belfort, dont les crimes sont jugés à Vesoul (Haute-Saône).</li>
+    <li>À Saint-Pierre-et-Miquelon, le « tribunal criminel » ne compte que 4 jurés (6 en appel), faute d'assez d'habitants sans lien avec les parties.</li>
+    <li>Jusqu'en 2000, un verdict d'assises était sans appel : on ne pouvait que se pourvoir en cassation pour une erreur de droit.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Comme aux États-Unis, le jury décide seul. »</b> Non : en France, jurés et magistrats délibèrent et votent ensemble, depuis 1942, sur la culpabilité comme sur la peine.</li>
+    <li><b>« Tous les crimes sont jugés par un jury. »</b> Non : la majorité passe désormais devant une cour criminelle départementale, et le terrorisme devant des magistrats seuls.</li>
+    <li><b>« On s'inscrit pour être juré. »</b> Non : on est tiré au sort et on ne peut pas refuser sans motif sérieux.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Crime</b></dt><dd style="margin:0 0 8px">L'infraction la plus grave, punie de réclusion criminelle (au moins 15 ans en pratique).</dd>
+    <dt><b>Récusation</b></dt><dd style="margin:0 0 8px">Droit pour la défense ou l'accusation d'écarter un juré tiré au sort, sans motif.</dd>
+    <dt><b>Intime conviction</b></dt><dd style="margin:0 0 8px">Certitude personnelle du juge, formée librement à partir des débats.</dd>
+    <dt><b>Avocat général</b></dt><dd style="margin:0 0 8px">Magistrat du parquet qui porte l'accusation devant la cour d'assises.</dd>
+    <dt><b>Correctionnalisation</b></dt><dd style="margin:0">Pratique qui consiste à juger un crime comme un délit, devant le tribunal correctionnel, pour aller plus vite.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Aux assises, il faut 7 voix sur 9 pour condamner. Même unanimes, les trois juges professionnels ne peuvent rien sans au moins quatre des six jurés. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien de jurés siègent en première instance, et combien en appel ?</summary><p>6 en première instance, 9 en appel, toujours avec 3 magistrats professionnels.</p></details>
+  <details><summary>2. Depuis quand peut-on faire appel d'un verdict de cour d'assises ?</summary><p>Depuis la loi du 15 juin 2000 sur la présomption d'innocence.</p></details>
+  <details><summary>3. Qui compose une cour criminelle départementale ?</summary><p>Cinq magistrats professionnels, sans aucun juré populaire.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Pascale Robert-Diard et Stéphane Durand-Souffland, <i>Jours de crime</i> (L'Iconoclaste, 2018), chroniques de procès d'assises.</li>
+    <li><b>Voir :</b> <i>Cours criminelles</i>, documentaire de Lætitia Ohnona (2022) ; ou assister à une audience d'assises, publique en principe.</li>
+    <li><b>Comparer :</b> <i>Douze hommes en colère</i> (Sidney Lumet, 1957), sur un jury américain qui délibère sans juge.</li>
+    <li><b>Fiches liées à faire :</b> la présomption d'innocence · l'abolition de la peine de mort (1981) · la Cour de cassation</li>
+    <li><b>Voir aussi :</b> <a href="declaration-des-droits-de-l-homme-1789.html">La Déclaration des droits de l'homme et du citoyen (1789)</a>, dont l'article 9 pose la présomption d'innocence.</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Cour_d%27assises_(France)">Wikipédia – Cour d'assises (France)</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Cour_criminelle_d%C3%A9partementale">Wikipédia – Cour criminelle départementale</a></li>
+    <li><a href="https://www.service-public.gouv.fr/particuliers/vosdroits/F34533">Service-public.fr – Juré d'assises</a></li>
+    <li><a href="https://www.justice.fr/fiche/proces-devant-cour-assises-cour-criminelle">Justice.fr – Procès devant la cour d'assises ou la cour criminelle</a></li>
+    <li><a href="https://www.vie-publique.fr/loi/302487-projet-de-loi-justice-criminelle-respect-des-victimes-plaider-coupable">Vie-publique.fr – Loi du 23 juillet 2026 sur la justice criminelle et le respect des victimes</a></li>
+    <li><a href="https://cnb.avocat.fr/actualite/tout-savoir-sur-la-loi-justice-criminelle">Conseil national des barreaux – Tout savoir sur la loi justice criminelle</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
