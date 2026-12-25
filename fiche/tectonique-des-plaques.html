@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La tectonique des plaques</title>
+<meta name="description" content="Fiche de culture générale : la tectonique des plaques, la théorie qui explique pourquoi les continents bougent, les montagnes s'élèvent et la terre tremble.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e6eefa,#17243a);--cs:light-dark(#1f5fbf,#7aa8ee);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--sea:light-dark(#cfe0f6,#1d3557);--ocr:light-dark(#5d6b7e,#6f7f96);--cont:light-dark(#b9a37a,#8a7656);--mant:light-dark(#f2c9a4,#5a3a2a);--hot:light-dark(#d9541e,#f08a4b)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cs);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cs)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cs)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .k{fill:var(--ink);font:500 14px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 14px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.5fr);gap:20px;align-items:center}
+@media(max-width:700px){.photo{grid-template-columns:minmax(0,1fr)}}
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.bars .row{display:grid;grid-template-columns:minmax(0,12em) minmax(0,1fr);gap:10px;align-items:center;margin:9px 0;font-size:14.5px}
+.bars .tr{position:relative;height:22px;background:var(--line);border-radius:6px}
+.bars .rg{position:absolute;top:0;bottom:0;left:0;background:var(--c);border-radius:6px;color:#fff;font-size:12.5px;font-weight:600;display:flex;align-items:center;padding-left:8px;white-space:nowrap}
+@media(max-width:520px){.bars .row{grid-template-columns:minmax(0,1fr)}.bars .row>span{margin-bottom:-6px}}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cs);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+@media(max-width:520px){.tl li{grid-template-columns:5.6em minmax(0,1fr);gap:22px;font-size:15px}.tl::before{left:6.2em}.tl li::after{left:calc(6.2em - 5px)}.tl b{white-space:normal}}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Géologie</span>
+  <h1>La tectonique des plaques</h1>
+  <p><b>En une phrase :</b> la surface de la Terre est découpée en grandes plaques rigides qui glissent de quelques centimètres par an sur le manteau, et leurs mouvements expliquent l'ouverture des océans, la formation des montagnes, les volcans et les séismes.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une coquille en morceaux.</b> La lithosphère, couche rigide d'environ 100 km d'épaisseur, est divisée en sept grandes plaques et une dizaine de plus petites, qui bougent les unes par rapport aux autres.</li>
+    <li><b>Tout se joue aux frontières.</b> Là où les plaques s'écartent, du nouveau plancher océanique se forme ; là où elles se rapprochent, l'une plonge sous l'autre ou elles se chevauchent ; ailleurs, elles coulissent côte à côte.</li>
+    <li><b>Une idée longtemps rejetée.</b> Alfred Wegener propose la dérive des continents en 1912, mais il faut attendre les années 1960 et l'étude des fonds océaniques pour que la théorie soit acceptée.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🌍</span>Comment bougent les plaques</h2>
+  <svg viewBox="0 0 900 400" role="img" aria-label="Coupe schématique : à gauche une dorsale où deux plaques océaniques s'écartent ; à droite la plaque océanique plonge sous un continent dans une zone de subduction, avec une fosse et des volcans ; en dessous, le manteau en convection.">
+    <defs>
+      <marker id="ab" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker>
+      <marker id="ah" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#d9541e"/></marker>
+    </defs>
+    <!-- manteau -->
+    <rect x="0" y="150" width="900" height="250" fill="var(--mant)"/>
+    <!-- océan -->
+    <path d="M0 70 H650 L650 150 H0 Z" fill="var(--sea)"/>
+    <!-- plaques océaniques -->
+    <path d="M0 120 H240 L250 112 L260 112 L270 120 H640 L640 150 H0 Z" fill="var(--ocr)"/>
+    <!-- plaque plongeante -->
+    <path d="M640 120 Q700 125 760 210 L800 300 L770 312 L730 225 Q690 160 640 150 Z" fill="var(--ocr)"/>
+    <!-- continent -->
+    <path d="M660 70 L700 70 L715 40 L728 70 L760 62 L780 30 L795 62 L900 62 V185 H780 Q720 160 690 120 Z" fill="var(--cont)"/>
+    <!-- remontée magma à la dorsale -->
+    <path d="M255 300 V128" stroke="#d9541e" stroke-width="4" fill="none" marker-end="url(#ah)" stroke-dasharray="7 5"/>
+    <!-- volcans magma -->
+    <path d="M745 235 Q760 150 780 40" stroke="#d9541e" stroke-width="3" fill="none" stroke-dasharray="5 5"/>
+    <circle cx="780" cy="34" r="6" fill="#d9541e"/>
+    <!-- flèches mouvement plaques -->
+    <path d="M220 100 H80" stroke="#1f5fbf" stroke-width="4" fill="none" marker-end="url(#ab)"/>
+    <path d="M290 100 H560" stroke="#1f5fbf" stroke-width="4" fill="none" marker-end="url(#ab)"/>
+    <!-- convection -->
+    <path d="M300 330 Q450 360 560 300 Q620 250 660 200" stroke="var(--hot)" stroke-width="2.5" fill="none" opacity=".75" marker-end="url(#ah)"/>
+    <path d="M210 330 Q100 360 60 260 Q50 210 90 175" stroke="var(--hot)" stroke-width="2.5" fill="none" opacity=".75" marker-end="url(#ah)"/>
+    <!-- étiquettes -->
+    <text class="t" x="255" y="24" text-anchor="middle">① Dorsale : les plaques s'écartent</text>
+    <text class="s" x="255" y="44" text-anchor="middle">le magma remonte et crée du plancher neuf</text>
+    <line x1="255" y1="52" x2="255" y2="106" stroke="var(--mute)" stroke-width="1.2"/>
+    <text class="t" x="560" y="24" text-anchor="middle">② Fosse</text>
+    <line x1="560" y1="32" x2="640" y2="116" stroke="var(--mute)" stroke-width="1.2"/>
+    <text class="t" x="830" y="22" text-anchor="middle">③ Volcans</text>
+    <text class="w" x="120" y="140">Plaque océanique</text>
+    <text class="w" x="430" y="140">Plaque océanique</text>
+    <text x="840" y="110" fill="var(--ink)" font-size="14" font-weight="600" text-anchor="middle">Continent</text>
+    <text class="k" x="800" y="345" text-anchor="end">④ Subduction : la plaque</text>
+    <text class="k" x="800" y="365" text-anchor="end">océanique plonge et fond</text>
+    <text class="k" x="400" y="225" text-anchor="middle">Manteau : roche chaude qui flue très lentement</text>
+    <text class="s" x="400" y="248" text-anchor="middle">(courants de convection)</text>
+    <text class="s" x="20" y="390">Échelles très exagérées</text>
+  </svg>
+  <p class="cap">Coupe simplifiée. Les plaques s'écartent à la dorsale et la plus dense plonge sous le continent : le plancher océanique est sans cesse créé d'un côté et détruit de l'autre.</p>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">↔️</span>Les trois types de frontières</h2>
+  <svg viewBox="0 0 900 200" role="img" aria-label="Trois frontières : divergente, les plaques s'écartent ; convergente, elles se rapprochent ; transformante, elles coulissent l'une contre l'autre.">
+    <defs><marker id="ab2" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#1f5fbf"/></marker></defs>
+    <g>
+      <rect class="box" x="10" y="10" width="280" height="180" rx="12"/>
+      <rect x="40" y="60" width="100" height="50" rx="4" fill="var(--ocr)"/><rect x="160" y="60" width="100" height="50" rx="4" fill="var(--ocr)"/>
+      <path d="M115 85 H55" stroke="#1f5fbf" stroke-width="4" marker-end="url(#ab2)"/><path d="M185 85 H245" stroke="#1f5fbf" stroke-width="4" marker-end="url(#ab2)"/>
+      <rect x="140" y="60" width="20" height="50" fill="var(--hot)" opacity=".8"/>
+      <text class="t" x="150" y="140" text-anchor="middle">Divergente</text>
+      <text class="s" x="150" y="160" text-anchor="middle">Dorsales, rift : Islande,</text>
+      <text class="s" x="150" y="178" text-anchor="middle">milieu de l'Atlantique</text>
+    </g>
+    <g>
+      <rect class="box" x="310" y="10" width="280" height="180" rx="12"/>
+      <rect x="340" y="60" width="105" height="50" rx="4" fill="var(--ocr)"/><rect x="455" y="60" width="105" height="50" rx="4" fill="var(--cont)"/>
+      <path d="M360 85 H425" stroke="#1f5fbf" stroke-width="4" marker-end="url(#ab2)"/><path d="M540 85 H475" stroke="#1f5fbf" stroke-width="4" marker-end="url(#ab2)"/>
+      <text class="t" x="450" y="140" text-anchor="middle">Convergente</text>
+      <text class="s" x="450" y="160" text-anchor="middle">Subduction (Andes, Japon)</text>
+      <text class="s" x="450" y="178" text-anchor="middle">ou collision (Himalaya)</text>
+    </g>
+    <g>
+      <rect class="box" x="610" y="10" width="280" height="180" rx="12"/>
+      <rect x="650" y="40" width="200" height="38" rx="4" fill="var(--ocr)"/><rect x="650" y="84" width="200" height="38" rx="4" fill="var(--ocr)"/>
+      <path d="M800 59 H700" stroke="#fff" stroke-width="4" marker-end="url(#ab2)"/><path d="M700 103 H800" stroke="#fff" stroke-width="4" marker-end="url(#ab2)"/>
+      <text class="t" x="750" y="150" text-anchor="middle">Transformante</text>
+      <text class="s" x="750" y="172" text-anchor="middle">Faille de San Andreas</text>
+    </g>
+  </svg>
+  <p class="cap">Les séismes se concentrent sur ces frontières ; les volcans surtout au-dessus des zones de subduction et le long des dorsales.</p>
+</section>
+
+<section class="card full photo">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/2/28/Almannagj%C3%A1.jpg/960px-Almannagj%C3%A1.jpg" alt="La faille d'Almannagjá à Þingvellir, en Islande : un chemin de gravier s'enfonce entre deux murailles de roche volcanique sombre, avec une montagne au fond." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>La faille d'Almannagjá, parc de Þingvellir (Islande), au bord de la zone où s'écartent les plaques nord-américaine et eurasienne. Photo Christian Bickel, 2002, licence CC BY-SA 2.0 DE – <a href="https://commons.wikimedia.org/wiki/File:Almannagj%C3%A1.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <div class="id">
+    <h2><span class="ico">🪪</span>Carte d'identité</h2>
+    <dl>
+      <dt>Discipline</dt><dd>Géologie, géophysique</dd>
+      <dt>Idée de départ</dt><dd>La dérive des continents d'Alfred Wegener (1912)</dd>
+      <dt>Théorie complète</dt><dd>1967-1968 (Morgan, McKenzie, Le Pichon)</dd>
+      <dt>Grandes plaques</dt><dd>7 : Pacifique, nord-américaine, sud-américaine, eurasienne, africaine, antarctique, indo-australienne</dd>
+      <dt>Vitesse</dt><dd>De 1 à environ 13 cm par an</dd>
+      <dt>Moteur</dt><dd>La chaleur interne de la Terre et le poids des plaques qui plongent</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="card bars">
+  <h2><span class="ico">📏</span>À quelle vitesse ?</h2>
+  <p style="font-size:14.5px;color:var(--mute)">Ordres de grandeur, en cm par an</p>
+  <div class="row"><span>Atlantique Nord (écartement)</span><div class="tr"><div class="rg" style="width:18%">≈ 2</div></div></div>
+  <div class="row"><span>Pousse d'un ongle</span><div class="tr"><div class="rg" style="width:28%;background:var(--mute)">≈ 3-4</div></div></div>
+  <div class="row"><span>Inde vers l'Asie</span><div class="tr"><div class="rg" style="width:38%">≈ 4-5</div></div></div>
+  <div class="row"><span>Plaques les plus rapides (Pacifique)</span><div class="tr"><div class="rg" style="width:100%">jusqu'à ≈ 13</div></div></div>
+  <p class="cap">C'est lent à l'échelle humaine, mais en 100 millions d'années, 2 cm par an font 2 000 km.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🧩</span>Les notions clés</h2>
+  <div class="mini" style="grid-template-columns:minmax(0,1fr)">
+    <div><h3>Lithosphère</h3><p>La couche externe rigide (croûte + haut du manteau) qui forme les plaques.</p></div>
+    <div><h3>Asthénosphère</h3><p>La zone du manteau, plus chaude et ductile, sur laquelle glissent les plaques.</p></div>
+    <div><h3>Dorsale océanique</h3><p>Longue chaîne sous-marine où naît le nouveau plancher océanique.</p></div>
+    <div><h3>Subduction</h3><p>Plongée d'une plaque océanique sous une autre, source de volcans et de forts séismes.</p></div>
+    <div><h3>La Pangée</h3><p>Le supercontinent qui réunissait toutes les terres et s'est disloqué il y a environ 200 millions d'années.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères chronologiques</h2>
+  <ul class="tl">
+    <li><b>1596</b><span>Le cartographe Abraham Ortelius remarque que les côtes de l'Amérique et de l'Afrique semblent s'emboîter.</span></li>
+    <li><b>6 janv. 1912</b><span>Le météorologue allemand Alfred Wegener présente l'hypothèse de la dérive des continents à Francfort.</span></li>
+    <li><b>1915</b><span>Wegener publie <i>La Genèse des continents et des océans</i> : fossiles, roches et traces de glaciers identiques de part et d'autre de l'Atlantique.</span></li>
+    <li><b>1930</b><span>Wegener meurt lors d'une expédition au Groenland ; sa théorie reste rejetée, faute de moteur convaincant.</span></li>
+    <li><b>1962</b><span>Harry Hess propose l'expansion des fonds océaniques : le plancher naît aux dorsales et disparaît dans les fosses.</span></li>
+    <li><b>1963</b><span>Frederick Vine et Drummond Matthews expliquent les bandes magnétiques symétriques des fonds marins (« peau de zèbre »).</span></li>
+    <li><b>1968</b><span>W. Jason Morgan et Xavier Le Pichon découpent la surface en grandes plaques rigides : la théorie est complète et vite acceptée.</span></li>
+    <li><b>Depuis 1980-1990</b><span>Le GPS et les satellites mesurent directement le mouvement des plaques, au millimètre près.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi Wegener avait raison trop tôt.</b> Ses arguments étaient solides : contours des côtes, mêmes fossiles (comme ceux du petit reptile Mesosaurus) en Afrique et au Brésil, mêmes roches de part et d'autre de l'Atlantique. Mais il imaginait des continents labourant le fond des océans, ce que la physique jugeait impossible. La solution est venue de l'océan lui-même : ce ne sont pas les continents qui avancent seuls, c'est tout le plancher océanique qui se renouvelle et les emporte avec lui, comme des passagers sur un tapis roulant.</p>
+  <p><b>Le moteur.</b> La Terre évacue sa chaleur interne. Le manteau, solide mais capable de fluer très lentement, est animé de courants de convection. Une grande part de la force vient aussi des plaques elles-mêmes : en vieillissant, la plaque océanique se refroidit, s'alourdit et finit par plonger, tirant le reste derrière elle.</p>
+  <p><b>Ce que la théorie explique.</b> Presque tout le relief de la planète : l'Atlantique qui s'ouvre depuis la dislocation de la Pangée, l'Himalaya né de la collision de l'Inde avec l'Asie, la « ceinture de feu » de volcans autour du Pacifique, ou encore le fait que le plancher océanique le plus vieux a moins de 200 millions d'années alors que certaines roches continentales en ont plus de 4 milliards.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Connaître les frontières des plaques permet de cartographier les risques de séismes, de tsunamis et d'éruptions, et donc d'adapter les normes de construction ou les systèmes d'alerte, du Japon au Chili en passant par les Antilles.</p>
+  <p>La tectonique explique aussi où se trouvent de nombreuses ressources (métaux, pétrole, géothermie, comme en Islande) et a joué sur le climat et l'évolution de la vie en déplaçant continents et courants marins.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>En Islande, on peut marcher, et même plonger dans la faille de Silfra, entre les plaques nord-américaine et eurasienne.</li>
+    <li>L'Atlantique s'élargit d'environ 2 cm par an : depuis le voyage de Christophe Colomb en 1492, il a gagné une dizaine de mètres.</li>
+    <li>La Terre est, à ce jour, la seule planète connue où fonctionne une tectonique des plaques active.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Les plaques flottent sur de la lave liquide. »</b> Non : le manteau est presque entièrement solide ; il se déforme très lentement, comme de la pâte, sur des millions d'années.</li>
+    <li><b>Plaque ≠ continent.</b> Une plaque porte souvent à la fois un continent et un morceau d'océan ; la plaque Pacifique, elle, est presque entièrement océanique.</li>
+    <li><b>« Dérive des continents » et « tectonique des plaques » ne sont pas synonymes.</b> La première est l'intuition de Wegener ; la seconde est la théorie complète des années 1960, avec son mécanisme.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Rift</b></dt><dd style="margin:0 0 8px">Fossé où une plaque commence à se déchirer, comme en Afrique de l'Est.</dd>
+    <dt><b>Fosse océanique</b></dt><dd style="margin:0 0 8px">Dépression profonde au point où une plaque plonge ; la fosse des Mariannes dépasse 10 900 m.</dd>
+    <dt><b>Faille transformante</b></dt><dd style="margin:0 0 8px">Frontière où deux plaques coulissent horizontalement l'une contre l'autre.</dd>
+    <dt><b>Orogenèse</b></dt><dd style="margin:0 0 8px">Formation d'une chaîne de montagnes.</dd>
+    <dt><b>Paléomagnétisme</b></dt><dd style="margin:0">Étude du magnétisme ancien enregistré dans les roches, clé de la preuve de l'expansion océanique.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« L'Atlantique grandit à peu près à la vitesse de vos ongles. Et l'homme qui l'avait compris, Alfred Wegener, n'était pas géologue mais météorologue : il est mort en 1930, trente ans avant qu'on lui donne raison. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qui a proposé l'idée de la dérive des continents, et en quelle année ?</summary><p>Alfred Wegener, météorologue allemand, en 1912.</p></details>
+  <details><summary>2. Que se passe-t-il au niveau d'une dorsale océanique ?</summary><p>Deux plaques s'écartent et le magma qui remonte fabrique du nouveau plancher océanique.</p></details>
+  <details><summary>3. Quelle collision de plaques a formé l'Himalaya ?</summary><p>Celle de l'Inde avec l'Asie (plaque eurasienne), qui se poursuit encore aujourd'hui.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le parc national de Þingvellir, en Islande, ou la chaîne des Puys et la faille de Limagne en Auvergne, inscrites au patrimoine mondial de l'Unesco.</li>
+    <li><b>Écouter :</b> « Tectonique : une théorie implacable », <i>La Méthode scientifique</i>, France Culture (2018).</li>
+    <li><b>Fiche liée :</b> <a href="volcans.html">Les volcans</a>, l'une des manifestations les plus visibles du mouvement des plaques.</li>
+    <li><b>Fiches à faire :</b> les séismes et tsunamis · la Pangée · l'Himalaya</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Tectonique_des_plaques">Wikipédia – Tectonique des plaques</a></li>
+    <li><a href="https://thecanadianencyclopedia.ca/fr/article/tectonique-des-plaques">L'Encyclopédie canadienne – Tectonique des plaques</a></li>
+    <li><a href="https://www.futura-sciences.com/planete/definitions/geologie-tectonique-plaques-970/">Futura – Tectonique des plaques</a></li>
+    <li><a href="https://www.universalis.fr/encyclopedie/tectonique-des-plaques-reperes-chronologiques/">Encyclopædia Universalis – Tectonique des plaques, repères chronologiques</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Les vitesses sont des ordres de grandeur, qui varient selon les plaques et les points de mesure. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
