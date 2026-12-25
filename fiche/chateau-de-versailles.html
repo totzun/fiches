@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le château de Versailles</title>
+<meta name="description" content="Fiche de culture générale : le château de Versailles, du pavillon de chasse de Louis XIII au palais du Roi-Soleil, siège du pouvoir de 1682 à 1789, devenu musée.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#f1ebf8,#221a30);--bg:light-dark(#fbfaf8,#12131c);--ink:light-dark(#171528,#ecebf3);--mute:light-dark(#5b5a72,#a19fb8);--line:light-dark(#e4e1ea,#2c2a3a);--card:light-dark(#fff,#1b1a26);--chip:light-dark(#f5f1fa,#2a2140);--cl:light-dark(#6b3fa0,#c4a6ee);--orb:light-dark(#9aa3b8,#56607a);--sun:#e0a21b;--hot:#d0661b;--water:light-dark(#9cc3e6,#2f5577);--waterl:light-dark(#3d78b0,#8fbbe3);--green:light-dark(#cfe3c0,#2c4a2a);--gl:light-dark(#4f7a3a,#9cc88a);--bld:light-dark(#e9dcc3,#5a4c37);--bls:light-dark(#9c8150,#c9ab74)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .b{fill:var(--ink);font:600 14px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .h{fill:var(--cl);font:600 16px Inter,sans-serif}
+.fig .chip{fill:var(--chip);stroke:var(--line);stroke-width:1.5}
+.fig .dot{fill:var(--card);stroke:var(--cl);stroke-width:3}
+.fig .path{stroke:var(--cl);stroke-width:3;fill:none;opacity:.55}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff!important}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.card,.fig{break-inside:avoid}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Architecture</span>
+  <h1>Le château de Versailles</h1>
+  <p><b>En une phrase :</b> le modeste pavillon de chasse de Louis XIII, transformé par Louis XIV en un palais immense où vivent la cour et le gouvernement de 1682 à 1789, devenu le modèle des résidences royales d'Europe puis un musée.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un palais construit pour montrer le pouvoir.</b> À partir de 1661, Louis XIV agrandit le petit château de son père avec trois artistes : l'architecte Louis Le Vau, le jardinier André Le Nôtre et le peintre Charles Le Brun, puis Jules Hardouin-Mansart. Le thème du soleil, emblème du roi, est partout.</li>
+    <li><b>Le siège du pouvoir pendant un siècle.</b> Le roi, la cour et le gouvernement s'y installent le 6 mai 1682 et y restent jusqu'au 6 octobre 1789, sauf pendant la Régence (1715-1722). En 1722, environ 4 000 personnes logent dans le château même.</li>
+    <li><b>Un lieu de mémoire national et européen.</b> Abandonné à la Révolution, il devient en 1837 un musée de l'histoire de France. On y proclame l'Empire allemand en 1871 et on y signe le traité de paix de 1919. Il est inscrit au patrimoine mondial de l'Unesco en 1979.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🗺️</span>Un domaine tracé autour d'un axe</h2>
+  <svg viewBox="0 0 900 470" role="img" aria-label="Plan stylisé du domaine de Versailles, nord en haut. À l'est, à droite, trois avenues venues de Paris convergent vers le château. Le château forme une longue façade nord-sud, avec la galerie des Glaces au centre côté jardins et la chambre du roi tournée vers l'est sur la cour de Marbre. À l'ouest, le grand axe traverse les parterres, le bassin de Latone, le tapis vert et le bassin d'Apollon, puis le Grand Canal en forme de croix. Au bout du bras nord se trouvent le Grand Trianon, le Petit Trianon et le hameau de la Reine ; au bout du bras sud, l'ancienne ménagerie.">
+    <defs>
+      <marker id="an" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#9aa3b8"/></marker>
+    </defs>
+    <text class="t" x="20" y="26">Le domaine de Versailles vu du ciel (plan stylisé)</text>
+    <!-- soleils -->
+    <circle cx="30" cy="62" r="9" fill="var(--sun)"/><text class="s" x="46" y="67">Ouest : soleil couchant</text>
+    <circle cx="870" cy="62" r="9" fill="var(--sun)"/><text class="s" x="852" y="67" text-anchor="end">Est : soleil levant</text>
+    <!-- nord -->
+    <path d="M60 190 V146" stroke="#9aa3b8" stroke-width="2" marker-end="url(#an)"/>
+    <text class="b" x="60" y="134" text-anchor="middle">N</text>
+    <!-- grand axe -->
+    <path d="M90 260 H880" stroke="var(--cl)" stroke-width="1.5" stroke-dasharray="6 6" opacity=".7"/>
+    <!-- avenues -->
+    <g stroke="var(--bls)" stroke-width="3" fill="none">
+      <path d="M690 260 H880"/><path d="M690 260 L880 200"/><path d="M690 260 L880 320"/>
+    </g>
+    <text class="b" x="885" y="352" text-anchor="end">Avenues venues de Paris</text>
+    <text class="s" x="885" y="371" text-anchor="end">(Saint-Cloud, Paris, Sceaux)</text>
+    <!-- château -->
+    <rect x="585" y="150" width="22" height="220" fill="var(--bld)" stroke="var(--bls)" stroke-width="1.5"/>
+    <rect x="607" y="215" width="58" height="14" fill="var(--bld)" stroke="var(--bls)" stroke-width="1.5"/>
+    <rect x="607" y="291" width="58" height="14" fill="var(--bld)" stroke="var(--bls)" stroke-width="1.5"/>
+    <rect x="607" y="235" width="26" height="50" fill="var(--bld)" stroke="var(--bls)" stroke-width="1.5"/>
+    <rect x="633" y="245" width="18" height="30" fill="var(--chip)" stroke="var(--bls)" stroke-width="1"/>
+    <path d="M585 236 V284" stroke="var(--hot)" stroke-width="5"/>
+    <circle cx="624" cy="260" r="5" fill="var(--cl)"/>
+    <text class="h" x="596" y="138" text-anchor="middle">Château</text>
+    <text class="s" x="578" y="166" text-anchor="end">Aile du Nord</text>
+    <text class="s" x="578" y="366" text-anchor="end">Aile du Midi</text>
+    <path d="M627 254 L655 206" stroke="var(--mute)" stroke-width="1"/>
+    <text class="b" x="658" y="200">Chambre du roi (1701)</text>
+    <path d="M645 274 L664 316" stroke="var(--mute)" stroke-width="1"/>
+    <text class="s" x="666" y="330">Cour de Marbre</text>
+    <!-- jardins -->
+    <rect x="522" y="205" width="58" height="110" rx="4" fill="var(--green)"/>
+    <text class="s" x="551" y="197" text-anchor="middle">Parterres</text>
+    <circle cx="500" cy="260" r="10" fill="var(--water)" stroke="var(--waterl)" stroke-width="1.5"/>
+    <text class="s" x="500" y="296" text-anchor="middle">Latone</text>
+    <rect x="412" y="251" width="76" height="18" fill="var(--green)"/>
+    <text class="s" x="450" y="240" text-anchor="middle">Tapis vert</text>
+    <circle cx="392" cy="260" r="13" fill="var(--water)" stroke="var(--waterl)" stroke-width="1.5"/>
+    <text class="s" x="385" y="296" text-anchor="middle">Bassin d'Apollon</text>
+    <!-- Grand Canal -->
+    <rect x="110" y="252" width="269" height="16" fill="var(--water)" stroke="var(--waterl)" stroke-width="1.5"/>
+    <rect x="242" y="140" width="16" height="240" fill="var(--water)" stroke="var(--waterl)" stroke-width="1.5"/>
+    <text class="b" x="170" y="242" text-anchor="middle">Grand Canal</text>
+    <!-- Trianons -->
+    <rect x="222" y="100" width="56" height="22" fill="var(--bld)" stroke="var(--bls)" stroke-width="1.5"/>
+    <text class="s" x="288" y="116">Grand Trianon</text>
+    <rect x="312" y="72" width="22" height="18" fill="var(--bld)" stroke="var(--bls)" stroke-width="1.5"/>
+    <text class="s" x="342" y="86">Petit Trianon</text>
+    <g fill="var(--bld)" stroke="var(--bls)" stroke-width="1.2"><rect x="456" y="46" width="10" height="9"/><rect x="472" y="40" width="10" height="9"/><rect x="466" y="58" width="10" height="9"/></g>
+    <text class="s" x="490" y="58">Hameau de la Reine</text>
+    <!-- ménagerie -->
+    <circle cx="250" cy="400" r="11" fill="none" stroke="var(--mute)" stroke-width="1.5" stroke-dasharray="3 3"/>
+    <text class="s" x="270" y="405">Ménagerie (détruite)</text>
+    <!-- légende -->
+    <path d="M20 432 H44" stroke="var(--hot)" stroke-width="5"/><text class="s" x="52" y="437">galerie des Glaces, côté jardins</text>
+    <circle cx="32" cy="455" r="5" fill="var(--cl)"/><text class="s" x="52" y="460">chambre du roi, au centre, tournée vers l'est</text>
+    <path d="M470 432 H494" stroke="var(--cl)" stroke-width="1.5" stroke-dasharray="6 6"/><text class="s" x="502" y="437">grand axe, à peu près est-ouest</text>
+    <text class="s" x="470" y="460">Proportions et distances non respectées</text>
+  </svg>
+  <p class="cap">D'est en ouest : la ville et ses avenues, le château, puis les jardins de Le Nôtre qui prolongent la perspective jusqu'au bout du Grand Canal. Les Trianons servaient de refuges loin de la cour.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Lieu</dt><dd>Versailles (Yvelines), à l'ouest de Paris</dd>
+    <dt>Bâtisseurs</dt><dd>Louis XIII, puis surtout Louis XIV ; ajouts de Louis XV et Louis XVI</dd>
+    <dt>Artistes</dt><dd>Le Vau, Hardouin-Mansart (architectes), Le Nôtre (jardins), Le Brun (décors), puis Gabriel</dd>
+    <dt>Château</dt><dd>Environ 63 000 m² et 2 300 pièces</dd>
+    <dt>Domaine</dt><dd>Environ 800 ha aujourd'hui, plus de 8 000 ha avant la Révolution</dd>
+    <dt>Statut</dt><dd>Musée national ; patrimoine mondial de l'Unesco depuis 1979</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🪞</span>La galerie des Glaces</h2>
+  <p>Construite de 1678 à 1684 par Hardouin-Mansart, elle remplace une terrasse côté jardins. Elle mesure <b>73 m de long</b> et compte <b>357 miroirs</b> répartis en 17 arcades, face à 17 fenêtres.</p>
+  <p>Au plafond, Le Brun peint les victoires du règne de Louis XIV. À l'époque, un grand miroir coûte une fortune : la manufacture française rivalise alors avec Venise, et Colbert interdit dès 1672 l'importation de miroirs vénitiens.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>1623</b><span>Louis XIII fait bâtir un petit pavillon de chasse sur la butte de Versailles ; il l'agrandit à partir de 1631.</span></li>
+    <li><b>1661</b><span>Louis XIV commence à gouverner seul et lance les premiers travaux ; les grandes campagnes de construction débutent en 1664.</span></li>
+    <li><b>1668</b><span>Le Vau enveloppe le vieux château dans de nouveaux bâtiments et triple sa surface.</span></li>
+    <li><b>1678-1684</b><span>Hardouin-Mansart construit la galerie des Glaces, puis les ailes du Nord et du Midi.</span></li>
+    <li><b>6 mai 1682</b><span>La cour et le gouvernement s'installent à Versailles pour de bon.</span></li>
+    <li><b>1699-1710</b><span>Construction de la chapelle royale ; en 1770, l'Opéra royal de Gabriel est inauguré pour le mariage du futur Louis XVI et de Marie-Antoinette.</span></li>
+    <li><b>5-6 oct. 1789</b><span>Des Parisiens, conduits par des femmes, marchent sur Versailles et ramènent la famille royale à Paris. Le château ne sera plus jamais habité par la cour.</span></li>
+    <li><b>1837</b><span>Louis-Philippe inaugure le musée de l'histoire de France, dédié « à toutes les gloires de la France ».</span></li>
+    <li><b>1871 · 1919</b><span>Proclamation de l'Empire allemand dans la galerie des Glaces (18 janvier 1871) ; signature du traité de Versailles au même endroit (28 juin 1919).</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🖼️</span>La galerie des Glaces aujourd'hui</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/Palace_of_Versailles_Hall_of_Mirrors_%2828276345021%29.jpg/1280px-Palace_of_Versailles_Hall_of_Mirrors_%2828276345021%29.jpg" alt="Vue en enfilade de la galerie des Glaces : une longue voûte peinte de scènes colorées encadrées de dorures, des rangées de lustres de cristal suspendus, à gauche des arcades de miroirs et à droite des fenêtres cintrées, avec des pilastres de marbre rose." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>La galerie des Glaces, sa voûte peinte par Le Brun et ses lustres, photographiée en juillet 2016. Photo : Gary Todd, CC0 (domaine public), <a href="https://commons.wikimedia.org/wiki/File:Palace_of_Versailles_Hall_of_Mirrors_(28276345021).jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Louis XIV</h3><p>Le « Roi-Soleil » (règne 1643-1715) : il fait de Versailles la vitrine et le centre de son pouvoir.</p></div>
+    <div><h3>Louis Le Vau</h3><p>Premier architecte du roi ; il conçoit l'« enveloppe » qui entoure le château de Louis XIII.</p></div>
+    <div><h3>Jules Hardouin-Mansart</h3><p>Il donne au château son visage actuel : galerie des Glaces, ailes, chapelle.</p></div>
+    <div><h3>André Le Nôtre</h3><p>Jardinier du roi ; il dessine les jardins « à la française », géométriques et tournés vers l'horizon.</p></div>
+    <div><h3>Charles Le Brun</h3><p>Premier peintre du roi ; il dirige les décors des grands appartements et de la galerie.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une architecture au service du roi.</b> Versailles est d'abord un instrument politique. En y attirant la noblesse, Louis XIV la garde sous ses yeux, loin de ses terres. La vie de cour est réglée comme un spectacle : le lever et le coucher du roi se déroulent en public, devant des courtisans qui se disputent l'honneur d'y assister. Tout le décor raconte la gloire du souverain : les sept salons du Grand Appartement portent le nom de planètes et de dieux, et Apollon, dieu du soleil, revient sans cesse.</p>
+  <p><b>Des jardins qui domptent la nature.</b> Le Nôtre trace un grand axe qui part du château et file vers l'ouest jusqu'au Grand Canal, bordé de parterres, de bosquets et de bassins. Il faut faire venir l'eau sur un plateau qui en manque : à partir de 1681, la machine de Marly pompe l'eau de la Seine pour alimenter les fontaines. Ce « jardin à la française », ordonné et symétrique, sera copié dans toute l'Europe.</p>
+  <p><b>Du palais au musée.</b> Après le départ du roi en 1789, le mobilier est vendu aux enchères en 1793-1796, en plus de 17 000 lots. Le château échappe pourtant à la destruction. Louis-Philippe le sauve en le transformant en musée en 1837. Au XX<sup>e</sup> siècle, de grandes campagnes de restauration lui rendent son éclat. Le Parlement s'y réunit encore en Congrès pour réviser la Constitution.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Versailles a servi de modèle aux cours d'Europe : de nombreux souverains ont voulu leur « petit Versailles ». Il reste l'un des sites les plus visités de France et un symbole diplomatique, où la République reçoit des chefs d'État.</p>
+  <p>Il pose aussi des questions toujours actuelles : le coût du prestige, l'entretien d'un patrimoine immense, l'accueil d'un tourisme de masse.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le château compte environ 2 100 fenêtres, 1 250 cheminées et 67 escaliers.</li>
+    <li>Une grande partie du mobilier vendu à la Révolution est partie en Angleterre : des pièces ornent aujourd'hui les palais royaux britanniques.</li>
+    <li>Entre 1925 et 1928, le milliardaire américain John D. Rockefeller Jr. a financé une grande campagne de restauration, notamment la toiture de la galerie des Glaces.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Louis XIV a bâti Versailles à partir de rien. »</b> Non : il a agrandi le château de son père, Louis XIII, dont la partie en U autour de la cour de Marbre subsiste.</li>
+    <li><b>« Versailles a ruiné la France. »</b> Exagéré : l'historien François Bluche estime les chantiers de 1664 à 1715 à environ 80 millions de livres, soit moins de 3 % des dépenses annuelles de l'État. Les guerres coûtaient bien plus.</li>
+    <li><b>« Le traité de Versailles a été signé en 1871. »</b> Non : en 1871, c'est l'Empire allemand qui est proclamé dans la galerie ; le traité qui clôt la Première Guerre mondiale est signé au même endroit en 1919.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Cour</b></dt><dd style="margin:0 0 8px">L'entourage du roi : famille royale, nobles, officiers et serviteurs qui vivent auprès de lui.</dd>
+    <dt><b>Jardin à la française</b></dt><dd style="margin:0 0 8px">Jardin géométrique et symétrique, organisé autour de grands axes et de perspectives.</dd>
+    <dt><b>Enfilade</b></dt><dd style="margin:0 0 8px">Suite de pièces dont les portes sont alignées, offrant une longue perspective.</dd>
+    <dt><b>Régence</b></dt><dd style="margin:0 0 8px">Période (1715-1723) où Philippe d'Orléans gouverne pour le jeune Louis XV ; la cour quitte Versailles jusqu'en 1722.</dd>
+    <dt><b>Classicisme</b></dt><dd style="margin:0">Style du XVII<sup>e</sup> siècle français qui recherche l'ordre, la symétrie et la grandeur inspirées de l'Antiquité.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« La galerie des Glaces a vu naître l'Empire allemand en 1871, et l'Allemagne vaincue y a signé la paix en 1919. La France avait choisi exprès le même endroit. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel roi a fait construire le premier bâtiment de Versailles, et dans quel but ?</summary><p>Louis XIII, en 1623 : un pavillon de chasse.</p></details>
+  <details><summary>2. Pendant quelle période la cour et le gouvernement résident-ils à Versailles ?</summary><p>Du 6 mai 1682 au 6 octobre 1789, avec une interruption sous la Régence (1715-1722).</p></details>
+  <details><summary>3. Combien de miroirs compte la galerie des Glaces ?</summary><p>357, répartis dans 17 arcades qui font face à 17 fenêtres.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le château, les jardins et le domaine de Trianon, avec le hameau de la Reine.</li>
+    <li><b>Lire :</b> les <i>Mémoires</i> de Saint-Simon, témoin de la vie de cour sous Louis XIV.</li>
+    <li><b>Voir :</b> le site officiel du château, riche en dossiers sur l'histoire du domaine.</li>
+    <li><b>Fiches liées à faire :</b> Louis XIV · les jardins à la française · le traité de Versailles (1919)</li>
+    <li><b>Voir aussi :</b> <a href="fuite-a-varennes.html">La fuite à Varennes</a></li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Versailles">Wikipédia – Château de Versailles</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Palace_of_Versailles">Wikipedia – Palace of Versailles</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Galerie_des_Glaces">Wikipédia – Galerie des Glaces</a></li>
+    <li><a href="https://whc.unesco.org/fr/list/83">Unesco – Palais et parc de Versailles</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 25 décembre 2026.</p>
+</section>
+</div>
+</div>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
