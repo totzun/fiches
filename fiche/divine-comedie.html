@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La Divine Comédie de Dante</title>
+<meta name="description" content="Fiche de culture générale : la Divine Comédie, poème de Dante Alighieri achevé en 1321, voyage imaginaire à travers l'Enfer, le Purgatoire et le Paradis.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b3fa0;--c2:light-dark(#efe8f7,#241b30);--cs:light-dark(#6b3fa0,#b996e6);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--stone:light-dark(#3b3f4a,#4a4f5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cs);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cs)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cs)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .ws{fill:#fff;font:13px Inter,sans-serif;opacity:.92}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--cs);stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;align-items:center}
+@media(max-width:700px){.photo{grid-template-columns:minmax(0,1fr)}}
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cs);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+@media(max-width:520px){.tl li{grid-template-columns:5.6em minmax(0,1fr);gap:22px;font-size:15px}.tl::before{left:6.2em}.tl li::after{left:calc(6.2em - 5px)}.tl b{white-space:normal}}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Arts &amp; Lettres · Littérature italienne</span>
+  <h1>La Divine Comédie de Dante</h1>
+  <p><b>En une phrase :</b> un long poème écrit en italien par le Florentin Dante Alighieri et achevé en 1321, qui raconte son voyage imaginaire à travers l'Enfer, le Purgatoire et le Paradis : l'œuvre fondatrice de la littérature italienne.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un voyage dans l'au-delà.</b> Au printemps 1300, Dante, 35 ans, s'égare dans une « forêt obscure ». Guidé par le poète latin Virgile, puis par Béatrice, la femme qu'il a aimée, il traverse les trois royaumes des morts jusqu'à la vision de Dieu.</li>
+    <li><b>Une architecture parfaite.</b> 3 parties (les « cantiques ») de 33 chants, plus un chant d'ouverture : 100 chants, 14 233 vers, tous en tercets enchaînés. Le chiffre 3 renvoie à la Trinité.</li>
+    <li><b>Une révolution de la langue.</b> Dante écrit non pas en latin, langue des savants, mais dans le parler de Florence. Son poème devient la base de l'italien moderne, ce qui vaut à Dante le titre de « père de la langue italienne ».</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🗺️</span>Les trois royaumes de l'au-delà</h2>
+  <svg viewBox="0 0 900 508" role="img" aria-label="Les trois royaumes de la Divine Comédie : l'Enfer en entonnoir de neuf cercles jusqu'à Lucifer, le Purgatoire en montagne de sept corniches surmontée du paradis terrestre, et le Paradis fait de neuf ciels puis l'Empyrée."><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f67c4"/></marker></defs><rect x="12" y="84" width="276" height="33" rx="6" fill="#c0553f"/>
+<text x="150" y="105.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">1 · Limbes</text>
+<rect x="21" y="120" width="258" height="33" rx="6" fill="#b54b3a"/>
+<text x="150" y="141.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">2 · Luxurieux</text>
+<rect x="30" y="156" width="240" height="33" rx="6" fill="#aa4235"/>
+<text x="150" y="177.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">3 · Gourmands</text>
+<rect x="39" y="192" width="222" height="33" rx="6" fill="#9e3a30"/>
+<text x="150" y="213.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">4 · Avares et prodigues</text>
+<rect x="48" y="228" width="204" height="33" rx="6" fill="#92322b"/>
+<text x="150" y="249.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">5 · Coléreux (Styx)</text>
+<rect x="57" y="264" width="186" height="33" rx="6" fill="#862b26"/>
+<text x="150" y="285.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">6 · Hérétiques</text>
+<rect x="66" y="300" width="168" height="33" rx="6" fill="#7a2421"/>
+<text x="150" y="321.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">7 · Violents</text>
+<rect x="75" y="336" width="150" height="33" rx="6" fill="#6d1e1c"/>
+<text x="150" y="357.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">8 · Fraudeurs</text>
+<rect x="84" y="372" width="132" height="33" rx="6" fill="#5f1817"/>
+<text x="150" y="393.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">9 · Traîtres</text>
+<path d="M110 408 L190 408 L150 442 Z" fill="#3b0f0f"/>
+<text x="150" y="464" class="s" text-anchor="middle">Lucifer, pris dans la glace</text>
+<rect x="384" y="84" width="132" height="33" rx="6" fill="#4f8a3c"/>
+<text x="450" y="105.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">Paradis terrestre</text>
+<rect x="375" y="120" width="150" height="33" rx="6" fill="#5b7a5e"/>
+<text x="450" y="141.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">7 · Luxure</text>
+<rect x="366" y="156" width="168" height="33" rx="6" fill="#587459"/>
+<text x="450" y="177.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">6 · Gourmandise</text>
+<rect x="357" y="192" width="186" height="33" rx="6" fill="#556e55"/>
+<text x="450" y="213.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">5 · Avarice</text>
+<rect x="348" y="228" width="204" height="33" rx="6" fill="#526850"/>
+<text x="450" y="249.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">4 · Paresse</text>
+<rect x="339" y="264" width="222" height="33" rx="6" fill="#4f624c"/>
+<text x="450" y="285.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">3 · Colère</text>
+<rect x="330" y="300" width="240" height="33" rx="6" fill="#4b5c48"/>
+<text x="450" y="321.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">2 · Envie</text>
+<rect x="321" y="336" width="258" height="33" rx="6" fill="#475644"/>
+<text x="450" y="357.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">1 · Orgueil</text>
+<rect x="312" y="372" width="276" height="33" rx="6" fill="#6b6f78"/>
+<text x="450" y="393.5" fill="#fff" font-size="13.5" font-weight="600" text-anchor="middle">Antépurgatoire</text>
+<path d="M300 414 q12 -6 24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0 t24 0" stroke="#3f7fb8" stroke-width="2.5" fill="none"/>
+<text x="450" y="444" class="s" text-anchor="middle">Île-montagne aux antipodes de Jérusalem</text>
+<rect x="618" y="84.0" width="264" height="29.4" rx="6" fill="#fff4c2"/>
+<text x="750" y="104.0" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Empyrée · Dieu</text>
+<rect x="618" y="116.4" width="264" height="29.4" rx="6" fill="#fbe9a6"/>
+<text x="750" y="136.4" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Premier Mobile</text>
+<rect x="618" y="148.8" width="264" height="29.4" rx="6" fill="#f6dd8c"/>
+<text x="750" y="168.8" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Étoiles fixes</text>
+<rect x="618" y="181.2" width="264" height="29.4" rx="6" fill="#f0d174"/>
+<text x="750" y="201.2" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Saturne</text>
+<rect x="618" y="213.6" width="264" height="29.4" rx="6" fill="#e9c55f"/>
+<text x="750" y="233.6" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Jupiter</text>
+<rect x="618" y="246.0" width="264" height="29.4" rx="6" fill="#e1b84d"/>
+<text x="750" y="266.0" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Mars</text>
+<rect x="618" y="278.4" width="264" height="29.4" rx="6" fill="#d6aa3f"/>
+<text x="750" y="298.4" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Soleil</text>
+<rect x="618" y="310.8" width="264" height="29.4" rx="6" fill="#c99c35"/>
+<text x="750" y="330.8" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Vénus</text>
+<rect x="618" y="343.2" width="264" height="29.4" rx="6" fill="#bb8f2e"/>
+<text x="750" y="363.2" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Mercure</text>
+<rect x="618" y="375.6" width="264" height="29.4" rx="6" fill="#ac8228"/>
+<text x="750" y="395.6" fill="#3a2a05" font-size="13.5" font-weight="600" text-anchor="middle">Lune</text>
+<text x="150" y="30" class="t" text-anchor="middle" style="letter-spacing:.04em">① L'ENFER</text>
+<text x="150" y="54" class="s" text-anchor="middle">Guide : Virgile</text>
+<text x="450" y="30" class="t" text-anchor="middle" style="letter-spacing:.04em">② LE PURGATOIRE</text>
+<text x="450" y="54" class="s" text-anchor="middle">Guide : Virgile, puis Béatrice</text>
+<text x="750" y="30" class="t" text-anchor="middle" style="letter-spacing:.04em">③ LE PARADIS</text>
+<text x="750" y="54" class="s" text-anchor="middle">Guides : Béatrice, puis saint Bernard</text>
+<path class="ln" d="M262 24 H322" marker-end="url(#ar)"/><path class="ln" d="M578 24 H624" marker-end="url(#ar)"/>
+<text x="150" y="498" class="s" text-anchor="middle">On descend un entonnoir</text><text x="450" y="498" class="s" text-anchor="middle">On gravit une montagne</text><text x="750" y="498" class="s" text-anchor="middle">On s'élève de ciel en ciel</text>
+<text x="750" y="420" class="s" text-anchor="middle">↑ de la Lune jusqu'à l'Empyrée</text></svg>
+  <p class="cap">Schéma simplifié. Plus on descend en Enfer, plus la faute est grave ; plus on monte au Paradis, plus on est proche de Dieu. Chaque royaume suit le schéma 9 + 1.</p>
+</section>
+
+<section class="card full photo">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Gustave_Dore%2C_The_Divine_comedy%2C_Inferno%2C_plate_9%2C_Charon%2C_The_Ferryman_of_Hell.jpg/1280px-Gustave_Dore%2C_The_Divine_comedy%2C_Inferno%2C_plate_9%2C_Charon%2C_The_Ferryman_of_Hell.jpg" alt="Gravure en noir et blanc : Charon, vieillard barbu, rame debout dans une barque sur un fleuve agité, entre de hautes falaises sombres." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption><i>Charon, le passeur de l'Enfer</i> (chant III de l'Enfer), gravure de Gustave Doré, série publiée à partir de 1861. Domaine public – <a href="https://commons.wikimedia.org/wiki/File:Gustave_Dore,_The_Divine_comedy,_Inferno,_plate_9,_Charon,_The_Ferryman_of_Hell.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <div class="id">
+    <h2><span class="ico">🪪</span>Carte d'identité</h2>
+    <dl>
+      <dt>Auteur</dt><dd>Dante Alighieri (Florence, 1265 – Ravenne, 1321)</dd>
+      <dt>Écriture</dt><dd>Commencée vers 1304-1308, achevée peu avant sa mort en 1321</dd>
+      <dt>Titre d'origine</dt><dd><i>Comedìa</i> ; « divine » est ajouté plus tard</dd>
+      <dt>Langue</dt><dd>Toscan (florentin), et non latin</dd>
+      <dt>Forme</dt><dd>100 chants, 14 233 vers de 11 syllabes, en <i>terza rima</i></dd>
+      <dt>Durée du voyage</dt><dd>Environ une semaine, du Vendredi saint au mercredi après Pâques 1300</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères chronologiques</h2>
+  <ul class="tl">
+    <li><b>1265</b><span>Naissance de Dante à Florence, dans une famille de petite noblesse.</span></li>
+    <li><b>1290</b><span>Mort de Béatrice Portinari, qu'il aimait depuis l'enfance ; il en fera son guide céleste.</span></li>
+    <li><b>1302</b><span>Engagé dans les luttes entre factions florentines (Guelfes blancs contre Guelfes noirs), Dante est condamné à l'exil. Il ne reverra jamais Florence.</span></li>
+    <li><b>v. 1304-1308</b><span>Début de la rédaction de la <i>Comédie</i>, pendant ses années d'errance en Italie.</span></li>
+    <li><b>1321</b><span>Dante termine le Paradis et meurt à Ravenne le 14 septembre ; il y est toujours enterré.</span></li>
+    <li><b>1373</b><span>Boccace donne à Florence des lectures publiques du poème et le qualifie de « divin ».</span></li>
+    <li><b>1472</b><span>Première édition imprimée, à Foligno.</span></li>
+    <li><b>1555</b><span>Une édition vénitienne fixe le titre <i>Divina Commedia</i>, resté depuis.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les personnages clés</h2>
+  <div class="mini">
+    <div><h3>Dante</h3><p>Le narrateur et héros : un pécheur égaré qui cherche son salut.</p></div>
+    <div><h3>Virgile</h3><p>Le poète de l'<i>Énéide</i>, symbole de la raison humaine ; il guide Dante en Enfer et au Purgatoire.</p></div>
+    <div><h3>Béatrice</h3><p>Figure de la grâce et de la foi ; elle prend le relais au sommet du Purgatoire.</p></div>
+    <div><h3>Saint Bernard</h3><p>Le moine mystique qui conduit Dante aux derniers chants, jusqu'à Dieu.</p></div>
+    <div><h3>Les damnés célèbres</h3><p>Paolo et Francesca, le comte Ugolin, Ulysse… et Lucifer, qui broie Judas, Brutus et Cassius.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Une punition à la mesure de la faute.</b> En Enfer, chaque peine reflète le péché : les amants emportés par la passion sont ballottés pour toujours par un vent furieux ; les traîtres, qui ont trahi la confiance, sont figés dans un lac de glace. Au Purgatoire, les âmes ne sont pas damnées : elles expient leurs fautes corniche après corniche, avant de monter au ciel.</p>
+  <p><b>Un poème rimé comme une chaîne.</b> Dante invente une forme, la <i>terza rima</i> : des strophes de trois vers où la rime du milieu annonce celle du tercet suivant. Le poème avance ainsi sans jamais s'arrêter, comme le voyageur.</p>
+  <svg viewBox="0 0 900 200" role="img" aria-label="La terza rima : la rime du vers du milieu de chaque tercet devient la rime des vers extérieurs du tercet suivant (ABA, BCB, CDC, DED)." style="margin:14px 0 6px"><defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8f67c4"/></marker></defs><text x="110" y="28" class="t" text-anchor="middle">Tercet 1</text>
+<rect x="40" y="50" width="140" height="36" rx="8" fill="#6b3fa0"/>
+<text x="110" y="73" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en A</text>
+<rect x="40" y="96" width="140" height="36" rx="8" fill="#c0553f"/>
+<text x="110" y="119" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en B</text>
+<rect x="40" y="142" width="140" height="36" rx="8" fill="#6b3fa0"/>
+<text x="110" y="165" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en A</text>
+<path class="ln" d="M182 114 C220 114, 220 68, 253 68" marker-end="url(#ar2)"/>
+<text x="325" y="28" class="t" text-anchor="middle">Tercet 2</text>
+<rect x="255" y="50" width="140" height="36" rx="8" fill="#c0553f"/>
+<text x="325" y="73" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en B</text>
+<rect x="255" y="96" width="140" height="36" rx="8" fill="#2e7d4f"/>
+<text x="325" y="119" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en C</text>
+<rect x="255" y="142" width="140" height="36" rx="8" fill="#c0553f"/>
+<text x="325" y="165" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en B</text>
+<path class="ln" d="M397 114 C435 114, 435 68, 468 68" marker-end="url(#ar2)"/>
+<text x="540" y="28" class="t" text-anchor="middle">Tercet 3</text>
+<rect x="470" y="50" width="140" height="36" rx="8" fill="#2e7d4f"/>
+<text x="540" y="73" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en C</text>
+<rect x="470" y="96" width="140" height="36" rx="8" fill="#1f5fbf"/>
+<text x="540" y="119" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en D</text>
+<rect x="470" y="142" width="140" height="36" rx="8" fill="#2e7d4f"/>
+<text x="540" y="165" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en C</text>
+<path class="ln" d="M612 114 C650 114, 650 68, 683 68" marker-end="url(#ar2)"/>
+<text x="755" y="28" class="t" text-anchor="middle">Tercet 4</text>
+<rect x="685" y="50" width="140" height="36" rx="8" fill="#1f5fbf"/>
+<text x="755" y="73" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en D</text>
+<rect x="685" y="96" width="140" height="36" rx="8" fill="#d0661b"/>
+<text x="755" y="119" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en E</text>
+<rect x="685" y="142" width="140" height="36" rx="8" fill="#1f5fbf"/>
+<text x="755" y="165" fill="#fff" font-size="15" font-weight="600" text-anchor="middle">vers rime en D</text></svg>
+  <p class="cap">Chaque nouveau tercet reprend la rime laissée « en attente » par le précédent : ABA, BCB, CDC…</p>
+  <p style="margin-top:12px"><b>Une encyclopédie et un règlement de comptes.</b> Le poème résume tout le savoir du Moyen Âge : théologie, astronomie, philosophie d'Aristote et de saint Thomas d'Aquin. C'est aussi une œuvre très politique : l'exilé y place ses ennemis florentins en Enfer et y annonce une place réservée au pape Boniface VIII, encore vivant en 1300.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>La Divine Comédie a fixé notre imaginaire de l'au-delà : cercles infernaux, damnés qui souffrent selon leur faute, montée vers la lumière. Elle a inspiré Botticelli, Gustave Doré, Rodin, Liszt, Tchaïkovski, et aujourd'hui romans, films et jeux vidéo.</p>
+  <p>En Italie, on l'étudie au lycée et beaucoup en connaissent des vers par cœur. Depuis 2020, le 25 mars est le <i>Dantedì</i>, journée nationale consacrée à Dante.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les trois parties du poème se terminent par le même mot : <i>stelle</i>, « étoiles ».</li>
+    <li><i>Le Penseur</i> de Rodin devait d'abord représenter Dante, assis au sommet de <i>La Porte de l'Enfer</i>, et méditant sur son poème.</li>
+    <li>Florence, qui avait exilé Dante, réclame ses restes depuis des siècles. Ravenne a toujours refusé : le monument de Florence, dans l'église Santa Croce, est un tombeau vide.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Une comédie, donc une œuvre drôle. »</b> Non : au Moyen Âge, une « comédie » est une histoire qui commence mal et finit bien, écrite dans un style simple. Ici, on part de l'Enfer pour finir au Paradis.</li>
+    <li><b>« Dante a inventé l'Enfer et le Purgatoire. »</b> Non : il s'appuie sur la doctrine de l'Église et sur des récits antérieurs (l'<i>Énéide</i>, des visions médiévales). Mais il leur donne une géographie précise, qui a marqué les esprits.</li>
+    <li><b>« Dantesque » veut dire « énorme ».</b> Pas seulement : le mot évoque surtout une scène terrible et grandiose, digne de l'Enfer de Dante.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Cantique</b></dt><dd style="margin:0 0 8px">Chacune des trois grandes parties du poème : Enfer, Purgatoire, Paradis.</dd>
+    <dt><b>Chant</b></dt><dd style="margin:0 0 8px">Subdivision d'un long poème, comme un chapitre.</dd>
+    <dt><b>Terza rima</b></dt><dd style="margin:0 0 8px">Tercets enchaînés rimant ABA BCB CDC…</dd>
+    <dt><b>Hendécasyllabe</b></dt><dd style="margin:0 0 8px">Vers de onze syllabes, le vers classique de la poésie italienne.</dd>
+    <dt><b>Langue vulgaire</b></dt><dd style="margin:0 0 8px">Langue parlée par le peuple (le « vulgus »), par opposition au latin.</dd>
+    <dt><b>Empyrée</b></dt><dd style="margin:0">Le ciel le plus haut, siège de Dieu, au-delà des sphères célestes.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Au-dessus de la porte de l'Enfer, Dante a gravé la phrase la plus célèbre du poème : “Vous qui entrez, laissez toute espérance.” Et tout au fond, ce n'est pas le feu qui attend les pires pécheurs, mais la glace. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qui guide Dante à travers l'Enfer ?</summary><p>Le poète latin Virgile, auteur de l'<i>Énéide</i>.</p></details>
+  <details><summary>2. Combien de chants compte la Divine Comédie ?</summary><p>100 : 34 pour l'Enfer (dont le chant d'ouverture), 33 pour le Purgatoire, 33 pour le Paradis.</p></details>
+  <details><summary>3. Pourquoi l'œuvre s'appelle-t-elle « comédie » ?</summary><p>Parce que l'histoire commence dans le malheur (l'Enfer) et finit dans le bonheur (le Paradis), et qu'elle est écrite en langue populaire. « Divine » a été ajouté plus tard, d'après Boccace.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> l'Enfer dans une traduction moderne et bilingue, par exemple celle de Jacqueline Risset (Flammarion, GF), qui se lit avec plaisir.</li>
+    <li><b>Voir :</b> les 92 dessins de Botticelli pour le poème (dont sa célèbre carte de l'Enfer), ou <i>La Porte de l'Enfer</i> au musée Rodin à Paris.</li>
+    <li><b>Visiter :</b> le tombeau de Dante à Ravenne et sa maison natale reconstituée à Florence.</li>
+    <li><b>Fiches à faire :</b> Boccace et le <i>Décaméron</i> · les Guelfes et les Gibelins · le Penseur de Rodin</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Divine_Com%C3%A9die">Wikipédia – Divine Comédie</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Divine_Comedy">Wikipedia – Divine Comedy</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Dante_Alighieri">Wikipedia – Dante Alighieri</a></li>
+    <li><a href="https://www.britannica.com/topic/The-Divine-Comedy">Encyclopædia Britannica – The Divine Comedy</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Les dates de rédaction du poème sont débattues ; on retient ici la fourchette la plus courante. Mise à jour : 26 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
