@@ -1,0 +1,316 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le problème de la longitude et le chronomètre de Harrison</title>
+<meta name="description" content="Fiche de culture générale : comment les marins du XVIIIe siècle ont appris à connaître leur longitude en mer, grâce au chronomètre de marine de John Harrison.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--c2:light-dark(#e9e8fb,#1d1c38);--cs:light-dark(#4338ca,#a5a1f5);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--stone:light-dark(#3b3f4a,#4a4f5c)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cs);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cs)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cs)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .ws{fill:#fff;font:13px Inter,sans-serif;opacity:.92}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--cs);stroke-width:2;fill:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.photo{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.4fr);gap:20px;align-items:center}
+@media(max-width:700px){.photo{grid-template-columns:minmax(0,1fr)}}
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cs);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+@media(max-width:520px){.tl li{grid-template-columns:5.6em minmax(0,1fr);gap:22px;font-size:15px}.tl::before{left:6.2em}.tl li::after{left:calc(6.2em - 5px)}.tl b{white-space:normal}}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Technologie · Navigation, XVIIIe siècle</span>
+  <h1>Le problème de la longitude et le chronomètre de Harrison</h1>
+  <p><b>En une phrase :</b> pendant des siècles, les marins ne savaient pas à quelle distance est-ouest ils se trouvaient ; il a fallu une horloge assez précise pour garder l'heure du port de départ en pleine mer, mise au point par l'horloger anglais John Harrison au milieu du XVIIIe siècle.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>La latitude, c'est facile ; la longitude, non.</b> La hauteur du Soleil ou de l'étoile Polaire donne la position nord-sud. Mais la Terre tourne : pour la position est-ouest, il n'existe aucun repère fixe dans le ciel.</li>
+    <li><b>La longitude est une question d'heure.</b> La Terre fait un tour (360°) en 24 heures, soit 15° par heure. Si l'on connaît à la fois l'heure à bord et l'heure au port de départ, l'écart donne la longitude.</li>
+    <li><b>Un prix géant, un horloger obstiné.</b> En 1714, le Parlement britannique promet jusqu'à 20 000 livres à qui résoudra le problème. Le menuisier autodidacte John Harrison y consacre sa vie et construit en 1759 une montre de marine, H4, d'une précision inédite.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧭</span>Comment une horloge donne la longitude</h2>
+  <svg viewBox="0 48 900 344" role="img" aria-label="Principe : le chronomètre indique 16 h à Greenwich, le Soleil indique midi à bord ; l'écart de 4 heures correspond à 60 degrés, le navire est à 60 degrés Ouest. Bandeau : 24 tranches de 15 degrés autour du globe."><defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f68e0"/></marker></defs><rect class="box" x="20" y="60" width="270" height="140" rx="12"/>
+<circle cx="78" cy="130" r="38" fill="var(--card)" stroke="var(--cs)" stroke-width="3"/>
+<line x1="78.0" y1="99.0" x2="78.0" y2="94.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="93.5" y1="103.2" x2="96.0" y2="98.8" stroke="var(--mute)" stroke-width="2"/>
+<line x1="104.8" y1="114.5" x2="109.2" y2="112.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="109.0" y1="130.0" x2="114.0" y2="130.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="104.8" y1="145.5" x2="109.2" y2="148.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="93.5" y1="156.8" x2="96.0" y2="161.2" stroke="var(--mute)" stroke-width="2"/>
+<line x1="78.0" y1="161.0" x2="78.0" y2="166.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="62.5" y1="156.8" x2="60.0" y2="161.2" stroke="var(--mute)" stroke-width="2"/>
+<line x1="51.2" y1="145.5" x2="46.8" y2="148.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="47.0" y1="130.0" x2="42.0" y2="130.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="51.2" y1="114.5" x2="46.8" y2="112.0" stroke="var(--mute)" stroke-width="2"/>
+<line x1="62.5" y1="103.2" x2="60.0" y2="98.8" stroke="var(--mute)" stroke-width="2"/>
+<line x1="78" y1="130" x2="94.5" y2="139.5" stroke="var(--ink)" stroke-width="4" stroke-linecap="round"/>
+<line x1="78" y1="130" x2="78.0" y2="100.4" stroke="var(--ink)" stroke-width="2.5" stroke-linecap="round"/>
+<text class="t" x="132" y="112">Le chronomètre</text>
+<text class="s" x="132" y="136">garde l'heure du port</text>
+<text class="s" x="132" y="156">de départ (Greenwich) :</text>
+<text class="t" x="132" y="180">16 h</text>
+<text x="305" y="138" class="t" text-anchor="middle" style="font-size:24px">+</text>
+<rect class="box" x="320" y="60" width="270" height="140" rx="12"/>
+<circle cx="372" cy="130" r="20" fill="#e9a91c"/>
+<line x1="399.0" y1="130.0" x2="408.0" y2="130.0" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<line x1="391.1" y1="149.1" x2="397.5" y2="155.5" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<line x1="372.0" y1="157.0" x2="372.0" y2="166.0" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<line x1="352.9" y1="149.1" x2="346.5" y2="155.5" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<line x1="345.0" y1="130.0" x2="336.0" y2="130.0" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<line x1="352.9" y1="110.9" x2="346.5" y2="104.5" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<line x1="372.0" y1="103.0" x2="372.0" y2="94.0" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<line x1="391.1" y1="110.9" x2="397.5" y2="104.5" stroke="#e9a91c" stroke-width="3" stroke-linecap="round"/>
+<text class="t" x="422" y="112">Le Soleil culmine</text>
+<text class="s" x="422" y="136">au plus haut dans le</text>
+<text class="s" x="422" y="156">ciel : à bord, il est</text>
+<text class="t" x="422" y="180">midi</text>
+<path class="ln" d="M592 130 H614" marker-end="url(#ar)"/>
+<rect class="acc" x="620" y="60" width="260" height="140" rx="12"/>
+<text class="w" x="640" y="100">Écart : 4 heures</text>
+<text x="640" y="140" fill="#fff" font-size="26" font-weight="600" font-family="Inter,sans-serif">4 × 15° = 60°</text>
+<text class="ws" x="640" y="176">→ le navire est à 60° Ouest</text>
+<text class="t" x="450" y="236" text-anchor="middle">Une heure d'écart = 15° de longitude (360° ÷ 24 h)</text>
+<rect x="60.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="92.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="125.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="157.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="190.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="222.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="255.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="287.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="320.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="352.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="385.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="417.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="450.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="482.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="515.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="547.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="580.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="612.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="645.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="677.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="710.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="742.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<rect x="775.0" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.28"/>
+<rect x="807.5" y="282" width="32.5" height="44" fill="var(--c)" opacity="0.14"/>
+<line x1="60.0" y1="276" x2="60.0" y2="332" stroke="var(--mute)" stroke-width="1.5"/>
+<text class="s" x="60.0" y="270" text-anchor="middle">4 h</text>
+<text class="s" x="60.0" y="352" text-anchor="middle">180° O</text>
+<line x1="190.0" y1="276" x2="190.0" y2="332" stroke="var(--mute)" stroke-width="1.5"/>
+<text class="s" x="190.0" y="270" text-anchor="middle">8 h</text>
+<text class="s" x="190.0" y="352" text-anchor="middle">120° O</text>
+<line x1="320.0" y1="276" x2="320.0" y2="332" stroke="var(--mute)" stroke-width="1.5"/>
+<text class="s" x="320.0" y="270" text-anchor="middle">12 h</text>
+<text class="s" x="320.0" y="352" text-anchor="middle">60° O</text>
+<line x1="450.0" y1="276" x2="450.0" y2="332" stroke="var(--mute)" stroke-width="1.5"/>
+<text class="s" x="450.0" y="270" text-anchor="middle">16 h</text>
+<text class="s" x="450.0" y="352" text-anchor="middle">0° Greenwich</text>
+<line x1="580.0" y1="276" x2="580.0" y2="332" stroke="var(--mute)" stroke-width="1.5"/>
+<text class="s" x="580.0" y="270" text-anchor="middle">20 h</text>
+<text class="s" x="580.0" y="352" text-anchor="middle">60° E</text>
+<line x1="710.0" y1="276" x2="710.0" y2="332" stroke="var(--mute)" stroke-width="1.5"/>
+<text class="s" x="710.0" y="270" text-anchor="middle">0 h</text>
+<text class="s" x="710.0" y="352" text-anchor="middle">120° E</text>
+<line x1="840.0" y1="276" x2="840.0" y2="332" stroke="var(--mute)" stroke-width="1.5"/>
+<text class="s" x="840.0" y="270" text-anchor="middle">4 h</text>
+<text class="s" x="840.0" y="352" text-anchor="middle">180° E</text>
+<line x1="450.0" y1="276" x2="450.0" y2="332" stroke="var(--cs)" stroke-width="3"/>
+<path d="M304.0 300 h32 l-6 12 h-20 z M320.0 300 v-14 l12 10 h-12" fill="var(--ink)"/>
+<text class="t" x="320.0" y="378" text-anchor="middle">le navire : midi local</text>
+<text class="s" x="840" y="378" text-anchor="end">En haut : l'heure locale quand il est 16 h à Greenwich</text></svg>
+  <p class="cap">Exemple simplifié, carte en bandeau non à l'échelle. En vrai, le navigateur corrige aussi de l'équation du temps et de la dérive connue de son chronomètre.</p>
+</section>
+
+<section class="card full photo">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/60/Clock_that_changed_the_world_%28H4%2C_1759%29_-_Flickr_-_Tatters_%E2%9D%80.jpg/1280px-Clock_that_changed_the_world_%28H4%2C_1759%29_-_Flickr_-_Tatters_%E2%9D%80.jpg" alt="Le mécanisme doré de la montre H4 de Harrison, finement ciselé de volutes, posé sur un socle dans une vitrine sombre." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Le mouvement de la montre H4 (1759), exposé à l'Observatoire royal de Greenwich. Photo Tatters ❀, 2016, licence CC BY-SA 2.0 – <a href="https://commons.wikimedia.org/wiki/File:Clock_that_changed_the_world_(H4,_1759)_-_Flickr_-_Tatters_%E2%9D%80.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <div class="id">
+    <h2><span class="ico">🪪</span>Carte d'identité de H4</h2>
+    <dl>
+      <dt>Inventeur</dt><dd>John Harrison (1693-1776), menuisier devenu horloger, dans le Lincolnshire puis à Londres</dd>
+      <dt>Achevée</dt><dd>1759, après six ans de travail</dd>
+      <dt>Taille</dt><dd>Une grosse montre de poche d'environ 13 cm de diamètre</dd>
+      <dt>Autonomie</dt><dd>Environ 30 heures : à remonter chaque jour</dd>
+      <dt>Exploit</dt><dd>Seulement 5 s d'écart (après correction) en 81 jours de mer, en 1761-1762</dd>
+      <dt>Où la voir</dt><dd>Observatoire royal de Greenwich, à Londres, avec H1, H2 et H3</dd>
+    </dl>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères chronologiques</h2>
+  <ul class="tl">
+    <li><b>1707</b><span>Naufrage d'une escadre britannique aux îles Scilly, au large de la Cornouailles, faute de bien connaître sa position : près de 2 000 marins périssent.</span></li>
+    <li><b>1714</b><span>Le <i>Longitude Act</i> crée un bureau des longitudes et un prix allant jusqu'à 20 000 livres pour une précision d'un demi-degré.</span></li>
+    <li><b>1730-1735</b><span>Harrison construit sa première horloge de marine, H1, un imposant mécanisme de laiton sans pendule.</span></li>
+    <li><b>1736</b><span>Essai de H1 sur un aller-retour vers Lisbonne : prometteur, mais Harrison veut faire mieux.</span></li>
+    <li><b>1759</b><span>Après H2 et H3 (près de 20 ans de travail pour cette dernière), il change d'approche et achève H4, une simple « grosse montre ».</span></li>
+    <li><b>1761-1762</b><span>Voyage de Portsmouth à la Jamaïque : H4 ne s'écarte que de 5 secondes, soit environ 1,25 minute d'arc de longitude.</span></li>
+    <li><b>1764</b><span>Nouvel essai vers la Barbade, réussi lui aussi ; le bureau des longitudes ne verse pourtant qu'une partie du prix.</span></li>
+    <li><b>1773</b><span>À 80 ans, Harrison obtient enfin du Parlement 8 750 livres, avec l'appui du roi George III. Il meurt en 1776.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs et notions clés</h2>
+  <div class="mini">
+    <div><h3>John Harrison</h3><p>Horloger autodidacte, inventeur du chronomètre de marine.</p></div>
+    <div><h3>Le bureau des longitudes</h3><p>Le <i>Board of Longitude</i>, chargé d'examiner les propositions et de verser les prix.</p></div>
+    <div><h3>Nevil Maskelyne</h3><p>Astronome royal, défenseur de la méthode rivale des distances lunaires.</p></div>
+    <div><h3>James Cook</h3><p>Le navigateur emporte K1, une copie de H4, lors de son 2e voyage (1772-1775) et la juge excellente.</p></div>
+    <div><h3>Le Roy et Berthoud</h3><p>Horlogers français qui mettent au point leurs propres chronomètres de marine dans les années 1760.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi c'était si difficile.</b> Les horloges à pendule de l'époque marchent bien à terre, mais en mer le roulis, l'humidité et les écarts de température les dérèglent. Or la marge d'erreur est minuscule : une minute de décalage, c'est un quart de degré, soit environ 28 km à l'équateur.</p>
+  <svg viewBox="0 0 900 180" role="img" aria-label="La précision exigée : un demi-degré d'erreur correspond à 2 minutes ; sur six semaines, il faut dériver de moins de 3 secondes par jour. H4 n'a retardé que de 5 secondes en 81 jours." style="margin:14px 0 6px"><defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#6f68e0"/></marker></defs><rect class="box" x="20" y="20" width="196" height="76" rx="10"/>
+<text class="s" x="118" y="50" text-anchor="middle">Grand prix : erreur</text><text class="t" x="118" y="74" text-anchor="middle">≤ ½° de longitude</text>
+<path class="ln" d="M218 58 H238" marker-end="url(#ar2)"/>
+<rect class="box" x="242" y="20" width="196" height="76" rx="10"/>
+<text class="s" x="340" y="50" text-anchor="middle">½° de longitude</text><text class="t" x="340" y="74" text-anchor="middle">= 2 minutes d'horloge</text>
+<path class="ln" d="M440 58 H460" marker-end="url(#ar2)"/>
+<rect class="box" x="464" y="20" width="196" height="76" rx="10"/>
+<text class="s" x="562" y="50" text-anchor="middle">sur un voyage vers les</text><text class="t" x="562" y="74" text-anchor="middle">Antilles (~6 semaines)</text>
+<path class="ln" d="M662 58 H682" marker-end="url(#ar2)"/>
+<rect class="acc" x="686" y="20" width="196" height="76" rx="10"/>
+<text class="ws" x="784" y="50" text-anchor="middle">donc moins de</text><text class="w" x="784" y="74" text-anchor="middle">3 secondes par jour</text>
+<rect x="20" y="118" width="860" height="48" rx="10" fill="var(--c2)"/>
+<text class="t" x="450" y="148" text-anchor="middle">H4 en 1762 : 5 secondes d'écart seulement (après correction de sa dérive connue) en 81 jours de mer</text></svg>
+  <p class="cap">Le calcul qui fixait le niveau d'exigence du grand prix de 1714.</p>
+  <p style="margin-top:12px"><b>Les idées de Harrison.</b> Il supprime le pendule au profit de balanciers, invente des mécanismes qui compensent la dilatation des métaux avec la chaleur (comme la bande bimétallique), et réduit les frottements pour presque se passer d'huile. Avec H4, il comprend qu'un petit balancier rapide résiste mieux aux secousses qu'une grosse machine.</p>
+  <p><b>La querelle avec les astronomes.</b> L'autre solution consistait à mesurer la position de la Lune par rapport aux étoiles, puis à consulter des tables : c'est la méthode des distances lunaires, soutenue par Maskelyne, qui publie un almanach nautique dès 1767. Elle marche, mais demande des heures de calcul. Le chronomètre l'emporte finalement au XIXe siècle, quand il devient moins cher à fabriquer.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le principe n'a pas changé : le GPS calcule votre position en comparant des heures, celles d'horloges atomiques embarquées dans des satellites. Le chronomètre de marine a permis des cartes fiables, des routes plus sûres et le commerce maritime mondial.</p>
+  <p>L'histoire de Harrison est aussi devenue un symbole : celui de l'inventeur isolé face aux institutions savantes, popularisé en 1995 par le livre à succès de Dava Sobel, <i>Longitude</i>.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les horloges H1, H2 et H3 fonctionnent encore à Greenwich. H4, elle, est arrêtée : elle a besoin d'huile, qui l'userait si elle tournait.</li>
+    <li>Au total, Harrison a touché plus de 23 000 livres de diverses récompenses, mais jamais le « grand prix » officiel, qui n'a été attribué à personne.</li>
+    <li>Galilée avait proposé d'utiliser les éclipses des satellites de Jupiter comme horloge céleste : excellent à terre, impossible à observer sur un pont qui tangue.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Harrison a remporté le prix de 20 000 livres. »</b> Pas officiellement : il a reçu de l'argent par morceaux, et le dernier versement est venu du Parlement, pas du bureau des longitudes.</li>
+    <li><b>« Avant lui, les marins étaient perdus. »</b> Pas tout à fait : ils utilisaient l'estime (cap, vitesse, temps écoulé). Mais les erreurs s'accumulaient sur les longues traversées.</li>
+    <li><b>« Le méridien de Greenwich date de Harrison. »</b> Non : il est adopté comme référence mondiale en 1884, plus d'un siècle après.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Latitude</b></dt><dd style="margin:0 0 8px">Position nord-sud, de 0° à l'équateur à 90° aux pôles.</dd>
+    <dt><b>Longitude</b></dt><dd style="margin:0 0 8px">Position est-ouest, de 0° à 180° de part et d'autre d'un méridien de référence.</dd>
+    <dt><b>Méridien</b></dt><dd style="margin:0 0 8px">Demi-cercle imaginaire reliant les deux pôles ; tous ses points ont la même longitude.</dd>
+    <dt><b>Navigation à l'estime</b></dt><dd style="margin:0 0 8px">Calcul de la position à partir du cap, de la vitesse et du temps écoulé.</dd>
+    <dt><b>Chronomètre de marine</b></dt><dd style="margin:0">Horloge portable assez précise et robuste pour garder l'heure de référence en mer.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Pour savoir où l'on est en mer, il faut savoir quelle heure il est ailleurs : une heure d'écart avec le port de départ, c'est 15 degrés de longitude. C'est exactement le même principe que votre GPS, avec des horloges atomiques à la place de la montre de Harrison. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. À combien de degrés de longitude correspond une heure de décalage ?</summary><p>15° : la Terre tourne de 360° en 24 heures.</p></details>
+  <details><summary>2. Quelle catastrophe a poussé le Parlement britannique à agir en 1714 ?</summary><p>Le naufrage d'une escadre aux îles Scilly en 1707, qui a coûté la vie à près de 2 000 marins.</p></details>
+  <details><summary>3. Quelle était la méthode rivale du chronomètre ?</summary><p>La méthode des distances lunaires : mesurer la position de la Lune parmi les étoiles et comparer avec des tables astronomiques.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Dava Sobel, <i>Longitude</i> (1995 ; trad. française au Seuil, coll. Points), récit vivant de la quête de Harrison.</li>
+    <li><b>Voir :</b> les quatre horloges de Harrison à l'Observatoire royal de Greenwich, à Londres, à deux pas du méridien zéro.</li>
+    <li><b>Fiches liées :</b> <a href="fuseaux-horaires.html">Les fuseaux horaires</a> · <a href="gps.html">Le GPS</a></li>
+    <li><b>Fiches à faire :</b> les voyages de James Cook · le sextant · l'horloge atomique</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/John_Harrison">Wikipedia – John Harrison</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Longitude_Act">Wikipedia – Longitude Act</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Marine_chronometer">Wikipedia – Marine chronometer</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/History_of_longitude">Wikipedia – History of longitude</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Montants en livres sterling de l'époque. Mise à jour : 26 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
