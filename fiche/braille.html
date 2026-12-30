@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le braille</title>
+<meta name="description" content="Fiche de culture générale : le braille, l'écriture tactile à six points inventée par Louis Braille.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#137a7f;--cs:light-dark(#137a7f,#5cc3c8);--c2:light-dark(#e3f2f2,#16292b);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--warm:light-dark(#c2571a,#f0a070)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h2,a,.tl b{color:var(--cs)!important}.shine h2{color:#fff!important}.mini div{border-left-color:var(--cs)!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<style>
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+</style>
+<header class="hero">
+  <span class="cat">Société · Écriture et accessibilité</span>
+  <h1>Le braille</h1>
+  <p><b>En une phrase :</b> une écriture qui se lit du bout des doigts, où chaque lettre est une combinaison de un à six points en relief, imaginée vers 1825 par Louis Braille, un adolescent aveugle de 16 ans.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une case de six points.</b> Deux colonnes de trois points ; selon les points en relief, on obtient 63 signes, plus la case vide qui sert d'espace : lettres, chiffres, ponctuation, notes de musique.</li>
+    <li><b>Un code d'écriture, pas une langue.</b> Le braille transcrit le français, l'anglais, le japonais ou les mathématiques : chaque langue a sa table de correspondances.</li>
+    <li><b>L'accès à la lecture et à l'écriture.</b> Né dans une école parisienne pour enfants aveugles, adopté par elle en 1854, il s'est imposé dans le monde entier et vit aujourd'hui aussi sur les écrans grâce aux plages braille.</li>
+  </ol>
+</section>
+
+<style>
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .k{fill:var(--cs);font:600 14px Inter,sans-serif}
+.fig .cellbg{fill:var(--c2);stroke:var(--line);stroke-width:1.5}
+.fig .big{fill:var(--cs)}
+.fig .num{fill:light-dark(#fff,#12151c);font:700 20px Inter,sans-serif}
+.fig .d{fill:var(--ink)}
+.fig .dn{fill:var(--warm)}
+.fig .e{fill:none;stroke:var(--mute);stroke-width:1.2;opacity:.7}
+.fig .let{fill:var(--cs);font:600 24px "DM Serif Display",Georgia,serif}
+.fig .ar{stroke:var(--warm);stroke-width:2.4;fill:none}
+.fig .finger{fill:var(--warm);fill-opacity:.12;stroke:var(--warm);stroke-dasharray:5 4;stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+</style>
+<section class="card full fig">
+  <h2><span class="ico">⠿</span>La cellule braille et la logique de l'alphabet</h2>
+  <svg viewBox="0 0 900 440" role="img" aria-label="Schéma : à gauche, la cellule braille avec ses six points numérotés, 1, 2, 3 de haut en bas dans la colonne de gauche et 4, 5, 6 dans celle de droite. À droite, les lettres a, b, c, d de la première série, puis k, l, m, n obtenues en ajoutant le point 3, puis u, v, x, y obtenues en ajoutant les points 3 et 6.">
+    <defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker></defs>
+    <text class="t" x="145" y="58" text-anchor="middle">La cellule : 6 points numérotés</text>
+    <rect class="cellbg" x="65" y="105" width="160" height="230" rx="16"/>
+<circle class="big" cx="110" cy="150" r="22"/><text class="num" x="110" y="156" text-anchor="middle">1</text>
+<circle class="big" cx="110" cy="220" r="22"/><text class="num" x="110" y="226" text-anchor="middle">2</text>
+<circle class="big" cx="110" cy="290" r="22"/><text class="num" x="110" y="296" text-anchor="middle">3</text>
+<circle class="big" cx="180" cy="150" r="22"/><text class="num" x="180" y="156" text-anchor="middle">4</text>
+<circle class="big" cx="180" cy="220" r="22"/><text class="num" x="180" y="226" text-anchor="middle">5</text>
+<circle class="big" cx="180" cy="290" r="22"/><text class="num" x="180" y="296" text-anchor="middle">6</text>
+<text class="t" x="440" y="58" text-anchor="middle">1re série</text><text class="s" x="440" y="78" text-anchor="middle">a → j</text>
+<text class="t" x="600" y="58" text-anchor="middle">2e série</text><text class="s" x="600" y="78" text-anchor="middle">k → t</text>
+<text class="t" x="760" y="58" text-anchor="middle">3e série</text><text class="s" x="760" y="78" text-anchor="middle">u → z</text>
+<rect class="cellbg" x="406" y="96" width="48" height="68" rx="8"/><circle class="d" cx="420" cy="110" r="7"/><circle class="e" cx="420" cy="130" r="3"/><circle class="e" cx="420" cy="150" r="3"/><circle class="e" cx="440" cy="110" r="3"/><circle class="e" cx="440" cy="130" r="3"/><circle class="e" cx="440" cy="150" r="3"/>
+<text class="let" x="474" y="137">a</text>
+<rect class="cellbg" x="566" y="96" width="48" height="68" rx="8"/><circle class="d" cx="580" cy="110" r="7"/><circle class="e" cx="580" cy="130" r="3"/><circle class="dn" cx="580" cy="150" r="7"/><circle class="e" cx="600" cy="110" r="3"/><circle class="e" cx="600" cy="130" r="3"/><circle class="e" cx="600" cy="150" r="3"/>
+<text class="let" x="634" y="137">k</text>
+<rect class="cellbg" x="726" y="96" width="48" height="68" rx="8"/><circle class="d" cx="740" cy="110" r="7"/><circle class="e" cx="740" cy="130" r="3"/><circle class="dn" cx="740" cy="150" r="7"/><circle class="e" cx="760" cy="110" r="3"/><circle class="e" cx="760" cy="130" r="3"/><circle class="dn" cx="760" cy="150" r="7"/>
+<text class="let" x="794" y="137">u</text>
+<rect class="cellbg" x="406" y="178" width="48" height="68" rx="8"/><circle class="d" cx="420" cy="192" r="7"/><circle class="d" cx="420" cy="212" r="7"/><circle class="e" cx="420" cy="232" r="3"/><circle class="e" cx="440" cy="192" r="3"/><circle class="e" cx="440" cy="212" r="3"/><circle class="e" cx="440" cy="232" r="3"/>
+<text class="let" x="474" y="219">b</text>
+<rect class="cellbg" x="566" y="178" width="48" height="68" rx="8"/><circle class="d" cx="580" cy="192" r="7"/><circle class="d" cx="580" cy="212" r="7"/><circle class="dn" cx="580" cy="232" r="7"/><circle class="e" cx="600" cy="192" r="3"/><circle class="e" cx="600" cy="212" r="3"/><circle class="e" cx="600" cy="232" r="3"/>
+<text class="let" x="634" y="219">l</text>
+<rect class="cellbg" x="726" y="178" width="48" height="68" rx="8"/><circle class="d" cx="740" cy="192" r="7"/><circle class="d" cx="740" cy="212" r="7"/><circle class="dn" cx="740" cy="232" r="7"/><circle class="e" cx="760" cy="192" r="3"/><circle class="e" cx="760" cy="212" r="3"/><circle class="dn" cx="760" cy="232" r="7"/>
+<text class="let" x="794" y="219">v</text>
+<rect class="cellbg" x="406" y="260" width="48" height="68" rx="8"/><circle class="d" cx="420" cy="274" r="7"/><circle class="e" cx="420" cy="294" r="3"/><circle class="e" cx="420" cy="314" r="3"/><circle class="d" cx="440" cy="274" r="7"/><circle class="e" cx="440" cy="294" r="3"/><circle class="e" cx="440" cy="314" r="3"/>
+<text class="let" x="474" y="301">c</text>
+<rect class="cellbg" x="566" y="260" width="48" height="68" rx="8"/><circle class="d" cx="580" cy="274" r="7"/><circle class="e" cx="580" cy="294" r="3"/><circle class="dn" cx="580" cy="314" r="7"/><circle class="d" cx="600" cy="274" r="7"/><circle class="e" cx="600" cy="294" r="3"/><circle class="e" cx="600" cy="314" r="3"/>
+<text class="let" x="634" y="301">m</text>
+<rect class="cellbg" x="726" y="260" width="48" height="68" rx="8"/><circle class="d" cx="740" cy="274" r="7"/><circle class="e" cx="740" cy="294" r="3"/><circle class="dn" cx="740" cy="314" r="7"/><circle class="d" cx="760" cy="274" r="7"/><circle class="e" cx="760" cy="294" r="3"/><circle class="dn" cx="760" cy="314" r="7"/>
+<text class="let" x="794" y="301">x</text>
+<rect class="cellbg" x="406" y="342" width="48" height="68" rx="8"/><circle class="d" cx="420" cy="356" r="7"/><circle class="e" cx="420" cy="376" r="3"/><circle class="e" cx="420" cy="396" r="3"/><circle class="d" cx="440" cy="356" r="7"/><circle class="d" cx="440" cy="376" r="7"/><circle class="e" cx="440" cy="396" r="3"/>
+<text class="let" x="474" y="383">d</text>
+<rect class="cellbg" x="566" y="342" width="48" height="68" rx="8"/><circle class="d" cx="580" cy="356" r="7"/><circle class="e" cx="580" cy="376" r="3"/><circle class="dn" cx="580" cy="396" r="7"/><circle class="d" cx="600" cy="356" r="7"/><circle class="d" cx="600" cy="376" r="7"/><circle class="e" cx="600" cy="396" r="3"/>
+<text class="let" x="634" y="383">n</text>
+<rect class="cellbg" x="726" y="342" width="48" height="68" rx="8"/><circle class="d" cx="740" cy="356" r="7"/><circle class="e" cx="740" cy="376" r="3"/><circle class="dn" cx="740" cy="396" r="7"/><circle class="d" cx="760" cy="356" r="7"/><circle class="d" cx="760" cy="376" r="7"/><circle class="dn" cx="760" cy="396" r="7"/>
+<text class="let" x="794" y="383">y</text>
+<path class="ar" d="M498 400 H560" marker-end="url(#ab)"/><text class="s" x="528.0" y="425" text-anchor="middle">+ point 3</text>
+<path class="ar" d="M658 400 H720" marker-end="url(#ab)"/><text class="s" x="688.0" y="425" text-anchor="middle">+ points 3 et 6</text>
+    <text class="s" x="145" y="358" text-anchor="middle">en vrai : quelques millimètres de haut,</text>
+    <text class="s" x="145" y="378" text-anchor="middle">juste la taille d'une pulpe de doigt</text>
+    <line x1="300" y1="40" x2="300" y2="420" stroke="var(--line)" stroke-width="1.5"/>
+    <text class="s" x="145" y="418" text-anchor="middle">● en relief  <tspan style="fill:var(--warm)">● ajouté</tspan>  ○ vide</text>
+  </svg>
+  <p class="cap">Les 10 premières lettres n'utilisent que les 4 points du haut ; on fabrique les séries suivantes en ajoutant un ou deux points en bas. Le w, absent de l'alphabet français de l'époque, a été ajouté plus tard à part.</p>
+</section>
+
+<style>
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+</style>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Inventeur</dt><dd>Louis Braille (1809-1852), élève puis professeur à l'Institution royale des jeunes aveugles de Paris</dd>
+    <dt>Point de départ</dt><dd>L'« écriture nocturne » de Charles Barbier, à 12 points</dd>
+    <dt>Première publication</dt><dd>1829</dd>
+    <dt>Signes possibles</dt><dd>64 combinaisons (2⁶), dont la case vide ; 256 en braille informatique à 8 points</dd>
+    <dt>Lecture</dt><dd>De gauche à droite, souvent avec l'index des deux mains</dd>
+    <dt>Volume</dt><dd>Un livre en braille intégral prend 30 à 50 fois plus de place que le même livre imprimé</dd>
+  </dl>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">🚇</span>Dans la ville</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/a/a2/Braille_bilingue_Fr_Nl.jpg/1280px-Braille_bilingue_Fr_Nl.jpg" alt="Plaque dorée de signalétique dans le métro : sous une flèche, quatre lignes de points en relief en braille, puis l'inscription « metro / sortie » et « metro / uitgang »." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">Plaque en braille et en lettres, en français et en néerlandais, indiquant la sortie d'une station du métro de Bruxelles (2024). Photo : Jiròni B., CC0, via <a href="https://commons.wikimedia.org/wiki/File:Braille_bilingue_Fr_Nl.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <style>.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}</style>
+  <ul class="tl">
+    <li><b>1784</b><span>Valentin Haüy commence à instruire un jeune aveugle avec des lettres imprimées en relief ; il fonde ensuite à Paris la première école pour enfants aveugles.</span></li>
+    <li><b>1812</b><span>À Coupvray (Seine-et-Marne), Louis Braille, 3 ans, se blesse à l'œil avec une alêne dans l'atelier de son père bourrelier ; l'infection le rend complètement aveugle vers 5 ans.</span></li>
+    <li><b>1821</b><span>Charles Barbier, ancien officier d'artillerie, présente aux élèves son écriture à points en relief, qui code 36 sons sur une grille de 2 × 6 points.</span></li>
+    <li><b>1825</b><span>À 16 ans, Louis Braille a mis au point l'essentiel de son système à six points ; il le publie en 1829, musique comprise, et le perfectionne en 1837.</span></li>
+    <li><b>1854</b><span>Deux ans après la mort de Braille, emporté par la tuberculose le 6 janvier 1852, son école adopte officiellement le braille, réclamé par les élèves.</span></li>
+    <li><b>1878</b><span>Un congrès international réuni à Paris recommande le braille comme écriture commune pour les aveugles, adaptée à chaque langue.</span></li>
+    <li><b>1952</b><span>Pour le centenaire de sa mort, Louis Braille entre au Panthéon ; ses mains restent dans sa tombe de Coupvray.</span></li>
+    <li><b>2019</b><span>L'ONU fait du 4 janvier, jour de sa naissance, la Journée mondiale du braille ; en 2023, la France inscrit l'usage du braille à son inventaire du patrimoine culturel immatériel.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Éléments clés</h2>
+  <style>.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}</style>
+  <div class="mini">
+    <div><h3>La tablette et le poinçon</h3><p>L'outil le plus simple : on enfonce les points un à un, à l'envers et de droite à gauche, pour qu'ils ressortent du bon côté.</p></div>
+    <div><h3>La machine Perkins</h3><p>Une machine à écrire à 7 touches, une par point et une pour l'espace : on « frappe » toute la case d'un coup.</p></div>
+    <div><h3>Le braille abrégé</h3><p>Des signes pour des mots ou des groupes de lettres fréquents, qui font gagner 30 à 40 % de place.</p></div>
+    <div><h3>La plage braille</h3><p>Une barre de petits picots qui montent et descendent pour afficher en braille la ligne de texte d'un ordinateur ou d'un téléphone.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>D'une écriture militaire à une écriture pour tous.</b> Charles Barbier voulait permettre aux soldats de lire des messages la nuit, sans lumière. Son code en relief transcrivait des sons, sur une grille de 12 points. Les élèves de l'Institution l'adoptent avec enthousiasme, mais le jeune Louis Braille en voit vite les défauts : pas d'orthographe, pas de chiffres ni de ponctuation, et des signes trop grands pour être sentis d'un seul contact du doigt.</p>
+  <svg viewBox="0 0 640 265" role="img" aria-label="Schéma comparatif : à gauche la grille de Barbier, 2 colonnes de 6 points, plus haute que la zone couverte par le bout du doigt ; à droite la cellule de Braille, 2 colonnes de 3 points, entièrement sous le doigt, ici la lettre v." style="max-width:640px;margin:6px auto 12px">
+    <defs><marker id="ab2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker></defs>
+    <text class="t" x="150" y="30" text-anchor="middle">Barbier (1821) : 2 × 6 points</text>
+<circle class="d" cx="125" cy="60" r="8"/>
+<circle class="d" cx="125" cy="86" r="8"/>
+<circle class="d" cx="125" cy="112" r="8"/>
+<circle class="e" cx="125" cy="138" r="4"/>
+<circle class="e" cx="125" cy="164" r="4"/>
+<circle class="e" cx="125" cy="190" r="4"/>
+<circle class="d" cx="175" cy="60" r="8"/>
+<circle class="d" cx="175" cy="86" r="8"/>
+<circle class="d" cx="175" cy="112" r="8"/>
+<circle class="d" cx="175" cy="138" r="8"/>
+<circle class="e" cx="175" cy="164" r="4"/>
+<circle class="e" cx="175" cy="190" r="4"/>
+<rect class="finger" x="95" y="45" width="110" height="70" rx="35"/>
+<text class="s" x="150" y="230" text-anchor="middle">trop haut pour le bout du doigt ;</text><text class="s" x="150" y="250" text-anchor="middle">code des sons, pas des lettres</text>
+<path class="ar" d="M265 130 H375" marker-end="url(#ab2)"/><text class="k" x="320" y="118" text-anchor="middle">Braille, 1825</text>
+<text class="t" x="490" y="30" text-anchor="middle">Braille : 2 × 3 points</text>
+<rect class="cellbg" x="451" y="71" width="78" height="128" rx="8"/><circle class="d" cx="465" cy="85" r="9"/><circle class="d" cx="465" cy="135" r="9"/><circle class="d" cx="465" cy="185" r="9"/><circle class="e" cx="515" cy="85" r="5"/><circle class="e" cx="515" cy="135" r="5"/><circle class="d" cx="515" cy="185" r="9"/>
+<rect class="finger" x="430" y="58" width="120" height="150" rx="55"/>
+<text class="let" x="560" y="140">v</text>
+<text class="s" x="490" y="230" text-anchor="middle">tient sous la pulpe du doigt ;</text><text class="s" x="490" y="250" text-anchor="middle">une case = une lettre, un chiffre…</text>
+  </svg>
+  <p class="cap" style="margin-top:-6px">La zone en pointillé figure, de façon schématique, ce que couvre la pulpe du doigt.</p>
+  <p><b>Le coup de génie : réduire et coder des lettres.</b> Braille divise la grille par deux et attribue un dessin de points à chaque lettre, pas à chaque son. Le signe tient sous la pulpe du doigt, se lit d'un seul contact et permet d'écrire exactement l'orthographe. Le système, très logique, se retient vite : dix signes de base, que l'on décline en séries. Il sert aussi aux chiffres (un signe spécial suivi des lettres a à j) et à la musique, que Braille, organiste, tenait à rendre accessible.</p>
+  <p><b>Une lente reconnaissance.</b> Les autorités de l'école préfèrent longtemps les lettres en relief, lisibles aussi par les voyants. Ce sont les élèves qui font vivre le nouveau code, en le pratiquant entre eux. Le braille n'est adopté officiellement qu'en 1854, puis gagne l'Europe et le monde ; les États-Unis, qui utilisaient des codes concurrents, ne l'adoptent pour leurs écoles qu'en 1916.</p>
+</section>
+
+<style>
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+</style>
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le braille reste la seule façon, pour une personne aveugle, de lire et d'écrire elle-même, avec l'orthographe et la ponctuation, ce que la synthèse vocale ne remplace pas. On le croise partout : boutons d'ascenseur, signalétique, distributeurs, et boîtes de médicaments, dont le nom doit figurer en braille dans l'Union européenne depuis une directive de 2004.</p>
+  <p>Mais il recule : selon la fiche d'inventaire du ministère de la Culture, une minorité seulement des personnes déficientes visuelles en France le maîtrise, environ 15 % selon une estimation incertaine. Les plages braille connectées aux ordinateurs et aux téléphones sont l'un des moyens de le garder vivant.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Le braille a son propre bloc dans Unicode (de U+2800 à U+28FF) : vous pouvez écrire ⠃⠗⠁⠊⠇⠇⠑ dans un SMS, et chaque point correspond à un bit.</li>
+    <li>Louis Braille était aussi un musicien accompli : il a été organiste dans des églises parisiennes, et son système inclut dès 1829 la notation musicale.</li>
+    <li>Ses mains sont restées à Coupvray, dans une urne sur sa tombe, quand son corps a été transféré au Panthéon en 1952 : un hommage à son village natal.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le braille est une langue. »</b> Non, c'est un système d'écriture : un texte en braille est en français, en anglais ou en arabe, comme un texte imprimé.</li>
+    <li><b>« Braille a tout inventé seul. »</b> Il est parti du code de Barbier, dont il a gardé le principe des points en relief ; son apport décisif est la case de six points et le codage des lettres.</li>
+    <li><b>« Le braille est le même partout. »</b> Les 26 lettres de base sont presque partout identiques, mais accents, chiffres, ponctuation et abréviations varient selon les langues et les pays.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Cellule (ou case)</b></dt><dd style="margin:0 0 8px">Le rectangle de 2 × 3 positions où s'inscrit un caractère braille.</dd>
+    <dt><b>Braille intégral</b></dt><dd style="margin:0 0 8px">Transcription lettre par lettre, la première apprise.</dd>
+    <dt><b>Braille abrégé</b></dt><dd style="margin:0 0 8px">Forme contractée qui remplace mots et syllabes fréquents par des signes ; la norme française date de 1955.</dd>
+    <dt><b>« En noir »</b></dt><dd style="margin:0 0 8px">Se dit d'un texte imprimé pour les voyants, par opposition au texte en braille.</dd>
+    <dt><b>Plage braille</b></dt><dd style="margin:0">Afficheur tactile à picots mobiles relié à un ordinateur ou un téléphone.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le braille est né d'un code militaire : Charles Barbier l'avait conçu pour lire des messages la nuit, sans lumière. C'est un garçon aveugle de 16 ans qui en a fait une vraie écriture, en divisant sa grille de points par deux. »</p>
+</section>
+
+<style>
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Combien de points compte une cellule braille standard ?</summary><p>Six, en deux colonnes de trois, soit 64 combinaisons en comptant la case vide.</p></details>
+  <details><summary>2. Quel système Louis Braille a-t-il simplifié ?</summary><p>L'« écriture nocturne » de Charles Barbier, à 12 points, qui codait des sons.</p></details>
+  <details><summary>3. Quelle date célèbre la Journée mondiale du braille, et pourquoi ?</summary><p>Le 4 janvier, jour de la naissance de Louis Braille, en 1809.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> la maison natale de Louis Braille, à Coupvray (Seine-et-Marne), devenue musée.</li>
+    <li><b>Lire :</b> C. Michael Mellor, <i>Louis Braille : le génie au bout des doigts</i>, Éditions du patrimoine, 2008 ; ou le roman d'Hélène Jousse, <i>Les Mains de Louis Braille</i>, 2019.</li>
+    <li><b>Fiches liées :</b> <a href="code-morse-telegraphe.html">Le code Morse et le télégraphe électrique</a>, un autre code à deux états · à faire : la langue des signes · Valentin Haüy et l'éducation des aveugles</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Braille">Wikipédia – Braille</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Louis_Braille">Wikipédia – Louis Braille</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Louis_Braille">Wikipedia – Louis Braille</a></li>
+    <li><a href="https://www.culture.gouv.fr/Media/Thematiques/Patrimoine-culturel-immateriel/Files/Fiches-inventaire-du-PCI/l-apprentissage-et-l-usage-du-braille">Ministère de la Culture – Fiche d'inventaire « L'apprentissage et l'usage du braille »</a></li>
+    <li><a href="https://www.afb.org/about-afb/history/online-museums/life-and-legacy-louis-braille/braille-recognized/france-honors">American Foundation for the Blind – France honors Louis Braille</a></li>
+    <li><a href="https://legislation.gov.uk/eudr/2001/83/title/V/2011-01-20/data.pdf">Directive 2001/83/CE, article 56 bis (inséré par la directive 2004/27/CE)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 30 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
