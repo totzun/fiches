@@ -1,0 +1,279 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le code-barres</title>
+<meta name="description" content="Fiche de culture générale : le code-barres, de l'idée dessinée dans le sable en 1949 au code EAN-13 et au QR code.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--cs:light-dark(#4338ca,#9d98f5);--c2:light-dark(#eceafd,#1e1d36);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--warm:light-dark(#c2571a,#f0a070)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h2,a,.tl b{color:var(--cs)!important}.shine h2{color:#fff!important}.mini div{border-left-color:var(--cs)!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<style>
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+</style>
+<header class="hero">
+  <span class="cat">Technologie · Commerce et logistique</span>
+  <h1>Le code-barres</h1>
+  <p><b>En une phrase :</b> une suite de barres noires et d'espaces blancs de largeurs différentes qui écrit un numéro lisible par une machine en une fraction de seconde ; imaginé en 1949, il passe pour la première fois en caisse le 26 juin 1974 dans un supermarché de l'Ohio.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Un numéro, pas une fiche produit.</b> Le code-barres d'un article ne contient ni le prix ni le nom : seulement un identifiant de 13 chiffres (en Europe), que la caisse va chercher dans sa base de données.</li>
+    <li><b>Une idée de 1949, un succès de 1974.</b> Norman Joseph Woodland et Bernard Silver brevètent le principe dès 1952, mais il faut attendre les lecteurs laser et l'accord des épiciers américains sur un format commun, l'UPC, pour qu'il entre dans les magasins.</li>
+    <li><b>Un langage mondial.</b> L'organisation GS1, basée à Bruxelles, attribue les numéros dans quelque 150 pays ; les codes-barres sont lus plus de 10 milliards de fois par jour, et le QR code, leur cousin en deux dimensions, commence à les relayer.</li>
+  </ol>
+</section>
+
+<style>
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .k{fill:var(--cs);font:600 14px Inter,sans-serif}
+.fig .b{fill:#151a2b}
+.fig .bg{fill:#4338ca}
+.fig .lab{fill:light-dark(#fff,#f3f2ec);stroke:var(--line);stroke-width:1.5}
+.fig .dg{font:600 21px ui-monospace,"SFMono-Regular",Menlo,Consolas,monospace}
+.fig .p{fill:var(--cs)}
+.fig .e{fill:var(--warm)}
+.fig .r{fill:light-dark(#137a7f,#5cc3c8)}
+.fig .kk{fill:light-dark(#b0185e,#f28cbc)}
+.fig .bp{stroke:var(--cs)}.fig .be{stroke:var(--warm)}.fig .br{stroke:light-dark(#137a7f,#5cc3c8)}.fig .bk{stroke:light-dark(#b0185e,#f28cbc)}
+.fig .brk{fill:none;stroke-width:2.2}
+.fig .ld{stroke:var(--mute);stroke-width:1.2;stroke-dasharray:3 3}
+.fig .box{fill:var(--c2);stroke:var(--line);stroke-width:1.5}
+.fig .ar{stroke:var(--warm);stroke-width:2.4;fill:none}
+.fig .sep{stroke:var(--line);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+</style>
+<section class="card full fig">
+  <h2><span class="ico">▥</span>Anatomie d'un code EAN-13</h2>
+  <svg viewBox="0 0 900 650" role="img" aria-label="Schéma d'un code-barres EAN-13 fictif, numéro 3 012345 678902. En haut, trois paires de barres plus longues : barres de garde de début, centrale et de fin. En dessous des chiffres, des accolades colorées : préfixe GS1 301 pour la France, code entreprise 234567, code produit 890, chiffre de contrôle 2. En bas, le calcul du chiffre de contrôle : les 12 premiers chiffres sont multipliés alternativement par 1 et par 3, la somme vaut 88, le multiple de 10 suivant est 90, donc le chiffre de contrôle est 90 moins 88, soit 2.">
+    <defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker></defs>
+    <text class="k" x="199" y="62" text-anchor="middle">garde de début</text>
+    <text class="k" x="475" y="62" text-anchor="middle">garde centrale</text>
+    <text class="k" x="751" y="62" text-anchor="middle">garde de fin</text>
+    <text class="s" x="475" y="30" text-anchor="middle">barres de garde : repères fixes qui encadrent et coupent le code en deux moitiés</text>
+    <line class="ld" x1="199" y1="70" x2="199" y2="104"/><line class="ld" x1="475" y1="70" x2="475" y2="104"/><line class="ld" x1="751" y1="70" x2="751" y2="104"/>
+    <rect class="lab" x="176" y="98" width="598" height="202" rx="6"/><rect class="bg" x="190" y="110" width="6" height="200"/><rect class="bg" x="202" y="110" width="6" height="200"/><rect class="b" x="226" y="110" width="12" height="180"/><rect class="b" x="244" y="110" width="6" height="180"/><rect class="b" x="262" y="110" width="12" height="180"/><rect class="b" x="286" y="110" width="6" height="180"/><rect class="b" x="304" y="110" width="12" height="180"/><rect class="b" x="322" y="110" width="12" height="180"/><rect class="b" x="340" y="110" width="6" height="180"/><rect class="b" x="370" y="110" width="6" height="180"/><rect class="b" x="388" y="110" width="18" height="180"/><rect class="b" x="412" y="110" width="6" height="180"/><rect class="b" x="424" y="110" width="12" height="180"/><rect class="b" x="454" y="110" width="6" height="180"/><rect class="bg" x="466" y="110" width="6" height="200"/><rect class="bg" x="478" y="110" width="6" height="200"/><rect class="b" x="490" y="110" width="6" height="180"/><rect class="b" x="502" y="110" width="6" height="180"/><rect class="b" x="532" y="110" width="6" height="180"/><rect class="b" x="556" y="110" width="6" height="180"/><rect class="b" x="574" y="110" width="6" height="180"/><rect class="b" x="592" y="110" width="6" height="180"/><rect class="b" x="616" y="110" width="18" height="180"/><rect class="b" x="640" y="110" width="6" height="180"/><rect class="b" x="658" y="110" width="18" height="180"/><rect class="b" x="688" y="110" width="6" height="180"/><rect class="b" x="700" y="110" width="12" height="180"/><rect class="b" x="718" y="110" width="12" height="180"/><rect class="bg" x="742" y="110" width="6" height="200"/><rect class="bg" x="754" y="110" width="6" height="200"/>
+    <text class="dg p" x="170" y="318" text-anchor="middle">3</text><text class="dg p" x="229" y="318" text-anchor="middle">0</text><text class="dg p" x="271" y="318" text-anchor="middle">1</text><text class="dg e" x="313" y="318" text-anchor="middle">2</text><text class="dg e" x="355" y="318" text-anchor="middle">3</text><text class="dg e" x="397" y="318" text-anchor="middle">4</text><text class="dg e" x="439" y="318" text-anchor="middle">5</text><text class="dg e" x="511" y="318" text-anchor="middle">6</text><text class="dg e" x="553" y="318" text-anchor="middle">7</text><text class="dg r" x="595" y="318" text-anchor="middle">8</text><text class="dg r" x="637" y="318" text-anchor="middle">9</text><text class="dg r" x="679" y="318" text-anchor="middle">0</text><text class="dg k" x="721" y="318" text-anchor="middle">2</text>
+    <path class="brk bp" d="M162 334V344H292V334"/>
+    <path class="brk be" d="M298 334V344H574V334"/>
+    <path class="brk br" d="M580 334V344H700V334"/>
+    <path class="brk bk" d="M706 334V344H742V334"/>
+    <text class="t" x="227" y="370" text-anchor="middle" style="fill:var(--cs)">Préfixe GS1</text>
+    <text class="s" x="227" y="390" text-anchor="middle">301 : France (300-379)</text>
+    <text class="t" x="436" y="370" text-anchor="middle" style="fill:var(--warm)">Code entreprise</text>
+    <text class="s" x="436" y="390" text-anchor="middle">attribué par GS1 France</text>
+    <text class="t" x="640" y="370" text-anchor="middle" style="fill:light-dark(#137a7f,#5cc3c8)">Code produit</text>
+    <text class="s" x="640" y="390" text-anchor="middle">choisi par l'entreprise</text>
+    <line class="ld" x1="724" y1="346" x2="790" y2="358"/>
+    <text class="t" x="822" y="370" text-anchor="middle" style="fill:light-dark(#b0185e,#f28cbc)">Contrôle</text>
+    <text class="s" x="822" y="390" text-anchor="middle">calculé</text>
+    <line class="sep" x1="40" y1="414" x2="860" y2="414"/>
+    <text class="t" x="450" y="444" text-anchor="middle">Calcul du chiffre de contrôle</text>
+    <text class="s" x="136" y="489" text-anchor="end">chiffres</text>
+    <text class="s" x="136" y="530" text-anchor="end">× poids</text>
+    <text class="s" x="136" y="573" text-anchor="end">= produits</text>
+    <rect class="box" x="150" y="463" width="46" height="38" rx="6"/><text class="dg p" x="173" y="490" text-anchor="middle">3</text><text class="k" x="173" y="530" text-anchor="middle">×1</text><rect class="box" x="150" y="548" width="46" height="38" rx="6"/><text class="t" x="173" y="573" text-anchor="middle">3</text><rect class="box" x="206" y="463" width="46" height="38" rx="6"/><text class="dg p" x="229" y="490" text-anchor="middle">0</text><text class="k" x="229" y="530" text-anchor="middle">×3</text><rect class="box" x="206" y="548" width="46" height="38" rx="6"/><text class="t" x="229" y="573" text-anchor="middle">0</text><rect class="box" x="262" y="463" width="46" height="38" rx="6"/><text class="dg p" x="285" y="490" text-anchor="middle">1</text><text class="k" x="285" y="530" text-anchor="middle">×1</text><rect class="box" x="262" y="548" width="46" height="38" rx="6"/><text class="t" x="285" y="573" text-anchor="middle">1</text><rect class="box" x="318" y="463" width="46" height="38" rx="6"/><text class="dg e" x="341" y="490" text-anchor="middle">2</text><text class="k" x="341" y="530" text-anchor="middle">×3</text><rect class="box" x="318" y="548" width="46" height="38" rx="6"/><text class="t" x="341" y="573" text-anchor="middle">6</text><rect class="box" x="374" y="463" width="46" height="38" rx="6"/><text class="dg e" x="397" y="490" text-anchor="middle">3</text><text class="k" x="397" y="530" text-anchor="middle">×1</text><rect class="box" x="374" y="548" width="46" height="38" rx="6"/><text class="t" x="397" y="573" text-anchor="middle">3</text><rect class="box" x="430" y="463" width="46" height="38" rx="6"/><text class="dg e" x="453" y="490" text-anchor="middle">4</text><text class="k" x="453" y="530" text-anchor="middle">×3</text><rect class="box" x="430" y="548" width="46" height="38" rx="6"/><text class="t" x="453" y="573" text-anchor="middle">12</text><rect class="box" x="486" y="463" width="46" height="38" rx="6"/><text class="dg e" x="509" y="490" text-anchor="middle">5</text><text class="k" x="509" y="530" text-anchor="middle">×1</text><rect class="box" x="486" y="548" width="46" height="38" rx="6"/><text class="t" x="509" y="573" text-anchor="middle">5</text><rect class="box" x="542" y="463" width="46" height="38" rx="6"/><text class="dg e" x="565" y="490" text-anchor="middle">6</text><text class="k" x="565" y="530" text-anchor="middle">×3</text><rect class="box" x="542" y="548" width="46" height="38" rx="6"/><text class="t" x="565" y="573" text-anchor="middle">18</text><rect class="box" x="598" y="463" width="46" height="38" rx="6"/><text class="dg e" x="621" y="490" text-anchor="middle">7</text><text class="k" x="621" y="530" text-anchor="middle">×1</text><rect class="box" x="598" y="548" width="46" height="38" rx="6"/><text class="t" x="621" y="573" text-anchor="middle">7</text><rect class="box" x="654" y="463" width="46" height="38" rx="6"/><text class="dg r" x="677" y="490" text-anchor="middle">8</text><text class="k" x="677" y="530" text-anchor="middle">×3</text><rect class="box" x="654" y="548" width="46" height="38" rx="6"/><text class="t" x="677" y="573" text-anchor="middle">24</text><rect class="box" x="710" y="463" width="46" height="38" rx="6"/><text class="dg r" x="733" y="490" text-anchor="middle">9</text><text class="k" x="733" y="530" text-anchor="middle">×1</text><rect class="box" x="710" y="548" width="46" height="38" rx="6"/><text class="t" x="733" y="573" text-anchor="middle">9</text><rect class="box" x="766" y="463" width="46" height="38" rx="6"/><text class="dg r" x="789" y="490" text-anchor="middle">0</text><text class="k" x="789" y="530" text-anchor="middle">×3</text><rect class="box" x="766" y="548" width="46" height="38" rx="6"/><text class="t" x="789" y="573" text-anchor="middle">0</text>
+    <text class="t" x="450" y="625" text-anchor="middle">Somme = 88   →   multiple de 10 suivant : 90   →   90 − 88 = <tspan style="fill:light-dark(#b0185e,#f28cbc)">2</tspan></text>
+  </svg>
+  <p class="cap">Numéro fictif pour l'exemple. Le code compte 95 « modules » de même largeur ; chaque chiffre en occupe 7 (deux barres et deux espaces). Le premier chiffre, imprimé à gauche, n'a pas de barres à lui : il est codé par la façon d'écrire les six suivants. La longueur du code entreprise varie d'une société à l'autre.</p>
+</section>
+
+<style>
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+</style>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Inventeurs</dt><dd>Norman Joseph Woodland (1921-2012) et Bernard Silver (1924-1963), de l'Institut Drexel de Philadelphie</dd>
+    <dt>Brevet</dt><dd>Déposé le 20 octobre 1949, accordé le 7 octobre 1952 (brevet américain n° 2 612 994)</dd>
+    <dt>Format de caisse</dt><dd>UPC (12 chiffres) aux États-Unis en 1973 ; EAN-13 (13 chiffres) en Europe à partir de 1977</dd>
+    <dt>Gestionnaire</dt><dd>GS1 : 120 organisations membres, environ 150 pays, plus de 2 millions d'entreprises utilisatrices</dd>
+    <dt>Lectures</dt><dd>Plus de 10 milliards de passages en caisse par jour, selon GS1</dd>
+    <dt>Variantes</dt><dd>EAN-8 pour les petits emballages ; codes en 2D : QR code, Data Matrix (médicaments)…</dd>
+  </dl>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">🥜</span>Un code qui se fait décor</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/6/63/Barcode_peanut.jpg/1280px-Barcode_peanut.jpg" alt="Code-barres EAN-13 imprimé en vert sur fond beige sur un sachet : les barres semblent sortir d'un dessin d'amande, de noix, de cacahuète et de noix de cajou ; dessous, les chiffres 4 056489 105169." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">Code-barres « design » sur un sachet de fruits secs (2021). Le dessin peut mordre sur le haut des barres tant que le lecteur trouve sa ligne. Préfixe 405 : Allemagne ; le dernier chiffre, 9, est bien la clé de contrôle des douze autres. Photo : Schneekoala, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Barcode_peanut.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <style>.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}</style>
+  <ul class="tl">
+    <li><b>1948-1949</b><span>À Philadelphie, l'étudiant Bernard Silver entend un patron d'épiceries chercher un moyen d'enregistrer automatiquement les articles en caisse. Avec son ami Norman Joseph Woodland, il se met au travail ; Woodland trace l'idée décisive dans le sable d'une plage de Miami Beach.</span></li>
+    <li><b>1952</b><span>Le brevet est accordé le 7 octobre. Il décrit des barres droites, mais aussi un code circulaire en « œil de bœuf », lisible dans tous les sens. La technique pour le lire n'existe pas encore vraiment.</span></li>
+    <li><b>1967</b><span>Les chemins de fer nord-américains adoptent KarTrak, des bandes colorées réfléchissantes collées sur les wagons : un des premiers usages à grande échelle, abandonné quelques années plus tard.</span></li>
+    <li><b>1973</b><span>Le 3 avril, les épiciers américains choisissent comme standard l'UPC (Universal Product Code), un code à barres droites mis au point chez IBM par George Laurer, avec Woodland dans l'équipe.</span></li>
+    <li><b>1974</b><span>Le 26 juin à 8 h 01, à Troy (Ohio), un paquet de dix chewing-gums est le premier article scanné en caisse avec un code UPC : 67 cents.</span></li>
+    <li><b>1977</b><span>Après l'extension du code à 13 chiffres en 1976, douze pays fondent à Bruxelles l'European Article Numbering Association (EAN), qui gère l'EAN-13.</span></li>
+    <li><b>1994</b><span>Au Japon, l'équipe de Masahiro Hara, chez Denso Wave, invente le QR code pour suivre des pièces automobiles.</span></li>
+    <li><b>2005</b><span>Les organisations EAN et UCC (son équivalent américain), présentes dans plus de 90 pays, adoptent le nom commun GS1 ; en 2022, GS1 lance « Sunrise 2027 », qui vise à ce que les caisses sachent lire les codes 2D fin 2027.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Éléments clés</h2>
+  <style>.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}</style>
+  <div class="mini">
+    <div><h3>Le module</h3><p>La plus fine largeur de barre ou d'espace ; toutes les autres en sont des multiples (1 à 4 modules en EAN-13).</p></div>
+    <div><h3>Les barres de garde</h3><p>Deux fines barres au début, au centre et à la fin : elles servent de règle au lecteur pour mesurer la largeur d'un module.</p></div>
+    <div><h3>Le chiffre de contrôle</h3><p>Le 13e chiffre, calculé à partir des 12 autres : s'il ne colle pas, la caisse refuse la lecture et bipe une erreur.</p></div>
+    <div><h3>Le lecteur</h3><p>Un faisceau laser ou une petite caméra et un capteur de lumière : le noir absorbe, le blanc renvoie, et le signal devient une suite de largeurs.</p></div>
+    <div><h3>GS1</h3><p>L'association sans but lucratif qui attribue les préfixes et les codes entreprise, pour qu'aucun numéro ne serve deux fois.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Du morse dans le sable.</b> Woodland, ancien scout, connaissait le morse. Assis sur la plage, il enfonce ses doigts dans le sable et tire vers lui : les points et les traits deviennent des traits fins et des traits épais. Restait à les lire. Son premier montage utilise une ampoule de 500 watts et un capteur de projecteur de cinéma, bien trop encombrants. Le code dort près de vingt ans, jusqu'à l'arrivée des lasers bon marché et des ordinateurs capables d'interroger une base de prix en direct.</p>
+  <svg viewBox="0 0 860 200" role="img" aria-label="Schéma en quatre étapes de la lecture d'un code-barres en caisse : 1, éclairer : un laser ou une caméra balaie le code ; 2, capter : le noir absorbe la lumière, le blanc la renvoie ; 3, décoder : les largeurs deviennent des modules puis 13 chiffres, et le chiffre de contrôle est vérifié ; 4, chercher : la caisse trouve le nom et le prix dans sa base de données." style="max-width:860px;margin:6px auto 12px">
+    <defs><marker id="ab2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker></defs>
+    <rect class="box" x="10" y="30" width="182" height="140" rx="12"/>
+    <rect class="box" x="232" y="30" width="182" height="140" rx="12"/>
+    <rect class="box" x="454" y="30" width="182" height="140" rx="12"/>
+    <rect class="box" x="676" y="30" width="182" height="140" rx="12"/>
+    <text class="k" x="101" y="62" text-anchor="middle">1. Éclairer</text>
+    <text class="s" x="101" y="92" text-anchor="middle">un laser ou une</text><text class="s" x="101" y="112" text-anchor="middle">caméra balaie</text><text class="s" x="101" y="132" text-anchor="middle">le code</text>
+    <text class="k" x="323" y="62" text-anchor="middle">2. Capter</text>
+    <text class="s" x="323" y="92" text-anchor="middle">le noir absorbe,</text><text class="s" x="323" y="112" text-anchor="middle">le blanc renvoie</text><text class="s" x="323" y="132" text-anchor="middle">la lumière</text>
+    <text class="k" x="545" y="62" text-anchor="middle">3. Décoder</text>
+    <text class="s" x="545" y="92" text-anchor="middle">largeurs → modules</text><text class="s" x="545" y="112" text-anchor="middle">→ 13 chiffres ;</text><text class="s" x="545" y="132" text-anchor="middle">contrôle vérifié</text>
+    <text class="k" x="767" y="62" text-anchor="middle">4. Chercher</text>
+    <text class="s" x="767" y="92" text-anchor="middle">la caisse trouve</text><text class="s" x="767" y="112" text-anchor="middle">nom et prix dans</text><text class="s" x="767" y="132" text-anchor="middle">sa base de données</text>
+    <path class="ar" d="M194 100H228" marker-end="url(#ab2)"/><path class="ar" d="M416 100H450" marker-end="url(#ab2)"/><path class="ar" d="M638 100H672" marker-end="url(#ab2)"/>
+  </svg>
+  <p class="cap" style="margin-top:-6px">Le tout prend une fraction de seconde ; le prix n'est jamais dans le code, il vit dans l'ordinateur du magasin.</p>
+  <p><b>Pourquoi des barres droites l'ont emporté.</b> Au début des années 1970, la firme RCA teste l'œil de bœuf circulaire dans un magasin de Cincinnati. Mais l'encre bave à l'impression et rend le cercle illisible. Le code droit d'IBM, imprimé dans le sens des barres, supporte mieux ce défaut : une barre qui coule s'allonge sans changer de largeur. C'est lui qui est retenu en 1973.</p>
+  <p><b>Un code malin.</b> Chaque chiffre s'écrit de deux façons dans la moitié gauche et d'une autre dans la moitié droite. Le lecteur sait ainsi dans quel sens il lit, même si l'article passe à l'envers. L'EAN-13 en profite pour cacher son premier chiffre : c'est le choix entre les deux façons d'écrire les six chiffres de gauche qui le donne. Un code UPC américain est donc simplement un EAN-13 qui commence par 0. Quant au chiffre de contrôle, il repère toute erreur sur un seul chiffre et presque toutes les inversions de deux chiffres voisins.</p>
+</section>
+
+<style>
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+</style>
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Le code-barres a changé le commerce bien au-delà de la caisse : il permet de suivre les stocks au jour près, d'organiser les entrepôts, de tracer un colis, un bagage, un lot de viande ou une boîte de médicaments. Sans lui, ni les hypermarchés ni le commerce en ligne n'auraient pris cette forme.</p>
+  <p>Son successeur est déjà là. Le QR code, carré en deux dimensions, stocke des milliers de caractères (une adresse web, un numéro de lot, une date de péremption) et reste lisible même abîmé. Avec le programme Sunrise 2027, industriels et distributeurs préparent des emballages où un seul code 2D servira à la fois à la caisse et au client, qui le lira avec son téléphone.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les débuts ont été difficiles : en 1976, le magazine <i>Business Week</i> titrait sur « le scanner de supermarché qui a échoué ». Il fallait que magasins et fabricants s'équipent en même temps, et personne ne voulait commencer.</li>
+    <li>Le dessin des trois carrés aux coins du QR code a été choisi en cherchant le motif noir et blanc le plus rare sur les imprimés, pour que le lecteur ne le confonde avec rien ; le damier, lui, vient du jeu de go.</li>
+    <li>Denso Wave a renoncé à faire valoir son brevet sur le QR code standard : c'est une des raisons de sa diffusion mondiale.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Le préfixe indique où le produit a été fabriqué. »</b> Non : il indique l'organisation GS1 auprès de laquelle l'entreprise s'est inscrite. Un produit en 30-37 peut très bien être fabriqué hors de France. Les livres font exception : 978 et 979 signalent un ISBN, quel que soit le pays.</li>
+    <li><b>« Le prix est caché dans les barres. »</b> Non pour les produits emballés : la caisse lit un numéro et va chercher le prix. Seuls certains codes internes, comme ceux du rayon fruits et légumes pesés, intègrent un poids ou un prix.</li>
+    <li><b>« Chaque code-barres cache le nombre 666. »</b> Une rumeur tenace : les barres de garde ressemblent au dessin du chiffre 6 de la moitié droite, mais ce ne sont pas des chiffres et elles ne codent rien. George Laurer lui-même l'a démenti.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>EAN-13</b></dt><dd style="margin:0 0 8px">Le code-barres à 13 chiffres des produits vendus en magasin, hors Amérique du Nord.</dd>
+    <dt><b>UPC</b></dt><dd style="margin:0 0 8px">Universal Product Code, son ancêtre américain à 12 chiffres, toujours utilisé aux États-Unis et au Canada.</dd>
+    <dt><b>GTIN</b></dt><dd style="margin:0 0 8px">Global Trade Item Number : le nom officiel du numéro d'article, quel que soit le code qui l'imprime.</dd>
+    <dt><b>Chiffre (ou clé) de contrôle</b></dt><dd style="margin:0 0 8px">Chiffre calculé à partir des autres pour détecter une erreur de lecture.</dd>
+    <dt><b>Code 2D (ou matriciel)</b></dt><dd style="margin:0 0 8px">Code fait de carrés sur deux dimensions, comme le QR code ou le Data Matrix.</dd>
+    <dt><b>Gencod</b></dt><dd style="margin:0">Ancien nom de l'organisme français chargé des codes, souvent employé à tort pour le code-barres lui-même.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Le premier code-barres a été dessiné du bout des doigts dans le sable de Miami Beach : son inventeur a simplement étiré vers le bas les points et les traits du morse. Et le premier article scanné de l'histoire, en 1974, était un paquet de chewing-gums à 67 cents. »</p>
+</section>
+
+<style>
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel est le premier article scanné en caisse avec un code-barres, et où ?</summary><p>Un paquet de dix chewing-gums, le 26 juin 1974, dans un supermarché de Troy, dans l'Ohio.</p></details>
+  <details><summary>2. Un produit dont le code commence par 301 est-il forcément fabriqué en France ?</summary><p>Non : le préfixe 300-379 signifie que l'entreprise a obtenu son code auprès de GS1 France, pas que le produit y a été fabriqué.</p></details>
+  <details><summary>3. Pour le numéro 301234567890, quel est le chiffre de contrôle ?</summary><p>2 : on multiplie les chiffres alternativement par 1 et par 3, la somme fait 88, et il manque 2 pour atteindre 90.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Essayer :</b> prenez un produit dans votre placard et refaites le calcul du chiffre de contrôle ; il tombe juste à tous les coups.</li>
+    <li><b>Lire :</b> l'article du <i>Smithsonian Magazine</i> sur l'histoire du code-barres, et les pages de GS1 France sur l'attribution des codes.</li>
+    <li><b>Fiches liées :</b> <a href="code-morse-telegraphe.html">Le code Morse et le télégraphe électrique</a>, qui a inspiré le dessin des barres · <a href="laser.html">Le laser</a>, qui a permis de les lire · à faire : le QR code · la radio-identification (RFID)</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Barcode">Wikipedia – Barcode</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Universal_Product_Code">Wikipedia – Universal Product Code</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/International_Article_Number">Wikipedia – International Article Number</a> et <a href="https://fr.wikipedia.org/wiki/Code-barres_EAN">Wikipédia – Code-barres EAN</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/GS1">Wikipedia – GS1</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/QR_code">Wikipedia – QR code</a></li>
+    <li><a href="https://www.smithsonianmag.com/innovation/history-of-bar-code-180956704/">Smithsonian Magazine – The History of the Bar Code</a></li>
+    <li><a href="https://esmmagazine.com/technology/gs1-celebrates-50th-scanniversary-of-the-barcode-268129">ESM Magazine – GS1 fête les 50 ans du premier scan (2024)</a></li>
+    <li><a href="https://www.activebarcode.com/codes/gs1-prefixes/">ActiveBarcode – Liste des préfixes GS1</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 31 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
