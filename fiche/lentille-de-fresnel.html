@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La lentille de Fresnel</title>
+<meta name="description" content="Fiche de culture générale : la lentille de Fresnel, lentille en anneaux inventée pour les phares en 1822-1823, qui envoie leur lumière jusqu'à l'horizon.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--cs:light-dark(#4338ca,#9d98f5);--c2:light-dark(#eceafd,#1e1d36);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--warm:light-dark(#c2571a,#f0a070);--glass:light-dark(#cfe3f2,#2b4256);--glass2:light-dark(#7aa7c9,#7fb3d9);--ray:light-dark(#d99a00,#ffd166)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h2,a,.tl b{color:var(--cs)!important}.shine h2{color:#fff!important}.mini div{border-left-color:var(--cs)!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<style>
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+</style>
+<header class="hero">
+  <span class="cat">Technologie · Optique et navigation</span>
+  <h1>La lentille de Fresnel</h1>
+  <p><b>En une phrase :</b> une lentille découpée en anneaux de verre concentriques, imaginée par le physicien Augustin Fresnel et allumée pour la première fois au phare de Cordouan en 1823, qui concentre la lumière d'une simple lampe en un faisceau visible à plus de 30 km.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une lentille «&nbsp;à échelons&nbsp;».</b> Au lieu d'une énorme lentille bombée, Fresnel garde seulement les surfaces courbes utiles, découpées en anneaux minces : même effet optique, beaucoup moins de verre, de poids et de lumière perdue.</li>
+    <li><b>Pensée pour les phares.</b> Ses anneaux du centre dévient la lumière par réfraction ; ceux du bord, des prismes, la renvoient par réflexion totale. Presque toute la lumière de la lampe part vers l'horizon, alors que les miroirs de l'époque en perdaient environ la moitié.</li>
+    <li><b>Une révolution de la sécurité en mer.</b> Adoptée en France dès 1823, puis dans le monde entier au XIXe siècle, elle a équipé des milliers de phares ; on la retrouve aujourd'hui dans les phares de voiture, les projecteurs ou les loupes plates.</li>
+  </ol>
+</section>
+
+<style>
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .k{fill:var(--cs);font:600 14px Inter,sans-serif}
+.fig .gl{fill:var(--glass);stroke:var(--glass2);stroke-width:1.6;stroke-linejoin:round}
+.fig .ray{stroke:var(--ray);stroke-width:2.2;fill:none}
+.fig .lamp{fill:var(--ray)}
+.fig .halo{fill:var(--ray);fill-opacity:.22}
+.fig .ar{stroke:var(--warm);stroke-width:2.4;fill:none}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;fill:none;stroke-dasharray:3 3}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+</style>
+<section class="card full fig">
+  <h2><span class="ico">🔦</span>Le principe : la même lentille, sans le verre inutile</h2>
+  <svg viewBox="0 0 900 430" role="img" aria-label="Schéma en coupe. À gauche, une lentille classique épaisse et bombée : les rayons d'une lampe placée au foyer en ressortent parallèles, mais les rayons qui partent trop haut ou trop bas la manquent. À droite, la lentille de Fresnel : une partie centrale mince en marches d'escalier qui dévie les rayons par réfraction, et, au-dessus et au-dessous, des prismes qui captent les rayons très inclinés et les renvoient à l'horizontale par réflexion totale. Tous les rayons ressortent en un faisceau parallèle vers l'horizon.">
+    <defs><marker id="ab" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--ray)"/></marker></defs>
+    <!-- gauche -->
+    <text class="t" x="210" y="34" text-anchor="middle">Lentille classique</text>
+    <text class="s" x="210" y="54" text-anchor="middle">épaisse, lourde ; le verre absorbe la lumière</text>
+    <circle class="halo" cx="90" cy="215" r="20"/><circle class="lamp" cx="90" cy="215" r="8"/>
+    <path class="ray" d="M90 215 L300 150 H400" marker-end="url(#ab)"/>
+    <path class="ray" d="M90 215 L300 182 H400" marker-end="url(#ab)"/>
+    <path class="ray" d="M90 215 L300 215 H400" marker-end="url(#ab)"/>
+    <path class="ray" d="M90 215 L300 248 H400" marker-end="url(#ab)"/>
+    <path class="ray" d="M90 215 L300 280 H400" marker-end="url(#ab)"/>
+    <path class="ray" d="M90 215 L200 90" style="opacity:.45" marker-end="url(#ab)"/>
+    <path class="ray" d="M90 215 L200 340" style="opacity:.45" marker-end="url(#ab)"/>
+    <path class="gl" d="M300 125 Q392 215 300 305 Z"/>
+    <text class="s" x="120" y="92" text-anchor="end">perdu</text>
+    <text class="s" x="120" y="350" text-anchor="end">perdu</text>
+    <text class="s" x="90" y="258" text-anchor="middle">lampe</text>
+    <!-- fleche centrale -->
+    <path class="ar" d="M425 215 H468" marker-end="url(#ab)" style="stroke:var(--warm)"/>
+    <line x1="447" y1="70" x2="447" y2="180" stroke="var(--line)" stroke-width="1.5"/>
+    <line x1="447" y1="250" x2="447" y2="380" stroke="var(--line)" stroke-width="1.5"/>
+    <!-- droite -->
+    <text class="t" x="690" y="34" text-anchor="middle">Lentille de Fresnel</text>
+    <text class="s" x="690" y="54" text-anchor="middle">la même courbure, découpée en anneaux minces</text>
+    <circle class="halo" cx="530" cy="215" r="20"/><circle class="lamp" cx="530" cy="215" r="8"/>
+    <text class="s" x="530" y="258" text-anchor="middle">lampe</text>
+    <path class="ray" d="M530 215 L700 145 H860" marker-end="url(#ab)"/>
+    <path class="ray" d="M530 215 L700 180 H860" marker-end="url(#ab)"/>
+    <path class="ray" d="M530 215 L700 215 H860" marker-end="url(#ab)"/>
+    <path class="ray" d="M530 215 L700 250 H860" marker-end="url(#ab)"/>
+    <path class="ray" d="M530 215 L700 285 H860" marker-end="url(#ab)"/>
+    <path class="ray" d="M530 215 L672 104 H860" marker-end="url(#ab)"/>
+    <path class="ray" d="M530 215 L672 326 H860" marker-end="url(#ab)"/>
+    <g transform="translate(700 5) scale(1.7 1) translate(-700 0)">
+      <path class="gl" d="M700 130 L703.0 130 L705.9 133 L708.7 136 L711.5 139 L714.0 142 L716.5 145 L718.9 148 L700 148 L703.0 148 L705.3 151 L707.4 154 L709.4 157 L711.4 160 L713.2 163 L714.9 166 L700 166 L703.0 166 L704.6 169 L706.1 172 L707.4 175 L708.7 178 L709.8 181 L710.8 184 L700 184 L703.0 184 L703.9 187 L704.7 190 L705.4 193 L706.0 196 L706.5 199 L706.8 202 L707.0 205 L707.2 208 L707.2 211 L707.1 214 L706.9 217 L706.6 220 L706.2 223 L705.6 226 L705.0 229 L704.2 232 L703.3 235 L700 236 L710.8 236 L709.8 239 L708.7 242 L707.4 245 L706.1 248 L704.6 251 L703.0 254 L700 254 L714.9 254 L713.2 257 L711.4 260 L709.4 263 L707.4 266 L705.3 269 L703.0 272 L700 272 L718.9 272 L716.5 275 L714.0 278 L711.5 281 L708.7 284 L705.9 287 L703.0 290 L700 290 Z"/>
+    </g>
+    <path class="gl" d="M655 86 L700 86 L700 122 Z"/>
+    <path class="gl" d="M655 344 L700 344 L700 308 Z"/>
+    <!-- annotations -->
+    <text class="k" x="645" y="80" text-anchor="end">prismes : réflexion totale</text>
+    <path class="lead" d="M712 300 V384"/>
+    <text class="k" x="712" y="402" text-anchor="middle">centre en «&nbsp;marches&nbsp;» : réfraction</text>
+    <text class="s" x="860" y="358" text-anchor="end">faisceau → horizon</text>
+    <text class="s" x="210" y="402" text-anchor="middle">les rayons trop inclinés échappent à la lentille</text>
+  </svg>
+  <p class="cap">Schéma simplifié, en coupe. Dans un vrai phare, ces anneaux forment un «&nbsp;tambour&nbsp;» de verre qui entoure entièrement la lampe : les prismes du haut et du bas récupèrent la lumière qui serait partie vers le ciel ou vers la mer.</p>
+</section>
+
+<style>
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+</style>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Inventeur</dt><dd>Augustin Fresnel (1788-1827), ingénieur des Ponts et Chaussées et physicien</dd>
+    <dt>Commande</dt><dd>La Commission des phares, créée en 1811</dd>
+    <dt>Fabricant</dt><dd>L'opticien parisien François Soleil</dd>
+    <dt>Premier phare</dt><dd>Cordouan, à l'embouchure de la Gironde, allumé le 25 juillet 1823</dd>
+    <dt>Portée</dt><dd>Plus de 32 km, jusqu'à l'horizon, avec une lampe à huile</dd>
+    <dt>Tailles</dt><dd>Classées en «&nbsp;ordres&nbsp;» : le 1er ordre, le plus grand, a 920 mm de distance focale</dd>
+    <dt>Principe</dt><dd>Réfraction au centre, réflexion totale dans les prismes du bord</dd>
+  </dl>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">💎</span>Une lentille de 1er ordre</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/0f/1st_order_Fresnel_lighthouse_lens.jpg/1280px-1st_order_Fresnel_lighthouse_lens.jpg" alt="Grande lentille de phare en forme d'œuf, haute comme un homme, exposée dans une salle : une armature métallique porte des dizaines d'anneaux et de prismes de verre verdâtre qui scintillent de reflets irisés ; sur les côtés, des panneaux circulaires à anneaux concentriques." loading="lazy" style="width:100%;height:auto;max-height:460px;object-fit:cover;border-radius:10px" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">Lentille de phare de premier ordre exposée dans un musée : au centre, les panneaux à anneaux concentriques ; en haut et en bas, les prismes. Photo : Gabelstaplerfahrer (2010), CC BY 3.0, via <a href="https://commons.wikimedia.org/wiki/File:1st_order_Fresnel_lighthouse_lens.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <style>.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}</style>
+  <ul class="tl">
+    <li><b>1748</b><span>Le naturaliste Buffon propose de creuser une lentille en marches d'escalier pour l'alléger ; vers 1790, Condorcet suggère de la fabriquer en anneaux séparés. Ni l'un ni l'autre ne pense aux phares.</span></li>
+    <li><b>1811</b><span>Création de la Commission des phares, chargée de moderniser l'éclairage des côtes françaises ; François Arago la rejoint en 1813.</span></li>
+    <li><b>1819</b><span>Sur la recommandation d'Arago, le jeune Fresnel est détaché auprès de la commission ; dès août, il propose des «&nbsp;lentilles à échelons&nbsp;» pour remplacer les miroirs.</span></li>
+    <li><b>20 août 1822</b><span>Essai officiel depuis l'Arc de Triomphe, alors inachevé : la commission et le roi Louis XVIII voient la lumière à 32 km. Fresnel publie la même année son mémoire sur un nouveau système d'éclairage des phares.</span></li>
+    <li><b>25 juillet 1823</b><span>Au phare de Cordouan, la première lentille de Fresnel de phare est allumée ; la commission décide d'en équiper tous les phares de France.</span></li>
+    <li><b>1825</b><span>Fresnel présente la «&nbsp;carte des phares&nbsp;» : un réseau de 51 grands phares le long des côtes, avec des lentilles classées en ordres et des rythmes de feu différents pour les reconnaître.</span></li>
+    <li><b>1827</b><span>Fresnel meurt le 14 juillet, à 39 ans, sans avoir vu ses lentilles les plus abouties. Son frère Léonor poursuit le programme.</span></li>
+    <li><b>XXe siècle</b><span>Moulées en plastique, les lentilles de Fresnel envahissent les rétroprojecteurs et les phares de voiture ; dans les phares, des optiques modernes et des LED, parfois logées dans la lentille d'origine, prennent le relais.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Éléments clés</h2>
+  <style>.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}</style>
+  <div class="mini">
+    <div><h3>Partie dioptrique</h3><p>Les anneaux centraux, qui dévient les rayons en les traversant (réfraction), comme une loupe.</p></div>
+    <div><h3>Partie catadioptrique</h3><p>Les prismes du haut et du bas : le rayon y entre, rebondit sur une face intérieure sans perte (réflexion totale), puis ressort à l'horizontale.</p></div>
+    <div><h3>La lampe</h3><p>Une lampe à huile à plusieurs mèches concentriques, placée exactement au foyer, alimentée par une pompe à mouvement d'horlogerie.</p></div>
+    <div><h3>Le feu tournant</h3><p>En faisant tourner des panneaux de lentilles autour de la lampe, on obtient des éclats réguliers : chaque phare a sa signature.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Le problème des phares.</b> Au début du XIXe siècle, les phares utilisent des miroirs paraboliques en métal derrière des lampes à huile. Ces réflecteurs ternissent et ne renvoient qu'environ la moitié de la lumière. Une grosse lentille de verre ferait mieux, mais à la taille nécessaire, elle serait énorme, très lourde, se fendrait en refroidissant et absorberait une bonne part de la lumière dans son épaisseur.</p>
+  <p><b>L'idée : seule la surface compte.</b> Une lentille dévie la lumière à l'entrée et à la sortie du verre ; l'épaisseur entre les deux ne sert à rien. Fresnel conserve donc la courbure de chaque zone mais «&nbsp;aplatit&nbsp;» la lentille en une série d'anneaux concentriques, fabriqués séparément et assemblés sur une armature. Pour les rayons trop inclinés, qu'aucune lentille ne saurait redresser, il ajoute des prismes qui les renvoient par réflexion totale. Le tout forme une cage de verre autour de la flamme.</p>
+  <p><b>Un savant de la lumière.</b> Fresnel n'est pas un simple inventeur : à la même époque, il démontre par ses travaux sur la diffraction et la polarisation que la lumière est une onde, contre la théorie corpusculaire alors dominante. Ses lentilles, calculées avec précision, sont une application directe de cette nouvelle optique.</p>
+</section>
+
+<style>
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+</style>
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les lentilles de Fresnel ont rendu les côtes beaucoup plus sûres au XIXe siècle et ont permis de baliser le monde avec des feux reconnaissables. Le phare de Cordouan, qui accueillit la première, est inscrit au patrimoine mondial de l'UNESCO depuis 2021.</p>
+  <p>Le principe sert partout où il faut concentrer ou orienter la lumière à moindre coût : phares d'automobile, projecteurs de théâtre et de cinéma, éclairage photo, loupes plates, et concentrateurs pour l'énergie solaire.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Pour tester sa lentille en 1822, Fresnel l'a installée sur l'Arc de Triomphe en construction : on l'a vue briller à 32 km de là.</li>
+    <li>Fresnel ne disait pas «&nbsp;lentille de Fresnel&nbsp;» mais «&nbsp;lentille à échelons&nbsp;» : son nom n'est venu qu'ensuite.</li>
+    <li>Pour qu'une lentille de plusieurs tonnes tourne sans effort, on l'a fait flotter, à partir de la fin du XIXe siècle, sur un bain de mercure : un tour de manivelle suffisait.</li>
+  </ul>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">📐</span>Le schéma des manuels</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/a/ab/Fresnel_lighthouse_lens_diagram.png" alt="Gravure en noir et blanc : à gauche, une lampe à huile à long verre ; ses rayons partent en éventail vers une lentille à échelons verticale au centre et vers des prismes placés en haut et en bas, puis ressortent tous en lignes parallèles vers la droite." loading="lazy" style="width:100%;height:auto;max-width:420px;display:block;margin:0 auto;border-radius:10px;background:#fff" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">Coupe d'un appareil de phare : lampe (L), lentille à échelons (A) et, en haut et en bas, éléments qui renvoient les rayons obliques (m, n). Gravure d'Adolphe Ganot, traité de physique, 1872 ; domaine public, via <a href="https://commons.wikimedia.org/wiki/File:Fresnel_lighthouse_lens_diagram.png">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>«&nbsp;Fresnel a eu l'idée des marches tout seul.&nbsp;»</b> Buffon puis Condorcet l'avaient eue avant lui, sans la réaliser ; l'apport de Fresnel est la lentille en anneaux réellement fabriquée, les prismes à réflexion totale et l'application aux phares.</li>
+    <li><b>«&nbsp;La portée d'un phare vient de sa lampe.&nbsp;»</b> La flamme d'origine était modeste : c'est l'optique, en rassemblant presque toute la lumière en un faisceau, qui fait la portée.</li>
+    <li><b>«&nbsp;C'est une lentille comme une autre.&nbsp;»</b> Elle concentre bien la lumière mais donne des images de mauvaise qualité : on ne l'utilise pas en photographie, sauf pour les viseurs.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Réfraction</b></dt><dd style="margin:0 0 8px">Changement de direction de la lumière quand elle passe de l'air au verre, ou l'inverse.</dd>
+    <dt><b>Réflexion totale</b></dt><dd style="margin:0 0 8px">Quand un rayon frappe une face du verre de biais, il est entièrement renvoyé à l'intérieur, sans perte.</dd>
+    <dt><b>Foyer</b></dt><dd style="margin:0 0 8px">Point où l'on place la source pour que la lentille en fasse un faisceau parallèle.</dd>
+    <dt><b>Dioptrique / catadioptrique</b></dt><dd style="margin:0 0 8px">Qui agit par réfraction seule / par réfraction et réflexion combinées.</dd>
+    <dt><b>Ordre</b></dt><dd style="margin:0">Classe de taille d'une lentille de phare, du 1er ordre (grands phares) au 6e (feux de port).</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">«&nbsp;La loupe plate en plastique qu'on glisse dans un livre et les phares de nos côtes reposent sur la même invention : celle d'Augustin Fresnel, testée en 1822 au sommet de l'Arc de Triomphe encore en chantier.&nbsp;»</p>
+</section>
+
+<style>
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel est l'avantage principal d'une lentille de Fresnel sur une lentille classique ?</summary><p>Elle a le même effet optique avec beaucoup moins de verre : plus légère, plus facile à fabriquer, elle absorbe moins de lumière.</p></details>
+  <details><summary>2. Quel phare a reçu la première lentille de Fresnel, et quand ?</summary><p>Le phare de Cordouan, à l'embouchure de la Gironde, le 25 juillet 1823.</p></details>
+  <details><summary>3. À quoi servent les prismes du haut et du bas ?</summary><p>À capter les rayons très inclinés et à les renvoyer vers l'horizon par réflexion totale.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Visiter :</b> le phare de Cordouan, accessible en bateau depuis Royan ou le Verdon-sur-Mer ; ou le musée des Phares et Balises d'Ouessant, qui expose de nombreuses lentilles.</li>
+    <li><b>Explorer :</b> le site officiel du phare de Cordouan (cordouan.culture.gouv.fr), riche en dossiers sur Fresnel, la Commission des phares et l'opticien Soleil.</li>
+    <li><b>Fiches liées :</b> <a href="probleme-de-la-longitude.html">Le problème de la longitude et le chronomètre de Harrison</a>, l'autre grand défi de la navigation · à faire : Augustin Fresnel et la nature ondulatoire de la lumière · le phare de Cordouan</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Fresnel_lens">Wikipedia – Fresnel lens</a></li>
+    <li><a href="https://cordouan.culture.gouv.fr/en/cordouans-first-lens">Phare de Cordouan – Cordouan's first lens</a></li>
+    <li><a href="https://cordouan.culture.gouv.fr/en/augustin-fresnel-and-celestial-lighthouses">Phare de Cordouan – Augustin Fresnel and celestial lighthouses</a></li>
+    <li><a href="https://spectrum.ieee.org/fresnel-lens-milestone">IEEE Spectrum – The Fresnel lens (2022)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 31 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
