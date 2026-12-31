@@ -1,0 +1,344 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Les éclipses de Soleil et de Lune</title>
+<meta name="description" content="Fiche de culture générale : les éclipses de Soleil et de Lune, comment elles se produisent, leurs types, leur histoire et les prochaines visibles en France.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--cs:light-dark(#1f5fbf,#8db4f0);--c2:light-dark(#e9f0fb,#172236);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--warm:light-dark(#c2571a,#f0a070);--sun:light-dark(#f0a81b,#f5c24a);--earth:light-dark(#2f7fd0,#4f8fd8);--moon:light-dark(#a7abb6,#c3c7d1);--umb:light-dark(#2b3040,#05070c);--pen:light-dark(#c9ceda,#3a4256);--red:light-dark(#b8432a,#e0704f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h2,a,.tl b{color:var(--cs)!important}.shine h2{color:#fff!important}.mini div{border-left-color:var(--cs)!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<style>
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+</style>
+<header class="hero">
+  <span class="cat">Sciences · Astronomie</span>
+  <h1>Les éclipses de Soleil et de Lune</h1>
+  <p><b>En une phrase :</b> quand le Soleil, la Terre et la Lune s'alignent presque parfaitement, l'ombre de la Lune balaie la Terre (éclipse de Soleil, à la nouvelle Lune) ou l'ombre de la Terre recouvre la Lune (éclipse de Lune, à la pleine Lune).</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une affaire d'ombres.</b> Éclipse de Soleil : la Lune passe devant le Soleil et projette son ombre sur une étroite bande de la Terre. Éclipse de Lune : la Lune traverse l'ombre de la Terre, et tout l'hémisphère où il fait nuit peut la voir.</li>
+    <li><b>Pas à chaque Lune.</b> L'orbite de la Lune est inclinée d'environ 5° sur celle de la Terre : l'alignement exact n'arrive qu'à deux « saisons des éclipses » par an, à peu près tous les six mois.</li>
+    <li><b>Une heureuse coïncidence.</b> Le Soleil est environ 400 fois plus grand que la Lune, mais aussi environ 400 fois plus loin : vus de la Terre, les deux disques ont presque la même taille, d'où les éclipses totales, avec la couronne solaire.</li>
+  </ol>
+</section>
+
+<style>
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .k{fill:var(--cs);font:600 14.5px Inter,sans-serif}
+.fig .sun{fill:var(--sun)}
+.fig .earth{fill:var(--earth)}
+.fig .moon{fill:var(--moon)}
+.fig .rmoon{fill:var(--red)}
+.fig .umb{fill:var(--umb);opacity:.85}
+.fig .pen{fill:var(--pen);opacity:.75}
+.fig .ray{stroke:var(--sun);stroke-width:1.3;stroke-dasharray:5 4;fill:none;opacity:.9}
+.fig .ar{stroke:var(--warm);stroke-width:2;fill:none}
+.fig .sep{stroke:var(--line);stroke-width:1.5}
+.fig .box{fill:var(--c2);stroke:none}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+</style>
+<section class="card full fig">
+  <h2><span class="ico">🌗</span>Deux alignements, deux éclipses</h2>
+  <svg viewBox="0 0 900 600" role="img" aria-label="Schéma en deux parties. En haut, éclipse de Soleil : Soleil à gauche, Lune au milieu, Terre à droite ; derrière la Lune, un cône d'ombre étroit touche la Terre en un petit point, où l'éclipse est totale, entouré d'une pénombre plus large, où elle est partielle. En bas, éclipse de Lune : Soleil, Terre, puis Lune ; la Lune, rougie, se trouve dans le cône d'ombre de la Terre, lui-même entouré de pénombre.">
+    <defs>
+      <marker id="ae" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker>
+      <clipPath id="cp1"><rect x="0" y="40" width="900" height="235"/></clipPath>
+      <clipPath id="cpe"><circle cx="700" cy="160" r="78"/></clipPath>
+      <clipPath id="cp2"><rect x="0" y="330" width="900" height="235"/></clipPath>
+    </defs>
+
+    <!-- Panneau 1 : éclipse de Soleil -->
+    <text class="k" x="20" y="28">1. Éclipse de Soleil : Soleil → Lune → Terre (nouvelle Lune)</text>
+    <g clip-path="url(#cp1)">
+      <polygon class="pen" points="480,144 640,114 640,206 480,176"/>
+      <polygon class="umb" points="480,144 628,160 480,176"/>
+      <circle class="earth" cx="700" cy="160" r="78"/>
+      <ellipse class="pen" cx="628" cy="160" rx="16" ry="52" clip-path="url(#cpe)"/>
+      <line class="ray" x1="90" y1="100" x2="640" y2="206"/>
+      <line class="ray" x1="90" y1="220" x2="640" y2="114"/>
+      <line class="ray" x1="90" y1="100" x2="628" y2="160"/>
+      <line class="ray" x1="90" y1="220" x2="628" y2="160"/>
+      <circle class="sun" cx="90" cy="160" r="60"/>
+      <circle class="moon" cx="480" cy="160" r="16"/>
+      <circle fill="var(--umb)" cx="625" cy="160" r="6"/>
+    </g>
+    <text class="t" x="90" y="250" text-anchor="middle">Soleil</text>
+    <text class="t" x="480" y="125" text-anchor="middle">Lune</text>
+    <text class="t" x="800" y="262" text-anchor="middle">Terre</text>
+    <path class="ar" d="M560 60 Q600 75 615 150" marker-end="url(#ae)"/>
+    <text class="s" x="555" y="56" text-anchor="end">ombre : éclipse totale</text>
+    <text class="s" x="555" y="74" text-anchor="end">(bande de quelques centaines de km)</text>
+    <path class="ar" d="M560 255 Q640 250 655 205" marker-end="url(#ae)"/>
+    <text class="s" x="555" y="252" text-anchor="end">pénombre : éclipse partielle</text>
+    <text class="s" x="555" y="270" text-anchor="end">(des milliers de km autour)</text>
+
+    <line class="sep" x1="20" y1="300" x2="880" y2="300"/>
+
+    <!-- Panneau 2 : éclipse de Lune -->
+    <text class="k" x="20" y="325">2. Éclipse de Lune : Soleil → Terre → Lune (pleine Lune)</text>
+    <g clip-path="url(#cp2)">
+      <polygon class="pen" points="420,410 900,265 900,635 420,490"/>
+      <polygon class="umb" points="420,410 900,439 900,461 420,490"/>
+      <line class="ray" x1="90" y1="390" x2="900" y2="635"/>
+      <line class="ray" x1="90" y1="510" x2="900" y2="265"/>
+      <line class="ray" x1="90" y1="390" x2="900" y2="439"/>
+      <line class="ray" x1="90" y1="510" x2="900" y2="461"/>
+      <circle class="sun" cx="90" cy="450" r="60"/>
+      <circle class="earth" cx="420" cy="450" r="40"/>
+      <circle class="rmoon" cx="720" cy="450" r="14"/>
+    </g>
+    <text class="t" x="90" y="540" text-anchor="middle">Soleil</text>
+    <text class="t" x="420" y="520" text-anchor="middle">Terre</text>
+    <text class="t" x="720" y="410" text-anchor="middle">Lune</text>
+    <text class="s" x="720" y="390" text-anchor="middle">rougie dans l'ombre</text>
+    <path class="ar" d="M790 520 Q800 480 830 457" marker-end="url(#ae)"/>
+    <text class="s" x="790" y="540" text-anchor="middle">ombre de la Terre :</text>
+    <text class="s" x="790" y="558" text-anchor="middle">éclipse totale ou partielle</text>
+    <path class="ar" d="M600 360 Q600 385 620 398" marker-end="url(#ae)"/>
+    <text class="s" x="600" y="352" text-anchor="middle">pénombre : éclipse « pénombrale », à peine visible</text>
+
+    <text class="s" x="450" y="592" text-anchor="middle">Tailles et distances non respectées : en vrai, la Lune est à environ 30 diamètres terrestres de la Terre, et le Soleil 400 fois plus loin.</text>
+  </svg>
+  <p class="cap">Dans l'ombre, le Soleil est entièrement caché ; dans la pénombre, il ne l'est qu'en partie. Les traits pointillés suivent les rayons qui bordent ces deux zones.</p>
+</section>
+
+<style>
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+</style>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Fréquence</dt><dd>Au moins 2 éclipses de Soleil par an dans le monde (jusqu'à 5) ; de 0 à 3 éclipses de Lune visibles dans l'ombre</dd>
+    <dt>Totalité (Soleil)</dt><dd>Quelques secondes à 7 min 30 s au maximum, en un lieu donné</dd>
+    <dt>Totalité (Lune)</dt><dd>Jusqu'à 1 h 40 environ</dd>
+    <dt>Visibilité</dt><dd>Soleil : étroite bande de totalité ; Lune : toute la moitié nocturne de la Terre</dd>
+    <dt>Cycle</dt><dd>Le saros : les éclipses se répètent à l'identique tous les 18 ans 11 jours et 8 heures environ</dd>
+    <dt>Inclinaison</dt><dd>Orbite lunaire inclinée d'environ 5,1° sur le plan de l'orbite terrestre</dd>
+  </dl>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">📷</span>La couronne révélée</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/2024_Total_Solar_Eclipse_%28NHQ202404080102%29.jpg/1280px-2024_Total_Solar_Eclipse_%28NHQ202404080102%29.jpg" alt="Éclipse totale de Soleil : disque noir de la Lune entouré d'un halo blanc diffus, la couronne solaire, avec de petites protubérances roses sur le bord droit et en bas." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">Éclipse totale du 8 avril 2024 aux États-Unis : la couronne et, au bord, des protubérances rosées. Photo : NASA/Keegan Barber, domaine public, via <a href="https://commons.wikimedia.org/wiki/File:2024_Total_Solar_Eclipse_(NHQ202404080102).jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <style>.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}</style>
+  <ul class="tl">
+    <li><b>−585</b><span>En 585 av. J.-C., selon Hérodote, une éclipse de Soleil interrompt une bataille entre Lydiens et Mèdes, qui font la paix ; la tradition attribue sa prédiction au savant grec Thalès.</span></li>
+    <li><b>v. −350</b><span>Vers 350 av. J.-C., Aristote note que l'ombre de la Terre sur la Lune est toujours ronde : un des arguments en faveur d'une Terre sphérique.</span></li>
+    <li><b>1504</b><span>Bloqué en Jamaïque, Christophe Colomb annonce aux habitants l'éclipse de Lune du 29 février, prévue par ses tables astronomiques, pour obtenir des vivres.</span></li>
+    <li><b>1868</b><span>Pendant une éclipse totale, une raie jaune inconnue apparaît dans la lumière des protubérances : c'est la découverte de l'hélium, nommé d'après le Soleil (<i>hélios</i>).</span></li>
+    <li><b>1919</b><span>Le 29 mai, des astronomes britanniques mesurent la déviation de la lumière des étoiles près du Soleil éclipsé : la relativité générale d'Einstein est confirmée.</span></li>
+    <li><b>1999</b><span>Le 11 août, dernière éclipse totale de Soleil en France métropolitaine, de la Normandie à l'Alsace.</span></li>
+    <li><b>2026</b><span>Le 12 août, éclipse totale au Groenland, en Islande et en Espagne, une première en Espagne depuis 1905 ; en France, elle est partielle (environ 92 % à Paris, plus de 99 % au Pays basque), le Soleil étant très bas au couchant.</span></li>
+    <li><b>2081</b><span>Le 3 septembre, prochaine éclipse totale visible en France métropolitaine (Brest, Paris, Strasbourg sont sur la bande).</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les différents types</h2>
+  <style>.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}</style>
+  <div class="mini">
+    <div><h3>Totale (Soleil)</h3><p>La Lune cache tout le disque : il fait presque nuit, les étoiles et la couronne apparaissent.</p></div>
+    <div><h3>Annulaire (Soleil)</h3><p>La Lune, trop loin, paraît un peu plus petite : il reste un anneau de feu autour d'elle.</p></div>
+    <div><h3>Partielle (Soleil)</h3><p>La Lune ne mord qu'une partie du disque ; c'est ce que voient tous ceux qui sont hors de la bande centrale.</p></div>
+    <div><h3>Totale (Lune)</h3><p>La Lune entre entièrement dans l'ombre de la Terre et prend une teinte cuivrée ou rouge sombre.</p></div>
+    <div><h3>Pénombrale (Lune)</h3><p>La Lune ne traverse que la pénombre : elle s'assombrit à peine, souvent sans qu'on le remarque.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi pas tous les mois ?</b> Chaque mois, la Lune passe entre la Terre et le Soleil (nouvelle Lune), puis de l'autre côté (pleine Lune). Mais son orbite est penchée d'environ 5° : la plupart du temps, elle passe un peu au-dessus ou au-dessous de l'alignement, et son ombre manque la Terre. L'éclipse n'a lieu que si la nouvelle ou la pleine Lune tombe près d'un des deux points où l'orbite lunaire croise le plan de l'orbite terrestre, les nœuds. Cela arrive environ tous les six mois, souvent avec une éclipse de Soleil et une de Lune à deux semaines d'écart, comme le 12 et le 28 août 2026.</p>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Schéma : à gauche, la Lune proche de la Terre ; son cône d'ombre atteint la surface terrestre, et l'observateur voit le Soleil entièrement caché, éclipse totale. À droite, la Lune plus éloignée ; la pointe du cône d'ombre s'arrête avant la Terre, et l'observateur voit un anneau lumineux autour de la Lune, éclipse annulaire." style="max-width:900px;margin:6px auto 12px">
+    <defs><marker id="ae2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker><clipPath id="cp3"><rect x="0" y="40" width="440" height="200"/></clipPath><clipPath id="cp4"><rect x="460" y="40" width="440" height="200"/></clipPath></defs>
+    <text class="t" x="220" y="28" text-anchor="middle">Lune proche : éclipse totale</text>
+    <g clip-path="url(#cp3)">
+      <circle class="earth" cx="380" cy="140" r="70"/>
+      <polygon class="umb" points="160,128 318,140 160,152"/>
+      <circle class="moon" cx="160" cy="140" r="14"/>
+      <line class="ray" x1="20" y1="116" x2="318" y2="140"/>
+      <line class="ray" x1="20" y1="164" x2="318" y2="140"/>
+    </g>
+    <text class="s" x="80" y="215" text-anchor="middle">← vers le Soleil</text>
+    <text class="s" x="300" y="232" text-anchor="middle">l'ombre touche le sol</text>
+    <rect class="box" x="30" y="250" width="380" height="44" rx="10"/>
+    <circle fill="none" stroke="var(--moon)" stroke-width="5" opacity=".5" cx="70" cy="272" r="19"/><circle fill="var(--umb)" cx="70" cy="272" r="16"/>
+    <text class="s" x="100" y="277">vu du sol : Soleil entièrement caché</text>
+
+    <line class="sep" x1="450" y1="20" x2="450" y2="290"/>
+
+    <text class="t" x="680" y="28" text-anchor="middle">Lune lointaine : éclipse annulaire</text>
+    <g clip-path="url(#cp4)">
+      <circle class="earth" cx="860" cy="140" r="70"/>
+      <polygon class="pen" points="736,140 792,136 792,144" style="opacity:.9"/>
+      <polygon class="umb" points="590,129 736,140 590,151"/>
+      <circle class="moon" cx="590" cy="140" r="11"/>
+      <line class="ray" x1="470" y1="120" x2="792" y2="144"/>
+      <line class="ray" x1="470" y1="160" x2="792" y2="136"/>
+    </g>
+    <text class="s" x="700" y="88" text-anchor="middle">pointe de l'ombre</text>
+    <text class="s" x="700" y="106" text-anchor="middle">avant la Terre</text>
+    <path class="ar" d="M720 112 L734 132" marker-end="url(#ae2)"/>
+    <rect class="box" x="490" y="250" width="380" height="44" rx="10"/>
+    <circle fill="var(--sun)" cx="530" cy="272" r="16"/><circle fill="var(--umb)" cx="530" cy="272" r="12.5"/>
+    <text class="s" x="560" y="277">vu du sol : un anneau lumineux</text>
+  </svg>
+  <p class="cap" style="margin-top:-6px">L'orbite de la Lune est une ellipse : sa distance varie d'environ 356 000 à 407 000 km. Schéma non à l'échelle.</p>
+  <p><b>Pourquoi la Lune devient rouge.</b> Pendant une éclipse totale de Lune, celle-ci ne disparaît presque jamais. L'atmosphère terrestre dévie une partie de la lumière du Soleil vers l'intérieur de l'ombre, comme une lentille, après avoir diffusé le bleu, comme au coucher du Soleil. La Lune reçoit donc une lumière orangée : elle est éclairée par tous les couchers et levers de Soleil de la Terre à la fois. Sa teinte, plus ou moins sombre, dépend des nuages et des poussières volcaniques dans l'air.</p>
+  <p><b>Prévoir les éclipses.</b> Les Babyloniens avaient repéré, il y a plus de deux millénaires, qu'elles reviennent selon un cycle d'environ 18 ans, le saros. Aujourd'hui, la mécanique céleste permet de les calculer à la seconde et au kilomètre près, des siècles à l'avance ; en France, c'est l'une des missions de l'Institut de mécanique céleste et de calcul des éphémérides (IMCCE), à l'Observatoire de Paris.</p>
+</section>
+
+<style>
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.warn{border:2px solid var(--warm)}
+.warn h2{color:var(--warm)!important}
+</style>
+<section class="card full warn">
+  <h2><span class="ico">🕶️</span>Observer sans danger</h2>
+  <ul class="list">
+    <li><b>Jamais à l'œil nu</b> une éclipse de Soleil partielle ou annulaire, même à 99 % : le peu de Soleil restant suffit à brûler la rétine, sans douleur sur le moment, et les lésions peuvent être définitives.</li>
+    <li><b>Des lunettes spéciales « éclipse »</b> conformes à la norme ISO 12312-2, en bon état (ni rayées ni percées). Les lunettes de soleil, le verre fumé, les radiographies ou les CD ne protègent pas.</li>
+    <li><b>Jamais de jumelles, d'appareil photo ou de télescope</b> sans filtre solaire adapté placé à l'avant de l'instrument : ils concentrent la lumière, même avec des lunettes d'éclipse sur le nez.</li>
+    <li><b>Une méthode sans risque :</b> la projection. Un petit trou dans un carton, ou les feuilles d'un arbre, projettent au sol de petits croissants de Soleil.</li>
+    <li><b>Seule exception :</b> pendant les secondes ou minutes de totalité, on peut regarder sans protection, et il faut remettre les lunettes dès le retour du premier rayon. Une éclipse de Lune, elle, s'observe sans aucun risque.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'éclipse totale du 12 août 2026 a attiré des millions de personnes en Espagne, sous un ciel dégagé, alors que l'Islande est restée en grande partie sous les nuages. La suivante, le 2 août 2027, traversera le sud de l'Espagne, le Maroc et l'Égypte, avec jusqu'à 6 min 23 s de totalité près de Louxor ; en France, elle sera partielle, en fin de matinée (environ la moitié du Soleil masqué à Paris, les trois quarts vers Perpignan).</p>
+  <p>Les éclipses restent aussi un outil scientifique : elles permettent d'étudier la couronne solaire, d'où partent les vents et tempêtes solaires qui perturbent satellites et réseaux électriques. La mission Proba-3 de l'Agence spatiale européenne crée même des éclipses artificielles en orbite, avec deux satellites volant en formation.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>La coïncidence des tailles ne durera pas : la Lune s'éloigne de la Terre d'environ 3,8 cm par an. Dans plusieurs centaines de millions d'années, elle sera trop petite dans le ciel pour cacher tout le Soleil.</li>
+    <li>La prochaine éclipse totale de Lune visible en France aura lieu le soir de la Saint-Sylvestre, le 31 décembre 2028.</li>
+    <li>En un lieu donné, une éclipse totale de Soleil ne revient en moyenne qu'une fois tous les trois à quatre siècles : c'est pourquoi on voyage pour les voir.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« Les phases de la Lune viennent de l'ombre de la Terre. »</b> Non : on voit simplement une part plus ou moins grande de la moitié éclairée de la Lune. L'ombre de la Terre n'intervient que lors des éclipses.</li>
+    <li><b>« Une éclipse de Lune rouge, c'est la Lune rousse. »</b> Non : la « Lune rousse » est, dans la tradition des jardiniers, la lunaison d'avril-mai associée aux gelées tardives ; rien à voir avec une éclipse.</li>
+    <li><b>« 95 %, c'est presque une totale. »</b> Non : une éclipse partielle, même profonde, ne montre ni couronne ni nuit, et reste dangereuse à regarder sans protection.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Ombre</b></dt><dd style="margin:0 0 8px">Zone où l'astre lumineux est entièrement caché.</dd>
+    <dt><b>Pénombre</b></dt><dd style="margin:0 0 8px">Zone, autour de l'ombre, où il n'est caché qu'en partie.</dd>
+    <dt><b>Syzygie</b></dt><dd style="margin:0 0 8px">Alignement de trois astres, comme le Soleil, la Terre et la Lune.</dd>
+    <dt><b>Nœuds</b></dt><dd style="margin:0 0 8px">Les deux points où l'orbite de la Lune traverse le plan de l'orbite terrestre.</dd>
+    <dt><b>Couronne</b></dt><dd style="margin:0 0 8px">Atmosphère extérieure du Soleil, à plus d'un million de degrés, visible pendant la totalité.</dd>
+    <dt><b>Saros</b></dt><dd style="margin:0">Cycle d'environ 18 ans et 11 jours au bout duquel une éclipse similaire se reproduit.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Les éclipses totales sont un cadeau du hasard : le Soleil est environ 400 fois plus grand que la Lune, mais aussi 400 fois plus loin. Et le cadeau est provisoire, puisque la Lune s'éloigne de nous de près de 4 cm par an. »</p>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">🌕</span>La Lune rouge</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fb/Total_Lunar_Eclipse_Totality_-_large_image.jpg/1280px-Total_Lunar_Eclipse_Totality_-_large_image.jpg" alt="Pleine Lune entièrement teintée de rouge cuivré sur un ciel noir piqué de quelques étoiles, le bord supérieur légèrement plus clair." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">La Lune en pleine totalité, éclipse du 14 mars 2025. Photo : Brucewaters, CC BY-SA 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Total_Lunar_Eclipse_Totality_-_large_image.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<style>
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Pourquoi n'y a-t-il pas une éclipse de Soleil à chaque nouvelle Lune ?</summary><p>Parce que l'orbite de la Lune est inclinée d'environ 5° : son ombre passe le plus souvent au-dessus ou au-dessous de la Terre.</p></details>
+  <details><summary>2. Pourquoi la Lune prend-elle une couleur rouge pendant une éclipse totale ?</summary><p>L'atmosphère de la Terre dévie vers l'ombre une lumière débarrassée de son bleu, comme celle des couchers de Soleil.</p></details>
+  <details><summary>3. Quand aura lieu la prochaine éclipse totale de Soleil en France métropolitaine ?</summary><p>Le 3 septembre 2081. La précédente datait du 11 août 1999.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Consulter :</b> les cartes et horaires des éclipses de l'IMCCE (Observatoire de Paris), qui donnent les circonstances pour chaque ville.</li>
+    <li><b>Préparer :</b> l'éclipse du 2 août 2027, partielle en France et totale du sud de l'Espagne à l'Égypte ; puis l'éclipse annulaire du 26 janvier 2028, partielle en France et annulaire dans le sud de l'Espagne et au Portugal.</li>
+    <li><b>Fiches liées :</b> <a href="systeme-solaire.html">Le système solaire</a>, pour les astres en jeu · <a href="marees.html">Les marées</a>, l'autre effet visible du couple Terre-Lune · à faire : la Lune · la relativité générale</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://www.imcce.fr/newsletter/medias/2021/07/docs/Eclipses_solaires_2005-2093.pdf">IMCCE – Éclipses solaires 2005-2093 visibles depuis la France</a></li>
+    <li><a href="https://promenade.imcce.fr/fr/images/pdf/eclsol-2aout2027.pdf">IMCCE – Éclipse de Soleil du 2 août 2027</a> et <a href="https://promenade.imcce.fr/fr/images/pdf/elu-28aout2026.pdf">éclipse de Lune du 28 août 2026</a></li>
+    <li><a href="https://observatoiredeparis.psl.eu/les-eclipses-de-soleil.html">Observatoire de Paris – Les éclipses de Soleil</a></li>
+    <li><a href="https://www.esa.int/Science_Exploration/Space_Science/A_look_back_at_the_2026_total_solar_eclipse">ESA – A look back at the 2026 total solar eclipse</a></li>
+    <li><a href="https://astronomia.ign.es/en/eclipses-de-sol-y-luna/eclipse-total-sol-de-12-de-agosto-2026">Instituto Geográfico Nacional (Espagne) – Éclipse totale du 12 août 2026</a></li>
+    <li><a href="https://eclipsewise.com/solar/SEprime/2001-2100/SE2027Aug02Tprime.html">EclipseWise (F. Espenak) – Éclipse totale du 2 août 2027</a></li>
+    <li><a href="https://www.presse-citron.net/arrivera-plus-2081-comment-voir-eclipse-solaire-totale-12-aout-selon-localisation-france/">Presse-citron – L'éclipse du 12 août 2026 ville par ville</a></li>
+    <li><a href="https://eclipseando.es/fr/france/">Eclipseando – Le 2 août 2027 en France</a> ; <a href="https://timeanddate.com/eclipse/in/france">timeanddate – Prochaines éclipses en France</a></li>
+    <li><a href="https://abc7.com/post/2026-eclipse-millions-crowd-spanish-cities-see-countrys-first-total-solar-century/19669572/">AP / ABC7 – Millions crowd Spanish cities (13 août 2026)</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/%C3%89clipse_solaire">Wikipédia – Éclipse solaire</a> ; <a href="https://fr.wikipedia.org/wiki/%C3%89clipse_lunaire">Éclipse lunaire</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 31 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>

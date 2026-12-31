@@ -1,0 +1,399 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – L'ascenseur</title>
+<meta name="description" content="Fiche de culture générale : l'ascenseur, du treuil antique au frein de sécurité d'Elisha Otis (1854), son fonctionnement à traction et contrepoids, et comment il a rendu possibles les gratte-ciel.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#4338ca;--cs:light-dark(#4338ca,#9d98f5);--c2:light-dark(#eceafd,#1e1d36);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--warm:light-dark(#c2571a,#f0a070);--steel:light-dark(#8a93a6,#7d879c);--steel2:light-dark(#dfe3ea,#2c3344);--wall:light-dark(#efeee8,#202532);--rope:light-dark(#3b4252,#c9cfdb);--cab:light-dark(#dcdafc,#33316a);--ok:light-dark(#2e7d4f,#6fcf97)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--c);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--c)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--c)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+h2,a,.tl b{color:var(--cs)!important}.shine h2{color:#fff!important}.mini div{border-left-color:var(--cs)!important}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<style>
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+</style>
+<header class="hero">
+  <span class="cat">Technologie · Architecture et transports</span>
+  <h1>L'ascenseur</h1>
+  <p><b>En une phrase :</b> une cabine suspendue à des câbles et équilibrée par un contrepoids, devenue sûre grâce au frein de sécurité qu'Elisha Otis présenta à New York en 1854, sans lequel les gratte-ciel n'auraient jamais pu exister.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une vieille idée, longtemps dangereuse.</b> On hisse des charges avec des treuils depuis l'Antiquité, mais personne n'osait y monter en nombre : si la corde cassait, la plateforme tombait.</li>
+    <li><b>Otis rend la chute impossible.</b> Son frein de 1852-1853, montré au public à New York en 1854, bloque automatiquement la cabine sur ses rails si le câble se rompt. Le premier ascenseur de passagers à frein de sécurité est mis en service en 1857.</li>
+    <li><b>Il fait pousser les villes vers le ciel.</b> Avec l'électricité (Siemens, 1880) et l'ossature d'acier, l'ascenseur permet les gratte-ciel : de 10 étages à Chicago en 1885 à 163 à Dubaï en 2010. C'est aujourd'hui l'un des moyens de transport les plus sûrs.</li>
+  </ol>
+</section>
+
+<style>
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:600 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .k{fill:var(--cs);font:600 14px Inter,sans-serif}
+.fig .w{fill:var(--ink);font:500 14px Inter,sans-serif}
+.fig .wall{fill:var(--wall);stroke:var(--line);stroke-width:1.5}
+.fig .rail{fill:var(--steel);stroke:none}
+.fig .rope{stroke:var(--rope);stroke-width:3;fill:none;stroke-linecap:round}
+.fig .rope2{stroke:var(--rope);stroke-width:1.6;fill:none}
+.fig .pul{fill:var(--steel2);stroke:var(--steel);stroke-width:2}
+.fig .mot{fill:var(--steel2);stroke:var(--steel);stroke-width:2}
+.fig .cab{fill:var(--cab);stroke:var(--cs);stroke-width:2.2}
+.fig .cw{fill:var(--steel);stroke:var(--rope);stroke-width:1.5}
+.fig .safe{fill:var(--warm)}
+.fig .ar{stroke:var(--warm);stroke-width:2.6;fill:none}
+.fig .lead{stroke:var(--mute);stroke-width:1.2;fill:none;stroke-dasharray:3 3}
+.fig .spring{stroke:var(--ok);stroke-width:5;fill:none;stroke-linecap:round}
+.fig .bar{fill:var(--cs)}
+.fig .bar0{fill:var(--steel)}
+.fig .base{stroke:var(--mute);stroke-width:1.5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+</style>
+<section class="card full fig">
+  <h2><span class="ico">🛗</span>Comment marche un ascenseur à traction</h2>
+  <svg viewBox="0 -4 900 644" role="img" aria-label="Coupe d'une gaine d'ascenseur. En haut, le local des machines contient le moteur avec son frein, la poulie motrice, une poulie de renvoi et le limiteur de vitesse. Plusieurs câbles d'acier passent sur la poulie motrice : d'un côté ils portent la cabine, de l'autre le contrepoids. La cabine et le contrepoids coulissent chacun sur deux rails de guidage ; quand la cabine monte, le contrepoids descend. Sous la cabine, un parachute peut serrer les rails ; il est déclenché par le câble du limiteur de vitesse, qui forme une boucle tendue par une poulie au fond de la gaine. Dans la fosse, des amortisseurs reçoivent la cabine ou le contrepoids en cas de dépassement.">
+    <defs>
+      <marker id="am" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker>
+    </defs>
+    <!-- local des machines + gaine -->
+    <rect class="wall" x="190" y="18" width="400" height="104" rx="6"/>
+    <rect class="wall" x="200" y="126" width="380" height="470" style="fill:none"/>
+    <rect x="200" y="590" width="380" height="8" fill="var(--steel)"/>
+    <text class="s" x="590" y="12" text-anchor="end" style="font-size:13px">local des machines</text>
+    <!-- rails -->
+    <rect class="rail" x="246" y="126" width="5" height="464"/>
+    <rect class="rail" x="434" y="126" width="5" height="464"/>
+    <rect class="rail" x="505" y="126" width="4" height="464"/>
+    <rect class="rail" x="559" y="126" width="4" height="464"/>
+    <!-- limiteur de vitesse -->
+    <circle class="pul" cx="225" cy="72" r="13"/><circle cx="225" cy="72" r="3" fill="var(--steel)"/>
+    <circle class="pul" cx="225" cy="572" r="10"/>
+    <path class="rope2" d="M212 72 V572 M238 72 V572"/>
+    <path d="M238 392 H256" stroke="var(--warm)" stroke-width="3"/>
+    <!-- poulie motrice et moteur -->
+    <rect class="mot" x="430" y="38" width="70" height="44" rx="6"/>
+    <rect x="410" y="54" width="22" height="12" fill="var(--steel)"/>
+    <rect x="452" y="30" width="26" height="8" rx="2" fill="var(--warm)"/>
+    <circle class="pul" cx="380" cy="80" r="38"/><circle cx="380" cy="80" r="6" fill="var(--steel)"/>
+    <circle class="pul" cx="520" cy="104" r="14"/><circle cx="520" cy="104" r="3" fill="var(--steel)"/>
+    <!-- câbles -->
+    <path class="rope" d="M342 254 V80 A38 38 0 1 1 406.9 106.9 L519 90 A14 14 0 0 1 534 104 V300"/>
+    <path class="rope" d="M347 254 V80" style="stroke-width:1.5"/>
+    <!-- cabine -->
+    <rect class="cab" x="256" y="254" width="172" height="146" rx="4"/>
+    <rect x="300" y="282" width="84" height="110" rx="2" fill="none" stroke="var(--cs)" stroke-width="1.4" stroke-dasharray="4 3"/>
+    <text class="w" x="342" y="340" text-anchor="middle">cabine</text>
+    <path class="safe" d="M251 386 L262 380 V404 L251 398 Z"/>
+    <path class="safe" d="M434 386 L423 380 V404 L434 398 Z"/>
+    <!-- contrepoids -->
+    <rect class="cw" x="514" y="300" width="40" height="140" rx="3"/>
+    <path d="M514 328 H554 M514 356 H554 M514 384 H554 M514 412 H554" stroke="var(--rope)" stroke-width="1"/>
+    <!-- mouvement -->
+    <path class="ar" d="M462 400 V300" marker-end="url(#am)"/>
+    <path class="ar" d="M486 300 V400" marker-end="url(#am)"/>
+    <!-- amortisseurs -->
+    <path d="M322 590 V578 l8 -4 l-8 -4 l8 -4 l-8 -4 l8 -4 M362 590 V578 l-8 -4 l8 -4 l-8 -4 l8 -4 l-8 -4" stroke="var(--steel)" stroke-width="2" fill="none"/>
+    <path d="M534 590 V578 l8 -4 l-8 -4 l8 -4 l-8 -4 l8 -4" stroke="var(--steel)" stroke-width="2" fill="none"/>
+    <!-- étiquettes gauche -->
+    <text class="k" x="180" y="62" text-anchor="end">limiteur</text>
+    <text class="k" x="180" y="80" text-anchor="end">de vitesse</text>
+    <path class="lead" d="M184 72 H210"/>
+    <text class="s" x="180" y="196" text-anchor="end">câble du</text>
+    <text class="s" x="180" y="214" text-anchor="end">limiteur</text>
+    <path class="lead" d="M184 205 H210"/>
+    <text class="k" x="180" y="386" text-anchor="end">parachute</text>
+    <text class="s" x="180" y="404" text-anchor="end">serre les rails</text>
+    <path class="lead" d="M184 392 H249"/>
+    <text class="s" x="180" y="482" text-anchor="end">rails de guidage</text>
+    <path class="lead" d="M184 478 H246"/>
+    <text class="s" x="180" y="568" text-anchor="end">poulie tendeuse</text>
+    <path class="lead" d="M184 572 H214"/>
+    <text class="s" x="390" y="626" text-anchor="middle">amortisseurs (fosse)</text>
+    <path class="lead" d="M342 612 V594 M512 612 V594"/>
+    <path class="lead" d="M342 612 H512"/>
+    <!-- étiquettes droite -->
+    <text class="k" x="330" y="34" text-anchor="end">poulie motrice</text>
+    <path class="lead" d="M334 34 L362 46"/>
+    <text class="k" x="610" y="56">moteur + frein</text>
+    <path class="lead" d="M502 52 H604"/>
+    <text class="s" x="610" y="104">poulie de renvoi</text>
+    <path class="lead" d="M536 104 H604"/>
+    <text class="k" x="610" y="200">câbles d'acier</text>
+    <text class="s" x="610" y="218">plusieurs en parallèle</text>
+    <path class="lead" d="M536 205 H604"/>
+    <text class="k" x="610" y="364">contrepoids</text>
+    <path class="lead" d="M556 360 H604"/>
+    <text class="s" x="462" y="290" text-anchor="middle" style="font-size:13px">monte</text>
+    <text class="s" x="484" y="420" text-anchor="middle" style="font-size:13px">descend</text>
+    <!-- encadré équilibre -->
+    <rect x="600" y="452" width="290" height="132" rx="10" fill="var(--c2)" stroke="var(--cs)" stroke-width="1"/>
+    <text class="t" x="614" y="478">Le principe de la balance</text>
+    <text class="s" x="614" y="502">contrepoids ≈ cabine vide</text>
+    <text class="s" x="614" y="522">+ 40 à 50 % de la charge maximale :</text>
+    <text class="s" x="614" y="542">le moteur ne soulève que la</text>
+    <text class="s" x="614" y="562">différence entre les deux côtés.</text>
+  </svg>
+  <p class="cap">Schéma simplifié d'un ascenseur à traction avec local des machines. Les câbles ne sont pas enroulés : ils adhèrent par friction aux gorges de la poulie motrice. Quand la cabine monte, le contrepoids descend, et inversement.</p>
+</section>
+
+<style>
+.id dl{display:grid;grid-template-columns:minmax(0,8.5em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+</style>
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Ancêtres</dt><dd>Treuils et monte-charges à bras, à animaux, puis à vapeur (années 1830) et hydrauliques (années 1840)</dd>
+    <dt>Invention clé</dt><dd>Le frein de sécurité d'Elisha Otis (1811-1861), conçu en 1852-1853 à Yonkers, près de New York</dd>
+    <dt>1er ascenseur de passagers sûr</dt><dd>23 mars 1857, magasin E. V. Haughwout, 488 Broadway, New York ; à vapeur, environ 0,2 m/s</dd>
+    <dt>1er électrique</dt><dd>Werner von Siemens, Allemagne, 1880</dd>
+    <dt>Types</dt><dd>À traction (câbles et contrepoids, pour les immeubles hauts) ; hydraulique (vérin, pour quelques étages)</dd>
+    <dt>Record de vitesse</dt><dd>75,6 km/h (21 m/s), CTF Finance Centre de Canton, Chine (testé en 2017)</dd>
+  </dl>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">📜</span>Le brevet d'Otis (1861)</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/f/f9/ElevatorPatentOtis1861.jpg" alt="Dessin technique ancien à l'encre sur papier jauni : à gauche, la machinerie d'un monte-charge avec poulies, câbles, contrepoids et une grande roue dentée ; à droite, la cage de l'ascenseur entre deux montants dont les bords sont garnis de dents en crémaillère, avec en haut le mécanisme de cliquets relié au câble." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">Dessin du brevet américain n° 31 128 d'Elisha G. Otis, « Improvement in Hoisting Apparatus », accordé le 15 janvier 1861 : on voit à droite les crémaillères des montants et le dispositif de blocage. Domaine public, via <a href="https://commons.wikimedia.org/wiki/File:ElevatorPatentOtis1861.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card full fig">
+  <h2><span class="ico">🛡️</span>Encadré : le frein de sécurité d'Otis</h2>
+  <svg viewBox="0 0 900 420" role="img" aria-label="Deux vues du frein d'Otis. À gauche, câble tendu : un ressort à lames fixé au sommet de la cabine est arqué par la traction du câble, ce qui garde ses extrémités, les cliquets, écartées des dents des deux rails ; la cabine circule librement. À droite, câble rompu : le ressort n'est plus tiré, il se détend et s'aplatit, ce qui pousse les cliquets dans les dents en crémaillère des rails ; la cabine s'arrête après quelques centimètres.">
+    <defs><marker id="ao" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--warm)"/></marker></defs>
+    <!-- panneau A -->
+    <rect class="rail" x="112" y="62" width="16" height="296"/>
+    <rect class="rail" x="312" y="62" width="16" height="296"/>
+    <path fill="var(--steel)" d="M128 70 L137 70 L128 86 L128 90 L137 90 L128 106 L128 110 L137 110 L128 126 L128 130 L137 130 L128 146 L128 150 L137 150 L128 166 L128 170 L137 170 L128 186 L128 190 L137 190 L128 206 L128 210 L137 210 L128 226 L128 230 L137 230 L128 246 L128 250 L137 250 L128 266 L128 270 L137 270 L128 286 L128 290 L137 290 L128 306 L128 310 L137 310 L128 326 L128 330 L137 330 L128 346 L128 350"/>
+    <path fill="var(--steel)" d="M312 70 L303 70 L312 86 L312 90 L303 90 L312 106 L312 110 L303 110 L312 126 L312 130 L303 130 L312 146 L312 150 L303 150 L312 166 L312 170 L303 170 L312 186 L312 190 L303 190 L312 206 L312 210 L303 210 L312 226 L312 230 L303 230 L312 246 L312 250 L303 250 L312 266 L312 270 L303 270 L312 286 L312 290 L303 290 L312 306 L312 310 L303 310 L312 326 L312 330 L303 330 L312 346 L312 350"/>
+    <rect class="cab" x="152" y="196" width="136" height="96" rx="3"/>
+    <text class="w" x="220" y="250" text-anchor="middle">cabine</text>
+    <path class="spring" d="M152 180 Q220 130 288 180"/>
+    <rect class="safe" x="142" y="174" width="12" height="12" rx="2"/>
+    <rect class="safe" x="286" y="174" width="12" height="12" rx="2"/>
+    <path d="M152 186 V196 M288 186 V196" stroke="var(--steel)" stroke-width="3"/>
+    <path class="rope" d="M220 155 V34"/>
+    <text class="k" x="232" y="46">câble tendu</text>
+    <path class="ar" d="M220 118 V82" marker-end="url(#ao)" style="stroke-width:2"/>
+    
+    <text class="k" x="150" y="324" text-anchor="start">cliquets écartés</text>
+    <text class="k" x="150" y="342" text-anchor="start">des dents</text>
+    <path class="lead" d="M148 316 L148 188"/>
+    <!-- flèche centrale -->
+    <path class="ar" d="M412 210 H488" marker-end="url(#ao)"/>
+    <text class="s" x="450" y="196" text-anchor="middle">rupture</text>
+    <!-- panneau B -->
+    <rect class="rail" x="562" y="62" width="16" height="296"/>
+    <rect class="rail" x="762" y="62" width="16" height="296"/>
+    <path fill="var(--steel)" d="M578 70 L587 70 L578 86 L578 90 L587 90 L578 106 L578 110 L587 110 L578 126 L578 130 L587 130 L578 146 L578 150 L587 150 L578 166 L578 170 L587 170 L578 186 L578 190 L587 190 L578 206 L578 210 L587 210 L578 226 L578 230 L587 230 L578 246 L578 250 L587 250 L578 266 L578 270 L587 270 L578 286 L578 290 L587 290 L578 306 L578 310 L587 310 L578 326 L578 330 L587 330 L578 346 L578 350"/>
+    <path fill="var(--steel)" d="M762 70 L753 70 L762 86 L762 90 L753 90 L762 106 L762 110 L753 110 L762 126 L762 130 L753 130 L762 146 L762 150 L753 150 L762 166 L762 170 L753 170 L762 186 L762 190 L753 190 L762 206 L762 210 L753 210 L762 226 L762 230 L753 230 L762 246 L762 250 L753 250 L762 266 L762 270 L753 270 L762 286 L762 290 L753 290 L762 306 L762 310 L753 310 L762 326 L762 330 L753 330 L762 346 L762 350"/>
+    <rect class="cab" x="602" y="206" width="136" height="96" rx="3"/>
+    <text class="w" x="670" y="260" text-anchor="middle">cabine</text>
+    <path class="spring" d="M602 186 Q670 174 738 186"/>
+    <rect class="safe" x="579" y="179" width="27" height="11" rx="2"/>
+    <rect class="safe" x="734" y="179" width="27" height="11" rx="2"/>
+    <path d="M602 190 V206 M738 190 V206" stroke="var(--steel)" stroke-width="3"/>
+    <path class="rope" d="M670 180 V146 l-6 -6 l10 -6 l-6 -6"/>
+    <path class="rope" d="M670 34 V82 l6 6 l-10 6 l6 6"/>
+    <text class="k" x="684" y="46">câble rompu</text>
+    <text class="k" x="620" y="324" text-anchor="start">cliquets plantés</text>
+    <text class="k" x="620" y="342" text-anchor="start">dans les dents</text>
+    <path class="lead" d="M598 316 L592 194"/>
+    <!-- titres -->
+    <text class="t" x="220" y="386" text-anchor="middle">Câble tendu : la cabine circule</text>
+    <text class="s" x="220" y="408" text-anchor="middle">le ressort arqué garde les cliquets rentrés</text>
+    <text class="t" x="670" y="386" text-anchor="middle">Câble rompu : la cabine se bloque</text>
+    <text class="s" x="670" y="408" text-anchor="middle">le ressort se détend et pousse les cliquets</text>
+  </svg>
+  <p class="cap">Principe du frein de 1853, simplifié d'après les descriptions d'époque : un ressort de charrette en acier, attaché au câble, et deux montants garnis de dents. Aujourd'hui, c'est un limiteur de vitesse qui déclenche des mâchoires serrant les rails, même si le câble n'est pas rompu.</p>
+  <p style="margin:10px 0 0"><b>La démonstration de 1854.</b> À l'exposition universelle de New York, dans le Crystal Palace, Otis monte sur une plateforme chargée, hissée à une dizaine de mètres, puis fait trancher la corde devant la foule. La plateforme descend de quelques centimètres et s'arrête. Il salue en lançant, dit-on : «&nbsp;All safe, gentlemen, all safe&nbsp;» («&nbsp;Aucun danger, messieurs&nbsp;»). Les commandes, jusque-là rares, se mettent à affluer.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <style>.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--c);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}</style>
+  <ul class="tl">
+    <li><b>Antiquité</b><span>Selon l'architecte romain Vitruve, Archimède construit au IIIe siècle av. J.-C. un appareil de levage à câbles et poulies. Plus tard, le Colisée de Rome (80 apr. J.-C.) fait surgir les fauves dans l'arène grâce à des monte-charges actionnés à bras.</span></li>
+    <li><b>1743</b><span>Louis XV fait installer à Versailles une «&nbsp;chaise volante&nbsp;», une petite cabine à contrepoids manœuvrée à la main, pour rejoindre sans escalier l'appartement d'une favorite, à l'étage au-dessus.</span></li>
+    <li><b>1854</b><span>Au Crystal Palace de New York, Elisha Otis fait couper le câble de sa plateforme devant le public : son frein de sécurité l'arrête net.</span></li>
+    <li><b>23 mars 1857</b><span>Premier ascenseur de passagers équipé d'un frein de sécurité, au magasin Haughwout sur Broadway, à New York. Il est mû par une machine à vapeur.</span></li>
+    <li><b>1880</b><span>Werner von Siemens présente en Allemagne le premier ascenseur électrique. Dans les années suivantes, l'Américain Frank Sprague améliore la commande et la vitesse.</span></li>
+    <li><b>1885</b><span>À Chicago, le Home Insurance Building (10 étages, 42 m), à ossature métallique, est souvent cité comme le premier gratte-ciel.</span></li>
+    <li><b>1889</b><span>La tour Eiffel ouvre avec des ascenseurs français et américains, dont deux Otis à câbles et contrepoids dans les piliers nord et sud.</span></li>
+    <li><b>1903</b><span>Le moteur à traction sans engrenage, la poulie fixée directement sur le moteur, rend possibles les grandes vitesses et les très grandes hauteurs.</span></li>
+    <li><b>2010</b><span>Le Burj Khalifa, à Dubaï, atteint 828 m et 163 étages, desservis par des ascenseurs à étapes et des «&nbsp;sky lobbies&nbsp;» où l'on change de cabine.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Éléments clés</h2>
+  <style>.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}</style>
+  <div class="mini">
+    <div><h3>La poulie motrice</h3><p>Entraînée par le moteur, elle fait avancer les câbles par simple friction dans ses gorges : c'est la «&nbsp;traction&nbsp;».</p></div>
+    <div><h3>Le contrepoids</h3><p>Il équilibre la cabine : le moteur n'a presque rien à soulever, ce qui économise beaucoup d'énergie.</p></div>
+    <div><h3>Les câbles</h3><p>Plusieurs câbles d'acier en parallèle, dont chacun pourrait porter seul la cabine chargée.</p></div>
+    <div><h3>Le frein</h3><p>Il est serré par des ressorts et desserré par l'électricité : en cas de coupure de courant, la cabine s'immobilise.</p></div>
+    <div><h3>Limiteur et parachute</h3><p>Si la cabine descend trop vite, le limiteur bloque son câble, qui déclenche le parachute : des mâchoires serrent les rails.</p></div>
+  </div>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🏙️</span>Comprendre : sans ascenseur, pas de gratte-ciel</h2>
+  <p><b>La limite de l'escalier.</b> Tant qu'il fallait monter à pied, les immeubles d'habitation dépassaient rarement cinq ou six étages, et les derniers, les plus pénibles d'accès, étaient les moins chers, souvent laissés aux domestiques. L'ascenseur inverse cette hiérarchie : les étages élevés, au calme et à la lumière, deviennent les plus recherchés, et l'on peut empiler des bureaux sur des terrains très coûteux, comme à Manhattan ou dans le centre de Chicago.</p>
+  <p><b>Un trio d'inventions.</b> Le gratte-ciel naît dans les années 1880 de la rencontre de trois techniques : l'ascenseur sûr, l'ossature d'acier qui libère les murs de leur rôle porteur, et l'électricité qui permet des moteurs puissants et des commandes automatiques. L'ascenseur à traction, plus rapide que les modèles hydrauliques, s'impose au début du XXe siècle et accompagne la course à la hauteur.</p>
+  <svg viewBox="0 0 900 390" role="img" aria-label="Graphique en barres des hauteurs, à la même échelle : immeuble sans ascenseur, environ 20 mètres ; Home Insurance Building, Chicago, 1885, 42 mètres ; Woolworth Building, New York, 1913, 241 mètres ; Empire State Building, New York, 1931, 381 mètres ; Burj Khalifa, Dubaï, 2010, 828 mètres.">
+    <line class="base" x1="40" y1="330" x2="880" y2="330"/>
+    <rect class="bar0" x="80" y="323" width="60" height="7"/>
+    <rect class="bar" x="250" y="316" width="60" height="14"/>
+    <rect class="bar" x="420" y="250" width="60" height="80"/>
+    <rect class="bar" x="590" y="204" width="60" height="126"/>
+    <path class="bar" d="M760 330 V180 L775 180 L780 110 L786 110 L790 40 L794 40 L800 110 L806 110 L810 180 L820 180 V330 Z"/>
+    <text class="t" x="110" y="312" text-anchor="middle">≈ 20 m</text>
+    <text class="t" x="280" y="304" text-anchor="middle">42 m</text>
+    <text class="t" x="450" y="240" text-anchor="middle">241 m</text>
+    <text class="t" x="620" y="194" text-anchor="middle">381 m</text>
+    <text class="t" x="740" y="34" text-anchor="end">828 m</text>
+    <text class="w" x="110" y="354" text-anchor="middle">Sans ascenseur</text>
+    <text class="s" x="110" y="374" text-anchor="middle">5-6 étages</text>
+    <text class="w" x="280" y="354" text-anchor="middle">Home Insurance</text>
+    <text class="s" x="280" y="374" text-anchor="middle">Chicago, 1885</text>
+    <text class="w" x="450" y="354" text-anchor="middle">Woolworth</text>
+    <text class="s" x="450" y="374" text-anchor="middle">New York, 1913</text>
+    <text class="w" x="620" y="354" text-anchor="middle">Empire State</text>
+    <text class="s" x="620" y="374" text-anchor="middle">New York, 1931</text>
+    <text class="w" x="790" y="354" text-anchor="middle">Burj Khalifa</text>
+    <text class="s" x="790" y="374" text-anchor="middle">Dubaï, 2010</text>
+  </svg>
+  <p class="cap">Hauteurs à la même échelle (toit ou flèche architecturale). L'immeuble « sans ascenseur » est un ordre de grandeur, pas un bâtiment précis.</p>
+  <p style="margin-top:12px"><b>Le défi des très grandes hauteurs.</b> Au-delà d'environ 500 m, les câbles d'acier deviennent si lourds qu'ils ne peuvent presque plus porter que leur propre poids. Les tours géantes découpent donc le trajet : on monte à un étage de correspondance, puis on change de cabine. Depuis 2013, des câbles plats en fibre de carbone, bien plus légers, promettent des trajets d'un seul tenant jusqu'à 1 000 m.</p>
+</section>
+
+<style>
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+</style>
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>L'ascenseur est le moyen de transport le plus utilisé des villes denses : il rend possibles les tours de logements et de bureaux qui permettent de loger beaucoup de monde sur peu de sol.</p>
+  <p>Il est aussi indispensable à l'accessibilité : pour une personne en fauteuil roulant, une poussette ou une personne âgée, un ascenseur en panne peut signifier rester bloqué chez soi. D'où l'importance de l'entretien obligatoire et des normes de sécurité, très strictes en Europe comme aux États-Unis.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>À New York, l'industriel Peter Cooper fit prévoir dès 1853 une cage d'ascenseur ronde dans son bâtiment de la Cooper Union, quatre ans avant le premier ascenseur de passagers : il était sûr qu'on finirait par l'inventer.</li>
+    <li>Elisha Otis n'a pas profité de son succès : il meurt en 1861, à 49 ans, et ce sont ses fils qui développent l'entreprise.</li>
+    <li>À la tour Eiffel, en 1889, une machine à vapeur installée dans le pilier sud alimentait les ascenseurs ; sa cheminée de briques existe toujours dans les jardins.</li>
+  </ul>
+</section>
+
+<figure class="card" style="margin:0">
+  <h2><span class="ico">⚙️</span>Un limiteur de vitesse</h2>
+  <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Elevator_speed_governor.jpg" alt="Dans un local technique gris, une grande poulie métallique à gorge orange montée sur un bâti en fonte, avec un capteur cylindrique jaune sur son axe ; à l'arrière-plan, d'autres poulies identiques." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+  <figcaption class="cap">Limiteur de vitesse dans le local des machines d'un ascenseur : si la cabine va trop vite, cette poulie bloque son câble et déclenche le parachute. Photo : Darklanlan (2017), CC BY 4.0, via <a href="https://commons.wikimedia.org/wiki/File:Elevator_speed_governor.jpg">Wikimedia Commons</a>.</figcaption>
+</figure>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>«&nbsp;Otis a inventé l'ascenseur.&nbsp;»</b> Les appareils de levage existaient depuis l'Antiquité ; son apport décisif est le frein qui rend la chute impossible, donc l'ascenseur acceptable pour le public.</li>
+    <li><b>«&nbsp;Si le câble casse, la cabine s'écrase.&nbsp;»</b> Il y a plusieurs câbles, chacun capable de porter la cabine, plus le parachute, puis les amortisseurs. Les rares accidents mortels concernent surtout la maintenance ou des portes ouvertes sur le vide.</li>
+    <li><b>«&nbsp;Sauter juste avant l'impact sauve la vie.&nbsp;»</b> Personne ne peut chronométrer ce saut, et il ne retirerait qu'une infime partie de la vitesse de chute. Ce scénario reste de toute façon extrêmement improbable.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Gaine</b></dt><dd style="margin:0 0 8px">Le puits vertical, fermé, dans lequel circulent la cabine et le contrepoids.</dd>
+    <dt><b>Traction</b></dt><dd style="margin:0 0 8px">Entraînement des câbles par l'adhérence sur la poulie motrice, sans les enrouler.</dd>
+    <dt><b>Contrepoids</b></dt><dd style="margin:0 0 8px">Masse qui équilibre la cabine de l'autre côté de la poulie.</dd>
+    <dt><b>Parachute</b></dt><dd style="margin:0 0 8px">Dispositif fixé à la cabine qui la bloque en serrant les rails de guidage.</dd>
+    <dt><b>Limiteur de vitesse</b></dt><dd style="margin:0 0 8px">Poulie qui détecte l'excès de vitesse et déclenche le parachute.</dd>
+    <dt><b>Ascenseur hydraulique</b></dt><dd style="margin:0">Cabine poussée par un vérin à huile, réservée aux bâtiments de quelques étages.</dd>
+  </dl>
+</section>
+
+<section class="card shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">«&nbsp;Le gratte-ciel n'est pas né d'un architecte mais d'un frein : en 1854, Elisha Otis a fait couper le câble de son ascenseur devant la foule de New York, et c'est parce que la plateforme n'est pas tombée que les villes ont pu monter.&nbsp;»</p>
+</section>
+
+<style>
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Qu'a montré Elisha Otis au Crystal Palace de New York en 1854 ?</summary><p>Son frein de sécurité : il a fait couper le câble de la plateforme sur laquelle il se tenait, et celle-ci s'est bloquée sur ses rails au lieu de tomber.</p></details>
+  <details><summary>2. À quoi sert le contrepoids d'un ascenseur à traction ?</summary><p>À équilibrer la cabine (il pèse environ la cabine plus 40 à 50 % de la charge maximale), pour que le moteur n'ait à soulever que la différence.</p></details>
+  <details><summary>3. Quelles inventions, combinées dans les années 1880, ont permis les gratte-ciel ?</summary><p>L'ascenseur sûr, l'ossature métallique (fer puis acier) et l'électricité.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> <i>Lifted: A Cultural History of the Elevator</i> d'Andreas Bernard (2014, en anglais), sur la manière dont l'ascenseur a transformé l'immeuble et la ville.</li>
+    <li><b>Visiter :</b> la tour Eiffel, dont les piliers est et ouest abritent encore des ascenseurs hydrauliques fonctionnant sur le principe de 1900 ; ou, à New York, le bâtiment Haughwout (488 Broadway), toujours debout.</li>
+    <li><b>Fiches liées :</b> <a href="tour-eiffel.html">La tour Eiffel</a>, et ses ascenseurs de 1889 · <a href="machine-a-vapeur.html">La machine à vapeur</a>, qui actionnait les premiers ascenseurs · à faire : les gratte-ciel de Chicago · l'escalier mécanique</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Elevator">Wikipedia – Elevator</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Elisha_Otis">Wikipedia – Elisha Otis</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Home_Insurance_Building">Wikipedia – Home Insurance Building</a></li>
+    <li><a href="https://americanheritage.com/all-safe-gentlemen-all-safe">American Heritage – « All safe, gentlemen, all safe! »</a></li>
+    <li><a href="https://www.scientificamerican.com/blog/anecdotes-from-the-archive/hold-the-elevator-how-otis-s-early-systems-worked/">Scientific American – How Otis's early systems worked</a></li>
+    <li><a href="https://www.boweryboyshistory.com/?p=15122">Bowery Boys History – New York's first commercial elevator</a></li>
+    <li><a href="https://www.toureiffel.paris/en/news/130-years/what-were-elevators-eiffel-towers-early-days">Tour Eiffel – What were the elevators like in the early days?</a></li>
+    <li><a href="https://www.enr.com/articles/512-ultrarope-lightweight-elevator-system-can-double-the-maximum-run-to-1-kilometer-says-kone">ENR – Carbon-fibre hoisting rope can double the maximum run to 1 km (2013)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 31 décembre 2026.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
