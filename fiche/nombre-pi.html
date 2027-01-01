@@ -1,0 +1,276 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – Le nombre π (pi)</title>
+<meta name="description" content="Fiche de culture générale : le nombre π, rapport entre le périmètre d'un cercle et son diamètre, de l'Égypte ancienne aux 314 000 milliards de décimales.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#1f5fbf;--c2:light-dark(#e6eefa,#1a2435);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e);--cl:light-dark(#1f5fbf,#6fa0ea)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:500 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--cl);stroke-width:3;fill:none}
+.fig .ink{stroke:var(--ink);stroke-width:2;fill:none}
+.fig .dash{stroke:var(--mute);stroke-width:2;fill:none;stroke-dasharray:6 5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.digits{font:500 15px ui-monospace,Menlo,monospace;word-break:break-all;background:var(--c2);border-radius:8px;padding:10px 12px;margin-top:12px}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+@media(max-width:520px){.tl b{white-space:normal}}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Sciences · Mathématiques</span>
+  <h1>Le nombre π (pi)</h1>
+  <p><b>En une phrase :</b> le nombre qui dit combien de fois le diamètre d'un cercle tient dans son périmètre, environ 3,14159, le même pour tous les cercles, et dont les décimales ne s'arrêtent jamais ni ne se répètent.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une constante universelle.</b> Qu'il mesure 1 cm ou 1 000 km, tout cercle a un périmètre égal à π fois son diamètre, et une aire égale à π fois le carré de son rayon.</li>
+    <li><b>Un nombre sans fin.</b> π est irrationnel (démontré par Lambert, 1761-1768) : aucune fraction ne l'égale exactement, et son écriture décimale est infinie et sans motif qui se répète.</li>
+    <li><b>Une course de 4 000 ans.</b> Des scribes égyptiens (≈ 3,16) à Archimède (3,14) puis aux ordinateurs, on en connaît aujourd'hui 314 000 milliards de décimales, bien plus que ce dont la science a besoin.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">⭕</span>π en une image : dérouler un cercle</h2>
+  <svg viewBox="0 0 900 360" role="img" aria-label="Schéma : un cercle de diamètre 1, une fois déroulé, donne un segment de longueur π, un peu plus de 3. À droite, les deux formules : périmètre égal pi fois diamètre, aire égale pi fois rayon au carré.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#8a90a2"/></marker>
+    </defs>
+    <!-- cercle -->
+    <circle cx="130" cy="130" r="80" class="ln"/>
+    <line x1="50" y1="130" x2="210" y2="130" class="ink"/>
+    <circle cx="130" cy="130" r="3.5" fill="var(--ink)"/>
+    <text class="t" x="130" y="120" text-anchor="middle">diamètre = 1</text>
+    <text class="s" x="130" y="32" text-anchor="middle">périmètre (en bleu)</text>
+    <circle cx="130" cy="210" r="6" fill="#e0a31a"/>
+    <!-- flèche déroulement -->
+    <path class="dash" d="M222 160 C300 200 300 250 250 268" marker-end="url(#ar)"/>
+    <text class="s" x="300" y="200">on le déroule</text>
+    <!-- segment -->
+    <line x1="40" y1="300" x2="590" y2="300" stroke="var(--line)" stroke-width="2"/>
+    <line x1="50" y1="300" x2="552.6" y2="300" class="ln" stroke-width="6"/>
+    <g class="s" text-anchor="middle">
+      <line x1="50" y1="290" x2="50" y2="310" stroke="var(--mute)" stroke-width="2"/><text x="50" y="332">0</text>
+      <line x1="210" y1="290" x2="210" y2="310" stroke="var(--mute)" stroke-width="2"/><text x="210" y="332">1</text>
+      <line x1="370" y1="290" x2="370" y2="310" stroke="var(--mute)" stroke-width="2"/><text x="370" y="332">2</text>
+      <line x1="530" y1="290" x2="530" y2="310" stroke="var(--mute)" stroke-width="2"/><text x="530" y="332">3</text>
+    </g>
+    <circle cx="50" cy="300" r="6" fill="#e0a31a"/>
+    <line x1="552.6" y1="276" x2="552.6" y2="312" stroke="var(--cl)" stroke-width="3"/>
+    <text x="566" y="282" fill="var(--cl)" font-family="DM Serif Display,Georgia,serif" font-size="30">π</text>
+    <text class="t" x="300" y="352" text-anchor="middle">longueur = π ≈ 3,14159… (un peu plus de 3 diamètres)</text>
+    <!-- formules -->
+    <rect x="630" y="40" width="250" height="280" rx="14" class="acc"/>
+    <text class="w" x="755" y="78" text-anchor="middle">Pour tout cercle</text>
+    <text x="755" y="130" text-anchor="middle" fill="#fff" font-family="DM Serif Display,Georgia,serif" font-size="28">P = π × d</text>
+    <text x="755" y="154" text-anchor="middle" fill="#fff" font-size="13.5" opacity=".9">périmètre = π × diamètre</text>
+    <line x1="660" y1="180" x2="850" y2="180" stroke="#fff" stroke-opacity=".35"/>
+    <text x="755" y="226" text-anchor="middle" fill="#fff" font-family="DM Serif Display,Georgia,serif" font-size="28">A = π × r²</text>
+    <text x="755" y="250" text-anchor="middle" fill="#fff" font-size="13.5" opacity=".9">aire = π × rayon × rayon</text>
+    <text x="755" y="296" text-anchor="middle" fill="#fff" font-size="13.5" opacity=".9">(d = 2 × r)</text>
+  </svg>
+  <p class="cap">Le point jaune marque le début du déroulement. Schéma à l'échelle : un diamètre = 160 unités, le segment bleu en mesure 3,14159 fois plus.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Définition</dt><dd>Périmètre d'un cercle ÷ son diamètre</dd>
+    <dt>Valeur</dt><dd>3,14159 26535 89793…</dd>
+    <dt>Nature</dt><dd>Irrationnel (Lambert) et transcendant (Lindemann, 1882)</dd>
+    <dt>Symbole</dt><dd>Lettre grecque π, initiale de « périphérie » ; adoptée par William Jones en 1706, popularisée par Euler</dd>
+    <dt>Approximations</dt><dd>22/7 ≈ 3,1429 · 355/113 ≈ 3,1415929</dd>
+    <dt>Record (2025)</dt><dd>314 000 milliards de décimales, en environ 110 jours de calcul sur un seul serveur</dd>
+  </dl>
+  <p class="digits">3,14159265358979323846264338327950288419716939937510…</p>
+  <p class="cap">Les 50 premières décimales.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🎞️</span>Voir π se dérouler</h2>
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/2/2a/Pi-unrolled-720.gif" alt="Animation : un cercle de diamètre 1 roule sur une droite graduée ; après un tour complet, le point de départ se retrouve à la graduation π, un peu après 3." loading="lazy" style="width:100%;height:auto;border-radius:10px;background:#f4fbff" onerror="this.closest('figure').remove()">
+    <figcaption>Un cercle de diamètre 1 fait un tour complet : il parcourt exactement π. Animation, 2006, John Reid, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Pi-unrolled-720.gif">Wikimedia Commons</a>.</figcaption>
+  </figure>
+  <p style="margin-top:12px">C'est l'expérience du schéma ci-dessus, en mouvement : une roue de 1 m de diamètre avance d'environ 3,14 m à chaque tour.</p>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères : 4 000 ans de chasse aux décimales</h2>
+  <ul class="tl">
+    <li><b>v. 1650 av. J.-C.</b><span>Le papyrus égyptien Rhind calcule l'aire d'un disque d'une façon qui revient à prendre π ≈ 3,16. À Babylone, une tablette de la même époque implique 3,125.</span></li>
+    <li><b>v. 250 av. J.-C.</b><span>Archimède encadre le cercle entre deux polygones réguliers, jusqu'à 96 côtés : 223/71 &lt; π &lt; 22/7, soit 3,14 à coup sûr.</span></li>
+    <li><b>v. 480</b><span>En Chine, Zu Chongzhi trouve 7 décimales exactes et propose la fraction 355/113, la meilleure pendant près de mille ans.</span></li>
+    <li><b>v. 1400</b><span>En Inde, Madhava utilise des sommes infinies (séries) et atteint 11 décimales : le calcul ne passe plus par la géométrie.</span></li>
+    <li><b>1706</b><span>Le Gallois William Jones note pour la première fois ce nombre par la lettre π ; Euler la rend universelle dans les décennies suivantes.</span></li>
+    <li><b>1761-1882</b><span>Lambert prouve que π est irrationnel (mémoire présenté en 1761, publié en 1768) ; Lindemann, en 1882, qu'il est transcendant.</span></li>
+    <li><b>1949</b><span>L'ordinateur ENIAC calcule 2 037 décimales en 70 heures : début de l'ère informatique.</span></li>
+    <li><b>2025</b><span>Record de 314 000 milliards de décimales (le site StorageReview, avec Micron, Dell et AMD), homologué par le Guinness en 2026.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les acteurs clés</h2>
+  <div class="mini">
+    <div><h3>Archimède</h3><p>Savant grec de Syracuse, premier à encadrer π par une méthode rigoureuse et aussi précise qu'on veut.</p></div>
+    <div><h3>Zu Chongzhi</h3><p>Astronome et mathématicien chinois du Ve siècle, auteur de la fraction 355/113.</p></div>
+    <div><h3>Madhava</h3><p>Mathématicien du Kerala, pionnier des séries infinies vers 1400, bien avant l'Europe.</p></div>
+    <div><h3>Leonhard Euler</h3><p>Mathématicien suisse qui impose la notation π et relie π à d'autres constantes.</p></div>
+    <div><h3>Ferdinand von Lindemann</h3><p>Allemand qui prouve en 1882 la transcendance de π, et clôt le problème de la quadrature du cercle.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi le même nombre pour tous les cercles ?</b> Tous les cercles sont des agrandissements les uns des autres : doubler le diamètre double aussi le périmètre. Le rapport entre les deux reste donc fixe. Ce rapport, c'est π. Il apparaît ensuite partout où il y a du rond ou du cyclique : aire d'un disque, volume d'une sphère, ondes, pendules, probabilités.</p>
+  <p><b>La méthode d'Archimède.</b> Impossible de mesurer un cercle avec une règle, mais on sait mesurer des segments. Archimède place un polygone à l'intérieur du cercle (plus court que lui) et un autre à l'extérieur (plus long). En doublant sans cesse le nombre de côtés, les deux polygones se rapprochent du cercle et coincent π dans un intervalle de plus en plus étroit.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 250" role="img" aria-label="Méthode d'Archimède : un cercle de diamètre 1 entre un hexagone intérieur de périmètre 3 et un hexagone extérieur de périmètre 3,46. Avec 96 côtés, pi est coincé entre 3,1408 et 3,1429.">
+      <!-- hexagones autour d'un cercle centre (140,125) r=90 -->
+      <polygon points="244,125 192,215 88,215 36,125 88,35 192,35" fill="none" stroke="var(--bad)" stroke-width="2.5"/>
+      <circle cx="140" cy="125" r="90" class="ln"/>
+      <polygon points="230,125 185,203 95,203 50,125 95,47 185,47" fill="none" stroke="var(--ok)" stroke-width="2.5"/>
+      <text class="t" x="330" y="40">Cercle de diamètre 1 : périmètre = π</text>
+      <rect x="330" y="62" width="18" height="6" fill="var(--ok)"/><text class="t" x="358" y="70">hexagone intérieur : périmètre 3</text>
+      <rect x="330" y="92" width="18" height="6" fill="var(--bad)"/><text class="t" x="358" y="100">hexagone extérieur : périmètre ≈ 3,46</text>
+      <text class="t" x="330" y="142">→ 6 côtés : 3 &lt; π &lt; 3,46</text>
+      <text class="t" x="330" y="172">→ 12, 24, 48 côtés : l'encadrement se resserre</text>
+      <text x="330" y="212" fill="var(--cl)" font-size="17" font-weight="600">→ 96 côtés : 3,1408 &lt; π &lt; 3,1429</text>
+    </svg>
+  </div>
+  <p class="cap">Plus le polygone a de côtés, plus il colle au cercle.</p>
+  <p style="margin-top:12px"><b>Irrationnel et transcendant.</b> « Irrationnel » signifie que π n'est le quotient d'aucun couple de nombres entiers : 22/7 ou 355/113 ne sont que des approximations. « Transcendant » va plus loin : π n'est la solution d'aucune équation polynomiale à coefficients entiers. Conséquence célèbre : il est impossible de construire, à la règle et au compas, un carré de même aire qu'un cercle donné. La « quadrature du cercle », cherchée depuis l'Antiquité, est un rêve impossible.</p>
+</section>
+
+<section class="card full">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/d/d9/Rhind_Mathematical_Papyrus.jpg" alt="Fragment du papyrus mathématique Rhind : écriture hiératique égyptienne à l'encre noire et rouge sur papyrus beige, avec à gauche des triangles dessinés." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Papyrus mathématique Rhind (extrait), Égypte, vers 1650 av. J.-C., scribe Ahmès, conservé au British Museum. Domaine public, <a href="https://commons.wikimedia.org/wiki/File:Rhind_Mathematical_Papyrus.jpg">Wikimedia Commons</a>. Un de ses problèmes calcule l'aire d'un disque avec une valeur implicite de π ≈ 3,16.</figcaption>
+  </figure>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>π est partout dans la science et la technique : calcul des orbites, du GPS, des roues et des engrenages, traitement du signal (son, image, téléphonie), physique des ondes, statistiques (la courbe en cloche de Gauss contient π).</p>
+  <p>Calculer des milliers de milliards de décimales ne sert plus aux mesures, mais sert de test extrême pour les processeurs, la mémoire et le stockage des ordinateurs. Et chaque 14 mars, π est l'occasion de faire aimer les maths : l'UNESCO en a fait en 2019 la Journée internationale des mathématiques.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Pour piloter ses sondes dans le Système solaire, la NASA se contente d'une quinzaine de décimales de π. Une quarantaine suffiraient pour calculer le tour de l'Univers observable à la taille d'un atome près.</li>
+    <li>Le « Pi Day » est né en 1988 à l'Exploratorium de San Francisco : le 14 mars s'écrit 3/14 en notation américaine.</li>
+    <li>En 1897, un projet de loi de l'Indiana contenait une « quadrature du cercle » qui donnait à π des valeurs fausses ; voté par les députés, il fut arrêté au Sénat de l'État.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>« π = 22/7. »</b> Non : 22/7 = 3,142857… n'est qu'une borne supérieure trouvée par Archimède ; elle est fausse dès la 3e décimale.</li>
+    <li><b>« π = 3,14. »</b> C'est un arrondi commode, pas sa valeur : π n'a pas de dernière décimale.</li>
+    <li><b>« Irrationnel » ne veut pas dire « mystérieux » ou « aléatoire ».</b> C'est un terme précis : non égal à une fraction d'entiers. On ignore d'ailleurs encore si toutes les séquences de chiffres apparaissent dans π avec la même fréquence.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Diamètre / rayon</b></dt><dd style="margin:0 0 8px">Segment qui traverse le cercle par son centre / moitié de ce segment.</dd>
+    <dt><b>Nombre irrationnel</b></dt><dd style="margin:0 0 8px">Nombre qui ne peut pas s'écrire comme fraction de deux entiers (ex. π, √2).</dd>
+    <dt><b>Nombre transcendant</b></dt><dd style="margin:0 0 8px">Nombre qui n'est racine d'aucune équation polynomiale à coefficients entiers.</dd>
+    <dt><b>Série infinie</b></dt><dd style="margin:0 0 8px">Somme d'une infinité de termes dont le total se rapproche d'une valeur précise.</dd>
+    <dt><b>Quadrature du cercle</b></dt><dd style="margin:0">Construire à la règle et au compas un carré d'aire égale à celle d'un cercle : impossible.</dd>
+  </dl>
+</section>
+
+<section class="card full shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« On connaît 314 000 milliards de décimales de π, mais la NASA n'en utilise qu'une quinzaine pour envoyer ses sondes aux confins du Système solaire. Le reste, c'est pour tester les ordinateurs… et pour le plaisir. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quel rapport π mesure-t-il exactement ?</summary><p>Le périmètre d'un cercle divisé par son diamètre (c'est aussi l'aire d'un disque divisée par le carré de son rayon).</p></details>
+  <details><summary>2. Pourquoi la quadrature du cercle est-elle impossible ?</summary><p>Parce que π est transcendant, comme l'a prouvé Lindemann en 1882 : un tel nombre ne peut pas être construit à la règle et au compas.</p></details>
+  <details><summary>3. Avec quelle méthode Archimède a-t-il encadré π ?</summary><p>En plaçant des polygones réguliers à l'intérieur et à l'extérieur du cercle, jusqu'à 96 côtés : 223/71 &lt; π &lt; 22/7.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Jean-Paul Delahaye, <i>Le fascinant nombre π</i> (Belin, Pour la science), une histoire claire et vivante du nombre.</li>
+    <li><b>Écouter :</b> « L'odyssée de Pi », <i>La Méthode scientifique</i>, France Culture (14 mars 2019).</li>
+    <li><b>Fiches liées :</b> <a href="systeme-solaire.html">Le système solaire</a> · <a href="pyramides-de-gizeh.html">Les pyramides de Gizeh</a> · à faire : le nombre d'or · le théorème de Pythagore · Archimède</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://fr.wikipedia.org/wiki/Pi">Wikipédia – Pi</a></li>
+    <li><a href="https://en.wikipedia.org/wiki/Pi">Wikipedia – Pi</a></li>
+    <li><a href="https://www.guinnessworldrecords.com/news/commercial/2026/6/pi-high-computing-achievement-technology-companies-calculate-pi-to-340-trillionth-digit">Guinness World Records – Record de calcul de π (juin 2026)</a></li>
+    <li><a href="https://www.tomshardware.com/pc-components/storage/pi-calculating-record-shattered-at-314-trillion-digits-with-a-four-month-run-on-a-single-server-storagereview-retakes-the-crown-thanks-to-storage-bandwidth">Tom's Hardware – 314 000 milliards de décimales</a></li>
+    <li><a href="https://www.mathunion.org/fileadmin/IMU/PressRelease/2019-11-24-Press-Release-IDM-en-V2.pdf">Union mathématique internationale – Proclamation de la Journée internationale des mathématiques (2019)</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 1er janvier 2027.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
