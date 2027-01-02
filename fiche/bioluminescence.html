@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Fiche – La bioluminescence</title>
+<meta name="description" content="Fiche de culture générale : la bioluminescence, la lumière produite par des êtres vivants (lucioles, champignons, plancton, poissons des abysses), sa chimie et ses usages.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--c:#6b7a1f;--c2:light-dark(#f0f2e1,#22261a);--bg:light-dark(#fbfbf8,#12151c);--ink:light-dark(#151a2b,#e9ecf3);--mute:light-dark(#5b6276,#9aa2b6);--line:light-dark(#e3e3dc,#2a2f3c);--card:light-dark(#fff,#1a1e28);--ok:light-dark(#2e7d4f,#5fbf88);--bad:light-dark(#b42318,#f07a6e);--cl:light-dark(#5b6819,#c2d36a)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16.5px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+.wrap{max-width:1000px;margin:0 auto;padding:20px max(4vw,16px) 60px}
+h1,h2{font-family:"DM Serif Display",Georgia,serif;font-weight:400;line-height:1.08;text-wrap:balance;margin:0}
+h2{font-size:clamp(22px,2.6vw,28px);color:var(--cl);margin-bottom:10px}
+h3{margin:0 0 4px;font-size:17px}
+p{margin:0 0 10px}
+a{color:var(--cl)}
+.back{display:inline-block;font-size:14px;text-decoration:none;color:var(--mute);margin-bottom:18px;min-height:32px}
+.back:hover{color:var(--cl)}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;break-inside:avoid}
+.full{grid-column:1/-1}
+.ico{margin-right:6px}
+@media(max-width:700px){.grid{grid-template-columns:minmax(0,1fr)}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+.hero{background:var(--c);color:#fff;border-radius:16px;padding:clamp(24px,4vw,40px)}
+.hero .cat{display:inline-block;background:rgba(255,255,255,.2);border-radius:999px;padding:2px 12px;font-size:14px;font-weight:600}
+.hero h1{font-size:clamp(36px,6vw,56px);margin:12px 0 10px}
+.hero p{font-size:18px;max-width:62ch;margin:0;opacity:.95}
+.key{background:var(--c2);border:0}
+.key ol{margin:0;padding-left:22px}.key li{margin-bottom:8px}
+.fig svg{width:100%;height:auto;display:block}
+.fig .t{fill:var(--ink);font:500 15px Inter,sans-serif}
+.fig .s{fill:var(--mute);font:13.5px Inter,sans-serif}
+.fig .w{fill:#fff;font:600 15px Inter,sans-serif}
+.fig .box{fill:var(--card);stroke:var(--line);stroke-width:1.5}
+.fig .acc{fill:var(--c)}
+.fig .ln{stroke:var(--cl);stroke-width:3;fill:none}
+.fig .ink{stroke:var(--ink);stroke-width:2;fill:none}
+.fig .dash{stroke:var(--mute);stroke-width:2;fill:none;stroke-dasharray:6 5}
+.cap{font-size:14px;color:var(--mute);margin:8px 0 0}
+figure{margin:0}
+figcaption{font-size:13.5px;color:var(--mute);margin-top:8px}
+.id dl{display:grid;grid-template-columns:minmax(0,9em) minmax(0,1fr);gap:8px 14px;margin:0}
+.id dt{color:var(--mute);font-size:14px}.id dd{margin:0;font-weight:500}
+.digits{font:500 15px ui-monospace,Menlo,monospace;word-break:break-all;background:var(--c2);border-radius:8px;padding:10px 12px;margin-top:12px}
+.tl{list-style:none;margin:6px 0 0;padding:0;position:relative}.tl::before{content:"";position:absolute;left:7.4em;top:6px;bottom:6px;width:3px;background:var(--c);border-radius:2px;opacity:.5}.tl li{display:grid;grid-template-columns:6.6em minmax(0,1fr);gap:28px;margin:0 0 12px;position:relative}.tl b{text-align:right;color:var(--cl);white-space:nowrap}.tl li::after{content:"";position:absolute;left:calc(7.4em - 5px);top:7px;width:13px;height:13px;border-radius:50%;background:var(--c);border:3px solid var(--card)}
+@media(max-width:520px){.tl b{white-space:normal}}
+.mini{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}.mini div{border-left:4px solid var(--c);padding:4px 0 4px 12px}.mini p{margin:0;font-size:15px;color:var(--mute)}
+.list{margin:0;padding-left:20px}.list li{margin-bottom:8px}
+.shine{background:var(--c);color:#fff;border:0}.shine h2{color:#fff}
+.quiz details{border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin-bottom:10px}
+.quiz summary{cursor:pointer;font-weight:600;min-height:28px}
+.quiz details p{margin:8px 0 0;color:var(--mute)}
+</style>
+<style>
+:root{--glow:light-dark(#1e88c7,#5cc8ff);--deep:light-dark(#0f2740,#081522);--sea1:light-dark(#d7eef7,#17384a)}
+</style>
+</head>
+<body>
+<div class="wrap">
+<a class="back" href="../index.html">← Bibliothèque</a>
+
+<header class="hero">
+  <span class="cat">Nature &amp; Planète · Biologie, océans</span>
+  <h1>La bioluminescence</h1>
+  <p><b>En une phrase :</b> la capacité de certains êtres vivants, lucioles, champignons, plancton, calmars ou poissons des abysses, à fabriquer leur propre lumière grâce à une réaction chimique, une invention apparue plus de 90 fois au cours de l'évolution.</p>
+</header>
+
+<div class="grid">
+<section class="card key full">
+  <h2><span class="ico">⭐</span>L'essentiel en 3 points</h2>
+  <ol>
+    <li><b>Une lumière chimique.</b> Une molécule, la luciférine, est oxydée grâce à une enzyme, la luciférase : l'énergie libérée sort sous forme de lumière, presque sans chaleur.</li>
+    <li><b>Surtout dans la mer.</b> Rare sur terre (lucioles, quelques champignons et vers), elle est la règle au large : environ 76 % des grands groupes d'animaux de pleine eau étudiés au large de la Californie produisent de la lumière.</li>
+    <li><b>Un outil de survie.</b> Elle sert à se camoufler, à effrayer ou tromper un prédateur, à attirer une proie ou à séduire un partenaire ; les scientifiques l'utilisent aussi comme « lampe témoin » en laboratoire.</li>
+  </ol>
+</section>
+
+<section class="card full fig">
+  <h2><span class="ico">🧪</span>Comment le vivant fabrique de la lumière</h2>
+  <svg viewBox="0 0 900 300" role="img" aria-label="Schéma de la réaction : la luciférine et le dioxygène, avec l'aide de l'enzyme luciférase et parfois d'ATP, de magnésium ou de calcium, donnent une oxyluciférine dans un état excité, qui retombe à son état normal en émettant un photon de lumière.">
+    <defs>
+      <marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="var(--cl)"/></marker>
+      <radialGradient id="gl"><stop offset="0" stop-color="var(--glow)" stop-opacity=".9"/><stop offset="1" stop-color="var(--glow)" stop-opacity="0"/></radialGradient>
+    </defs>
+    <rect class="box" x="10" y="40" width="190" height="70" rx="12"/>
+    <text class="t" x="105" y="72" text-anchor="middle" style="font-weight:600">Luciférine</text>
+    <text class="s" x="105" y="94" text-anchor="middle">le « carburant »</text>
+    <text class="t" x="105" y="142" text-anchor="middle" style="font-size:22px">+</text>
+    <rect class="box" x="10" y="160" width="190" height="70" rx="12"/>
+    <text class="t" x="105" y="192" text-anchor="middle" style="font-weight:600">Dioxygène (O₂)</text>
+    <text class="s" x="105" y="214" text-anchor="middle">l'oxydant</text>
+    <path class="ln" d="M210 135 H392" marker-end="url(#ar)"/>
+    <rect x="232" y="56" width="140" height="58" rx="29" class="acc"/>
+    <text class="w" x="302" y="82" text-anchor="middle">Luciférase</text>
+    <text x="302" y="101" text-anchor="middle" fill="#fff" font-size="13">(enzyme)</text>
+    <text class="s" x="302" y="166" text-anchor="middle">parfois ATP, Mg²⁺</text>
+    <text class="s" x="302" y="186" text-anchor="middle">ou Ca²⁺</text>
+    <rect class="box" x="400" y="95" width="210" height="80" rx="12" style="stroke:var(--cl);stroke-width:2.5"/>
+    <text class="t" x="505" y="128" text-anchor="middle" style="font-weight:600">Oxyluciférine*</text>
+    <text class="s" x="505" y="152" text-anchor="middle">molécule « excitée »</text>
+    <path class="ln" d="M618 135 H688" marker-end="url(#ar)"/>
+    <text class="s" x="653" y="120" text-anchor="middle">retombe</text>
+    <circle cx="780" cy="120" r="70" fill="url(#gl)"/>
+    <circle cx="780" cy="120" r="16" fill="var(--glow)"/>
+    <text class="t" x="780" y="215" text-anchor="middle" style="font-weight:600">Un photon</text>
+    <text class="s" x="780" y="237" text-anchor="middle">+ oxyluciférine « calme »</text>
+    <text class="s" x="780" y="257" text-anchor="middle">et un peu de CO₂</text>
+    <text class="s" x="450" y="285" text-anchor="middle">Chaque espèce a ses propres luciférine et luciférase : la chimie varie, le principe reste le même.</text>
+  </svg>
+  <p class="cap">Schéma simplifié. Chez certaines méduses, une « photoprotéine » (l'aequorine) remplace la luciférase et s'allume au contact du calcium.</p>
+</section>
+
+<section class="card id">
+  <h2><span class="ico">🪪</span>Carte d'identité</h2>
+  <dl>
+    <dt>Définition</dt><dd>Production et émission de lumière par un organisme vivant</dd>
+    <dt>Apparitions</dt><dd>Au moins 94 fois, de façon indépendante</dd>
+    <dt>Plus ancienne</dt><dd>Chez des octocoraux, il y a environ 540 millions d'années</dd>
+    <dt>Poissons</dt><dd>Environ 1 500 espèces lumineuses</dd>
+    <dt>Couleurs</dt><dd>Surtout bleu et vert en mer ; vert-jaune chez les lucioles ; rouge chez de rares poissons</dd>
+    <dt>Origine</dt><dd>Fabriquée par l'animal lui-même, ou par des bactéries qu'il héberge</dd>
+  </dl>
+</section>
+
+<section class="card">
+  <figure>
+    <img src="https://upload.wikimedia.org/wikipedia/commons/thumb/0/01/Mycena_chlorophos.jpg/1280px-Mycena_chlorophos.jpg" alt="Une touffe de petits champignons à chapeau plat, photographiés dans l'obscurité totale : chapeaux, lamelles et pieds brillent d'une lumière vert vif." loading="lazy" style="width:100%;height:auto;border-radius:10px" onerror="this.closest('figure').remove()">
+    <figcaption>Champignons lumineux <i>Mycena chlorophos</i>, parc botanique de Hachijō-jima (Japon). Photo : Anonymous Powered, CC BY-SA 3.0, <a href="https://commons.wikimedia.org/wiki/File:Mycena_chlorophos.jpg">Wikimedia Commons</a>.</figcaption>
+  </figure>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🕰️</span>Repères</h2>
+  <ul class="tl">
+    <li><b>~540 Ma</b><span>L'ancêtre des octocoraux (gorgones, coraux mous) est déjà lumineux : la plus ancienne bioluminescence connue chez les animaux.</span></li>
+    <li><b>Antiquité</b><span>Aristote et Pline l'Ancien décrivent la lueur du bois humide et des poissons morts.</span></li>
+    <li><b>XVIIe s.</b><span>Robert Boyle montre que le bois lumineux et les vers luisants ont besoin d'air pour briller.</span></li>
+    <li><b>1854</b><span>Johann Florian Heller identifie les filaments de champignons comme source de la lueur du bois mort.</span></li>
+    <li><b>années 1880</b><span>Le Français Raphaël Dubois montre qu'il s'agit d'une oxydation et invente les mots « luciférine » et « luciférase ».</span></li>
+    <li><b>1961</b><span>Osamu Shimomura isole chez la méduse <i>Aequorea victoria</i> l'aequorine et la protéine fluorescente verte (GFP).</span></li>
+    <li><b>2008</b><span>Prix Nobel de chimie pour Shimomura, Martin Chalfie et Roger Tsien, qui ont fait de la GFP un outil de la biologie.</span></li>
+  </ul>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🧩</span>Les stars lumineuses</h2>
+  <div class="mini">
+    <div><h3>Les lucioles</h3><p>Des coléoptères (pas des mouches) dont les mâles et femelles échangent des clignotements codés pour se reconnaître.</p></div>
+    <div><h3>Les dinoflagellés</h3><p>Algues microscopiques qui font scintiller en bleu les vagues et le sillage des bateaux la nuit.</p></div>
+    <div><h3>La baudroie des abysses</h3><p>Poisson qui agite devant sa bouche un leurre lumineux, éclairé par des bactéries.</p></div>
+    <div><h3>Le calmar</h3><p>Plusieurs espèces éclairent leur ventre pour effacer leur silhouette vue d'en dessous.</p></div>
+    <div><h3>Les champignons</h3><p>Une centaine d'espèces (<i>Mycena</i>, <i>Armillaria</i>…) font luire la forêt d'un vert pâle.</p></div>
+  </div>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">🔍</span>Comprendre</h2>
+  <p><b>Pourquoi la mer ?</b> Sous 200 mètres, la lumière du soleil faiblit, et au-delà d'environ 1 000 mètres il fait nuit noire en permanence. Dans cet immense volume, qui est le plus grand habitat de la planète, la lumière devient le principal moyen de communiquer, de chasser et de se cacher. Comme l'eau absorbe d'abord le rouge et laisse le mieux passer le bleu, la plupart des animaux marins émettent du bleu ou du vert.</p>
+  <div class="fig" style="margin:14px 0 6px">
+    <svg viewBox="0 0 900 360" role="img" aria-label="Coupe de l'océan en trois zones : la zone éclairée jusqu'à 200 mètres avec les dinoflagellés, la zone crépusculaire de 200 à 1000 mètres avec un calmar qui éclaire son ventre par contre-illumination, et la zone obscure au-delà avec la baudroie et son leurre et un poisson-dragon à lumière rouge.">
+      <rect x="120" y="10" width="770" height="100" fill="var(--sea1)"/>
+      <rect x="120" y="110" width="770" height="120" fill="var(--glow)" opacity=".28"/>
+      <rect x="120" y="230" width="770" height="120" fill="var(--deep)"/>
+      <g class="s" text-anchor="end"><text x="110" y="22">0 m</text><text x="110" y="115">200 m</text><text x="110" y="235">1 000 m</text><text x="110" y="345">4 000 m</text></g>
+      <text class="t" x="136" y="40" style="font-weight:600">Zone éclairée</text>
+      <text class="t" x="136" y="62">Dinoflagellés : flash bleu quand</text>
+      <text class="t" x="136" y="82">on les bouscule (« alarme »)</text>
+      <g fill="var(--glow)"><circle cx="560" cy="60" r="4"/><circle cx="590" cy="48" r="3"/><circle cx="620" cy="70" r="4"/><circle cx="650" cy="55" r="3"/><circle cx="680" cy="72" r="4"/></g>
+      <text class="t" x="136" y="138" style="font-weight:600">Zone crépusculaire</text>
+      <text class="t" x="136" y="160">Contre-illumination : le ventre</text>
+      <text class="t" x="136" y="180">s'allume pour cacher l'ombre</text>
+      <path d="M560 160 q60 -30 150 0 q-90 30 -150 0z" fill="var(--mute)"/>
+      <path d="M575 170 q65 18 125 0" stroke="var(--glow)" stroke-width="5" fill="none" stroke-linecap="round"/>
+      <path d="M640 130 v-16 M600 136 v-14 M680 136 v-14" stroke="var(--mute)" stroke-width="2" stroke-dasharray="3 3"/>
+      <text class="s" x="730" y="150">lumière du</text>
+      <text class="s" x="730" y="168">dessus imitée</text>
+      <text x="136" y="258" fill="#fff" style="font:600 15px Inter,sans-serif">Zone obscure</text>
+      <text x="136" y="280" fill="#fff" style="font:500 15px Inter,sans-serif">Leurres pour attirer les proies ;</text>
+      <text x="136" y="300" fill="#fff" style="font:500 15px Inter,sans-serif">lumière rouge « invisible » des</text>
+      <text x="136" y="320" fill="#fff" style="font:500 15px Inter,sans-serif">poissons-dragons</text>
+      <ellipse cx="600" cy="300" rx="42" ry="26" fill="#3b4656"/>
+      <path d="M590 276 q10 -30 40 -26" stroke="#8fa0b5" stroke-width="2" fill="none"/>
+      <circle cx="632" cy="250" r="7" fill="#5cc8ff"/><circle cx="632" cy="250" r="16" fill="#5cc8ff" opacity=".3"/>
+      <path d="M720 300 h90 l12 -8 v16z" fill="#3b4656"/>
+      <circle cx="738" cy="296" r="5" fill="#ff5a4a"/>
+      <text x="765" y="330" fill="#c8d2df" style="font:13.5px Inter,sans-serif">rouge</text>
+      <text x="580" y="345" fill="#c8d2df" style="font:13.5px Inter,sans-serif">baudroie</text>
+    </svg>
+  </div>
+  <p class="cap">Coupe schématique, profondeurs non à l'échelle. Les limites des zones varient selon la clarté de l'eau.</p>
+  <p style="margin-top:12px"><b>Une lumière de location.</b> Certains animaux fabriquent eux-mêmes leur lumière ; d'autres l'empruntent à des bactéries lumineuses, souvent du genre <i>Vibrio</i> ou <i>Photobacterium</i>, qu'ils logent dans des organes spéciaux. Le petit calmar d'Hawaï, par exemple, nourrit ses bactéries en échange de leur lumière, qui lui sert à se camoufler la nuit.</p>
+  <p><b>Une invention répétée.</b> Les luciférases des lucioles, des méduses et des bactéries n'ont presque rien en commun : la bioluminescence n'a pas été inventée une fois puis transmise, elle est apparue indépendamment des dizaines de fois, chez les poissons à eux seuls 27 fois. C'est un exemple classique de convergence évolutive : face au même problème, l'obscurité, le vivant a trouvé plusieurs fois la même solution.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">🌍</span>Pourquoi c'est important aujourd'hui</h2>
+  <p>Les gènes de la luciférase et de la GFP sont devenus des outils de base des laboratoires : on les greffe à des cellules pour suivre à l'œil la croissance d'une tumeur, l'activité d'un gène ou la présence d'une bactérie. Des tests d'hygiène rapides mesurent aussi l'ATP d'une surface grâce à la réaction des lucioles.</p>
+  <p>Comprendre cette lumière aide enfin à explorer les grands fonds, le plus vaste milieu de vie de la planète et l'un des moins connus.</p>
+</section>
+
+<section class="card">
+  <h2><span class="ico">💡</span>Le saviez-vous ?</h2>
+  <ul class="list">
+    <li>Les « mers de lait » : des marins décrivent depuis des siècles des étendues de mer qui luisent de blanc toute la nuit, sur des milliers de kilomètres carrés, à cause de bactéries lumineuses.</li>
+    <li>Quelques poissons-dragons des abysses émettent une lumière rouge que presque aucun autre animal des profondeurs ne perçoit : un véritable phare de vision nocturne.</li>
+    <li>Des larves de coléoptères d'Amérique du Sud, les « vers chemins de fer », portent des feux verts sur les flancs et un feu rouge sur la tête.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">⚠️</span>Pièges et idées reçues</h2>
+  <ul class="list">
+    <li><b>Bioluminescence ≠ fluorescence.</b> Un organisme fluorescent renvoie, dans une autre couleur, une lumière reçue ; un organisme bioluminescent produit sa propre lumière, même dans le noir total.</li>
+    <li><b>« Ça brille grâce au phosphore. »</b> Non : c'était l'idée ancienne que Dubois a réfutée ; la phosphorescence est encore un autre phénomène.</li>
+    <li><b>« La luciole est une mouche. »</b> Non : c'est un coléoptère, comme le ver luisant, qui est sa femelle (ou sa larve) chez certaines espèces.</li>
+  </ul>
+</section>
+
+<section class="card">
+  <h2><span class="ico">📖</span>Vocabulaire</h2>
+  <dl style="margin:0">
+    <dt><b>Luciférine</b></dt><dd style="margin:0 0 8px">Molécule qui, en s'oxydant, émet de la lumière.</dd>
+    <dt><b>Luciférase</b></dt><dd style="margin:0 0 8px">Enzyme qui déclenche et accélère cette oxydation.</dd>
+    <dt><b>Photophore</b></dt><dd style="margin:0 0 8px">Organe lumineux d'un animal, parfois muni de lentille et de réflecteur.</dd>
+    <dt><b>Contre-illumination</b></dt><dd style="margin:0 0 8px">Camouflage qui consiste à éclairer son ventre pour se fondre dans la lumière venue d'en haut.</dd>
+    <dt><b>Symbiose</b></dt><dd style="margin:0 0 8px">Association durable et avantageuse entre deux espèces, ici un animal et ses bactéries.</dd>
+    <dt><b>Convergence évolutive</b></dt><dd style="margin:0">Apparition indépendante d'un même caractère dans des lignées différentes.</dd>
+  </dl>
+</section>
+
+<section class="card full shine">
+  <h2><span class="ico">✨</span>Pour briller en société</h2>
+  <p style="font-size:17.5px;margin:0">« Les mots luciférine et luciférase viennent de Lucifer, "le porteur de lumière" en latin. Et dans les grands fonds, la lumière vivante n'est pas l'exception : environ trois animaux de pleine eau sur quatre savent en produire. »</p>
+</section>
+
+<section class="card full quiz">
+  <h2><span class="ico">❓</span>Mini-quiz</h2>
+  <details><summary>1. Quelles sont les deux molécules clés de la réaction lumineuse ?</summary><p>La luciférine (le « carburant ») et la luciférase (l'enzyme), avec le dioxygène.</p></details>
+  <details><summary>2. Pourquoi la plupart des animaux marins brillent-ils en bleu ?</summary><p>Parce que le bleu est la couleur qui voyage le plus loin dans l'eau ; le rouge est absorbé très vite.</p></details>
+  <details><summary>3. À quoi sert la contre-illumination ?</summary><p>À effacer sa silhouette : l'animal éclaire son ventre pour qu'un prédateur placé en dessous ne voie pas son ombre sur la lumière de la surface.</p></details>
+</section>
+
+<section class="card full">
+  <h2><span class="ico">📚</span>Pour aller plus loin</h2>
+  <ul class="list">
+    <li><b>Lire :</b> Edith Widder, <i>Below the Edge of Darkness</i> (2021), récit d'une biologiste spécialiste de la lumière des abysses.</li>
+    <li><b>Voir :</b> une plage de Bretagne, de Porto Rico ou des Maldives par une nuit d'été, quand les dinoflagellés font briller les vagues.</li>
+    <li><b>Fiches liées à faire :</b> les abysses · la fluorescence et la GFP · les lucioles et les vers luisants</li>
+  </ul>
+</section>
+
+<section class="card full" style="font-size:14px">
+  <h2><span class="ico">🔗</span>Sources</h2>
+  <ul class="list">
+    <li><a href="https://en.wikipedia.org/wiki/Bioluminescence">Wikipedia – Bioluminescence</a></li>
+    <li><a href="https://fr.wikipedia.org/wiki/Bioluminescence">Wikipédia – Bioluminescence</a></li>
+    <li><a href="https://pmc.ncbi.nlm.nih.gov/articles/PMC5379559/">Martini &amp; Haddock (2017), <i>Scientific Reports</i> – quantification de la bioluminescence de la surface aux grands fonds</a></li>
+    <li><a href="https://www.nationalgeographic.com/animals/article/bioluminescence-animals-ocean-glowing">National Geographic – Bioluminescence</a></li>
+  </ul>
+  <p class="cap">Fiche de culture générale. Mise à jour : 2 janvier 2027.</p>
+</section>
+</div>
+</div>
+
+<style>
+@media print{body{background:#fff}.card,.hero{box-shadow:none}.back{display:none}.quiz details>p{display:block}.card,.fig{break-inside:avoid}}
+</style>
+<script>
+{ window.addEventListener("beforeprint", () => document.querySelectorAll("details").forEach(d => d.open = true)); }
+</script>
+</body>
+</html>
